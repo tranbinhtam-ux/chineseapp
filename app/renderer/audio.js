@@ -1,5 +1,8 @@
 // Audio playback: pre-generated mp3 (assets/audio/<key>.mp3) with speechSynthesis fallback.
 let currentAudio = null;
+let slow = false;
+export function setSlow(v) { slow = !!v; }
+export function getSlow() { return slow; }
 let zhVoice = null;
 
 function pickVoice() {
@@ -19,10 +22,12 @@ export function stopAudio() {
 
 export function speak(text, key, opts = {}) {
   stopAudio();
+  if (!opts.rate && slow) opts = { ...opts, rate: 0.72 };
   return new Promise((resolve) => {
     if (key) {
       const a = new Audio(`../assets/audio/${key}.mp3`);
       a.playbackRate = opts.rate || 1;
+      a.preservesPitch = true;
       currentAudio = a;
       a.onended = () => resolve(true);
       a.onerror = () => { currentAudio = null; fallback(text, opts).then(resolve); };

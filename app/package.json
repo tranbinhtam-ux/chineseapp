@@ -1,7 +1,7 @@
 {
   "name": "han-tu-sinh-dong",
   "productName": "Han Tu Sinh Dong",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Fun With Chinese Characters - interactive trilingual learning app (Chinese / Vietnamese / English)",
   "main": "main.js",
   "author": "Fun With Chinese Characters project",
@@ -23,6 +23,7 @@
       "preload.js",
       "renderer/**/*",
       "data/characters.json",
+      "data/pinyin.json",
       "data/strokes/**/*",
       "assets/**/*",
       "build/icon.ico",

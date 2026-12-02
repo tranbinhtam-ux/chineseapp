@@ -21,6 +21,7 @@
       <a href="#/library" data-route="library" data-i18n="navLibrary">Thư viện</a>
       <a href="#/practice" data-route="practice" data-i18n="navPractice">Luyện viết</a>
       <a href="#/flashcards" data-route="flashcards" data-i18n="navFlash">Thẻ ghi nhớ</a>
+      <a href="#/pinyin" data-route="pinyin" data-i18n="navPinyin">Phát âm</a>
       <a href="#/about" data-route="about" data-i18n="navAbout">Giới thiệu</a>
     </nav>
     <div class="top-actions">
@@ -28,7 +29,15 @@
         <button data-lang="vi" class="active">VI</button>
         <button data-lang="en">EN</button>
         <button data-lang="zh">中</button>
+        <button data-lang="zh-vi" title="中文 + Tiếng Việt">中·VI</button>
+        <button data-lang="zh-en" title="中文 + English">中·EN</button>
       </div>
+      <div class="zoom-ctl">
+        <button id="zoomOut" data-i18n-title="fontSmaller">A−</button>
+        <button id="zoomVal" data-i18n-title="fontReset">100%</button>
+        <button id="zoomIn" data-i18n-title="fontBigger">A+</button>
+      </div>
+      <button class="icon-btn" id="slowBtn" data-i18n-title="slow">🐢</button>
       <button class="icon-btn" id="themeBtn" title="Theme">☀</button>
     </div>
   </header>

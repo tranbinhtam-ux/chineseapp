@@ -7,7 +7,7 @@ tranh tượng hình màu, tranh minh hoạ gốc, giải thích Hoa – Việt 
 |---|---|
 | `app/` | Mã nguồn ứng dụng Electron + toàn bộ dữ liệu, âm thanh, tranh (xem [app/README.md](app/README.md)) |
 | `extracted/` | Bản chép tay nội dung 3 tập sách (469 chữ) dạng Markdown |
-| `*.pdf` | Bản scan 3 tập sách gốc |
+| `books/`, `books.rar` | Bản scan 3 tập sách gốc (PDF) |
 
 ```powershell
 cd app

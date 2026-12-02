@@ -76,6 +76,9 @@ for i, b in enumerate(base):
         "category": e.get("category", "abstract"),
         "compounds": compounds, "example": ex, "extraExamples": extra,
         "audio": audio_index.get(b["char"], ""),
+        # audio for the Chinese explanation texts (read-aloud buttons)
+        "zhAudio": {k: audio_index.get((e.get(f) or "").strip(), "") for k, f in
+                    (("meaning", "meaning_zh"), ("etym", "etymology_zh"), ("mnem", "mnemonic_zh"))},
         "scene": scenes.get(b["id"], {}),
     }
     if rec["id"] == "b3_p145":

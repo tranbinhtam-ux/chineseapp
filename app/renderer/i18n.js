@@ -85,15 +85,82 @@ export const STRINGS = {
   },
 };
 
+const MORE = {
+  vi: {
+    navPinyin: 'Phát âm', fontSmaller: 'Thu nhỏ chữ (Ctrl −)', fontBigger: 'Phóng to chữ (Ctrl +)', fontReset: 'Cỡ chữ mặc định (Ctrl 0)',
+    readAll: 'Đọc tất cả', stopReading: 'Dừng đọc', slow: 'Đọc chậm', readZh: 'Đọc tiếng Hoa',
+    guide: 'Chỉ dẫn thứ tự nét', demo: 'Xem viết mẫu', guideText: 'Nét cần viết tiếp theo được tô màu: bắt đầu ở chấm tròn có số, viết theo hướng mũi tên.',
+    nextStrokeIs: 'Viết nét', strokeOfTotal: 'trên', allStrokesDone: 'Đã viết xong tất cả các nét.',
+    bilingual: 'Song ngữ',
+    pyTitle: 'Luyện phát âm – Bảng phiên âm Pinyin', pyIntro: 'Pinyin là cách viết tiếng Hoa bằng chữ La-tinh: mỗi âm tiết gồm thanh mẫu (phụ âm đầu) + vận mẫu (vần) + thanh điệu. Bấm vào bất kỳ ô nào để nghe.',
+    pyTones: 'Thanh điệu', pyInitials: 'Thanh mẫu (phụ âm đầu)', pyFinals: 'Vận mẫu (vần)', pyChart: 'Bảng ghép vần đầy đủ',
+    pyChartHint: 'Hàng = thanh mẫu, cột = vận mẫu. Bấm một âm tiết để nghe đủ 4 thanh.', pySandhi: 'Biến điệu thường gặp', pyQuiz: 'Luyện nghe thanh điệu',
+    pyQuizText: 'Nghe một âm tiết rồi chọn đúng thanh điệu.', pyListenAgain: 'Nghe lại', pyNew: 'Câu mới', pyRight: 'Chính xác!', pyWrong: 'Chưa đúng, đáp án là',
+    pyScore: 'Điểm', pyTone: 'Thanh', pyNoChar: 'không có chữ thông dụng', pyGroupSimple: 'Vần đơn', pyGroupCompound: 'Vần kép', pyGroupNasal: 'Vần mũi',
+    pySpelling: 'Quy tắc viết', pyLegend: 'Gần giống tiếng Việt', tip4: 'A− / A+ trên thanh tiêu đề (hoặc Ctrl − / Ctrl +) để thu nhỏ / phóng to chữ.',
+  },
+  en: {
+    navPinyin: 'Pronunciation', fontSmaller: 'Smaller text (Ctrl −)', fontBigger: 'Larger text (Ctrl +)', fontReset: 'Default text size (Ctrl 0)',
+    readAll: 'Read all', stopReading: 'Stop', slow: 'Slow audio', readZh: 'Read Chinese',
+    guide: 'Stroke order guide', demo: 'Watch demo', guideText: 'The next stroke is highlighted: start at the numbered dot and follow the arrow.',
+    nextStrokeIs: 'Write stroke', strokeOfTotal: 'of', allStrokesDone: 'All strokes written.',
+    bilingual: 'Bilingual',
+    pyTitle: 'Pronunciation – Pinyin chart', pyIntro: 'Pinyin writes Mandarin with Latin letters: each syllable = initial (consonant) + final (rhyme) + tone. Click any cell to listen.',
+    pyTones: 'Tones', pyInitials: 'Initials', pyFinals: 'Finals', pyChart: 'Full syllable chart',
+    pyChartHint: 'Rows = initials, columns = finals. Click a syllable to hear all four tones.', pySandhi: 'Common tone changes', pyQuiz: 'Tone listening drill',
+    pyQuizText: 'Listen to a syllable and pick its tone.', pyListenAgain: 'Listen again', pyNew: 'New one', pyRight: 'Correct!', pyWrong: 'Not quite, the answer is',
+    pyScore: 'Score', pyTone: 'Tone', pyNoChar: 'no common character', pyGroupSimple: 'Simple finals', pyGroupCompound: 'Compound finals', pyGroupNasal: 'Nasal finals',
+    pySpelling: 'Spelling rules', pyLegend: 'Sounds like (English)', tip4: 'Use A− / A+ in the top bar (or Ctrl − / Ctrl +) to change the text size.',
+  },
+  zh: {
+    navPinyin: '拼音', fontSmaller: '缩小字体 (Ctrl −)', fontBigger: '放大字体 (Ctrl +)', fontReset: '默认字号 (Ctrl 0)',
+    readAll: '全部朗读', stopReading: '停止', slow: '慢速', readZh: '朗读中文',
+    guide: '笔顺指引', demo: '观看示范', guideText: '下一笔以颜色标出：从带数字的圆点起笔，沿箭头方向书写。',
+    nextStrokeIs: '写第', strokeOfTotal: '/', allStrokesDone: '所有笔画已完成。',
+    bilingual: '双语',
+    pyTitle: '发音练习 · 拼音表', pyIntro: '拼音用拉丁字母拼写普通话：每个音节 = 声母 + 韵母 + 声调。点击任意格子即可收听。',
+    pyTones: '声调', pyInitials: '声母', pyFinals: '韵母', pyChart: '拼音总表',
+    pyChartHint: '行为声母，列为韵母。点击音节可听四个声调。', pySandhi: '常见变调', pyQuiz: '声调听辨练习',
+    pyQuizText: '听一个音节，选出它的声调。', pyListenAgain: '再听一遍', pyNew: '下一题', pyRight: '正确！', pyWrong: '不对，正确答案是',
+    pyScore: '得分', pyTone: '声调', pyNoChar: '无常用字', pyGroupSimple: '单韵母', pyGroupCompound: '复韵母', pyGroupNasal: '鼻韵母',
+    pySpelling: '拼写规则', pyLegend: '发音提示', tip4: '点击顶栏的 A− / A+（或 Ctrl − / Ctrl +）调整字号。',
+  },
+};
+for (const l in MORE) Object.assign(STRINGS[l], MORE[l]);
+
+// UI language: 'vi' | 'en' | 'zh' | bilingual 'zh-vi' | 'zh-en' (Chinese first, translation below)
 let current = 'vi';
-export function setLang(l) { current = STRINGS[l] ? l : 'vi'; document.documentElement.lang = current; }
+let pair = null;
+export function setLang(l) {
+  if (l === 'zh-vi' || l === 'zh-en') { current = 'zh'; pair = l.slice(3); }
+  else { current = STRINGS[l] ? l : 'vi'; pair = null; }
+  document.documentElement.lang = current === 'zh' ? 'zh-CN' : current;
+}
 export function getLang() { return current; }
-export function t(key) {
+export function getPair() { return pair; }
+function raw(lang, key) {
   const parts = key.split('.');
-  let v = STRINGS[current];
+  let v = STRINGS[lang];
   for (const p of parts) v = v?.[p];
   if (v === undefined) { v = STRINGS.en; for (const p of parts) v = v?.[p]; }
   return v ?? key;
+}
+// raw string of one specific language
+export function tl(lang, key) { return raw(lang, key); }
+// plain text (safe for attributes / textContent); bilingual -> "中文 · translation"
+export function t(key) {
+  const a = raw(current, key);
+  if (!pair) return a;
+  const b = raw(pair, key);
+  return a === b ? a : `${a} · ${b}`;
+}
+const escH = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+// HTML text; bilingual -> Chinese on top, translation underneath
+export function tt(key) {
+  const a = raw(current, key);
+  if (!pair) return escH(a);
+  const b = raw(pair, key);
+  return a === b ? escH(a) : `<span class="bi"><span class="bi-zh">${escH(a)}</span><span class="bi-tr">${escH(b)}</span></span>`;
 }
 export const LANG_ORDER = ['zh', 'vi', 'en'];
 export const LANG_LABEL = { zh: '中', vi: 'VI', en: 'EN' };

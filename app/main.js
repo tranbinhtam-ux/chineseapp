@@ -34,6 +34,10 @@ function createWindow() {
         setTimeout(() => win.webContents.executeJavaScript(`location.hash = ${JSON.stringify(process.env.HTSD_ROUTE)}; location.href`)
           .then((h) => console.log('route set:', h)).catch((err) => console.log('route error', err.message)), 800);
       }
+      if (process.env.HTSD_JS) { // test hook: run extra page script before the capture
+        setTimeout(() => win.webContents.executeJavaScript(process.env.HTSD_JS)
+          .then((r) => console.log('js result:', r)).catch((err) => console.log('js error', err.message)), 1800);
+      }
       setTimeout(async () => {
         const img = await win.webContents.capturePage();
         require('fs').writeFileSync(snapshot, img.toPNG());

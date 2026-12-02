@@ -18,8 +18,16 @@ def collect():
                 try: P=json.load(io.open(os.path.join(ed,f),encoding="utf-8"))
                 except Exception as ex: print("skip",f,ex); continue
                 for e in P:
+                    for k in ("meaning_zh","etymology_zh","mnemonic_zh"):
+                        if e.get(k): texts.add(e[k].strip())
                     for x in e.get("extra_examples",[]): texts.add(x["zh"])
                     for c in e.get("compounds",[]): texts.add(c["zh"].split("(")[0].split("（")[0].split(";")[0].split("；")[0].strip())
+    pj=os.path.join(ROOT,"data","pinyin.json")
+    if os.path.exists(pj):
+        P=json.load(io.open(pj,encoding="utf-8"))
+        for c in P["cells"].values():
+            for v in c["t"].values(): texts.add(v["c"])
+        texts.update(P["extra"].keys())
     return sorted(t for t in texts if t and re.search(r"[\u4e00-\u9fff]",t))
 async def one(sem,text):
     path=os.path.join(OUT,key(text)+".mp3")

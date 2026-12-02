@@ -157,3 +157,22 @@ export function gridLinesSvg(size) {
   <line x1="${c}" y1="0" x2="${c}" y2="${s}" stroke="var(--line)" stroke-dasharray="6 8"/>
   <line x1="0" y1="${c}" x2="${s}" y2="${c}" stroke="var(--line)" stroke-dasharray="6 8"/>`;
 }
+
+// Overlay for the writing practice: the next stroke shaded, its centre line with a direction arrow,
+// and a numbered dot where the pen goes down. Same coordinate mapping as Hanzi Writer.
+export function guideSvg(data, i, size, padding) {
+  if (!data || i < 0 || i >= data.strokes.length) return '';
+  const scale = (size - 2 * padding) / 1024;
+  const P = ([x, y]) => [padding + x * scale, size - padding - (y + 124) * scale];
+  const med = data.medians[i].map(P);
+  const d = med.map(([x, y], k) => `${k ? 'L' : 'M'}${x.toFixed(1)} ${y.toFixed(1)}`).join(' ');
+  const [sx, sy] = med[0];
+  const r = Math.max(11, size * 0.032);
+  const tr = `translate(${padding} ${size - padding}) scale(${scale} ${-scale}) translate(0 124)`;
+  return `<defs><marker id="gArrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#e3a21a"/></marker></defs>
+    <g transform="${tr}"><path d="${data.strokes[i]}" class="g-shape"/></g>
+    <path d="${d}" class="g-line" marker-end="url(#gArrow)"/>
+    <circle cx="${sx.toFixed(1)}" cy="${sy.toFixed(1)}" r="${r.toFixed(1)}" class="g-dot"/>
+    <text x="${sx.toFixed(1)}" y="${(sy + r * 0.38).toFixed(1)}" text-anchor="middle" class="g-num" font-size="${(r * 1.1).toFixed(1)}">${i + 1}</text>`;
+}
