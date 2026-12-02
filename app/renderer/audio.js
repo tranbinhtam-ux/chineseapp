@@ -20,10 +20,23 @@ export function stopAudio() {
   if ('speechSynthesis' in window) speechSynthesis.cancel();
 }
 
+// opts.src: a specific file to play first (e.g. a human syllable recording); if it fails to load,
+// the generated mp3 for `key` is played, then the system voice.
 export function speak(text, key, opts = {}) {
   stopAudio();
   if (!opts.rate && slow) opts = { ...opts, rate: 0.72 };
   return new Promise((resolve) => {
+    if (opts.src) {
+      const a = new Audio(opts.src);
+      a.playbackRate = opts.rate || 1;
+      a.preservesPitch = true;
+      currentAudio = a;
+      const next = () => { if (currentAudio === a) currentAudio = null; speak(text, key, { ...opts, src: '' }).then(resolve); };
+      a.onended = () => resolve(true);
+      a.onerror = next;
+      a.play().catch(next);
+      return;
+    }
     if (key) {
       const a = new Audio(`../assets/audio/${key}.mp3`);
       a.playbackRate = opts.rate || 1;

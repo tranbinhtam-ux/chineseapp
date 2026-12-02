@@ -70,10 +70,13 @@ EXTRA = ["你好", "很好", "老虎", "水果", "不是", "不要", "不对", "
 # example words of the initials / finals tables and the review list (renderer/pinyin_info.js, `w: '...'`)
 import re
 INFO = io.open(os.path.join(ROOT, "renderer", "pinyin_info.js"), encoding="utf-8").read()
-for w in re.findall(r"(?<![a-z])w: '([^']+)'", INFO):
+for w in re.findall(r"(?<![a-z])(?:w|sc): '([^']+)'", INFO):  # example words + recitation characters
     if w not in EXTRA:
         EXTRA.append(w)
-json.dump({"initials": INITIALS, "finals": FINALS, "cells": cells, "extra": {w: key(w) for w in EXTRA}},
+# human recordings copied by tools/import_syllable_audio.py (assets/syllables/<syl><tone>.mp3, ü = "uu")
+REC_DIR = os.path.join(ROOT, "assets", "syllables")
+REC = sorted(f[:-4] for f in os.listdir(REC_DIR) if f.endswith(".mp3")) if os.path.isdir(REC_DIR) else []
+json.dump({"initials": INITIALS, "finals": FINALS, "cells": cells, "extra": {w: key(w) for w in EXTRA}, "rec": REC},
           io.open(os.path.join(D, "pinyin.json"), "w", encoding="utf-8"), ensure_ascii=False)
 n = sum(len(c["t"]) for c in cells.values())
-print("syllables:", len(cells), "syllable+tone:", n)
+print("syllables:", len(cells), "syllable+tone:", n, "recordings:", len(REC))

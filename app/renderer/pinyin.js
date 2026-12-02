@@ -8,6 +8,7 @@ const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<'
 let PY = null;
 async function loadPy() {
   if (!PY) PY = await (await fetch('../data/pinyin.json')).json();
+  REC = new Set(PY.rec || []);
   return PY;
 }
 // note text in the current language(s): bilingual shows Chinese + translation
@@ -21,6 +22,16 @@ function note(obj) {
   return esc(obj[l] || obj.en || obj.vi || '');
 }
 // "ma1" -> { syl, tone, char, key }
+// human recording of syllable + tone (assets/syllables, see tools/import_syllable_audio.py), '' if none
+let REC = new Set();
+function recSrc(syl, tone) {
+  const name = String(syl).replace(/ü/g, 'uu') + tone;
+  return REC.has(name) ? `../assets/syllables/${name}.mp3` : '';
+}
+// play an element carrying data-say / data-key / data-src
+function play(el) {
+  return speak(el.dataset.say, el.dataset.key, el.dataset.src ? { src: el.dataset.src } : {});
+}
 function lookup(exTone) {
   const m = /^([a-zü]+)([1-4])$/.exec(exTone); if (!m) return null;
   const cell = PY.cells[m[1]]; const v = cell?.t[m[2]];
@@ -48,16 +59,17 @@ function toneOf(syl) {
 }
 // one row of the initials / finals tables: sound (+ its syllable) | how to say it | example word
 function soundRow(it, P) {
-  const x = lookup(it.ex);
+  // the letter is recited the classroom way (b = bō 波); audio key from data/pinyin.json -> extra
+  const x = { char: it.sc, key: P.extra[it.sc] || '', py: it.sp, src: recSrc(baseSyllable(it.sp), toneOf(it.sp)) };
   const ll = likeLang();
   const tag = it.spell ? `<span class="pyt-tag spell">${tt('pySpellTag')}</span>`
     : it.asp === 0 ? `<span class="pyt-tag unasp">${tt('pyUnasp')}</span>`
     : it.asp === 1 ? `<span class="pyt-tag asp">${tt('pyAsp')}</span>` : '';
   return `<div class="pyt-row">
     <div class="pyt-sound">
-      <button class="pyt-letter" data-say="${esc(x?.char || '')}" data-key="${esc(x?.key || '')}" title="${esc(x ? markTone(x.syl, x.tone) : '')}">
+      <button class="pyt-letter" data-say="${esc(x?.char || '')}" data-key="${esc(x?.key || '')}" data-src="${esc(x.src)}" title="${esc(x.py)}">
         <b>${esc(it.k)}</b><span class="pyt-spk">🔊</span></button>
-      <small class="muted">${x ? markTone(x.syl, x.tone) : ''} <span class="cjk">${esc(x?.char || '')}</span></small>${tag}
+      <small class="muted">${esc(x.py)}${it.noch ? '' : ` <span class="cjk">${esc(x.char)}</span>`}</small>${tag}
     </div>
     <div class="pyt-how">${note(it.how)}${ll && it.like?.[ll] ? `<div class="pyt-like">≈ ${esc(it.like[ll])}</div>` : ''}</div>
     <div class="pyt-ex">
@@ -72,8 +84,8 @@ function soundTable(items, P, id) {
     ${items.map(it => soundRow(it, P)).join('')}
   </div>`;
 }
-function sayBtn(text, key, label, cls = '') {
-  return `<button class="py-say ${cls}" data-say="${esc(text)}" data-key="${esc(key || '')}">${label}</button>`;
+function sayBtn(text, key, label, cls = '', src = '') {
+  return `<button class="py-say ${cls}" data-say="${esc(text)}" data-key="${esc(key || '')}" data-src="${esc(src)}">${label}</button>`;
 }
 
 export async function renderPinyin(v, focus) {
@@ -82,7 +94,7 @@ export async function renderPinyin(v, focus) {
   const P = PY;
   const toneCards = TONES.map(tn => {
     const x = lookup(TONE_EX + tn.n);
-    return `<div class="tone-card t${tn.n}" data-say="${esc(x?.char || '')}" data-key="${esc(x?.key || '')}">
+    return `<div class="tone-card t${tn.n}" data-say="${esc(x?.char || '')}" data-key="${esc(x?.key || '')}" data-src="${esc(x ? recSrc(x.syl, x.tone) : '')}">
       ${contourSvg(tn.contour, tn.n)}
       <div class="tone-syl">${markTone(TONE_EX, tn.n)}<span class="cjk">${esc(x?.char || '')}</span></div>
       <div class="tone-name">${note(tn.name)}</div>
@@ -175,19 +187,19 @@ export async function renderPinyin(v, focus) {
       for (const b of v.querySelectorAll(`#${rt.dataset.readtable} [data-say]`)) {
         if (tok !== readTok || !b.isConnected) return;
         flash(b); b.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-        await speak(b.dataset.say, b.dataset.key); await new Promise(r => setTimeout(r, 220));
+        await play(b); await new Promise(r => setTimeout(r, 220));
       }
       return;
     }
     const s = e.target.closest('[data-say]');
     if (s) readTok++; // a manual click stops a running "read all"
-    if (s && s.dataset.say) { speak(s.dataset.say, s.dataset.key); flash(s); return; }
+    if (s && s.dataset.say) { play(s); flash(s); return; }
     const c = e.target.closest('[data-syl]');
     if (c) openSyl(c.dataset.syl, c);
   });
   function flash(el) { el.classList.remove('ping'); void el.offsetWidth; el.classList.add('ping'); }
   $('#playTones').onclick = async () => {
-    for (const el of v.querySelectorAll('.tone-card')) { flash(el); await speak(el.dataset.say, el.dataset.key); await new Promise(r => setTimeout(r, 250)); }
+    for (const el of v.querySelectorAll('.tone-card')) { flash(el); await play(el); await new Promise(r => setTimeout(r, 250)); }
   };
 
   // syllable popup: four tones of the selected syllable, played in order
@@ -200,7 +212,7 @@ export async function renderPinyin(v, focus) {
     pop.innerHTML = `<div class="py-pop-head"><b>${syl}</b><span class="muted">${cell.i || '∅'} + ${cell.f}</span><button class="btn sm" id="popClose">✕</button></div>
       <div class="py-pop-tones">${[1, 2, 3, 4].map(n => {
         const x = cell.t[n];
-        return x ? sayBtn(x.c, x.k, `<span class="pt">${markTone(syl, n)}</span><span class="cjk">${esc(x.c)}</span><small>${tt('pyTone')} ${n}</small>`, 't' + n)
+        return x ? sayBtn(x.c, x.k, `<span class="pt">${markTone(syl, n)}</span><span class="cjk">${esc(x.c)}</span><small>${tt('pyTone')} ${n}</small>`, 't' + n, recSrc(syl, n))
           : `<div class="py-say off t${n}"><span class="pt">${markTone(syl, n)}</span><small>${tt('pyNoChar')}</small></div>`;
       }).join('')}</div>`;
     $('#popClose').onclick = () => { pop.hidden = true; stopAudio(); };
@@ -208,7 +220,7 @@ export async function renderPinyin(v, focus) {
     const token = (openSyl.tok = (openSyl.tok || 0) + 1);
     for (const b of pop.querySelectorAll('[data-say]')) {
       if (openSyl.tok !== token) return;
-      flash(b); await speak(b.dataset.say, b.dataset.key); await new Promise(r => setTimeout(r, 200));
+      flash(b); await play(b); await new Promise(r => setTimeout(r, 200));
     }
   }
 
@@ -221,7 +233,7 @@ export async function renderPinyin(v, focus) {
     cur = { syl, tone, ...c.t[tone] }; answered = false;
     $('#pqMsg').innerHTML = '';
     $('#pqOpts').innerHTML = [1, 2, 3, 4].map(n => `<button class="btn tone-opt t${n}" data-ans="${n}" ${c.t[n] ? '' : 'disabled'}>${markTone(syl, n)}</button>`).join('');
-    speak(cur.c, cur.k);
+    speak(cur.c, cur.k, { src: recSrc(cur.syl, cur.tone) });
   }
   $('#pqOpts').onclick = e => {
     const b = e.target.closest('[data-ans]'); if (!b || answered) return;
@@ -233,7 +245,7 @@ export async function renderPinyin(v, focus) {
     $('#pqMsg').innerHTML = ok ? `✅ ${tt('pyRight')} <span class="cjk">${esc(cur.c)}</span> ${markTone(cur.syl, cur.tone)}`
       : `❌ ${tt('pyWrong')} <b>${markTone(cur.syl, cur.tone)}</b> <span class="cjk">${esc(cur.c)}</span>`;
   };
-  $('#pqPlay').onclick = () => cur && speak(cur.c, cur.k);
+  $('#pqPlay').onclick = () => cur && speak(cur.c, cur.k, { src: recSrc(cur.syl, cur.tone) });
   $('#pqNext').onclick = nextQ;
   // prepare the first question without auto-playing on page load
   nextQ(); stopAudio();

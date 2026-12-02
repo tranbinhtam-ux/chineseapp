@@ -10,7 +10,7 @@ hoạt hình từng nét viết, giải thích nguồn gốc chữ bằng 3 ngô
 - **Đọc tiếng Hoa**: nút 🔊 cho chữ, từ, câu ví dụ, nghĩa / giải thích / mẹo nhớ tiếng Hoa; nút **Đọc tất cả** đọc lần lượt và tô sáng; nút 🐢 để đọc chậm.
 - **Luyện viết có chỉ dẫn thứ tự nét**: nét cần viết tiếp được tô màu, có mũi tên chỉ hướng và số thứ tự ở điểm đặt bút; **Xem viết mẫu** viết lần lượt từng nét.
 - **Bộ thủ (214 bộ Khang Hy)**: danh sách theo số nét, lọc *Thường gặp* (60 bộ hay gặp nhất) / *Có trong sách*, tìm theo chữ, tên Hán Việt, pinyin, nghĩa. Mỗi bộ có: hoạt hình nét viết cho từng dạng (人 → 亻, 言 → 讠…), tên Hán Việt và tên tiếng Hoa, nghĩa 3 thứ tiếng, giải thích nguồn gốc, tối đa 6 chữ ví dụ (bộ thủ tô đỏ trong chữ, có phát âm), 3 từ + 1 câu ví dụ có âm thanh, và danh sách chữ trong sách thuộc bộ đó. Trang mỗi chữ có nhãn **Bộ …** dẫn sang bộ thủ của chữ.
-- **Phát âm – bảng Pinyin**: 4 thanh điệu; bảng **thanh mẫu** (23 âm, gắn nhãn bật hơi / không bật hơi) và **vận mẫu** chia 4 nhóm (nguyên âm đơn, nguyên âm đôi, nguyên âm mũi, âm er). Mỗi dòng gồm 3 cột *Âm – Cách phát âm – Ví dụ*: nghe âm, mô tả vị trí môi/lưỡi/luồng hơi (Việt/Anh/Hoa), so sánh gần đúng với tiếng Việt, một từ ví dụ có phát âm + pinyin + nghĩa Việt/Anh. Thêm bảng *Ví dụ tổng hợp* tách mỗi âm tiết thành thanh mẫu + vận mẫu + thanh, quy tắc biến điệu, bảng ghép vần đầy đủ (bấm để nghe 4 thanh), bài luyện nghe thanh điệu. Cấu trúc bảng tham khảo ZIM Academy – *Bảng phiên âm tiếng Trung Pinyin* (zim.vn); lời mô tả được biên soạn lại.
+- **Phát âm – bảng Pinyin**: 4 thanh điệu; bảng **thanh mẫu** (23 âm, gắn nhãn bật hơi / không bật hơi) và **vận mẫu** chia 4 nhóm (nguyên âm đơn, nguyên âm đôi, nguyên âm mũi, âm er). Mỗi dòng gồm 3 cột *Âm – Cách phát âm – Ví dụ*: nghe âm theo cách đọc chuẩn khi dạy pinyin (b → bō, p → pō, m → mō, f → fō, d → dē, t → tē, n → nē, l → lē – cả nhóm đọc thanh 1; a → ā, er → ér…) bằng **giọng người thật thu âm**, mô tả vị trí môi/lưỡi/luồng hơi (Việt/Anh/Hoa), so sánh gần đúng với tiếng Việt, một từ ví dụ có phát âm + pinyin + nghĩa Việt/Anh. Thêm bảng *Ví dụ tổng hợp* tách mỗi âm tiết thành thanh mẫu + vận mẫu + thanh, quy tắc biến điệu, bảng ghép vần đầy đủ (bấm để nghe 4 thanh), bài luyện nghe thanh điệu. Cấu trúc bảng tham khảo ZIM Academy – *Bảng phiên âm tiếng Trung Pinyin* (zim.vn); lời mô tả được biên soạn lại.
 - **Ngôn ngữ**: VI / EN / 中 hoặc **song ngữ 中·VI, 中·EN** (tiếng Hoa ở trên, bản dịch bên dưới).
 - **Cỡ chữ**: A− / A+ trên thanh tiêu đề hoặc Ctrl − / Ctrl + / Ctrl 0.
 
@@ -30,8 +30,8 @@ npm run dist
 ```
 
 Kết quả nằm trong `app/dist/`:
-- `Han Tu Sinh Dong Setup 1.2.1.exe` – bộ cài (NSIS)
-- `HanTuSinhDong-portable-1.2.1.exe` – chạy trực tiếp, không cần cài
+- `Han Tu Sinh Dong Setup 1.2.4.exe` – bộ cài (NSIS)
+- `HanTuSinhDong-portable-1.2.4.exe` – chạy trực tiếp, không cần cài
 
 ## Cấu trúc
 
@@ -52,12 +52,15 @@ Kết quả nằm trong `app/dist/`:
 | `assets/pictos/<id>.svg` | Tranh tượng hình màu tự vẽ cho từng chữ: hình thật → nét chữ cổ → chữ ngày nay (có hoạt hình), theo `tools/PICTO_SPEC.md` |
 | `assets/panels/<id>.webp` | Tranh minh hoạ gốc cắt từ sách (tạo bởi `tools/crop_panels.py`) – chỉ dùng cá nhân |
 | `assets/audio/*.mp3` | Âm thanh phát âm (tạo bởi `tools/gen_audio.py`, giọng Microsoft neural zh-CN) |
+| `assets/syllables/*.mp3` | 1.185 bản **thu âm giọng người thật** cho từng âm tiết + thanh (`bo1.mp3`, ü viết `uu`: `luue4.mp3`), dùng ở trang Phát âm: chữ cái, thẻ thanh điệu, bảng ghép vần, bài luyện nghe. Nguồn: [davinfifield/mp3-chinese-pinyin-sound](https://github.com/davinfifield/mp3-chinese-pinyin-sound) (The Unlicense – public domain). Ô nào không có bản thu thì dùng giọng máy |
 
 ## Tạo lại dữ liệu
 
 ```powershell
 cd app
-python tools/build_pinyin.py   # bảng pinyin + từ ví dụ của trang Phát âm -> data/pinyin.json (cần: pip install pypinyin)
+git clone --depth 1 https://github.com/davinfifield/mp3-chinese-pinyin-sound.git ..\pinyin-rec
+python tools/import_syllable_audio.py ..\pinyin-rec\mp3  # chép bản thu âm âm tiết -> assets/syllables
+python tools/build_pinyin.py   # bảng pinyin + từ ví dụ + danh sách bản thu âm -> data/pinyin.json (cần: pip install pypinyin)
 python tools/radicals_skeleton.py  # danh sách 214 bộ -> data/radicals_skeleton.json
 python tools/build_radicals.py # gộp nội dung bộ thủ, xác định bộ của từng chữ -> data/radicals.json (cần: pip install cnradical pypinyin)
 python tools/gen_audio.py      # tạo mp3 còn thiếu (cần mạng), ghi data/audio_index.json
@@ -79,6 +82,8 @@ Xem nhanh nhiều tranh màu cùng lúc: chạy `python -m http.server 8765` ở
 Nội dung chữ và tranh minh hoạ gốc thuộc bộ sách *Fun With Chinese Characters* (Tan Huay Peng, Federal Publications).
 Bản ứng dụng này chỉ dành cho học tập cá nhân; muốn phát hành/chia sẻ rộng cần xin phép nhà xuất bản.
 Tranh màu trong `assets/pictos` là hình vẽ mới, không sao chép tranh trong sách.
+Bản thu âm âm tiết trong `assets/syllables` lấy từ [davinfifield/mp3-chinese-pinyin-sound](https://github.com/davinfifield/mp3-chinese-pinyin-sound),
+phát hành theo The Unlicense (public domain). Âm thanh trong `assets/audio` do giọng đọc Microsoft neural tạo ra.
 
 ## Ghi chú về phân loại bộ thủ
 
