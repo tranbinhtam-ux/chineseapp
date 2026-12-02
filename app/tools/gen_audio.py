@@ -28,6 +28,14 @@ def collect():
         for c in P["cells"].values():
             for v in c["t"].values(): texts.add(v["c"])
         texts.update(P["extra"].keys())
+    # radicals page: radical, example characters, words and the example sentence
+    rj=os.path.join(ROOT,"data","radicals.json")
+    if os.path.exists(rj):
+        for r in json.load(io.open(rj,encoding="utf-8"))["radicals"]:
+            texts.add(r["char"])
+            for x in r["examples"]: texts.add(x["char"])
+            for w in r["words"]: texts.add(w["zh"])
+            if r.get("sentence",{}).get("zh"): texts.add(r["sentence"]["zh"])
     return sorted(t for t in texts if t and re.search(r"[\u4e00-\u9fff]",t))
 async def one(sem,text):
     path=os.path.join(OUT,key(text)+".mp3")

@@ -9,6 +9,7 @@ hoạt hình từng nét viết, giải thích nguồn gốc chữ bằng 3 ngô
 - **Trang chữ**: hoạt hình nét viết, tên từng nét, tranh tượng hình màu + tranh gốc, nguồn gốc chữ, từ ghép, câu ví dụ.
 - **Đọc tiếng Hoa**: nút 🔊 cho chữ, từ, câu ví dụ, nghĩa / giải thích / mẹo nhớ tiếng Hoa; nút **Đọc tất cả** đọc lần lượt và tô sáng; nút 🐢 để đọc chậm.
 - **Luyện viết có chỉ dẫn thứ tự nét**: nét cần viết tiếp được tô màu, có mũi tên chỉ hướng và số thứ tự ở điểm đặt bút; **Xem viết mẫu** viết lần lượt từng nét.
+- **Bộ thủ (214 bộ Khang Hy)**: danh sách theo số nét, lọc *Thường gặp* (60 bộ hay gặp nhất) / *Có trong sách*, tìm theo chữ, tên Hán Việt, pinyin, nghĩa. Mỗi bộ có: hoạt hình nét viết cho từng dạng (人 → 亻, 言 → 讠…), tên Hán Việt và tên tiếng Hoa, nghĩa 3 thứ tiếng, giải thích nguồn gốc, tối đa 6 chữ ví dụ (bộ thủ tô đỏ trong chữ, có phát âm), 3 từ + 1 câu ví dụ có âm thanh, và danh sách chữ trong sách thuộc bộ đó. Trang mỗi chữ có nhãn **Bộ …** dẫn sang bộ thủ của chữ.
 - **Phát âm – bảng Pinyin**: 4 thanh điệu, 23 thanh mẫu, 36 vận mẫu kèm mẹo đọc cho người Việt, quy tắc biến điệu, bảng ghép vần đầy đủ (bấm để nghe 4 thanh), bài luyện nghe thanh điệu.
 - **Ngôn ngữ**: VI / EN / 中 hoặc **song ngữ 中·VI, 中·EN** (tiếng Hoa ở trên, bản dịch bên dưới).
 - **Cỡ chữ**: A− / A+ trên thanh tiêu đề hoặc Ctrl − / Ctrl + / Ctrl 0.
@@ -29,8 +30,8 @@ npm run dist
 ```
 
 Kết quả nằm trong `app/dist/`:
-- `Han Tu Sinh Dong Setup 1.1.0.exe` – bộ cài (NSIS)
-- `HanTuSinhDong-portable-1.1.0.exe` – chạy trực tiếp, không cần cài
+- `Han Tu Sinh Dong Setup 1.2.0.exe` – bộ cài (NSIS)
+- `HanTuSinhDong-portable-1.2.0.exe` – chạy trực tiếp, không cần cài
 
 ## Cấu trúc
 
@@ -43,6 +44,10 @@ Kết quả nằm trong `app/dist/`:
 | `data/enrich/part_XX.json` | Phần bổ sung: âm Hán Việt, nghĩa Việt/Hoa, giải thích 3 ngôn ngữ, mẹo nhớ, ví dụ thêm |
 | `data/characters.json` | File gộp mà ứng dụng dùng (tạo bởi `tools/build_data.py`) |
 | `data/strokes/*.json` | Dữ liệu nét chữ (Make Me a Hanzi, Arphic Public License) cho các chữ cần dùng |
+| `data/pinyin.json` | Bảng ghép vần: thanh mẫu × vận mẫu, mỗi âm tiết/thanh một chữ thông dụng + khoá âm thanh (`tools/build_pinyin.py`) |
+| `data/radicals_skeleton.json` | 214 bộ Khang Hy: số thứ tự, dạng chính, số nét, các dạng biến thể/giản thể (`tools/radicals_skeleton.py`) |
+| `data/radicals/part_1..4.json` | Nội dung từng bộ: tên Hán Việt, pinyin, tên tiếng Hoa, nghĩa & giải thích (vi/en/zh), chữ ví dụ, từ, câu ví dụ |
+| `data/radicals.json` | File gộp ứng dụng dùng: 214 bộ + bộ thủ của từng chữ trong sách (`tools/build_radicals.py`) |
 | `assets/pictos/<id>.svg` | Tranh tượng hình màu tự vẽ cho từng chữ: hình thật → nét chữ cổ → chữ ngày nay (có hoạt hình), theo `tools/PICTO_SPEC.md` |
 | `assets/panels/<id>.webp` | Tranh minh hoạ gốc cắt từ sách (tạo bởi `tools/crop_panels.py`) – chỉ dùng cá nhân |
 | `assets/audio/*.mp3` | Âm thanh phát âm (tạo bởi `tools/gen_audio.py`, giọng Microsoft neural zh-CN) |
@@ -52,6 +57,8 @@ Kết quả nằm trong `app/dist/`:
 ```powershell
 cd app
 python tools/build_pinyin.py   # bảng pinyin -> data/pinyin.json (cần: pip install pypinyin)
+python tools/radicals_skeleton.py  # danh sách 214 bộ -> data/radicals_skeleton.json
+python tools/build_radicals.py # gộp nội dung bộ thủ, xác định bộ của từng chữ -> data/radicals.json (cần: pip install cnradical pypinyin)
 python tools/gen_audio.py      # tạo mp3 còn thiếu (cần mạng), ghi data/audio_index.json
 python tools/build_data.py     # gộp base + enrich + audio_index -> data/characters.json
 python tools/crop_panels.py    # cắt tranh minh hoạ từ PDF -> assets/panels
@@ -71,3 +78,11 @@ Xem nhanh nhiều tranh màu cùng lúc: chạy `python -m http.server 8765` ở
 Nội dung chữ và tranh minh hoạ gốc thuộc bộ sách *Fun With Chinese Characters* (Tan Huay Peng, Federal Publications).
 Bản ứng dụng này chỉ dành cho học tập cá nhân; muốn phát hành/chia sẻ rộng cần xin phép nhà xuất bản.
 Tranh màu trong `assets/pictos` là hình vẽ mới, không sao chép tranh trong sách.
+
+## Ghi chú về phân loại bộ thủ
+
+- Bộ thủ của mỗi chữ lấy theo từ điển chữ giản thể hiện đại (thư viện `cnradical`, kiểu Tân Hoa tự điển), rồi quy về số thứ tự 214 bộ Khang Hy qua bảng biến thể (亻→人, 讠→言, 钅→金…).
+- `阝` bên trái là bộ Phụ 阜 (170), bên phải là bộ Ấp 邑 (163): xác định bằng vị trí nét bộ thủ (`radStrokes` trong hanzi-writer-data).
+- Một số chữ ví dụ được liệt kê theo Khang Hy hoặc vì có chứa bộ phận đó, nhưng từ điển giản thể xếp vào bộ khác (ví dụ 个, 美, 脸…). Ứng dụng đánh dấu những chữ này bằng nhãn xanh "chứa bộ này · từ điển giản thể xếp vào bộ khác" và không tô đỏ.
+- Nội dung bộ thủ (tên, nghĩa, ví dụ) được biên soạn tự động rồi kiểm tra chéo: pinyin của 987 chữ ví dụ khớp với `pypinyin`; một vài âm Hán Việt hiếm vẫn có thể cần rà lại.
+

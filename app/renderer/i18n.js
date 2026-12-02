@@ -87,6 +87,11 @@ export const STRINGS = {
 
 const MORE = {
   vi: {
+    radPrev: 'Bộ trước', radNext: 'Bộ sau',
+    radExOther: 'chứa bộ này · từ điển giản thể xếp vào bộ khác', radExOtherTip: 'Theo Khang Hy hoặc vì chữ có chứa bộ phận này; từ điển chữ giản thể (Tân Hoa) xếp chữ này vào một bộ khác.',
+    navRadicals: 'Bộ thủ', radBo: 'Bộ', radTitle: 'Bộ thủ – 214 bộ Khang Hy', radIntro: 'Bộ thủ là bộ phận gợi ý nghĩa của chữ Hán (ví dụ 氵 liên quan đến nước, 扌 liên quan đến tay). Nắm được bộ thủ giúp đoán nghĩa và tra từ điển nhanh hơn. Bấm vào một bộ để xem cách viết, ý nghĩa và ví dụ.',
+    radSearchPh: 'Tìm bộ: chữ, tên Hán Việt, pinyin, nghĩa…', radCommon: 'Thường gặp', radInBook: 'Có trong sách', radUnit: 'bộ', radForms: 'Dạng viết', radFormsHint: 'Bộ thủ có thể đổi dạng khi đứng ở vị trí khác hoặc trong chữ giản thể (ví dụ 人 → 亻, 言 → 讠). Bấm từng dạng để xem cách viết.',
+    radExplain: 'Ý nghĩa & nguồn gốc bộ', radExamples: 'Chữ ví dụ thuộc bộ này', radExHint: 'Phần màu đỏ trong mỗi chữ là bộ thủ. Bấm 🔊 để nghe; chữ có trong sách thì bấm vào để mở.', radWords: 'Từ và câu ví dụ', radBookChars: 'Các chữ trong sách thuộc bộ này', radNoBookChars: 'Chưa có chữ nào trong 469 chữ của sách thuộc bộ này.', radInBookShort: 'có trong sách',
     navPinyin: 'Phát âm', fontSmaller: 'Thu nhỏ chữ (Ctrl −)', fontBigger: 'Phóng to chữ (Ctrl +)', fontReset: 'Cỡ chữ mặc định (Ctrl 0)',
     readAll: 'Đọc tất cả', stopReading: 'Dừng đọc', slow: 'Đọc chậm', readZh: 'Đọc tiếng Hoa',
     guide: 'Chỉ dẫn thứ tự nét', demo: 'Xem viết mẫu', guideText: 'Nét cần viết tiếp theo được tô màu: bắt đầu ở chấm tròn có số, viết theo hướng mũi tên.',
@@ -100,6 +105,11 @@ const MORE = {
     pySpelling: 'Quy tắc viết', pyLegend: 'Gần giống tiếng Việt', tip4: 'A− / A+ trên thanh tiêu đề (hoặc Ctrl − / Ctrl +) để thu nhỏ / phóng to chữ.',
   },
   en: {
+    radPrev: 'Previous radical', radNext: 'Next radical',
+    radExOther: 'contains it · filed elsewhere in simplified dictionaries', radExOtherTip: 'Listed by Kangxi tradition or because it contains this component; simplified (Xinhua) dictionaries file it under another radical.',
+    navRadicals: 'Radicals', radBo: 'Radical', radTitle: 'Radicals – the 214 Kangxi radicals', radIntro: 'A radical is the part of a character that hints at its meaning (e.g. 氵 relates to water, 扌 to the hand). Knowing radicals helps you guess meanings and look characters up. Click a radical to see how it is written, what it means and examples.',
+    radSearchPh: 'Search radical: character, name, pinyin, meaning…', radCommon: 'Common', radInBook: 'Used in the book', radUnit: 'radicals', radForms: 'Forms', radFormsHint: 'A radical can change shape depending on its position or in simplified characters (e.g. 人 → 亻, 言 → 讠). Click a form to see how it is written.',
+    radExplain: 'Meaning & origin', radExamples: 'Example characters', radExHint: 'The red part of each character is the radical. Click 🔊 to listen; characters from the book open when clicked.', radWords: 'Words & example sentence', radBookChars: 'Book characters with this radical', radNoBookChars: 'None of the 469 book characters use this radical.', radInBookShort: 'in the book',
     navPinyin: 'Pronunciation', fontSmaller: 'Smaller text (Ctrl −)', fontBigger: 'Larger text (Ctrl +)', fontReset: 'Default text size (Ctrl 0)',
     readAll: 'Read all', stopReading: 'Stop', slow: 'Slow audio', readZh: 'Read Chinese',
     guide: 'Stroke order guide', demo: 'Watch demo', guideText: 'The next stroke is highlighted: start at the numbered dot and follow the arrow.',
@@ -113,6 +123,11 @@ const MORE = {
     pySpelling: 'Spelling rules', pyLegend: 'Sounds like (English)', tip4: 'Use A− / A+ in the top bar (or Ctrl − / Ctrl +) to change the text size.',
   },
   zh: {
+    radPrev: '上一个部首', radNext: '下一个部首',
+    radExOther: '含此部件 · 简化字典归入他部', radExOtherTip: '按康熙字典或因含有此部件列出；《新华字典》等简化字典将其归入其他部首。',
+    navRadicals: '部首', radBo: '部首', radTitle: '部首 · 康熙 214 部', radIntro: '部首是汉字中表示意义类别的部分（如“氵”与水有关，“扌”与手有关）。掌握部首有助于猜测字义和查字典。点击部首可查看写法、含义和例字。',
+    radSearchPh: '搜索部首：字形、汉越音、拼音、含义…', radCommon: '常用', radInBook: '书中出现', radUnit: '个部首', radForms: '写法', radFormsHint: '部首在不同位置或简化字中会变形（如 人 → 亻，言 → 讠）。点击各写法可查看笔顺。',
+    radExplain: '部首含义与来源', radExamples: '例字', radExHint: '每个字中的红色部分就是部首。点击 🔊 收听；书中的字可点击打开。', radWords: '词语与例句', radBookChars: '书中属于该部首的字', radNoBookChars: '书中 469 个字里没有属于该部首的字。', radInBookShort: '书中有',
     navPinyin: '拼音', fontSmaller: '缩小字体 (Ctrl −)', fontBigger: '放大字体 (Ctrl +)', fontReset: '默认字号 (Ctrl 0)',
     readAll: '全部朗读', stopReading: '停止', slow: '慢速', readZh: '朗读中文',
     guide: '笔顺指引', demo: '观看示范', guideText: '下一笔以颜色标出：从带数字的圆点起笔，沿箭头方向书写。',

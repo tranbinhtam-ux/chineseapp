@@ -2,6 +2,7 @@ import { t, tt, tl, setLang, getLang, getPair, LANG_ORDER, LANG_LABEL } from './
 import { speak, stopAudio, setSlow, getSlow } from './audio.js';
 import { renderPinyin } from './pinyin.js';
 import { baseSyllable } from './pinyin_info.js';
+import { renderRadicals, renderRadical, loadRadicals, radicalOf } from './radicals.js';
 import { loadCharData, charDataLoader, classifyStroke, strokeDiagram, strokeNumbersSvg, gridLinesSvg, guideSvg } from './strokes.js';
 
 const $ = (s, r = document) => r.querySelector(s);
@@ -46,15 +47,20 @@ function applyStatic() {
 function route() {
   const hash = location.hash || '#/library';
   const [, view, arg] = hash.split('/');
-  document.querySelectorAll('.nav a').forEach(a => a.classList.toggle('active', a.dataset.route === view));
+  document.querySelectorAll('.nav a').forEach(a => a.classList.toggle('active', a.dataset.route === view || (view === 'radical' && a.dataset.route === 'radicals')));
   stopAudio(); readToken++;
   if (state.writer) { try { state.writer.cancelQuiz?.(); } catch {} state.writer = null; }
-  const v = $('#view');
+  // fresh #view element per page: drops the click listeners the previous page attached
+  const old = $('#view');
+  const v = old.cloneNode(false);
+  old.replaceWith(v);
   if (view === 'char') renderDetail(v, decodeURIComponent(arg || ''));
   else if (view === 'practice') renderPractice(v, decodeURIComponent(arg || ''));
   else if (view === 'flashcards') renderFlash(v);
   else if (view === 'about') renderAbout(v);
   else if (view === 'pinyin') renderPinyin(v, decodeURIComponent(arg || ''));
+  else if (view === 'radicals') renderRadicals(v);
+  else if (view === 'radical') renderRadicalPage(v, arg);
   else renderLibrary(v);
   window.scrollTo({ top: 0 });
 }
@@ -317,6 +323,7 @@ async function renderDetail(v, ch) {
               <span class="pill cat-${c.category}" style="background:color-mix(in srgb,var(--cat) 18%,transparent);color:var(--cat)">${esc(catLabel(c.category))}</span>
               <span class="pill" style="background:var(--bg-2);color:var(--ink-2)">${tt('book')} ${c.book} · ${tt('page')} ${c.page}</span>
               <span class="pill" style="background:var(--bg-2);color:var(--ink-2)">${c.strokes} ${tt('strokes')}</span>
+              ${(() => { const r = radicalOf(c.char); return r ? `<a class="pill rad-pill" href="#/radical/${r.no}" title="${esc(t('navRadicals'))}">${tt('radBo')} ${esc(r.form || r.display)} ${esc(r.hanviet)}</a>` : ''; })()}
               <button class="chip ${isFav ? 'active' : ''}" id="favBtn">${isFav ? '★ ' + tt('unfav') : '☆ ' + tt('fav')}</button>
             </div>
           </div>
@@ -694,6 +701,20 @@ function renderAbout(v) {
   </div>`;
 }
 
+/* ---------- radical page (renderer/radicals.js) with the shared writer + audio helpers ---------- */
+async function renderRadicalPage(v, no) {
+  await renderRadical(v, no, {
+    byChar: state.byChar, writerBox, makeWriter,
+    setWriter: (w) => { state.writer = w; },
+  });
+  v.addEventListener('click', e => {
+    const ra = e.target.closest('.read-all');
+    if (ra) { readAll(ra, $(ra.dataset.target)); return; }
+    const p = e.target.closest('[data-say]');
+    if (p) { readToken++; clearReading(); speak(p.dataset.say, p.dataset.key); }
+  });
+}
+
 /* ---------- text size: Electron page zoom (keeps the writing quiz accurate); CSS zoom in a browser ---------- */
 function applyZoom() {
   if (window.appInfo?.setZoom) window.appInfo.setZoom(state.zoom);
@@ -707,6 +728,7 @@ async function init() {
   const res = await fetch('../data/characters.json');
   state.data = await res.json();
   state.data.forEach(c => { state.byChar.set(c.char, c); state.byId.set(c.id, c); if (c.alsoChar) state.byChar.set(c.alsoChar, c); });
+  try { await loadRadicals(); } catch (e) { console.warn('radicals.json not loaded', e); }
   applyStatic();
   $('#langSwitch').onclick = e => { const b = e.target.closest('button'); if (!b) return; state.lang = b.dataset.lang; localStorage.setItem('lang', state.lang); setLang(state.lang); applyStatic(); route(); };
   $('#themeBtn').onclick = () => { state.theme = state.theme === 'dark' ? 'light' : 'dark'; localStorage.setItem('theme', state.theme); document.documentElement.dataset.theme = state.theme; applyStatic(); route(); };

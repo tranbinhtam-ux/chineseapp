@@ -1,0 +1,4324 @@
+[
+ {
+  "no": 1,
+  "hanviet": "Nhất",
+  "pinyin": "yī",
+  "name_zh": "一字；横",
+  "meaning": {
+   "vi": "một",
+   "en": "one",
+   "zh": "一"
+  },
+  "explain": {
+   "vi": "Một nét ngang tượng trưng cho số một, cũng chỉ mặt đất hay đường chân trời. Bộ này thường xuất hiện trong chữ chỉ số đếm và vị trí trên dưới.",
+   "en": "A single horizontal stroke standing for the number one, also the ground or horizon line. It appears in characters for numbers and for positions such as above and below.",
+   "zh": "一条横线表示数目“一”，也可表示地面或天际线。常见于表示数字和上下位置的字。"
+  },
+  "examples": [
+   {
+    "char": "一",
+    "py": "yī",
+    "hanviet": "nhất",
+    "vi": "một",
+    "en": "one"
+   },
+   {
+    "char": "不",
+    "py": "bù",
+    "hanviet": "bất",
+    "vi": "không",
+    "en": "not"
+   },
+   {
+    "char": "上",
+    "py": "shàng",
+    "hanviet": "thượng",
+    "vi": "trên",
+    "en": "up, above"
+   },
+   {
+    "char": "下",
+    "py": "xià",
+    "hanviet": "hạ",
+    "vi": "dưới",
+    "en": "down, below"
+   },
+   {
+    "char": "三",
+    "py": "sān",
+    "hanviet": "tam",
+    "vi": "ba",
+    "en": "three"
+   },
+   {
+    "char": "七",
+    "py": "qī",
+    "hanviet": "thất",
+    "vi": "bảy",
+    "en": "seven"
+   }
+  ],
+  "words": [
+   {
+    "zh": "一起",
+    "py": "yì qǐ",
+    "vi": "cùng nhau",
+    "en": "together"
+   },
+   {
+    "zh": "上午",
+    "py": "shàng wǔ",
+    "vi": "buổi sáng",
+    "en": "morning"
+   },
+   {
+    "zh": "下雨",
+    "py": "xià yǔ",
+    "vi": "mưa",
+    "en": "to rain"
+   }
+  ],
+  "sentence": {
+   "zh": "我们一起去吧。",
+   "py": "Wǒmen yìqǐ qù ba.",
+   "vi": "Chúng ta cùng đi nhé.",
+   "en": "Let's go together."
+  }
+ },
+ {
+  "no": 2,
+  "hanviet": "Cổn",
+  "pinyin": "gǔn",
+  "name_zh": "竖",
+  "meaning": {
+   "vi": "nét sổ",
+   "en": "vertical stroke",
+   "zh": "竖"
+  },
+  "explain": {
+   "vi": "Một nét sổ thẳng từ trên xuống, biểu thị sự thông suốt từ trên xuống dưới. Bộ này ít mang nghĩa riêng, thường là nét xuyên qua giữa chữ như trong 中.",
+   "en": "A straight vertical stroke, suggesting passing through from top to bottom. It carries little meaning of its own and usually appears as the line running through the middle of a character, as in 中.",
+   "zh": "一条竖线，表示上下贯通。本身意义不明显，常作为贯穿字中间的笔画，如“中”。"
+  },
+  "examples": [
+   {
+    "char": "中",
+    "py": "zhōng",
+    "hanviet": "trung",
+    "vi": "giữa, Trung Quốc",
+    "en": "middle; China"
+   },
+   {
+    "char": "个",
+    "py": "gè",
+    "hanviet": "cá",
+    "vi": "cái, chiếc (lượng từ)",
+    "en": "general measure word"
+   },
+   {
+    "char": "丰",
+    "py": "fēng",
+    "hanviet": "phong",
+    "vi": "phong phú, dồi dào",
+    "en": "abundant"
+   },
+   {
+    "char": "串",
+    "py": "chuàn",
+    "hanviet": "xuyến",
+    "vi": "chuỗi, xâu",
+    "en": "string, skewer"
+   },
+   {
+    "char": "临",
+    "py": "lín",
+    "hanviet": "lâm",
+    "vi": "đến gần, sắp",
+    "en": "to approach"
+   }
+  ],
+  "words": [
+   {
+    "zh": "中国",
+    "py": "Zhōng guó",
+    "vi": "Trung Quốc",
+    "en": "China"
+   },
+   {
+    "zh": "中文",
+    "py": "Zhōng wén",
+    "vi": "tiếng Trung",
+    "en": "Chinese language"
+   },
+   {
+    "zh": "丰富",
+    "py": "fēng fù",
+    "vi": "phong phú",
+    "en": "rich, plentiful"
+   }
+  ],
+  "sentence": {
+   "zh": "我在学中文。",
+   "py": "Wǒ zài xué Zhōngwén.",
+   "vi": "Tôi đang học tiếng Trung.",
+   "en": "I am learning Chinese."
+  }
+ },
+ {
+  "no": 3,
+  "hanviet": "Chủ",
+  "pinyin": "zhǔ",
+  "name_zh": "点",
+  "meaning": {
+   "vi": "điểm, chấm",
+   "en": "dot",
+   "zh": "点"
+  },
+  "explain": {
+   "vi": "Hình một chấm nhỏ, xưa vẽ ngọn lửa đèn hay một dấu chấm để đánh dấu. Bộ này ít mang nghĩa, thường chỉ là nét chấm trong chữ như 主, 头.",
+   "en": "A small dot, anciently a lamp flame or a mark used for emphasis. It carries little meaning and is usually just the dot stroke in characters such as 主 and 头.",
+   "zh": "像一个小点，古代表示灯火或标记。本身意义不明显，多作为字中的点笔，如“主”“头”。"
+  },
+  "examples": [
+   {
+    "char": "为",
+    "py": "wèi",
+    "hanviet": "vi",
+    "vi": "vì, cho",
+    "en": "for, because of"
+   },
+   {
+    "char": "主",
+    "py": "zhǔ",
+    "hanviet": "chủ",
+    "vi": "chủ, chính",
+    "en": "master, main"
+   },
+   {
+    "char": "头",
+    "py": "tóu",
+    "hanviet": "đầu",
+    "vi": "đầu",
+    "en": "head"
+   },
+   {
+    "char": "义",
+    "py": "yì",
+    "hanviet": "nghĩa",
+    "vi": "nghĩa, ý nghĩa",
+    "en": "meaning, justice"
+   },
+   {
+    "char": "之",
+    "py": "zhī",
+    "hanviet": "chi",
+    "vi": "của (văn ngôn)",
+    "en": "of (literary)"
+   },
+   {
+    "char": "丸",
+    "py": "wán",
+    "hanviet": "hoàn",
+    "vi": "viên, hòn tròn",
+    "en": "pill, ball"
+   }
+  ],
+  "words": [
+   {
+    "zh": "因为",
+    "py": "yīn wèi",
+    "vi": "bởi vì",
+    "en": "because"
+   },
+   {
+    "zh": "主要",
+    "py": "zhǔ yào",
+    "vi": "chủ yếu",
+    "en": "main, mainly"
+   },
+   {
+    "zh": "意义",
+    "py": "yì yì",
+    "vi": "ý nghĩa",
+    "en": "significance"
+   }
+  ],
+  "sentence": {
+   "zh": "因为下雨，我不去了。",
+   "py": "Yīnwèi xià yǔ, wǒ bú qù le.",
+   "vi": "Vì trời mưa nên tôi không đi nữa.",
+   "en": "Because it's raining, I'm not going."
+  }
+ },
+ {
+  "no": 4,
+  "hanviet": "Phiệt",
+  "pinyin": "piě",
+  "name_zh": "撇",
+  "meaning": {
+   "vi": "nét phẩy",
+   "en": "left-falling stroke",
+   "zh": "撇"
+  },
+  "explain": {
+   "vi": "Nét phẩy cong từ phải trên xuống trái dưới. Bộ này hầu như không mang nghĩa, chỉ là nét phẩy mở đầu hoặc nằm trong các chữ như 九, 么.",
+   "en": "A stroke curving down from upper right to lower left. It has almost no meaning and is simply the falling stroke that begins or sits inside characters like 九 and 么.",
+   "zh": "从右上向左下的弯笔。本身几乎没有意义，只是“九”“么”等字中的撇笔。"
+  },
+  "examples": [
+   {
+    "char": "么",
+    "py": "me",
+    "hanviet": "ma",
+    "vi": "gì, sao (trợ từ)",
+    "en": "suffix in 什么, 怎么"
+   },
+   {
+    "char": "九",
+    "py": "jiǔ",
+    "hanviet": "cửu",
+    "vi": "chín",
+    "en": "nine"
+   },
+   {
+    "char": "久",
+    "py": "jiǔ",
+    "hanviet": "cửu",
+    "vi": "lâu",
+    "en": "long time"
+   },
+   {
+    "char": "乐",
+    "py": "lè",
+    "hanviet": "lạc",
+    "vi": "vui",
+    "en": "happy"
+   },
+   {
+    "char": "乘",
+    "py": "chéng",
+    "hanviet": "thừa",
+    "vi": "đi (xe), nhân",
+    "en": "to ride; to multiply"
+   },
+   {
+    "char": "乏",
+    "py": "fá",
+    "hanviet": "phạp",
+    "vi": "mệt, thiếu",
+    "en": "tired; lacking"
+   }
+  ],
+  "words": [
+   {
+    "zh": "什么",
+    "py": "shén me",
+    "vi": "cái gì",
+    "en": "what"
+   },
+   {
+    "zh": "快乐",
+    "py": "kuài lè",
+    "vi": "vui vẻ",
+    "en": "happy"
+   },
+   {
+    "zh": "九月",
+    "py": "jiǔ yuè",
+    "vi": "tháng chín",
+    "en": "September"
+   }
+  ],
+  "sentence": {
+   "zh": "你叫什么名字？",
+   "py": "Nǐ jiào shénme míngzi?",
+   "vi": "Bạn tên là gì?",
+   "en": "What is your name?"
+  }
+ },
+ {
+  "no": 5,
+  "hanviet": "Ất",
+  "pinyin": "yǐ",
+  "name_zh": "乙字；乚（竖弯钩）",
+  "meaning": {
+   "vi": "can Ất; nét gập",
+   "en": "second Heavenly Stem; bent stroke",
+   "zh": "乙"
+  },
+  "explain": {
+   "vi": "Hình một mầm cây cong queo cố vươn lên, sau dùng làm can thứ hai (Ất). Trong chữ, bộ này thường là nét gập hoặc nét móc, như 乚 trong 乱 hay 乛 trong 买, 习.",
+   "en": "Pictures a sprout bending as it pushes upward; later used as the second Heavenly Stem. Inside characters it is usually a bent or hooked stroke, as 乚 in 乱 or 乛 in 买 and 习.",
+   "zh": "像草木弯曲生长的样子，后借作天干第二位。在字中多为折笔或钩笔，如“乱”中的乚，“买”“习”中的乛。"
+  },
+  "examples": [
+   {
+    "char": "了",
+    "py": "le",
+    "hanviet": "liễu",
+    "vi": "rồi, xong (trợ từ)",
+    "en": "completed-action particle"
+   },
+   {
+    "char": "也",
+    "py": "yě",
+    "hanviet": "dã",
+    "vi": "cũng",
+    "en": "also"
+   },
+   {
+    "char": "书",
+    "py": "shū",
+    "hanviet": "thư",
+    "vi": "sách",
+    "en": "book"
+   },
+   {
+    "char": "习",
+    "py": "xí",
+    "hanviet": "tập",
+    "vi": "học tập, luyện",
+    "en": "to practise"
+   },
+   {
+    "char": "买",
+    "py": "mǎi",
+    "hanviet": "mãi",
+    "vi": "mua",
+    "en": "to buy"
+   },
+   {
+    "char": "乱",
+    "py": "luàn",
+    "hanviet": "loạn",
+    "vi": "lộn xộn",
+    "en": "messy, chaotic"
+   }
+  ],
+  "words": [
+   {
+    "zh": "学习",
+    "py": "xué xí",
+    "vi": "học tập",
+    "en": "to study"
+   },
+   {
+    "zh": "看书",
+    "py": "kàn shū",
+    "vi": "đọc sách",
+    "en": "to read"
+   },
+   {
+    "zh": "买东西",
+    "py": "mǎi dōng xi",
+    "vi": "mua đồ",
+    "en": "to go shopping"
+   }
+  ],
+  "sentence": {
+   "zh": "我也想买这本书。",
+   "py": "Wǒ yě xiǎng mǎi zhè běn shū.",
+   "vi": "Tôi cũng muốn mua quyển sách này.",
+   "en": "I also want to buy this book."
+  }
+ },
+ {
+  "no": 6,
+  "hanviet": "Quyết",
+  "pinyin": "jué",
+  "name_zh": "竖钩",
+  "meaning": {
+   "vi": "nét sổ móc",
+   "en": "hooked vertical stroke",
+   "zh": "钩"
+  },
+  "explain": {
+   "vi": "Hình một cái móc câu, nét sổ thẳng có móc ở cuối. Bộ này chỉ là nét móc trong chữ, như trong 了, 事.",
+   "en": "Pictures a hook: a vertical stroke ending in a hook. It is just the hooked stroke inside characters such as 了 and 事.",
+   "zh": "像钩子的形状，竖笔末端带钩。在字中只是钩笔，如“了”“事”。"
+  },
+  "examples": [
+   {
+    "char": "了",
+    "py": "liǎo",
+    "hanviet": "liễu",
+    "vi": "hiểu, xong",
+    "en": "to finish; to understand"
+   },
+   {
+    "char": "事",
+    "py": "shì",
+    "hanviet": "sự",
+    "vi": "việc",
+    "en": "matter, thing"
+   },
+   {
+    "char": "予",
+    "py": "yǔ",
+    "hanviet": "dư",
+    "vi": "cho, trao",
+    "en": "to give"
+   }
+  ],
+  "words": [
+   {
+    "zh": "事情",
+    "py": "shì qing",
+    "vi": "sự việc, chuyện",
+    "en": "matter, affair"
+   },
+   {
+    "zh": "故事",
+    "py": "gù shi",
+    "vi": "câu chuyện",
+    "en": "story"
+   },
+   {
+    "zh": "给予",
+    "py": "jǐ yǔ",
+    "vi": "trao cho",
+    "en": "to give, to grant"
+   }
+  ],
+  "sentence": {
+   "zh": "我有事，先走了。",
+   "py": "Wǒ yǒu shì, xiān zǒu le.",
+   "vi": "Tôi có việc, đi trước nhé.",
+   "en": "I have something to do, I'll leave first."
+  }
+ },
+ {
+  "no": 7,
+  "hanviet": "Nhị",
+  "pinyin": "èr",
+  "name_zh": "二字",
+  "meaning": {
+   "vi": "hai",
+   "en": "two",
+   "zh": "二"
+  },
+  "explain": {
+   "vi": "Hai nét ngang tượng trưng cho số hai, cũng có thể chỉ trời và đất. Bộ này xuất hiện trong chữ chỉ số đếm và một số chữ có hai nét ngang song song.",
+   "en": "Two horizontal strokes standing for the number two, also read as heaven and earth. It appears in number characters and others with two parallel lines.",
+   "zh": "两条横线表示数目“二”，也可表示天和地。见于表示数字及带两横的字。"
+  },
+  "examples": [
+   {
+    "char": "二",
+    "py": "èr",
+    "hanviet": "nhị",
+    "vi": "hai",
+    "en": "two"
+   },
+   {
+    "char": "五",
+    "py": "wǔ",
+    "hanviet": "ngũ",
+    "vi": "năm",
+    "en": "five"
+   },
+   {
+    "char": "些",
+    "py": "xiē",
+    "hanviet": "ta",
+    "vi": "một vài, những",
+    "en": "some"
+   },
+   {
+    "char": "于",
+    "py": "yú",
+    "hanviet": "vu",
+    "vi": "ở, tại, đối với",
+    "en": "at, in, to"
+   },
+   {
+    "char": "互",
+    "py": "hù",
+    "hanviet": "hỗ",
+    "vi": "lẫn nhau",
+    "en": "mutual"
+   },
+   {
+    "char": "井",
+    "py": "jǐng",
+    "hanviet": "tỉnh",
+    "vi": "giếng",
+    "en": "well"
+   }
+  ],
+  "words": [
+   {
+    "zh": "一些",
+    "py": "yì xiē",
+    "vi": "một vài",
+    "en": "some"
+   },
+   {
+    "zh": "互相",
+    "py": "hù xiāng",
+    "vi": "lẫn nhau",
+    "en": "each other"
+   },
+   {
+    "zh": "关于",
+    "py": "guān yú",
+    "vi": "về, liên quan đến",
+    "en": "about, concerning"
+   }
+  ],
+  "sentence": {
+   "zh": "这些书是我的。",
+   "py": "Zhèxiē shū shì wǒ de.",
+   "vi": "Những quyển sách này là của tôi.",
+   "en": "These books are mine."
+  }
+ },
+ {
+  "no": 8,
+  "hanviet": "Đầu",
+  "pinyin": "tóu",
+  "name_zh": "文字头；点横头",
+  "meaning": {
+   "vi": "đầu, phần trên",
+   "en": "lid, top",
+   "zh": "头"
+  },
+  "explain": {
+   "vi": "Hình một chấm trên một nét ngang như cái nắp hay phần đầu, không có nghĩa riêng rõ ràng. Bộ này luôn nằm ở phần trên của chữ, như trong 京, 交.",
+   "en": "A dot over a horizontal stroke, like a lid or head; it has no clear meaning of its own. It always sits on top of the character, as in 京 and 交.",
+   "zh": "一点一横，像盖子或头部，本身无明确意义。总在字的上部，如“京”“交”。"
+  },
+  "examples": [
+   {
+    "char": "六",
+    "py": "liù",
+    "hanviet": "lục",
+    "vi": "sáu",
+    "en": "six"
+   },
+   {
+    "char": "京",
+    "py": "jīng",
+    "hanviet": "kinh",
+    "vi": "kinh đô",
+    "en": "capital"
+   },
+   {
+    "char": "交",
+    "py": "jiāo",
+    "hanviet": "giao",
+    "vi": "giao, nộp, kết bạn",
+    "en": "to hand over; to make friends"
+   },
+   {
+    "char": "亮",
+    "py": "liàng",
+    "hanviet": "lượng",
+    "vi": "sáng",
+    "en": "bright"
+   },
+   {
+    "char": "产",
+    "py": "chǎn",
+    "hanviet": "sản",
+    "vi": "sản xuất, sinh",
+    "en": "to produce"
+   },
+   {
+    "char": "亡",
+    "py": "wáng",
+    "hanviet": "vong",
+    "vi": "mất, chết",
+    "en": "to perish"
+   }
+  ],
+  "words": [
+   {
+    "zh": "北京",
+    "py": "Běi jīng",
+    "vi": "Bắc Kinh",
+    "en": "Beijing"
+   },
+   {
+    "zh": "交朋友",
+    "py": "jiāo péng you",
+    "vi": "kết bạn",
+    "en": "to make friends"
+   },
+   {
+    "zh": "月亮",
+    "py": "yuè liang",
+    "vi": "mặt trăng",
+    "en": "the moon"
+   }
+  ],
+  "sentence": {
+   "zh": "今天的月亮很亮。",
+   "py": "Jīntiān de yuèliang hěn liàng.",
+   "vi": "Mặt trăng hôm nay rất sáng.",
+   "en": "The moon is very bright tonight."
+  }
+ },
+ {
+  "no": 9,
+  "hanviet": "Nhân",
+  "pinyin": "rén",
+  "name_zh": "人字旁；单人旁（亻）",
+  "meaning": {
+   "vi": "người",
+   "en": "person",
+   "zh": "人"
+  },
+  "explain": {
+   "vi": "Hình một người đứng nghiêng nhìn từ bên cạnh. Chữ có bộ này thường liên quan đến con người và hành động của người; khi đứng bên trái chữ, bộ viết thành 亻 (nhân đứng).",
+   "en": "Pictures a person standing, seen from the side. Characters with it usually relate to people and what they do; on the left side of a character it is written 亻.",
+   "zh": "像侧面站立的人形。带此部首的字多与人及人的行为有关；在字的左边写作“亻”（单人旁）。"
+  },
+  "examples": [
+   {
+    "char": "你",
+    "py": "nǐ",
+    "hanviet": "nhĩ",
+    "vi": "bạn, anh, chị",
+    "en": "you"
+   },
+   {
+    "char": "他",
+    "py": "tā",
+    "hanviet": "tha",
+    "vi": "anh ấy, ông ấy",
+    "en": "he"
+   },
+   {
+    "char": "们",
+    "py": "men",
+    "hanviet": "môn",
+    "vi": "(hậu tố số nhiều)",
+    "en": "plural suffix"
+   },
+   {
+    "char": "人",
+    "py": "rén",
+    "hanviet": "nhân",
+    "vi": "người",
+    "en": "person"
+   },
+   {
+    "char": "做",
+    "py": "zuò",
+    "hanviet": "tố",
+    "vi": "làm",
+    "en": "to do, to make"
+   },
+   {
+    "char": "住",
+    "py": "zhù",
+    "hanviet": "trú",
+    "vi": "ở, sống",
+    "en": "to live, to stay"
+   }
+  ],
+  "words": [
+   {
+    "zh": "你好",
+    "py": "nǐ hǎo",
+    "vi": "xin chào",
+    "en": "hello"
+   },
+   {
+    "zh": "他们",
+    "py": "tā men",
+    "vi": "họ",
+    "en": "they"
+   },
+   {
+    "zh": "做饭",
+    "py": "zuò fàn",
+    "vi": "nấu cơm",
+    "en": "to cook"
+   }
+  ],
+  "sentence": {
+   "zh": "他们都是我的朋友。",
+   "py": "Tāmen dōu shì wǒ de péngyou.",
+   "vi": "Họ đều là bạn của tôi.",
+   "en": "They are all my friends."
+  }
+ },
+ {
+  "no": 10,
+  "hanviet": "Nhân đi",
+  "pinyin": "ér",
+  "name_zh": "儿字底",
+  "meaning": {
+   "vi": "chân người",
+   "en": "legs of a person",
+   "zh": "人腿"
+  },
+  "explain": {
+   "vi": "Hình hai chân của người đang bước đi. Bộ này thường nằm ở phần dưới của chữ (nên gọi là nhân đi) và gợi ý nghĩa liên quan đến con người.",
+   "en": "Pictures a person's two legs walking. It usually sits at the bottom of a character and hints at a meaning related to people.",
+   "zh": "像人的两条腿在行走。多在字的下部，表示与人有关的意义。"
+  },
+  "examples": [
+   {
+    "char": "儿",
+    "py": "ér",
+    "hanviet": "nhi",
+    "vi": "con, trẻ con",
+    "en": "child, son"
+   },
+   {
+    "char": "先",
+    "py": "xiān",
+    "hanviet": "tiên",
+    "vi": "trước",
+    "en": "first, before"
+   },
+   {
+    "char": "元",
+    "py": "yuán",
+    "hanviet": "nguyên",
+    "vi": "đồng (tiền), đầu tiên",
+    "en": "yuan; first"
+   },
+   {
+    "char": "光",
+    "py": "guāng",
+    "hanviet": "quang",
+    "vi": "ánh sáng",
+    "en": "light"
+   },
+   {
+    "char": "兄",
+    "py": "xiōng",
+    "hanviet": "huynh",
+    "vi": "anh trai",
+    "en": "elder brother"
+   },
+   {
+    "char": "充",
+    "py": "chōng",
+    "hanviet": "sung",
+    "vi": "đầy, nạp",
+    "en": "to fill, to charge"
+   }
+  ],
+  "words": [
+   {
+    "zh": "儿子",
+    "py": "ér zi",
+    "vi": "con trai",
+    "en": "son"
+   },
+   {
+    "zh": "先生",
+    "py": "xiān sheng",
+    "vi": "ông, ngài; chồng",
+    "en": "Mr.; husband"
+   },
+   {
+    "zh": "阳光",
+    "py": "yáng guāng",
+    "vi": "ánh nắng",
+    "en": "sunshine"
+   }
+  ],
+  "sentence": {
+   "zh": "我儿子今年三岁了。",
+   "py": "Wǒ érzi jīnnián sān suì le.",
+   "vi": "Con trai tôi năm nay ba tuổi.",
+   "en": "My son is three years old this year."
+  }
+ },
+ {
+  "no": 11,
+  "hanviet": "Nhập",
+  "pinyin": "rù",
+  "name_zh": "入字",
+  "meaning": {
+   "vi": "vào",
+   "en": "to enter",
+   "zh": "进入"
+  },
+  "explain": {
+   "vi": "Hình một mũi nhọn hướng xuống, gợi ý hành động đi vào trong. Bộ này mang nghĩa vào, bên trong; dễ nhầm với 人 nhưng nét phẩy ngắn hơn nét mác.",
+   "en": "Pictures a pointed shape thrusting downward, suggesting going in. It means to enter or inside; it is easily confused with 人, but here the left stroke is the shorter one.",
+   "zh": "像尖头向下插入的样子，表示进入。含“进入、里面”的意思；与“人”相似，但撇短捺长。"
+  },
+  "examples": [
+   {
+    "char": "入",
+    "py": "rù",
+    "hanviet": "nhập",
+    "vi": "vào",
+    "en": "to enter"
+   },
+   {
+    "char": "全",
+    "py": "quán",
+    "hanviet": "toàn",
+    "vi": "toàn bộ, đầy đủ",
+    "en": "whole, complete"
+   },
+   {
+    "char": "内",
+    "py": "nèi",
+    "hanviet": "nội",
+    "vi": "bên trong",
+    "en": "inside"
+   },
+   {
+    "char": "两",
+    "py": "liǎng",
+    "hanviet": "lưỡng",
+    "vi": "hai",
+    "en": "two (of)"
+   }
+  ],
+  "words": [
+   {
+    "zh": "进入",
+    "py": "jìn rù",
+    "vi": "đi vào",
+    "en": "to enter"
+   },
+   {
+    "zh": "安全",
+    "py": "ān quán",
+    "vi": "an toàn",
+    "en": "safe"
+   },
+   {
+    "zh": "内容",
+    "py": "nèi róng",
+    "vi": "nội dung",
+    "en": "content"
+   }
+  ],
+  "sentence": {
+   "zh": "这里很安全。",
+   "py": "Zhèlǐ hěn ānquán.",
+   "vi": "Ở đây rất an toàn.",
+   "en": "It's very safe here."
+  }
+ },
+ {
+  "no": 12,
+  "hanviet": "Bát",
+  "pinyin": "bā",
+  "name_zh": "八字；八字头（丷）",
+  "meaning": {
+   "vi": "tám; chia ra",
+   "en": "eight; to divide",
+   "zh": "八"
+  },
+  "explain": {
+   "vi": "Hình hai nét tách ra hai bên, nghĩa gốc là chia tách, sau dùng chỉ số tám. Ở đầu chữ bộ này thường viết thành 丷, như trong 关, 兴.",
+   "en": "Two strokes splitting apart, originally meaning to divide; later used for the number eight. On top of a character it is often written 丷, as in 关 and 兴.",
+   "zh": "像两笔相背分开，本义为分开，后借作数目“八”。在字的上部常写作“丷”，如“关”“兴”。"
+  },
+  "examples": [
+   {
+    "char": "八",
+    "py": "bā",
+    "hanviet": "bát",
+    "vi": "tám",
+    "en": "eight"
+   },
+   {
+    "char": "公",
+    "py": "gōng",
+    "hanviet": "công",
+    "vi": "công cộng; đực",
+    "en": "public; male"
+   },
+   {
+    "char": "共",
+    "py": "gòng",
+    "hanviet": "cộng",
+    "vi": "chung, cùng",
+    "en": "common, together"
+   },
+   {
+    "char": "关",
+    "py": "guān",
+    "hanviet": "quan",
+    "vi": "đóng; liên quan",
+    "en": "to close; to concern"
+   },
+   {
+    "char": "其",
+    "py": "qí",
+    "hanviet": "kỳ",
+    "vi": "của nó, ấy",
+    "en": "its, that"
+   },
+   {
+    "char": "兴",
+    "py": "xìng",
+    "hanviet": "hưng",
+    "vi": "hứng thú",
+    "en": "interest, excitement"
+   }
+  ],
+  "words": [
+   {
+    "zh": "公司",
+    "py": "gōng sī",
+    "vi": "công ty",
+    "en": "company"
+   },
+   {
+    "zh": "一共",
+    "py": "yí gòng",
+    "vi": "tổng cộng",
+    "en": "altogether"
+   },
+   {
+    "zh": "关系",
+    "py": "guān xi",
+    "vi": "quan hệ",
+    "en": "relationship"
+   }
+  ],
+  "sentence": {
+   "zh": "我爸爸在公司工作。",
+   "py": "Wǒ bàba zài gōngsī gōngzuò.",
+   "vi": "Bố tôi làm việc ở công ty.",
+   "en": "My dad works at a company."
+  }
+ },
+ {
+  "no": 13,
+  "hanviet": "Quynh",
+  "pinyin": "jiōng",
+  "name_zh": "同字框",
+  "meaning": {
+   "vi": "vùng ngoại ô xa; khung",
+   "en": "distant border; frame",
+   "zh": "边界"
+  },
+  "explain": {
+   "vi": "Hình một khung có ba cạnh, nghĩa gốc là vùng đất xa ngoài thành. Bộ này thường là cái khung bao bên ngoài chữ, mở ở phía dưới, như trong 同, 网.",
+   "en": "Pictures a three-sided frame; the original meaning is the far outskirts of a city. It usually forms an outer frame open at the bottom, as in 同 and 网.",
+   "zh": "像三面围起的框，本义为远郊。常作字外的框，下面开口，如“同”“网”。"
+  },
+  "examples": [
+   {
+    "char": "再",
+    "py": "zài",
+    "hanviet": "tái",
+    "vi": "lại, nữa",
+    "en": "again"
+   },
+   {
+    "char": "同",
+    "py": "tóng",
+    "hanviet": "đồng",
+    "vi": "cùng, giống",
+    "en": "same, together"
+   },
+   {
+    "char": "网",
+    "py": "wǎng",
+    "hanviet": "võng",
+    "vi": "lưới, mạng",
+    "en": "net, internet"
+   },
+   {
+    "char": "周",
+    "py": "zhōu",
+    "hanviet": "chu",
+    "vi": "tuần; xung quanh",
+    "en": "week; around"
+   },
+   {
+    "char": "册",
+    "py": "cè",
+    "hanviet": "sách",
+    "vi": "quyển, tập",
+    "en": "volume, booklet"
+   }
+  ],
+  "words": [
+   {
+    "zh": "再见",
+    "py": "zài jiàn",
+    "vi": "tạm biệt",
+    "en": "goodbye"
+   },
+   {
+    "zh": "同学",
+    "py": "tóng xué",
+    "vi": "bạn học",
+    "en": "classmate"
+   },
+   {
+    "zh": "上网",
+    "py": "shàng wǎng",
+    "vi": "lên mạng",
+    "en": "to go online"
+   }
+  ],
+  "sentence": {
+   "zh": "我们是同学。",
+   "py": "Wǒmen shì tóngxué.",
+   "vi": "Chúng tôi là bạn học.",
+   "en": "We are classmates."
+  }
+ },
+ {
+  "no": 14,
+  "hanviet": "Mịch",
+  "pinyin": "mì",
+  "name_zh": "秃宝盖",
+  "meaning": {
+   "vi": "khăn trùm, che phủ",
+   "en": "cover",
+   "zh": "覆盖"
+  },
+  "explain": {
+   "vi": "Hình một tấm khăn trùm lên vật gì đó. Bộ này nằm ở đầu chữ, mang nghĩa che phủ; giống bộ Miên 宀 nhưng không có dấu chấm trên đỉnh.",
+   "en": "Pictures a cloth draped over something. It sits on top of a character and means to cover; it looks like 宀 but without the dot on top.",
+   "zh": "像一块布盖在东西上。在字的上部，表示覆盖；像宝盖“宀”但上面没有点。"
+  },
+  "examples": [
+   {
+    "char": "写",
+    "py": "xiě",
+    "hanviet": "tả",
+    "vi": "viết",
+    "en": "to write"
+   },
+   {
+    "char": "军",
+    "py": "jūn",
+    "hanviet": "quân",
+    "vi": "quân đội",
+    "en": "army"
+   },
+   {
+    "char": "农",
+    "py": "nóng",
+    "hanviet": "nông",
+    "vi": "nông nghiệp",
+    "en": "agriculture"
+   },
+   {
+    "char": "冠",
+    "py": "guān",
+    "hanviet": "quan",
+    "vi": "mũ; vương miện",
+    "en": "crown, hat"
+   }
+  ],
+  "words": [
+   {
+    "zh": "写字",
+    "py": "xiě zì",
+    "vi": "viết chữ",
+    "en": "to write characters"
+   },
+   {
+    "zh": "军人",
+    "py": "jūn rén",
+    "vi": "quân nhân",
+    "en": "soldier"
+   },
+   {
+    "zh": "农民",
+    "py": "nóng mín",
+    "vi": "nông dân",
+    "en": "farmer"
+   }
+  ],
+  "sentence": {
+   "zh": "他在写汉字。",
+   "py": "Tā zài xiě Hànzì.",
+   "vi": "Anh ấy đang viết chữ Hán.",
+   "en": "He is writing Chinese characters."
+  }
+ },
+ {
+  "no": 15,
+  "hanviet": "Băng",
+  "pinyin": "bīng",
+  "name_zh": "两点水",
+  "meaning": {
+   "vi": "băng, nước đá",
+   "en": "ice",
+   "zh": "冰"
+  },
+  "explain": {
+   "vi": "Hình những vết nứt của lớp băng. Chữ có bộ này thường liên quan đến lạnh, băng giá; bộ viết thành hai chấm 冫 bên trái chữ (khác ba chấm 氵 của nước).",
+   "en": "Pictures cracks in a sheet of ice. Characters with it usually relate to cold and ice; it is written as two dots 冫 on the left (unlike the three dots 氵 for water).",
+   "zh": "像冰块裂开的纹路。带此部首的字多与寒冷、冰冻有关；在字左边写作两点“冫”（区别于三点水“氵”）。"
+  },
+  "examples": [
+   {
+    "char": "冷",
+    "py": "lěng",
+    "hanviet": "lãnh",
+    "vi": "lạnh",
+    "en": "cold"
+   },
+   {
+    "char": "次",
+    "py": "cì",
+    "hanviet": "thứ",
+    "vi": "lần",
+    "en": "time (occurrence)"
+   },
+   {
+    "char": "冰",
+    "py": "bīng",
+    "hanviet": "băng",
+    "vi": "băng, nước đá",
+    "en": "ice"
+   },
+   {
+    "char": "准",
+    "py": "zhǔn",
+    "hanviet": "chuẩn",
+    "vi": "chuẩn, cho phép",
+    "en": "accurate; to allow"
+   },
+   {
+    "char": "决",
+    "py": "jué",
+    "hanviet": "quyết",
+    "vi": "quyết định",
+    "en": "to decide"
+   },
+   {
+    "char": "净",
+    "py": "jìng",
+    "hanviet": "tịnh",
+    "vi": "sạch",
+    "en": "clean"
+   }
+  ],
+  "words": [
+   {
+    "zh": "冰箱",
+    "py": "bīng xiāng",
+    "vi": "tủ lạnh",
+    "en": "refrigerator"
+   },
+   {
+    "zh": "准备",
+    "py": "zhǔn bèi",
+    "vi": "chuẩn bị",
+    "en": "to prepare"
+   },
+   {
+    "zh": "决定",
+    "py": "jué dìng",
+    "vi": "quyết định",
+    "en": "to decide"
+   }
+  ],
+  "sentence": {
+   "zh": "今天很冷。",
+   "py": "Jīntiān hěn lěng.",
+   "vi": "Hôm nay rất lạnh.",
+   "en": "It's very cold today."
+  }
+ },
+ {
+  "no": 16,
+  "hanviet": "Kỷ",
+  "pinyin": "jǐ",
+  "name_zh": "几字；风字框",
+  "meaning": {
+   "vi": "ghế nhỏ, bàn kỷ",
+   "en": "small table, stool",
+   "zh": "小桌"
+  },
+  "explain": {
+   "vi": "Hình một chiếc ghế hay bàn thấp có chân. Bộ này thường là khung bao bên ngoài như trong 凤, hoặc nằm dưới chữ như trong 凳; chữ 几 còn được mượn nghĩa là mấy.",
+   "en": "Pictures a low stool or table with legs. It often forms an outer frame as in 凤 or sits at the bottom as in 凳; 几 is also borrowed to mean how many.",
+   "zh": "像有腿的矮桌或凳子。常作外框，如“凤”，或在字下部，如“凳”；“几”又借作“几个”的“几”。"
+  },
+  "examples": [
+   {
+    "char": "几",
+    "py": "jǐ",
+    "hanviet": "kỷ",
+    "vi": "mấy",
+    "en": "how many"
+   },
+   {
+    "char": "凡",
+    "py": "fán",
+    "hanviet": "phàm",
+    "vi": "bình thường",
+    "en": "ordinary"
+   },
+   {
+    "char": "凤",
+    "py": "fèng",
+    "hanviet": "phượng",
+    "vi": "chim phượng",
+    "en": "phoenix"
+   },
+   {
+    "char": "凭",
+    "py": "píng",
+    "hanviet": "bằng",
+    "vi": "dựa vào",
+    "en": "to rely on"
+   },
+   {
+    "char": "凳",
+    "py": "dèng",
+    "hanviet": "đắng",
+    "vi": "ghế đẩu",
+    "en": "stool"
+   }
+  ],
+  "words": [
+   {
+    "zh": "几个",
+    "py": "jǐ ge",
+    "vi": "mấy cái",
+    "en": "how many; a few"
+   },
+   {
+    "zh": "平凡",
+    "py": "píng fán",
+    "vi": "bình thường",
+    "en": "ordinary"
+   },
+   {
+    "zh": "板凳",
+    "py": "bǎn dèng",
+    "vi": "ghế băng gỗ",
+    "en": "wooden bench"
+   }
+  ],
+  "sentence": {
+   "zh": "你有几个哥哥？",
+   "py": "Nǐ yǒu jǐ ge gēge?",
+   "vi": "Bạn có mấy anh trai?",
+   "en": "How many older brothers do you have?"
+  }
+ },
+ {
+  "no": 17,
+  "hanviet": "Khảm",
+  "pinyin": "kǎn",
+  "name_zh": "凶字框",
+  "meaning": {
+   "vi": "hố, chỗ trũng",
+   "en": "open box, pit",
+   "zh": "坑"
+  },
+  "explain": {
+   "vi": "Hình một cái hố hay vật đựng miệng mở lên trên. Bộ này là khung bao ba mặt mở ở phía trên, như trong 凶, 画.",
+   "en": "Pictures a pit or container open at the top. It forms a three-sided frame open at the top, as in 凶 and 画.",
+   "zh": "像向上开口的坑或容器。作三面包围、上面开口的框，如“凶”“画”。"
+  },
+  "examples": [
+   {
+    "char": "出",
+    "py": "chū",
+    "hanviet": "xuất",
+    "vi": "ra",
+    "en": "to go out"
+   },
+   {
+    "char": "画",
+    "py": "huà",
+    "hanviet": "họa",
+    "vi": "vẽ, bức tranh",
+    "en": "to draw; painting"
+   },
+   {
+    "char": "凶",
+    "py": "xiōng",
+    "hanviet": "hung",
+    "vi": "dữ, hung",
+    "en": "fierce"
+   },
+   {
+    "char": "函",
+    "py": "hán",
+    "hanviet": "hàm",
+    "vi": "thư từ; hàm số",
+    "en": "letter; function"
+   },
+   {
+    "char": "凹",
+    "py": "āo",
+    "hanviet": "ao",
+    "vi": "lõm",
+    "en": "concave"
+   },
+   {
+    "char": "凸",
+    "py": "tū",
+    "hanviet": "đột",
+    "vi": "lồi",
+    "en": "convex"
+   }
+  ],
+  "words": [
+   {
+    "zh": "出去",
+    "py": "chū qù",
+    "vi": "đi ra ngoài",
+    "en": "to go out"
+   },
+   {
+    "zh": "画画",
+    "py": "huà huà",
+    "vi": "vẽ tranh",
+    "en": "to draw pictures"
+   },
+   {
+    "zh": "出租车",
+    "py": "chū zū chē",
+    "vi": "taxi",
+    "en": "taxi"
+   }
+  ],
+  "sentence": {
+   "zh": "我们出去走走吧。",
+   "py": "Wǒmen chūqù zǒuzou ba.",
+   "vi": "Chúng ta ra ngoài đi dạo nhé.",
+   "en": "Let's go out for a walk."
+  }
+ },
+ {
+  "no": 18,
+  "hanviet": "Đao",
+  "pinyin": "dāo",
+  "name_zh": "刀字旁；立刀旁（刂）",
+  "meaning": {
+   "vi": "con dao",
+   "en": "knife",
+   "zh": "刀"
+  },
+  "explain": {
+   "vi": "Hình một con dao có cán và lưỡi. Chữ có bộ này thường liên quan đến cắt, chia; khi đứng bên phải chữ, bộ viết thành 刂 (đao đứng).",
+   "en": "Pictures a knife with handle and blade. Characters with it usually relate to cutting or dividing; on the right side of a character it is written 刂.",
+   "zh": "像刀的形状，有刀柄和刀刃。带此部首的字多与切割、分开有关；在字右边写作“刂”（立刀旁）。"
+  },
+  "examples": [
+   {
+    "char": "到",
+    "py": "dào",
+    "hanviet": "đáo",
+    "vi": "đến",
+    "en": "to arrive"
+   },
+   {
+    "char": "别",
+    "py": "bié",
+    "hanviet": "biệt",
+    "vi": "đừng; khác",
+    "en": "don't; other"
+   },
+   {
+    "char": "前",
+    "py": "qián",
+    "hanviet": "tiền",
+    "vi": "trước",
+    "en": "front, before"
+   },
+   {
+    "char": "分",
+    "py": "fēn",
+    "hanviet": "phân",
+    "vi": "chia; phút",
+    "en": "to divide; minute"
+   },
+   {
+    "char": "刚",
+    "py": "gāng",
+    "hanviet": "cương",
+    "vi": "vừa mới",
+    "en": "just now"
+   },
+   {
+    "char": "刀",
+    "py": "dāo",
+    "hanviet": "đao",
+    "vi": "dao",
+    "en": "knife"
+   }
+  ],
+  "words": [
+   {
+    "zh": "以前",
+    "py": "yǐ qián",
+    "vi": "trước đây",
+    "en": "before"
+   },
+   {
+    "zh": "分钟",
+    "py": "fēn zhōng",
+    "vi": "phút",
+    "en": "minute"
+   },
+   {
+    "zh": "刚才",
+    "py": "gāng cái",
+    "vi": "vừa nãy",
+    "en": "just now"
+   }
+  ],
+  "sentence": {
+   "zh": "我刚到家。",
+   "py": "Wǒ gāng dào jiā.",
+   "vi": "Tôi vừa về đến nhà.",
+   "en": "I just got home."
+  }
+ },
+ {
+  "no": 19,
+  "hanviet": "Lực",
+  "pinyin": "lì",
+  "name_zh": "力字旁",
+  "meaning": {
+   "vi": "sức lực",
+   "en": "strength",
+   "zh": "力气"
+  },
+  "explain": {
+   "vi": "Hình một cái cày hoặc cánh tay gồng sức. Chữ có bộ này thường liên quan đến sức lực, cố gắng và hoạt động.",
+   "en": "Pictures a plough or a flexed arm. Characters with it usually relate to strength, effort and activity.",
+   "zh": "像耒（犁）或用力的手臂。带此部首的字多与力量、努力、活动有关。"
+  },
+  "examples": [
+   {
+    "char": "动",
+    "py": "dòng",
+    "hanviet": "động",
+    "vi": "động, di chuyển",
+    "en": "to move"
+   },
+   {
+    "char": "力",
+    "py": "lì",
+    "hanviet": "lực",
+    "vi": "sức",
+    "en": "strength"
+   },
+   {
+    "char": "加",
+    "py": "jiā",
+    "hanviet": "gia",
+    "vi": "cộng, thêm",
+    "en": "to add"
+   },
+   {
+    "char": "办",
+    "py": "bàn",
+    "hanviet": "biện",
+    "vi": "làm, xử lý",
+    "en": "to handle"
+   },
+   {
+    "char": "助",
+    "py": "zhù",
+    "hanviet": "trợ",
+    "vi": "giúp",
+    "en": "to help"
+   },
+   {
+    "char": "努",
+    "py": "nǔ",
+    "hanviet": "nỗ",
+    "vi": "gắng sức",
+    "en": "to exert"
+   }
+  ],
+  "words": [
+   {
+    "zh": "运动",
+    "py": "yùn dòng",
+    "vi": "vận động, thể thao",
+    "en": "sport, exercise"
+   },
+   {
+    "zh": "努力",
+    "py": "nǔ lì",
+    "vi": "nỗ lực",
+    "en": "to work hard"
+   },
+   {
+    "zh": "办法",
+    "py": "bàn fǎ",
+    "vi": "cách, biện pháp",
+    "en": "way, method"
+   }
+  ],
+  "sentence": {
+   "zh": "他每天都努力学习。",
+   "py": "Tā měitiān dōu nǔlì xuéxí.",
+   "vi": "Ngày nào anh ấy cũng chăm chỉ học tập.",
+   "en": "He studies hard every day."
+  }
+ },
+ {
+  "no": 20,
+  "hanviet": "Bao",
+  "pinyin": "bāo",
+  "name_zh": "包字头",
+  "meaning": {
+   "vi": "bao bọc",
+   "en": "to wrap",
+   "zh": "包裹"
+  },
+  "explain": {
+   "vi": "Hình một người cúi mình ôm lấy vật gì đó. Bộ này bao phía trên và bên phải chữ, mang nghĩa bao bọc, như trong 包, 句.",
+   "en": "Pictures a person bending over to wrap something. It wraps the top and right of a character and means to enclose, as in 包 and 句.",
+   "zh": "像人弯腰把东西包起来。包住字的上方和右方，表示包裹，如“包”“句”。"
+  },
+  "examples": [
+   {
+    "char": "包",
+    "py": "bāo",
+    "hanviet": "bao",
+    "vi": "bao, gói, túi",
+    "en": "bag; to wrap"
+   },
+   {
+    "char": "句",
+    "py": "jù",
+    "hanviet": "cú",
+    "vi": "câu",
+    "en": "sentence"
+   },
+   {
+    "char": "勺",
+    "py": "sháo",
+    "hanviet": "chước",
+    "vi": "cái thìa",
+    "en": "spoon, ladle"
+   },
+   {
+    "char": "匀",
+    "py": "yún",
+    "hanviet": "quân",
+    "vi": "đều",
+    "en": "even"
+   },
+   {
+    "char": "勿",
+    "py": "wù",
+    "hanviet": "vật",
+    "vi": "đừng",
+    "en": "do not"
+   },
+   {
+    "char": "匆",
+    "py": "cōng",
+    "hanviet": "thông",
+    "vi": "vội vàng",
+    "en": "hurried"
+   }
+  ],
+  "words": [
+   {
+    "zh": "面包",
+    "py": "miàn bāo",
+    "vi": "bánh mì",
+    "en": "bread"
+   },
+   {
+    "zh": "句子",
+    "py": "jù zi",
+    "vi": "câu",
+    "en": "sentence"
+   },
+   {
+    "zh": "勺子",
+    "py": "sháo zi",
+    "vi": "cái thìa",
+    "en": "spoon"
+   }
+  ],
+  "sentence": {
+   "zh": "我早上吃面包。",
+   "py": "Wǒ zǎoshang chī miànbāo.",
+   "vi": "Buổi sáng tôi ăn bánh mì.",
+   "en": "I eat bread in the morning."
+  }
+ },
+ {
+  "no": 21,
+  "hanviet": "Chủy",
+  "pinyin": "bǐ",
+  "name_zh": "匕字",
+  "meaning": {
+   "vi": "cái thìa",
+   "en": "spoon, ladle",
+   "zh": "匙"
+  },
+  "explain": {
+   "vi": "Hình cái thìa hoặc một người quay ngược lại. Bộ này ít mang nghĩa trong chữ hiện đại, thường đứng bên phải hoặc phía dưới như trong 化, 北.",
+   "en": "Pictures a spoon, or a person turned around. It carries little meaning in modern characters and usually sits on the right or bottom, as in 化 and 北.",
+   "zh": "像汤匙，也像反身的人形。在现代字中意义不明显，多在字的右边或下部，如“化”“北”。"
+  },
+  "examples": [
+   {
+    "char": "北",
+    "py": "běi",
+    "hanviet": "bắc",
+    "vi": "phía bắc",
+    "en": "north"
+   },
+   {
+    "char": "化",
+    "py": "huà",
+    "hanviet": "hóa",
+    "vi": "biến đổi",
+    "en": "to change"
+   },
+   {
+    "char": "匙",
+    "py": "chí",
+    "hanviet": "thi",
+    "vi": "cái thìa",
+    "en": "spoon"
+   }
+  ],
+  "words": [
+   {
+    "zh": "北方",
+    "py": "běi fāng",
+    "vi": "miền bắc",
+    "en": "the north"
+   },
+   {
+    "zh": "文化",
+    "py": "wén huà",
+    "vi": "văn hóa",
+    "en": "culture"
+   },
+   {
+    "zh": "钥匙",
+    "py": "yào shi",
+    "vi": "chìa khóa",
+    "en": "key"
+   }
+  ],
+  "sentence": {
+   "zh": "我的钥匙不见了。",
+   "py": "Wǒ de yàoshi bú jiàn le.",
+   "vi": "Chìa khóa của tôi biến mất rồi.",
+   "en": "My keys are missing."
+  }
+ },
+ {
+  "no": 22,
+  "hanviet": "Phương",
+  "pinyin": "fāng",
+  "name_zh": "三框；区字框",
+  "meaning": {
+   "vi": "cái hộp vuông",
+   "en": "square box",
+   "zh": "方形容器"
+  },
+  "explain": {
+   "vi": "Hình một cái hộp hay rương mở một bên. Bộ này là khung ba mặt mở bên phải, như trong 区, 医; trong từ điển giản thể bộ Hệ 匸 được gộp vào đây.",
+   "en": "Pictures a box or chest open on one side. It forms a three-sided frame open on the right, as in 区 and 医; simplified dictionaries merge radical 匸 into it.",
+   "zh": "像一侧开口的方形箱子。作右边开口的三框，如“区”“医”；简化字字典把“匸”并入此部。"
+  },
+  "examples": [
+   {
+    "char": "区",
+    "py": "qū",
+    "hanviet": "khu",
+    "vi": "khu vực",
+    "en": "area, district"
+   },
+   {
+    "char": "医",
+    "py": "yī",
+    "hanviet": "y",
+    "vi": "y, chữa bệnh",
+    "en": "medicine, to treat"
+   },
+   {
+    "char": "匠",
+    "py": "jiàng",
+    "hanviet": "tượng",
+    "vi": "thợ",
+    "en": "craftsman"
+   },
+   {
+    "char": "匪",
+    "py": "fěi",
+    "hanviet": "phỉ",
+    "vi": "thổ phỉ",
+    "en": "bandit"
+   },
+   {
+    "char": "匣",
+    "py": "xiá",
+    "hanviet": "hạp",
+    "vi": "hộp nhỏ",
+    "en": "small box"
+   }
+  ],
+  "words": [
+   {
+    "zh": "医生",
+    "py": "yī shēng",
+    "vi": "bác sĩ",
+    "en": "doctor"
+   },
+   {
+    "zh": "医院",
+    "py": "yī yuàn",
+    "vi": "bệnh viện",
+    "en": "hospital"
+   },
+   {
+    "zh": "地区",
+    "py": "dì qū",
+    "vi": "khu vực",
+    "en": "region"
+   }
+  ],
+  "sentence": {
+   "zh": "我妈妈是医生。",
+   "py": "Wǒ māma shì yīshēng.",
+   "vi": "Mẹ tôi là bác sĩ.",
+   "en": "My mother is a doctor."
+  }
+ },
+ {
+  "no": 23,
+  "hanviet": "Hệ",
+  "pinyin": "xì",
+  "name_zh": "匸（今多并入匚）",
+  "meaning": {
+   "vi": "che giấu",
+   "en": "to hide, enclose",
+   "zh": "隐藏"
+  },
+  "explain": {
+   "vi": "Hình một khung che đậy để giấu đồ, khác 匚 ở chỗ nét ngang trên vượt ra ngoài. Trong chữ giản thể hiện đại bộ này đã được gộp vào bộ Phương 匚.",
+   "en": "Pictures a frame used to hide things; it differs from 匚 in that the top stroke sticks out. In modern simplified writing it has merged with radical 匚.",
+   "zh": "像遮藏东西的框，与“匚”的区别是上横出头。在现代简化字中已并入“匚”部。"
+  },
+  "examples": [
+   {
+    "char": "区",
+    "py": "qū",
+    "hanviet": "khu",
+    "vi": "khu vực",
+    "en": "area, district"
+   },
+   {
+    "char": "医",
+    "py": "yī",
+    "hanviet": "y",
+    "vi": "y, chữa bệnh",
+    "en": "medicine"
+   },
+   {
+    "char": "匹",
+    "py": "pǐ",
+    "hanviet": "thất",
+    "vi": "con (lượng từ cho ngựa)",
+    "en": "measure word for horses"
+   }
+  ],
+  "words": [
+   {
+    "zh": "一匹马",
+    "py": "yì pǐ mǎ",
+    "vi": "một con ngựa",
+    "en": "a horse"
+   },
+   {
+    "zh": "匹配",
+    "py": "pǐ pèi",
+    "vi": "phù hợp, khớp",
+    "en": "to match"
+   },
+   {
+    "zh": "社区",
+    "py": "shè qū",
+    "vi": "khu dân cư",
+    "en": "community"
+   }
+  ],
+  "sentence": {
+   "zh": "那里有一匹白马。",
+   "py": "Nàlǐ yǒu yì pǐ bái mǎ.",
+   "vi": "Ở đó có một con ngựa trắng.",
+   "en": "There is a white horse over there."
+  }
+ },
+ {
+  "no": 24,
+  "hanviet": "Thập",
+  "pinyin": "shí",
+  "name_zh": "十字",
+  "meaning": {
+   "vi": "mười",
+   "en": "ten",
+   "zh": "十"
+  },
+  "explain": {
+   "vi": "Một nét ngang cắt một nét sổ, tượng trưng cho số mười, sự đầy đủ. Bộ này xuất hiện trong chữ chỉ số và một số chữ có hình chữ thập.",
+   "en": "A horizontal stroke crossing a vertical one, standing for ten and completeness. It appears in number characters and others containing a cross shape.",
+   "zh": "一横一竖相交，表示数目“十”，也有完备之意。见于数字及含十字形的字。"
+  },
+  "examples": [
+   {
+    "char": "十",
+    "py": "shí",
+    "hanviet": "thập",
+    "vi": "mười",
+    "en": "ten"
+   },
+   {
+    "char": "午",
+    "py": "wǔ",
+    "hanviet": "ngọ",
+    "vi": "trưa",
+    "en": "noon"
+   },
+   {
+    "char": "半",
+    "py": "bàn",
+    "hanviet": "bán",
+    "vi": "một nửa",
+    "en": "half"
+   },
+   {
+    "char": "南",
+    "py": "nán",
+    "hanviet": "nam",
+    "vi": "phía nam",
+    "en": "south"
+   },
+   {
+    "char": "千",
+    "py": "qiān",
+    "hanviet": "thiên",
+    "vi": "nghìn",
+    "en": "thousand"
+   },
+   {
+    "char": "卖",
+    "py": "mài",
+    "hanviet": "mại",
+    "vi": "bán",
+    "en": "to sell"
+   }
+  ],
+  "words": [
+   {
+    "zh": "下午",
+    "py": "xià wǔ",
+    "vi": "buổi chiều",
+    "en": "afternoon"
+   },
+   {
+    "zh": "一半",
+    "py": "yí bàn",
+    "vi": "một nửa",
+    "en": "half"
+   },
+   {
+    "zh": "南方",
+    "py": "nán fāng",
+    "vi": "miền nam",
+    "en": "the south"
+   }
+  ],
+  "sentence": {
+   "zh": "现在是十点半。",
+   "py": "Xiànzài shì shí diǎn bàn.",
+   "vi": "Bây giờ là mười giờ rưỡi.",
+   "en": "It's half past ten now."
+  }
+ },
+ {
+  "no": 25,
+  "hanviet": "Bốc",
+  "pinyin": "bǔ",
+  "name_zh": "卜字",
+  "meaning": {
+   "vi": "bói",
+   "en": "to divine",
+   "zh": "占卜"
+  },
+  "explain": {
+   "vi": "Hình vết nứt trên mai rùa hay xương khi hơ lửa để bói. Chữ có bộ này thường liên quan đến việc bói toán, như 占, 卦.",
+   "en": "Pictures the crack on a turtle shell or bone heated for divination. Characters with it often relate to fortune-telling, such as 占 and 卦.",
+   "zh": "像龟甲或兽骨经火烧后出现的裂纹，用来占卜。带此部首的字多与占卜有关，如“占”“卦”。"
+  },
+  "examples": [
+   {
+    "char": "卡",
+    "py": "kǎ",
+    "hanviet": "ca",
+    "vi": "thẻ; xe tải",
+    "en": "card; truck"
+   },
+   {
+    "char": "占",
+    "py": "zhàn",
+    "hanviet": "chiếm",
+    "vi": "chiếm",
+    "en": "to occupy"
+   },
+   {
+    "char": "卜",
+    "py": "bǔ",
+    "hanviet": "bốc",
+    "vi": "bói",
+    "en": "to divine"
+   },
+   {
+    "char": "卦",
+    "py": "guà",
+    "hanviet": "quái",
+    "vi": "quẻ bói",
+    "en": "divination sign"
+   }
+  ],
+  "words": [
+   {
+    "zh": "卡车",
+    "py": "kǎ chē",
+    "vi": "xe tải",
+    "en": "truck"
+   },
+   {
+    "zh": "占线",
+    "py": "zhàn xiàn",
+    "vi": "máy bận",
+    "en": "line busy"
+   },
+   {
+    "zh": "银行卡",
+    "py": "yín háng kǎ",
+    "vi": "thẻ ngân hàng",
+    "en": "bank card"
+   }
+  ],
+  "sentence": {
+   "zh": "我想办一张银行卡。",
+   "py": "Wǒ xiǎng bàn yì zhāng yínháng kǎ.",
+   "vi": "Tôi muốn làm một thẻ ngân hàng.",
+   "en": "I want to get a bank card."
+  }
+ },
+ {
+  "no": 26,
+  "hanviet": "Tiết",
+  "pinyin": "jié",
+  "name_zh": "单耳旁",
+  "meaning": {
+   "vi": "đốt tre; người quỳ",
+   "en": "kneeling person; seal",
+   "zh": "跪着的人"
+  },
+  "explain": {
+   "vi": "Hình một người quỳ gối, sau được hiểu là đốt tre hay ấn tín. Bộ này thường đứng bên phải chữ, như trong 印, 即, 却.",
+   "en": "Pictures a kneeling person, later understood as a joint or a seal. It usually stands on the right of a character, as in 印, 即 and 却.",
+   "zh": "像人跪坐的样子，后引申为符节、印信。多在字的右边，如“印”“即”“却”。"
+  },
+  "examples": [
+   {
+    "char": "卫",
+    "py": "wèi",
+    "hanviet": "vệ",
+    "vi": "bảo vệ",
+    "en": "to guard"
+   },
+   {
+    "char": "印",
+    "py": "yìn",
+    "hanviet": "ấn",
+    "vi": "in, con dấu",
+    "en": "to print; seal"
+   },
+   {
+    "char": "即",
+    "py": "jí",
+    "hanviet": "tức",
+    "vi": "ngay, tức là",
+    "en": "immediately; namely"
+   },
+   {
+    "char": "危",
+    "py": "wēi",
+    "hanviet": "nguy",
+    "vi": "nguy hiểm",
+    "en": "danger"
+   },
+   {
+    "char": "卷",
+    "py": "juǎn",
+    "hanviet": "quyển",
+    "vi": "cuộn",
+    "en": "to roll"
+   },
+   {
+    "char": "却",
+    "py": "què",
+    "hanviet": "khước",
+    "vi": "nhưng, lại",
+    "en": "but, yet"
+   }
+  ],
+  "words": [
+   {
+    "zh": "卫生间",
+    "py": "wèi shēng jiān",
+    "vi": "nhà vệ sinh",
+    "en": "bathroom"
+   },
+   {
+    "zh": "印象",
+    "py": "yìn xiàng",
+    "vi": "ấn tượng",
+    "en": "impression"
+   },
+   {
+    "zh": "危险",
+    "py": "wēi xiǎn",
+    "vi": "nguy hiểm",
+    "en": "dangerous"
+   }
+  ],
+  "sentence": {
+   "zh": "请问，卫生间在哪儿？",
+   "py": "Qǐngwèn, wèishēngjiān zài nǎr?",
+   "vi": "Xin hỏi, nhà vệ sinh ở đâu?",
+   "en": "Excuse me, where is the bathroom?"
+  }
+ },
+ {
+  "no": 27,
+  "hanviet": "Hán",
+  "pinyin": "chǎng",
+  "name_zh": "厂字旁；偏厂",
+  "meaning": {
+   "vi": "sườn núi, mái đá",
+   "en": "cliff, shelter",
+   "zh": "山崖"
+  },
+  "explain": {
+   "vi": "Hình một vách đá nhô ra, có thể trú dưới đó. Chữ có bộ này thường liên quan đến vách đá hoặc nơi che chắn; bộ bao phía trên và bên trái chữ.",
+   "en": "Pictures an overhanging cliff one can shelter under. Characters with it often relate to cliffs or shelters; it covers the top and left of a character.",
+   "zh": "像山崖突出、下面可以居住。带此部首的字多与山崖或遮蔽处有关；包在字的上方和左方。"
+  },
+  "examples": [
+   {
+    "char": "历",
+    "py": "lì",
+    "hanviet": "lịch",
+    "vi": "trải qua; lịch",
+    "en": "to experience; calendar"
+   },
+   {
+    "char": "原",
+    "py": "yuán",
+    "hanviet": "nguyên",
+    "vi": "gốc, ban đầu",
+    "en": "original"
+   },
+   {
+    "char": "厅",
+    "py": "tīng",
+    "hanviet": "sảnh",
+    "vi": "phòng lớn, sảnh",
+    "en": "hall"
+   },
+   {
+    "char": "厕",
+    "py": "cè",
+    "hanviet": "xí",
+    "vi": "nhà xí",
+    "en": "toilet"
+   },
+   {
+    "char": "厚",
+    "py": "hòu",
+    "hanviet": "hậu",
+    "vi": "dày",
+    "en": "thick"
+   },
+   {
+    "char": "厂",
+    "py": "chǎng",
+    "hanviet": "xưởng",
+    "vi": "nhà máy",
+    "en": "factory"
+   }
+  ],
+  "words": [
+   {
+    "zh": "历史",
+    "py": "lì shǐ",
+    "vi": "lịch sử",
+    "en": "history"
+   },
+   {
+    "zh": "原来",
+    "py": "yuán lái",
+    "vi": "hóa ra; vốn dĩ",
+    "en": "originally; so it turns out"
+   },
+   {
+    "zh": "餐厅",
+    "py": "cān tīng",
+    "vi": "nhà hàng",
+    "en": "restaurant"
+   }
+  ],
+  "sentence": {
+   "zh": "这本书很厚。",
+   "py": "Zhè běn shū hěn hòu.",
+   "vi": "Quyển sách này rất dày.",
+   "en": "This book is very thick."
+  }
+ },
+ {
+  "no": 28,
+  "hanviet": "Khư",
+  "pinyin": "sī",
+  "name_zh": "私字儿",
+  "meaning": {
+   "vi": "riêng tư",
+   "en": "private",
+   "zh": "私"
+  },
+  "explain": {
+   "vi": "Hình một vòng khép kín, tượng trưng cho cái riêng của mình (là dạng cổ của chữ 私). Bộ này ít mang nghĩa trong chữ hiện đại, thường ở dưới hoặc trên chữ như 去, 参.",
+   "en": "A closed loop symbolising what is one's own (an old form of 私 'private'). It carries little meaning in modern characters and sits at the bottom or top, as in 去 and 参.",
+   "zh": "像自我环绕的形状，表示自私，是“私”的古字。在现代字中意义不明显，多在字的下部或上部，如“去”“参”。"
+  },
+  "examples": [
+   {
+    "char": "去",
+    "py": "qù",
+    "hanviet": "khứ",
+    "vi": "đi",
+    "en": "to go"
+   },
+   {
+    "char": "参",
+    "py": "cān",
+    "hanviet": "tham",
+    "vi": "tham gia",
+    "en": "to take part"
+   },
+   {
+    "char": "县",
+    "py": "xiàn",
+    "hanviet": "huyện",
+    "vi": "huyện",
+    "en": "county"
+   },
+   {
+    "char": "台",
+    "py": "tái",
+    "hanviet": "đài",
+    "vi": "bục, đài",
+    "en": "platform, stage"
+   }
+  ],
+  "words": [
+   {
+    "zh": "参加",
+    "py": "cān jiā",
+    "vi": "tham gia",
+    "en": "to participate"
+   },
+   {
+    "zh": "去年",
+    "py": "qù nián",
+    "vi": "năm ngoái",
+    "en": "last year"
+   },
+   {
+    "zh": "过去",
+    "py": "guò qù",
+    "vi": "quá khứ; đi qua",
+    "en": "the past; to go over"
+   }
+  ],
+  "sentence": {
+   "zh": "我去年去了中国。",
+   "py": "Wǒ qùnián qù le Zhōngguó.",
+   "vi": "Năm ngoái tôi đã đi Trung Quốc.",
+   "en": "I went to China last year."
+  }
+ },
+ {
+  "no": 29,
+  "hanviet": "Hựu",
+  "pinyin": "yòu",
+  "name_zh": "又字旁",
+  "meaning": {
+   "vi": "tay phải; lại",
+   "en": "right hand; again",
+   "zh": "右手"
+  },
+  "explain": {
+   "vi": "Hình bàn tay phải với các ngón tay. Chữ có bộ này thường liên quan đến hành động của tay; trong chữ giản thể 又 còn thay cho nhiều nét phức tạp, như trong 双, 发.",
+   "en": "Pictures a right hand with its fingers. Characters with it often relate to actions of the hand; in simplified characters 又 also replaces complex parts, as in 双 and 发.",
+   "zh": "像右手的形状。带此部首的字多与手的动作有关；简化字中“又”也常代替复杂的部件，如“双”“发”。"
+  },
+  "examples": [
+   {
+    "char": "又",
+    "py": "yòu",
+    "hanviet": "hựu",
+    "vi": "lại",
+    "en": "again"
+   },
+   {
+    "char": "友",
+    "py": "yǒu",
+    "hanviet": "hữu",
+    "vi": "bạn",
+    "en": "friend"
+   },
+   {
+    "char": "发",
+    "py": "fā",
+    "hanviet": "phát",
+    "vi": "phát, gửi",
+    "en": "to send; to emit"
+   },
+   {
+    "char": "双",
+    "py": "shuāng",
+    "hanviet": "song",
+    "vi": "đôi",
+    "en": "pair"
+   },
+   {
+    "char": "取",
+    "py": "qǔ",
+    "hanviet": "thủ",
+    "vi": "lấy",
+    "en": "to take, to fetch"
+   },
+   {
+    "char": "受",
+    "py": "shòu",
+    "hanviet": "thụ",
+    "vi": "nhận, chịu",
+    "en": "to receive; to suffer"
+   }
+  ],
+  "words": [
+   {
+    "zh": "朋友",
+    "py": "péng you",
+    "vi": "bạn bè",
+    "en": "friend"
+   },
+   {
+    "zh": "发现",
+    "py": "fā xiàn",
+    "vi": "phát hiện",
+    "en": "to discover"
+   },
+   {
+    "zh": "一双",
+    "py": "yì shuāng",
+    "vi": "một đôi",
+    "en": "a pair"
+   }
+  ],
+  "sentence": {
+   "zh": "我的朋友送我一双鞋。",
+   "py": "Wǒ de péngyou sòng wǒ yì shuāng xié.",
+   "vi": "Bạn tôi tặng tôi một đôi giày.",
+   "en": "My friend gave me a pair of shoes."
+  }
+ },
+ {
+  "no": 30,
+  "hanviet": "Khẩu",
+  "pinyin": "kǒu",
+  "name_zh": "口字旁",
+  "meaning": {
+   "vi": "miệng",
+   "en": "mouth",
+   "zh": "嘴"
+  },
+  "explain": {
+   "vi": "Hình cái miệng đang mở. Chữ có bộ này thường liên quan đến miệng: ăn, uống, nói, kêu, và các trợ từ ngữ khí như 吗, 呢.",
+   "en": "Pictures an open mouth. Characters with it usually relate to the mouth: eating, drinking, speaking, calling, and sentence particles such as 吗 and 呢.",
+   "zh": "像张开的嘴。带此部首的字多与嘴有关：吃、喝、说、叫，以及“吗”“呢”等语气词。"
+  },
+  "examples": [
+   {
+    "char": "吃",
+    "py": "chī",
+    "hanviet": "ngật",
+    "vi": "ăn",
+    "en": "to eat"
+   },
+   {
+    "char": "喝",
+    "py": "hē",
+    "hanviet": "hát",
+    "vi": "uống",
+    "en": "to drink"
+   },
+   {
+    "char": "叫",
+    "py": "jiào",
+    "hanviet": "khiếu",
+    "vi": "gọi, kêu",
+    "en": "to call"
+   },
+   {
+    "char": "吗",
+    "py": "ma",
+    "hanviet": "ma",
+    "vi": "không? (trợ từ hỏi)",
+    "en": "question particle"
+   },
+   {
+    "char": "号",
+    "py": "hào",
+    "hanviet": "hiệu",
+    "vi": "số; ngày",
+    "en": "number; date"
+   },
+   {
+    "char": "哥",
+    "py": "gē",
+    "hanviet": "ca",
+    "vi": "anh trai",
+    "en": "elder brother"
+   }
+  ],
+  "words": [
+   {
+    "zh": "吃饭",
+    "py": "chī fàn",
+    "vi": "ăn cơm",
+    "en": "to eat a meal"
+   },
+   {
+    "zh": "哥哥",
+    "py": "gē ge",
+    "vi": "anh trai",
+    "en": "elder brother"
+   },
+   {
+    "zh": "几号",
+    "py": "jǐ hào",
+    "vi": "ngày mấy",
+    "en": "what date"
+   }
+  ],
+  "sentence": {
+   "zh": "你想喝什么？",
+   "py": "Nǐ xiǎng hē shénme?",
+   "vi": "Bạn muốn uống gì?",
+   "en": "What would you like to drink?"
+  }
+ },
+ {
+  "no": 31,
+  "hanviet": "Vi",
+  "pinyin": "wéi",
+  "name_zh": "国字框；方框",
+  "meaning": {
+   "vi": "vây quanh",
+   "en": "enclosure",
+   "zh": "围"
+  },
+  "explain": {
+   "vi": "Hình một vòng tường bao kín bốn phía. Bộ này luôn bao quanh toàn bộ chữ, mang nghĩa vây quanh, phạm vi, như trong 国, 园.",
+   "en": "Pictures a wall enclosing all four sides. It always surrounds the whole character and means enclosure or boundary, as in 国 and 园.",
+   "zh": "像四面围起来的墙。总是包围整个字，表示围绕、范围，如“国”“园”。"
+  },
+  "examples": [
+   {
+    "char": "国",
+    "py": "guó",
+    "hanviet": "quốc",
+    "vi": "nước, quốc gia",
+    "en": "country"
+   },
+   {
+    "char": "回",
+    "py": "huí",
+    "hanviet": "hồi",
+    "vi": "về",
+    "en": "to return"
+   },
+   {
+    "char": "四",
+    "py": "sì",
+    "hanviet": "tứ",
+    "vi": "bốn",
+    "en": "four"
+   },
+   {
+    "char": "因",
+    "py": "yīn",
+    "hanviet": "nhân",
+    "vi": "nguyên nhân",
+    "en": "cause, because"
+   },
+   {
+    "char": "园",
+    "py": "yuán",
+    "hanviet": "viên",
+    "vi": "vườn",
+    "en": "garden, park"
+   },
+   {
+    "char": "图",
+    "py": "tú",
+    "hanviet": "đồ",
+    "vi": "tranh, bản đồ",
+    "en": "picture, map"
+   }
+  ],
+  "words": [
+   {
+    "zh": "回家",
+    "py": "huí jiā",
+    "vi": "về nhà",
+    "en": "to go home"
+   },
+   {
+    "zh": "公园",
+    "py": "gōng yuán",
+    "vi": "công viên",
+    "en": "park"
+   },
+   {
+    "zh": "图书馆",
+    "py": "tú shū guǎn",
+    "vi": "thư viện",
+    "en": "library"
+   }
+  ],
+  "sentence": {
+   "zh": "我想回家。",
+   "py": "Wǒ xiǎng huí jiā.",
+   "vi": "Tôi muốn về nhà.",
+   "en": "I want to go home."
+  }
+ },
+ {
+  "no": 32,
+  "hanviet": "Thổ",
+  "pinyin": "tǔ",
+  "name_zh": "土字旁；提土旁",
+  "meaning": {
+   "vi": "đất",
+   "en": "earth, soil",
+   "zh": "土地"
+  },
+  "explain": {
+   "vi": "Hình một ụ đất nhô lên trên mặt đất. Chữ có bộ này thường liên quan đến đất, nơi chốn, công trình; khi đứng bên trái, nét ngang dưới viết thành nét hất (提土旁).",
+   "en": "Pictures a mound of earth rising from the ground. Characters with it usually relate to soil, places or structures; on the left the bottom stroke becomes a rising stroke.",
+   "zh": "像地面上隆起的土堆。带此部首的字多与土地、地方、建筑有关；在左边时末笔横变提（提土旁）。"
+  },
+  "examples": [
+   {
+    "char": "地",
+    "py": "dì",
+    "hanviet": "địa",
+    "vi": "đất, mặt đất",
+    "en": "ground, earth"
+   },
+   {
+    "char": "在",
+    "py": "zài",
+    "hanviet": "tại",
+    "vi": "ở, tại",
+    "en": "at, in"
+   },
+   {
+    "char": "坐",
+    "py": "zuò",
+    "hanviet": "tọa",
+    "vi": "ngồi",
+    "en": "to sit"
+   },
+   {
+    "char": "块",
+    "py": "kuài",
+    "hanviet": "khối",
+    "vi": "đồng (tiền); miếng",
+    "en": "yuan; piece"
+   },
+   {
+    "char": "城",
+    "py": "chéng",
+    "hanviet": "thành",
+    "vi": "thành phố",
+    "en": "city"
+   },
+   {
+    "char": "场",
+    "py": "chǎng",
+    "hanviet": "trường",
+    "vi": "bãi, sân",
+    "en": "field, place"
+   }
+  ],
+  "words": [
+   {
+    "zh": "地方",
+    "py": "dì fang",
+    "vi": "nơi, chỗ",
+    "en": "place"
+   },
+   {
+    "zh": "现在",
+    "py": "xiàn zài",
+    "vi": "bây giờ",
+    "en": "now"
+   },
+   {
+    "zh": "机场",
+    "py": "jī chǎng",
+    "vi": "sân bay",
+    "en": "airport"
+   }
+  ],
+  "sentence": {
+   "zh": "我们坐地铁去吧。",
+   "py": "Wǒmen zuò dìtiě qù ba.",
+   "vi": "Chúng ta đi tàu điện ngầm nhé.",
+   "en": "Let's take the subway."
+  }
+ },
+ {
+  "no": 33,
+  "hanviet": "Sĩ",
+  "pinyin": "shì",
+  "name_zh": "士字",
+  "meaning": {
+   "vi": "kẻ sĩ, người có học",
+   "en": "scholar",
+   "zh": "读书人"
+  },
+  "explain": {
+   "vi": "Hình gốc có thể là chiếc rìu biểu tượng quyền lực, sau chỉ người đàn ông, kẻ sĩ. Bộ này thường nằm phía trên chữ; chú ý nét ngang dưới ngắn hơn, khác bộ Thổ 土.",
+   "en": "The ancient form may show an axe of authority; it later meant a man or scholar. It usually sits on top of a character; note the lower stroke is shorter, unlike 土.",
+   "zh": "古字形可能像象征权力的斧钺，后指男子、读书人。多在字的上部；注意下横比上横短，与“土”不同。"
+  },
+  "examples": [
+   {
+    "char": "声",
+    "py": "shēng",
+    "hanviet": "thanh",
+    "vi": "tiếng, âm thanh",
+    "en": "sound, voice"
+   },
+   {
+    "char": "士",
+    "py": "shì",
+    "hanviet": "sĩ",
+    "vi": "kẻ sĩ, người",
+    "en": "scholar, person"
+   },
+   {
+    "char": "壮",
+    "py": "zhuàng",
+    "hanviet": "tráng",
+    "vi": "khỏe mạnh",
+    "en": "strong"
+   },
+   {
+    "char": "壶",
+    "py": "hú",
+    "hanviet": "hồ",
+    "vi": "ấm, bình",
+    "en": "kettle, pot"
+   }
+  ],
+  "words": [
+   {
+    "zh": "声音",
+    "py": "shēng yīn",
+    "vi": "âm thanh",
+    "en": "sound"
+   },
+   {
+    "zh": "护士",
+    "py": "hù shi",
+    "vi": "y tá",
+    "en": "nurse"
+   },
+   {
+    "zh": "大声",
+    "py": "dà shēng",
+    "vi": "to tiếng",
+    "en": "loudly"
+   }
+  ],
+  "sentence": {
+   "zh": "请大声一点儿。",
+   "py": "Qǐng dà shēng yìdiǎnr.",
+   "vi": "Làm ơn nói to hơn một chút.",
+   "en": "Please speak a little louder."
+  }
+ },
+ {
+  "no": 34,
+  "hanviet": "Truy",
+  "pinyin": "zhǐ",
+  "name_zh": "折文；冬字头",
+  "meaning": {
+   "vi": "đến sau, đi chậm",
+   "en": "to follow, come from behind",
+   "zh": "从后至"
+  },
+  "explain": {
+   "vi": "Hình một bàn chân hướng xuống, nghĩa là theo sau, đến sau. Bộ này thường nằm phía trên chữ như trong 冬, 各; từ điển giản thể gộp bộ Tuy 夊 vào đây.",
+   "en": "Pictures a downward-pointing foot, meaning to follow or arrive later. It usually sits on top of a character, as in 冬 and 各; simplified dictionaries merge 夊 into it.",
+   "zh": "像向下的脚，表示从后面到来。多在字的上部，如“冬”“各”；简化字字典把“夊”并入此部。"
+  },
+  "examples": [
+   {
+    "char": "处",
+    "py": "chù",
+    "hanviet": "xứ",
+    "vi": "nơi, chỗ",
+    "en": "place"
+   },
+   {
+    "char": "备",
+    "py": "bèi",
+    "hanviet": "bị",
+    "vi": "chuẩn bị",
+    "en": "to prepare"
+   },
+   {
+    "char": "冬",
+    "py": "dōng",
+    "hanviet": "đông",
+    "vi": "mùa đông",
+    "en": "winter"
+   },
+   {
+    "char": "各",
+    "py": "gè",
+    "hanviet": "các",
+    "vi": "mỗi, các",
+    "en": "each"
+   },
+   {
+    "char": "务",
+    "py": "wù",
+    "hanviet": "vụ",
+    "vi": "việc, nhiệm vụ",
+    "en": "affair, task"
+   },
+   {
+    "char": "夏",
+    "py": "xià",
+    "hanviet": "hạ",
+    "vi": "mùa hè",
+    "en": "summer"
+   }
+  ],
+  "words": [
+   {
+    "zh": "冬天",
+    "py": "dōng tiān",
+    "vi": "mùa đông",
+    "en": "winter"
+   },
+   {
+    "zh": "准备",
+    "py": "zhǔn bèi",
+    "vi": "chuẩn bị",
+    "en": "to prepare"
+   },
+   {
+    "zh": "服务员",
+    "py": "fú wù yuán",
+    "vi": "nhân viên phục vụ",
+    "en": "waiter"
+   }
+  ],
+  "sentence": {
+   "zh": "你准备好了吗？",
+   "py": "Nǐ zhǔnbèi hǎo le ma?",
+   "vi": "Bạn chuẩn bị xong chưa?",
+   "en": "Are you ready?"
+  }
+ },
+ {
+  "no": 35,
+  "hanviet": "Tuy",
+  "pinyin": "suī",
+  "name_zh": "夊（今多并入夂）",
+  "meaning": {
+   "vi": "đi chậm",
+   "en": "to walk slowly",
+   "zh": "慢走"
+  },
+  "explain": {
+   "vi": "Hình bàn chân bước chậm chạp, nghĩa là đi chậm. Bộ này nằm ở phần dưới chữ, như trong 夏, 复; trong chữ giản thể hiện đại đã được gộp vào bộ Truy 夂.",
+   "en": "Pictures a foot dragging along, meaning to walk slowly. It sits at the bottom of a character, as in 夏 and 复; in modern simplified writing it has merged with 夂.",
+   "zh": "像脚慢慢行走，表示缓行。在字的下部，如“夏”“复”；现代简化字中已并入“夂”部。"
+  },
+  "examples": [
+   {
+    "char": "夏",
+    "py": "xià",
+    "hanviet": "hạ",
+    "vi": "mùa hè",
+    "en": "summer"
+   },
+   {
+    "char": "复",
+    "py": "fù",
+    "hanviet": "phục",
+    "vi": "lặp lại, trở lại",
+    "en": "to repeat, to return"
+   }
+  ],
+  "words": [
+   {
+    "zh": "夏天",
+    "py": "xià tiān",
+    "vi": "mùa hè",
+    "en": "summer"
+   },
+   {
+    "zh": "复习",
+    "py": "fù xí",
+    "vi": "ôn tập",
+    "en": "to review"
+   },
+   {
+    "zh": "回复",
+    "py": "huí fù",
+    "vi": "trả lời",
+    "en": "to reply"
+   }
+  ],
+  "sentence": {
+   "zh": "我喜欢夏天。",
+   "py": "Wǒ xǐhuan xiàtiān.",
+   "vi": "Tôi thích mùa hè.",
+   "en": "I like summer."
+  }
+ },
+ {
+  "no": 36,
+  "hanviet": "Tịch",
+  "pinyin": "xī",
+  "name_zh": "夕字",
+  "meaning": {
+   "vi": "buổi chiều tối",
+   "en": "evening",
+   "zh": "傍晚"
+  },
+  "explain": {
+   "vi": "Hình vầng trăng khuyết lúc chiều tối. Chữ có bộ này thường liên quan đến buổi tối, ban đêm, như 夜, 梦.",
+   "en": "Pictures a crescent moon at dusk. Characters with it often relate to evening and night, such as 夜 and 梦.",
+   "zh": "像傍晚时的月牙。带此部首的字多与傍晚、夜晚有关，如“夜”“梦”。"
+  },
+  "examples": [
+   {
+    "char": "多",
+    "py": "duō",
+    "hanviet": "đa",
+    "vi": "nhiều",
+    "en": "many, much"
+   },
+   {
+    "char": "外",
+    "py": "wài",
+    "hanviet": "ngoại",
+    "vi": "ngoài",
+    "en": "outside"
+   },
+   {
+    "char": "名",
+    "py": "míng",
+    "hanviet": "danh",
+    "vi": "tên",
+    "en": "name"
+   },
+   {
+    "char": "夜",
+    "py": "yè",
+    "hanviet": "dạ",
+    "vi": "đêm",
+    "en": "night"
+   },
+   {
+    "char": "够",
+    "py": "gòu",
+    "hanviet": "câu",
+    "vi": "đủ",
+    "en": "enough"
+   },
+   {
+    "char": "梦",
+    "py": "mèng",
+    "hanviet": "mộng",
+    "vi": "giấc mơ",
+    "en": "dream"
+   }
+  ],
+  "words": [
+   {
+    "zh": "多少",
+    "py": "duō shao",
+    "vi": "bao nhiêu",
+    "en": "how many, how much"
+   },
+   {
+    "zh": "名字",
+    "py": "míng zi",
+    "vi": "tên",
+    "en": "name"
+   },
+   {
+    "zh": "外国",
+    "py": "wài guó",
+    "vi": "nước ngoài",
+    "en": "foreign country"
+   }
+  ],
+  "sentence": {
+   "zh": "这个多少钱？",
+   "py": "Zhège duōshao qián?",
+   "vi": "Cái này bao nhiêu tiền?",
+   "en": "How much is this?"
+  }
+ },
+ {
+  "no": 37,
+  "hanviet": "Đại",
+  "pinyin": "dà",
+  "name_zh": "大字",
+  "meaning": {
+   "vi": "to, lớn",
+   "en": "big",
+   "zh": "大"
+  },
+  "explain": {
+   "vi": "Hình một người đứng dang rộng hai tay hai chân. Chữ có bộ này thường liên quan đến sự to lớn hoặc con người, như 天, 夫.",
+   "en": "Pictures a person standing with arms and legs spread wide. Characters with it often relate to bigness or to people, such as 天 and 夫.",
+   "zh": "像人张开双手双脚站立的样子。带此部首的字多与“大”或人有关，如“天”“夫”。"
+  },
+  "examples": [
+   {
+    "char": "大",
+    "py": "dà",
+    "hanviet": "đại",
+    "vi": "to, lớn",
+    "en": "big"
+   },
+   {
+    "char": "天",
+    "py": "tiān",
+    "hanviet": "thiên",
+    "vi": "trời, ngày",
+    "en": "sky, day"
+   },
+   {
+    "char": "太",
+    "py": "tài",
+    "hanviet": "thái",
+    "vi": "quá",
+    "en": "too, very"
+   },
+   {
+    "char": "夫",
+    "py": "fū",
+    "hanviet": "phu",
+    "vi": "chồng, người đàn ông",
+    "en": "husband, man"
+   },
+   {
+    "char": "奇",
+    "py": "qí",
+    "hanviet": "kỳ",
+    "vi": "lạ",
+    "en": "strange"
+   },
+   {
+    "char": "失",
+    "py": "shī",
+    "hanviet": "thất",
+    "vi": "mất",
+    "en": "to lose"
+   }
+  ],
+  "words": [
+   {
+    "zh": "今天",
+    "py": "jīn tiān",
+    "vi": "hôm nay",
+    "en": "today"
+   },
+   {
+    "zh": "太阳",
+    "py": "tài yáng",
+    "vi": "mặt trời",
+    "en": "the sun"
+   },
+   {
+    "zh": "大学",
+    "py": "dà xué",
+    "vi": "đại học",
+    "en": "university"
+   }
+  ],
+  "sentence": {
+   "zh": "今天太热了。",
+   "py": "Jīntiān tài rè le.",
+   "vi": "Hôm nay nóng quá.",
+   "en": "It's too hot today."
+  }
+ },
+ {
+  "no": 38,
+  "hanviet": "Nữ",
+  "pinyin": "nǚ",
+  "name_zh": "女字旁",
+  "meaning": {
+   "vi": "con gái, phụ nữ",
+   "en": "woman",
+   "zh": "女人"
+  },
+  "explain": {
+   "vi": "Hình một người phụ nữ quỳ, hai tay khoanh trước ngực. Chữ có bộ này thường liên quan đến phụ nữ, quan hệ gia đình, như 妈, 姐, 妹.",
+   "en": "Pictures a woman kneeling with hands folded. Characters with it usually relate to women and family relations, such as 妈, 姐 and 妹.",
+   "zh": "像女子双手交叉跪坐的样子。带此部首的字多与女性和亲属有关，如“妈”“姐”“妹”。"
+  },
+  "examples": [
+   {
+    "char": "女",
+    "py": "nǚ",
+    "hanviet": "nữ",
+    "vi": "nữ",
+    "en": "woman, female"
+   },
+   {
+    "char": "好",
+    "py": "hǎo",
+    "hanviet": "hảo",
+    "vi": "tốt",
+    "en": "good"
+   },
+   {
+    "char": "她",
+    "py": "tā",
+    "hanviet": "tha",
+    "vi": "cô ấy",
+    "en": "she"
+   },
+   {
+    "char": "妈",
+    "py": "mā",
+    "hanviet": "ma",
+    "vi": "mẹ",
+    "en": "mum"
+   },
+   {
+    "char": "姐",
+    "py": "jiě",
+    "hanviet": "thư",
+    "vi": "chị",
+    "en": "elder sister"
+   },
+   {
+    "char": "妹",
+    "py": "mèi",
+    "hanviet": "muội",
+    "vi": "em gái",
+    "en": "younger sister"
+   }
+  ],
+  "words": [
+   {
+    "zh": "女儿",
+    "py": "nǚ ér",
+    "vi": "con gái",
+    "en": "daughter"
+   },
+   {
+    "zh": "妈妈",
+    "py": "mā ma",
+    "vi": "mẹ",
+    "en": "mother"
+   },
+   {
+    "zh": "姐姐",
+    "py": "jiě jie",
+    "vi": "chị gái",
+    "en": "elder sister"
+   }
+  ],
+  "sentence": {
+   "zh": "她是我的妹妹。",
+   "py": "Tā shì wǒ de mèimei.",
+   "vi": "Cô ấy là em gái tôi.",
+   "en": "She is my younger sister."
+  }
+ },
+ {
+  "no": 39,
+  "hanviet": "Tử",
+  "pinyin": "zǐ",
+  "name_zh": "子字旁",
+  "meaning": {
+   "vi": "con, đứa trẻ",
+   "en": "child",
+   "zh": "孩子"
+  },
+  "explain": {
+   "vi": "Hình đứa bé sơ sinh có đầu to, hai tay giơ lên. Chữ có bộ này thường liên quan đến trẻ con, việc học; khi đứng bên trái, nét ngang viết thành nét hất.",
+   "en": "Pictures a baby with a big head and raised arms. Characters with it often relate to children or learning; on the left its horizontal stroke becomes a rising stroke.",
+   "zh": "像头大、双手上举的婴儿。带此部首的字多与孩子、学习有关；在左边时横变提。"
+  },
+  "examples": [
+   {
+    "char": "子",
+    "py": "zǐ",
+    "hanviet": "tử",
+    "vi": "con",
+    "en": "child, son"
+   },
+   {
+    "char": "字",
+    "py": "zì",
+    "hanviet": "tự",
+    "vi": "chữ",
+    "en": "character, word"
+   },
+   {
+    "char": "学",
+    "py": "xué",
+    "hanviet": "học",
+    "vi": "học",
+    "en": "to study"
+   },
+   {
+    "char": "孩",
+    "py": "hái",
+    "hanviet": "hài",
+    "vi": "trẻ con",
+    "en": "child"
+   },
+   {
+    "char": "孙",
+    "py": "sūn",
+    "hanviet": "tôn",
+    "vi": "cháu",
+    "en": "grandchild"
+   },
+   {
+    "char": "存",
+    "py": "cún",
+    "hanviet": "tồn",
+    "vi": "tồn tại, gửi",
+    "en": "to exist; to deposit"
+   }
+  ],
+  "words": [
+   {
+    "zh": "孩子",
+    "py": "hái zi",
+    "vi": "đứa trẻ",
+    "en": "child"
+   },
+   {
+    "zh": "学生",
+    "py": "xué sheng",
+    "vi": "học sinh",
+    "en": "student"
+   },
+   {
+    "zh": "汉字",
+    "py": "Hàn zì",
+    "vi": "chữ Hán",
+    "en": "Chinese character"
+   }
+  ],
+  "sentence": {
+   "zh": "孩子们在学校学习。",
+   "py": "Háizimen zài xuéxiào xuéxí.",
+   "vi": "Bọn trẻ học ở trường.",
+   "en": "The children study at school."
+  }
+ },
+ {
+  "no": 40,
+  "hanviet": "Miên",
+  "pinyin": "mián",
+  "name_zh": "宝盖头",
+  "meaning": {
+   "vi": "mái nhà",
+   "en": "roof",
+   "zh": "房屋"
+  },
+  "explain": {
+   "vi": "Hình mái nhà nhìn từ bên cạnh. Chữ có bộ này thường liên quan đến nhà cửa, nơi ở, sự yên ổn, như 家, 安, 室.",
+   "en": "Pictures a roof seen from the side. Characters with it usually relate to houses, dwelling or safety, such as 家, 安 and 室.",
+   "zh": "像房屋的屋顶。带此部首的字多与房屋、居住、安定有关，如“家”“安”“室”。"
+  },
+  "examples": [
+   {
+    "char": "家",
+    "py": "jiā",
+    "hanviet": "gia",
+    "vi": "nhà",
+    "en": "home, family"
+   },
+   {
+    "char": "安",
+    "py": "ān",
+    "hanviet": "an",
+    "vi": "yên",
+    "en": "peaceful, safe"
+   },
+   {
+    "char": "客",
+    "py": "kè",
+    "hanviet": "khách",
+    "vi": "khách",
+    "en": "guest"
+   },
+   {
+    "char": "室",
+    "py": "shì",
+    "hanviet": "thất",
+    "vi": "phòng",
+    "en": "room"
+   },
+   {
+    "char": "完",
+    "py": "wán",
+    "hanviet": "hoàn",
+    "vi": "xong",
+    "en": "to finish"
+   },
+   {
+    "char": "它",
+    "py": "tā",
+    "hanviet": "tha",
+    "vi": "nó (vật)",
+    "en": "it"
+   }
+  ],
+  "words": [
+   {
+    "zh": "大家",
+    "py": "dà jiā",
+    "vi": "mọi người",
+    "en": "everyone"
+   },
+   {
+    "zh": "客气",
+    "py": "kè qi",
+    "vi": "khách sáo",
+    "en": "polite"
+   },
+   {
+    "zh": "教室",
+    "py": "jiào shì",
+    "vi": "phòng học",
+    "en": "classroom"
+   }
+  ],
+  "sentence": {
+   "zh": "欢迎来我家做客。",
+   "py": "Huānyíng lái wǒ jiā zuò kè.",
+   "vi": "Chào mừng bạn đến nhà tôi chơi.",
+   "en": "Welcome to visit my home."
+  }
+ },
+ {
+  "no": 41,
+  "hanviet": "Thốn",
+  "pinyin": "cùn",
+  "name_zh": "寸字旁",
+  "meaning": {
+   "vi": "tấc; cổ tay",
+   "en": "inch; wrist",
+   "zh": "寸"
+  },
+  "explain": {
+   "vi": "Hình bàn tay với một dấu chấm chỉ chỗ bắt mạch ở cổ tay, cách lòng bàn tay một tấc. Chữ có bộ này thường liên quan đến tay, đo lường hoặc phép tắc.",
+   "en": "Pictures a hand with a dot marking the pulse on the wrist, one inch from the palm. Characters with it often relate to the hand, measuring or rules.",
+   "zh": "像手，加一点表示手腕上的寸口（离手掌一寸）。带此部首的字多与手、尺度、法度有关。"
+  },
+  "examples": [
+   {
+    "char": "对",
+    "py": "duì",
+    "hanviet": "đối",
+    "vi": "đúng; đối với",
+    "en": "correct; towards"
+   },
+   {
+    "char": "导",
+    "py": "dǎo",
+    "hanviet": "đạo",
+    "vi": "dẫn",
+    "en": "to guide"
+   },
+   {
+    "char": "寻",
+    "py": "xún",
+    "hanviet": "tầm",
+    "vi": "tìm",
+    "en": "to search"
+   },
+   {
+    "char": "将",
+    "py": "jiāng",
+    "hanviet": "tương",
+    "vi": "sẽ",
+    "en": "will, shall"
+   },
+   {
+    "char": "封",
+    "py": "fēng",
+    "hanviet": "phong",
+    "vi": "phong (thư), niêm",
+    "en": "to seal; letter"
+   },
+   {
+    "char": "寺",
+    "py": "sì",
+    "hanviet": "tự",
+    "vi": "chùa",
+    "en": "temple"
+   }
+  ],
+  "words": [
+   {
+    "zh": "对不起",
+    "py": "duì bu qǐ",
+    "vi": "xin lỗi",
+    "en": "sorry"
+   },
+   {
+    "zh": "将来",
+    "py": "jiāng lái",
+    "vi": "tương lai",
+    "en": "future"
+   },
+   {
+    "zh": "导游",
+    "py": "dǎo yóu",
+    "vi": "hướng dẫn viên du lịch",
+    "en": "tour guide"
+   }
+  ],
+  "sentence": {
+   "zh": "对不起，我来晚了。",
+   "py": "Duìbuqǐ, wǒ lái wǎn le.",
+   "vi": "Xin lỗi, tôi đến muộn.",
+   "en": "Sorry, I'm late."
+  }
+ },
+ {
+  "no": 42,
+  "hanviet": "Tiểu",
+  "pinyin": "xiǎo",
+  "name_zh": "小字头（⺌）",
+  "meaning": {
+   "vi": "nhỏ",
+   "en": "small",
+   "zh": "小"
+  },
+  "explain": {
+   "vi": "Hình ba chấm nhỏ như hạt cát. Chữ có bộ này thường liên quan đến sự nhỏ bé; ở đầu chữ bộ viết thành ⺌, như trong 尖, 尚.",
+   "en": "Pictures three tiny dots like grains of sand. Characters with it often relate to smallness; on top of a character it is written ⺌, as in 尖 and 尚.",
+   "zh": "像三颗细小的沙粒。带此部首的字多与“小”有关；在字的上部写作“⺌”，如“尖”“尚”。"
+  },
+  "examples": [
+   {
+    "char": "小",
+    "py": "xiǎo",
+    "hanviet": "tiểu",
+    "vi": "nhỏ",
+    "en": "small"
+   },
+   {
+    "char": "少",
+    "py": "shǎo",
+    "hanviet": "thiểu",
+    "vi": "ít",
+    "en": "few, little"
+   },
+   {
+    "char": "当",
+    "py": "dāng",
+    "hanviet": "đương",
+    "vi": "làm, khi",
+    "en": "to be; when"
+   },
+   {
+    "char": "尖",
+    "py": "jiān",
+    "hanviet": "tiêm",
+    "vi": "nhọn",
+    "en": "sharp, pointed"
+   },
+   {
+    "char": "尚",
+    "py": "shàng",
+    "hanviet": "thượng",
+    "vi": "còn; coi trọng",
+    "en": "still; to esteem"
+   },
+   {
+    "char": "尘",
+    "py": "chén",
+    "hanviet": "trần",
+    "vi": "bụi",
+    "en": "dust"
+   }
+  ],
+  "words": [
+   {
+    "zh": "小时",
+    "py": "xiǎo shí",
+    "vi": "giờ (đồng hồ)",
+    "en": "hour"
+   },
+   {
+    "zh": "多少",
+    "py": "duō shao",
+    "vi": "bao nhiêu",
+    "en": "how many"
+   },
+   {
+    "zh": "当然",
+    "py": "dāng rán",
+    "vi": "đương nhiên",
+    "en": "of course"
+   }
+  ],
+  "sentence": {
+   "zh": "我等了一个小时。",
+   "py": "Wǒ děng le yí ge xiǎoshí.",
+   "vi": "Tôi đã đợi một tiếng đồng hồ.",
+   "en": "I waited for an hour."
+  }
+ },
+ {
+  "no": 43,
+  "hanviet": "Uông",
+  "pinyin": "wāng",
+  "name_zh": "尢（尣）",
+  "meaning": {
+   "vi": "què chân",
+   "en": "lame",
+   "zh": "跛"
+  },
+  "explain": {
+   "vi": "Hình một người có một chân cong, bị què. Bộ này hiếm gặp, thường nằm bên trái hoặc phía dưới chữ, như trong 就, 尤; dạng 尣 là biến thể.",
+   "en": "Pictures a person with one crooked leg, i.e. lame. It is rare and usually sits on the left or bottom of a character, as in 就 and 尤; 尣 is a variant form.",
+   "zh": "像一条腿弯曲的人，表示跛脚。此部首较少见，多在字的左边或下部，如“就”“尤”；“尣”为其变体。"
+  },
+  "examples": [
+   {
+    "char": "就",
+    "py": "jiù",
+    "hanviet": "tựu",
+    "vi": "thì, ngay",
+    "en": "then, right away"
+   },
+   {
+    "char": "尤",
+    "py": "yóu",
+    "hanviet": "vưu",
+    "vi": "đặc biệt",
+    "en": "especially"
+   }
+  ],
+  "words": [
+   {
+    "zh": "就是",
+    "py": "jiù shì",
+    "vi": "chính là",
+    "en": "exactly, that is"
+   },
+   {
+    "zh": "尤其",
+    "py": "yóu qí",
+    "vi": "nhất là",
+    "en": "especially"
+   },
+   {
+    "zh": "成就",
+    "py": "chéng jiù",
+    "vi": "thành tựu",
+    "en": "achievement"
+   }
+  ],
+  "sentence": {
+   "zh": "我马上就来。",
+   "py": "Wǒ mǎshàng jiù lái.",
+   "vi": "Tôi đến ngay đây.",
+   "en": "I'll be right there."
+  }
+ },
+ {
+  "no": 44,
+  "hanviet": "Thi",
+  "pinyin": "shī",
+  "name_zh": "尸字头",
+  "meaning": {
+   "vi": "thây; thân người nằm",
+   "en": "body, corpse",
+   "zh": "尸体"
+  },
+  "explain": {
+   "vi": "Hình một người nằm hoặc ngồi co người. Bộ này bao phía trên và bên trái chữ, thường liên quan đến thân người hoặc nhà ở, như 屋, 居, 层.",
+   "en": "Pictures a person lying or crouching. It covers the top and left of a character and often relates to the body or to dwellings, as in 屋, 居 and 层.",
+   "zh": "像人躺卧或蹲坐的样子。包在字的上方和左方，多与人体或房屋有关，如“屋”“居”“层”。"
+  },
+  "examples": [
+   {
+    "char": "层",
+    "py": "céng",
+    "hanviet": "tầng",
+    "vi": "tầng",
+    "en": "floor, layer"
+   },
+   {
+    "char": "屋",
+    "py": "wū",
+    "hanviet": "ốc",
+    "vi": "phòng, nhà",
+    "en": "room, house"
+   },
+   {
+    "char": "局",
+    "py": "jú",
+    "hanviet": "cục",
+    "vi": "cục, cơ quan",
+    "en": "bureau, office"
+   },
+   {
+    "char": "居",
+    "py": "jū",
+    "hanviet": "cư",
+    "vi": "ở",
+    "en": "to reside"
+   },
+   {
+    "char": "展",
+    "py": "zhǎn",
+    "hanviet": "triển",
+    "vi": "mở rộng, triển lãm",
+    "en": "to unfold, exhibit"
+   },
+   {
+    "char": "尺",
+    "py": "chǐ",
+    "hanviet": "xích",
+    "vi": "thước",
+    "en": "ruler; Chinese foot"
+   }
+  ],
+  "words": [
+   {
+    "zh": "邮局",
+    "py": "yóu jú",
+    "vi": "bưu điện",
+    "en": "post office"
+   },
+   {
+    "zh": "发展",
+    "py": "fā zhǎn",
+    "vi": "phát triển",
+    "en": "to develop"
+   },
+   {
+    "zh": "屋子",
+    "py": "wū zi",
+    "vi": "căn phòng",
+    "en": "room"
+   }
+  ],
+  "sentence": {
+   "zh": "我家住在五层。",
+   "py": "Wǒ jiā zhù zài wǔ céng.",
+   "vi": "Nhà tôi ở tầng năm.",
+   "en": "My family lives on the fifth floor."
+  }
+ },
+ {
+  "no": 45,
+  "hanviet": "Triệt",
+  "pinyin": "chè",
+  "name_zh": "屮",
+  "meaning": {
+   "vi": "mầm cây",
+   "en": "sprout",
+   "zh": "草木初生"
+  },
+  "explain": {
+   "vi": "Hình một mầm cây non mới nhú khỏi mặt đất. Bộ này rất hiếm, chỉ còn trong vài chữ như 屯; hai chữ 屮 ghép lại thành 艸 (cỏ).",
+   "en": "Pictures a young sprout just breaking through the soil. It is very rare and survives in only a few characters such as 屯; two 屮 side by side form 艸 'grass'.",
+   "zh": "像刚出土的草木嫩芽。此部首很少见，只在“屯”等少数字中出现；两个“屮”并列成“艸”（草）。"
+  },
+  "examples": [
+   {
+    "char": "屯",
+    "py": "tún",
+    "hanviet": "đồn",
+    "vi": "đóng quân; làng",
+    "en": "to station; village"
+   },
+   {
+    "char": "艸",
+    "py": "cǎo",
+    "hanviet": "thảo",
+    "vi": "cỏ (dạng cổ)",
+    "en": "grass (old form)"
+   }
+  ],
+  "words": [
+   {
+    "zh": "屯田",
+    "py": "tún tián",
+    "vi": "đồn điền",
+    "en": "military farm colony"
+   },
+   {
+    "zh": "屯子",
+    "py": "tún zi",
+    "vi": "làng, thôn",
+    "en": "village"
+   },
+   {
+    "zh": "屯兵",
+    "py": "tún bīng",
+    "vi": "đóng quân",
+    "en": "to station troops"
+   }
+  ],
+  "sentence": {
+   "zh": "古代军队常在边境屯田。",
+   "py": "Gǔdài jūnduì cháng zài biānjìng túntián.",
+   "vi": "Thời xưa quân đội thường lập đồn điền ở biên giới.",
+   "en": "In ancient times, armies often set up farm colonies on the border."
+  }
+ },
+ {
+  "no": 46,
+  "hanviet": "Sơn",
+  "pinyin": "shān",
+  "name_zh": "山字旁",
+  "meaning": {
+   "vi": "núi",
+   "en": "mountain",
+   "zh": "山"
+  },
+  "explain": {
+   "vi": "Hình ba đỉnh núi nhô lên. Chữ có bộ này thường liên quan đến núi non, địa hình cao, như 岛, 岸, 峰.",
+   "en": "Pictures three mountain peaks. Characters with it usually relate to mountains and high land, such as 岛, 岸 and 峰.",
+   "zh": "像三座山峰并立。带此部首的字多与山或高地有关，如“岛”“岸”“峰”。"
+  },
+  "examples": [
+   {
+    "char": "山",
+    "py": "shān",
+    "hanviet": "sơn",
+    "vi": "núi",
+    "en": "mountain"
+   },
+   {
+    "char": "岁",
+    "py": "suì",
+    "hanviet": "tuế",
+    "vi": "tuổi",
+    "en": "years of age"
+   },
+   {
+    "char": "岛",
+    "py": "dǎo",
+    "hanviet": "đảo",
+    "vi": "đảo",
+    "en": "island"
+   },
+   {
+    "char": "岸",
+    "py": "àn",
+    "hanviet": "ngạn",
+    "vi": "bờ",
+    "en": "shore, bank"
+   },
+   {
+    "char": "峰",
+    "py": "fēng",
+    "hanviet": "phong",
+    "vi": "đỉnh núi",
+    "en": "peak"
+   },
+   {
+    "char": "岭",
+    "py": "lǐng",
+    "hanviet": "lĩnh",
+    "vi": "dãy núi, đèo",
+    "en": "mountain ridge"
+   }
+  ],
+  "words": [
+   {
+    "zh": "爬山",
+    "py": "pá shān",
+    "vi": "leo núi",
+    "en": "to climb a mountain"
+   },
+   {
+    "zh": "几岁",
+    "py": "jǐ suì",
+    "vi": "mấy tuổi",
+    "en": "how old (child)"
+   },
+   {
+    "zh": "海岸",
+    "py": "hǎi àn",
+    "vi": "bờ biển",
+    "en": "coast"
+   }
+  ],
+  "sentence": {
+   "zh": "你今年几岁？",
+   "py": "Nǐ jīnnián jǐ suì?",
+   "vi": "Năm nay cháu mấy tuổi?",
+   "en": "How old are you this year?"
+  }
+ },
+ {
+  "no": 47,
+  "hanviet": "Xuyên",
+  "pinyin": "chuān",
+  "name_zh": "三拐（巛）；川",
+  "meaning": {
+   "vi": "sông, dòng nước",
+   "en": "river",
+   "zh": "河流"
+  },
+  "explain": {
+   "vi": "Hình dòng nước chảy giữa hai bờ. Chữ có bộ này thường liên quan đến sông nước; dạng 川 là biến thể thường gặp.",
+   "en": "Pictures water flowing between two banks. Characters with it often relate to rivers; 川 is its common variant form.",
+   "zh": "像水在两岸之间流动。带此部首的字多与河流有关；“川”是其常见变体。"
+  },
+  "examples": [
+   {
+    "char": "川",
+    "py": "chuān",
+    "hanviet": "xuyên",
+    "vi": "sông",
+    "en": "river"
+   },
+   {
+    "char": "州",
+    "py": "zhōu",
+    "hanviet": "châu",
+    "vi": "châu (đơn vị hành chính)",
+    "en": "prefecture"
+   },
+   {
+    "char": "巡",
+    "py": "xún",
+    "hanviet": "tuần",
+    "vi": "tuần tra",
+    "en": "to patrol"
+   },
+   {
+    "char": "巢",
+    "py": "cháo",
+    "hanviet": "sào",
+    "vi": "tổ chim",
+    "en": "nest"
+   }
+  ],
+  "words": [
+   {
+    "zh": "四川",
+    "py": "Sì chuān",
+    "vi": "Tứ Xuyên",
+    "en": "Sichuan"
+   },
+   {
+    "zh": "广州",
+    "py": "Guǎng zhōu",
+    "vi": "Quảng Châu",
+    "en": "Guangzhou"
+   },
+   {
+    "zh": "巡逻",
+    "py": "xún luó",
+    "vi": "tuần tra",
+    "en": "to patrol"
+   }
+  ],
+  "sentence": {
+   "zh": "我去过广州。",
+   "py": "Wǒ qù guo Guǎngzhōu.",
+   "vi": "Tôi đã từng đến Quảng Châu.",
+   "en": "I have been to Guangzhou."
+  }
+ },
+ {
+  "no": 48,
+  "hanviet": "Công",
+  "pinyin": "gōng",
+  "name_zh": "工字旁",
+  "meaning": {
+   "vi": "công việc; thợ",
+   "en": "work; tool",
+   "zh": "工"
+  },
+  "explain": {
+   "vi": "Hình một cây thước thợ hay dụng cụ đo của người thợ. Chữ có bộ này thường liên quan đến công việc, kỹ năng, như 巧.",
+   "en": "Pictures a carpenter's square or measuring tool. Characters with it often relate to work and skill, such as 巧.",
+   "zh": "像工匠用的曲尺。带此部首的字多与工作、技巧有关，如“巧”。"
+  },
+  "examples": [
+   {
+    "char": "工",
+    "py": "gōng",
+    "hanviet": "công",
+    "vi": "công việc, thợ",
+    "en": "work, worker"
+   },
+   {
+    "char": "左",
+    "py": "zuǒ",
+    "hanviet": "tả",
+    "vi": "trái",
+    "en": "left"
+   },
+   {
+    "char": "差",
+    "py": "chà",
+    "hanviet": "sai",
+    "vi": "kém, thiếu",
+    "en": "poor; to lack"
+   },
+   {
+    "char": "巧",
+    "py": "qiǎo",
+    "hanviet": "xảo",
+    "vi": "khéo; đúng lúc",
+    "en": "skilful; coincidental"
+   },
+   {
+    "char": "巨",
+    "py": "jù",
+    "hanviet": "cự",
+    "vi": "to lớn",
+    "en": "huge"
+   }
+  ],
+  "words": [
+   {
+    "zh": "工作",
+    "py": "gōng zuò",
+    "vi": "công việc; làm việc",
+    "en": "work, to work"
+   },
+   {
+    "zh": "左边",
+    "py": "zuǒ bian",
+    "vi": "bên trái",
+    "en": "left side"
+   },
+   {
+    "zh": "差不多",
+    "py": "chà bu duō",
+    "vi": "gần như, xấp xỉ",
+    "en": "about the same"
+   }
+  ],
+  "sentence": {
+   "zh": "我在银行工作。",
+   "py": "Wǒ zài yínháng gōngzuò.",
+   "vi": "Tôi làm việc ở ngân hàng.",
+   "en": "I work at a bank."
+  }
+ },
+ {
+  "no": 49,
+  "hanviet": "Kỷ",
+  "pinyin": "jǐ",
+  "name_zh": "己字（已、巳）",
+  "meaning": {
+   "vi": "bản thân",
+   "en": "oneself",
+   "zh": "自己"
+  },
+  "explain": {
+   "vi": "Hình một sợi dây uốn cong, sau mượn nghĩa là bản thân. Bộ này gồm ba chữ gần giống nhau: 己 (mình), 已 (đã), 巳 (Tỵ) – khác nhau ở độ cao của nét cuối.",
+   "en": "Pictures a coiled cord, later borrowed to mean oneself. It covers three look-alikes: 己 (self), 已 (already), 巳 (sixth Earthly Branch), differing only in how high the last stroke rises.",
+   "zh": "像弯曲的绳子，后借指自己。此部包括三个形近字：己（自己）、已（已经）、巳（地支），区别在于末笔的高低。"
+  },
+  "examples": [
+   {
+    "char": "己",
+    "py": "jǐ",
+    "hanviet": "kỷ",
+    "vi": "mình, bản thân",
+    "en": "self"
+   },
+   {
+    "char": "已",
+    "py": "yǐ",
+    "hanviet": "dĩ",
+    "vi": "đã",
+    "en": "already"
+   },
+   {
+    "char": "巴",
+    "py": "bā",
+    "hanviet": "ba",
+    "vi": "bám; (dùng ghi âm)",
+    "en": "to cling; used for sounds"
+   },
+   {
+    "char": "巷",
+    "py": "xiàng",
+    "hanviet": "hạng",
+    "vi": "ngõ",
+    "en": "lane, alley"
+   }
+  ],
+  "words": [
+   {
+    "zh": "自己",
+    "py": "zì jǐ",
+    "vi": "tự mình",
+    "en": "oneself"
+   },
+   {
+    "zh": "已经",
+    "py": "yǐ jīng",
+    "vi": "đã",
+    "en": "already"
+   },
+   {
+    "zh": "嘴巴",
+    "py": "zuǐ ba",
+    "vi": "cái miệng",
+    "en": "mouth"
+   }
+  ],
+  "sentence": {
+   "zh": "我已经吃饭了。",
+   "py": "Wǒ yǐjīng chī fàn le.",
+   "vi": "Tôi đã ăn cơm rồi.",
+   "en": "I have already eaten."
+  }
+ },
+ {
+  "no": 50,
+  "hanviet": "Cân",
+  "pinyin": "jīn",
+  "name_zh": "巾字旁",
+  "meaning": {
+   "vi": "khăn",
+   "en": "cloth, towel",
+   "zh": "毛巾"
+  },
+  "explain": {
+   "vi": "Hình một tấm khăn vải treo rủ xuống. Chữ có bộ này thường liên quan đến vải vóc, khăn, mũ, như 帽, 布.",
+   "en": "Pictures a piece of cloth hanging down. Characters with it usually relate to fabric, towels and hats, such as 帽 and 布.",
+   "zh": "像挂着下垂的一块布。带此部首的字多与布匹、毛巾、帽子有关，如“帽”“布”。"
+  },
+  "examples": [
+   {
+    "char": "帮",
+    "py": "bāng",
+    "hanviet": "bang",
+    "vi": "giúp",
+    "en": "to help"
+   },
+   {
+    "char": "师",
+    "py": "shī",
+    "hanviet": "sư",
+    "vi": "thầy",
+    "en": "teacher, master"
+   },
+   {
+    "char": "带",
+    "py": "dài",
+    "hanviet": "đới",
+    "vi": "mang; dây đai",
+    "en": "to bring; belt"
+   },
+   {
+    "char": "常",
+    "py": "cháng",
+    "hanviet": "thường",
+    "vi": "thường",
+    "en": "often"
+   },
+   {
+    "char": "希",
+    "py": "xī",
+    "hanviet": "hy",
+    "vi": "mong",
+    "en": "to hope"
+   },
+   {
+    "char": "市",
+    "py": "shì",
+    "hanviet": "thị",
+    "vi": "chợ, thành phố",
+    "en": "market, city"
+   }
+  ],
+  "words": [
+   {
+    "zh": "帮助",
+    "py": "bāng zhù",
+    "vi": "giúp đỡ",
+    "en": "to help"
+   },
+   {
+    "zh": "老师",
+    "py": "lǎo shī",
+    "vi": "giáo viên",
+    "en": "teacher"
+   },
+   {
+    "zh": "希望",
+    "py": "xī wàng",
+    "vi": "hy vọng",
+    "en": "to hope"
+   }
+  ],
+  "sentence": {
+   "zh": "老师常常帮助我们。",
+   "py": "Lǎoshī chángcháng bāngzhù wǒmen.",
+   "vi": "Thầy giáo thường giúp đỡ chúng tôi.",
+   "en": "The teacher often helps us."
+  }
+ },
+ {
+  "no": 51,
+  "hanviet": "Can",
+  "pinyin": "gān",
+  "name_zh": "干字",
+  "meaning": {
+   "vi": "cái khiên; can phạm",
+   "en": "shield; to offend",
+   "zh": "盾"
+  },
+  "explain": {
+   "vi": "Hình một cây chĩa hai mũi hay tấm khiên dùng để chống đỡ. Chữ có bộ này ít giữ nghĩa gốc; trong chữ giản thể 干 còn thay cho 乾 (khô) và 幹 (làm).",
+   "en": "Pictures a forked weapon or shield used for defence. Characters with it rarely keep the old meaning; in simplified writing 干 also replaces 乾 'dry' and 幹 'to do'.",
+   "zh": "像有叉的武器或盾牌，用于防御。带此部首的字多不保留本义；简化字中“干”还代替了“乾”（干燥）和“幹”（干活）。"
+  },
+  "examples": [
+   {
+    "char": "干",
+    "py": "gàn",
+    "hanviet": "can",
+    "vi": "làm",
+    "en": "to do"
+   },
+   {
+    "char": "平",
+    "py": "píng",
+    "hanviet": "bình",
+    "vi": "bằng phẳng",
+    "en": "flat, level"
+   },
+   {
+    "char": "年",
+    "py": "nián",
+    "hanviet": "niên",
+    "vi": "năm",
+    "en": "year"
+   },
+   {
+    "char": "幸",
+    "py": "xìng",
+    "hanviet": "hạnh",
+    "vi": "may mắn",
+    "en": "fortunate"
+   },
+   {
+    "char": "并",
+    "py": "bìng",
+    "hanviet": "tịnh",
+    "vi": "và, cùng",
+    "en": "and; side by side"
+   }
+  ],
+  "words": [
+   {
+    "zh": "干净",
+    "py": "gān jìng",
+    "vi": "sạch sẽ",
+    "en": "clean"
+   },
+   {
+    "zh": "平时",
+    "py": "píng shí",
+    "vi": "thường ngày",
+    "en": "usually"
+   },
+   {
+    "zh": "幸福",
+    "py": "xìng fú",
+    "vi": "hạnh phúc",
+    "en": "happy"
+   }
+  ],
+  "sentence": {
+   "zh": "祝你新年快乐！",
+   "py": "Zhù nǐ xīnnián kuàilè!",
+   "vi": "Chúc bạn năm mới vui vẻ!",
+   "en": "Happy New Year!"
+  }
+ },
+ {
+  "no": 52,
+  "hanviet": "Yêu",
+  "pinyin": "yāo",
+  "name_zh": "幺字",
+  "meaning": {
+   "vi": "nhỏ bé",
+   "en": "tiny",
+   "zh": "微小"
+  },
+  "explain": {
+   "vi": "Hình một bó sợi tơ nhỏ xoắn lại, nghĩa là nhỏ bé, non nớt. Chữ có bộ này thường liên quan đến sự nhỏ, yếu hoặc mờ tối, như 幼, 幽.",
+   "en": "Pictures a small twisted skein of silk, meaning tiny or young. Characters with it often relate to smallness, youth or dimness, such as 幼 and 幽.",
+   "zh": "像一小束扭在一起的丝，表示细小、幼小。带此部首的字多与小、幼、幽暗有关，如“幼”“幽”。"
+  },
+  "examples": [
+   {
+    "char": "幼",
+    "py": "yòu",
+    "hanviet": "ấu",
+    "vi": "non, nhỏ tuổi",
+    "en": "young"
+   },
+   {
+    "char": "幻",
+    "py": "huàn",
+    "hanviet": "huyễn",
+    "vi": "ảo",
+    "en": "illusion"
+   },
+   {
+    "char": "幽",
+    "py": "yōu",
+    "hanviet": "u",
+    "vi": "sâu kín, u tối",
+    "en": "secluded, dim"
+   },
+   {
+    "char": "幺",
+    "py": "yāo",
+    "hanviet": "yêu",
+    "vi": "nhỏ; số một",
+    "en": "tiny; one"
+   }
+  ],
+  "words": [
+   {
+    "zh": "幼儿园",
+    "py": "yòu ér yuán",
+    "vi": "nhà trẻ, mẫu giáo",
+    "en": "kindergarten"
+   },
+   {
+    "zh": "幽默",
+    "py": "yōu mò",
+    "vi": "hài hước",
+    "en": "humorous"
+   },
+   {
+    "zh": "幻想",
+    "py": "huàn xiǎng",
+    "vi": "ảo tưởng",
+    "en": "fantasy"
+   }
+  ],
+  "sentence": {
+   "zh": "我妹妹在上幼儿园。",
+   "py": "Wǒ mèimei zài shàng yòu'éryuán.",
+   "vi": "Em gái tôi đang học mẫu giáo.",
+   "en": "My little sister goes to kindergarten."
+  }
+ },
+ {
+  "no": 53,
+  "hanviet": "Nghiễm",
+  "pinyin": "guǎng",
+  "name_zh": "广字旁",
+  "meaning": {
+   "vi": "mái nhà dựa vách núi",
+   "en": "shelter, lean-to roof",
+   "zh": "依山崖的房屋"
+  },
+  "explain": {
+   "vi": "Hình mái nhà dựa vào vách đá, chỉ có một bên tường. Chữ có bộ này thường liên quan đến nhà cửa, cửa hàng, như 店, 床, 座; bộ bao phía trên và bên trái chữ.",
+   "en": "Pictures a roof built against a cliff, with only one wall. Characters with it usually relate to buildings and shops, such as 店, 床 and 座; it covers the top and left.",
+   "zh": "像依山崖建造的房屋，只有一面墙。带此部首的字多与房屋、店铺有关，如“店”“床”“座”；包在字的上方和左方。"
+  },
+  "examples": [
+   {
+    "char": "床",
+    "py": "chuáng",
+    "hanviet": "sàng",
+    "vi": "giường",
+    "en": "bed"
+   },
+   {
+    "char": "店",
+    "py": "diàn",
+    "hanviet": "điếm",
+    "vi": "cửa hàng",
+    "en": "shop"
+   },
+   {
+    "char": "应",
+    "py": "yīng",
+    "hanviet": "ưng",
+    "vi": "nên",
+    "en": "should"
+   },
+   {
+    "char": "度",
+    "py": "dù",
+    "hanviet": "độ",
+    "vi": "độ",
+    "en": "degree"
+   },
+   {
+    "char": "座",
+    "py": "zuò",
+    "hanviet": "tọa",
+    "vi": "chỗ ngồi",
+    "en": "seat"
+   },
+   {
+    "char": "广",
+    "py": "guǎng",
+    "hanviet": "quảng",
+    "vi": "rộng",
+    "en": "wide"
+   }
+  ],
+  "words": [
+   {
+    "zh": "起床",
+    "py": "qǐ chuáng",
+    "vi": "thức dậy",
+    "en": "to get up"
+   },
+   {
+    "zh": "商店",
+    "py": "shāng diàn",
+    "vi": "cửa hàng",
+    "en": "shop"
+   },
+   {
+    "zh": "应该",
+    "py": "yīng gāi",
+    "vi": "nên",
+    "en": "should"
+   }
+  ],
+  "sentence": {
+   "zh": "我每天七点起床。",
+   "py": "Wǒ měitiān qī diǎn qǐ chuáng.",
+   "vi": "Mỗi ngày tôi dậy lúc bảy giờ.",
+   "en": "I get up at seven every day."
+  }
+ },
+ {
+  "no": 54,
+  "hanviet": "Dẫn",
+  "pinyin": "yǐn",
+  "name_zh": "建之旁",
+  "meaning": {
+   "vi": "bước dài",
+   "en": "to stride",
+   "zh": "长行"
+  },
+  "explain": {
+   "vi": "Hình bước chân kéo dài, nghĩa là đi xa, kéo dài. Bộ này bao bên trái và phía dưới chữ, như trong 建, 延.",
+   "en": "Pictures a long stride, meaning to walk far or extend. It wraps the left and bottom of a character, as in 建 and 延.",
+   "zh": "像拉长的脚步，表示远行、延长。包在字的左边和下方，如“建”“延”。"
+  },
+  "examples": [
+   {
+    "char": "建",
+    "py": "jiàn",
+    "hanviet": "kiến",
+    "vi": "xây dựng",
+    "en": "to build"
+   },
+   {
+    "char": "延",
+    "py": "yán",
+    "hanviet": "diên",
+    "vi": "kéo dài",
+    "en": "to extend"
+   },
+   {
+    "char": "廷",
+    "py": "tíng",
+    "hanviet": "đình",
+    "vi": "triều đình",
+    "en": "royal court"
+   }
+  ],
+  "words": [
+   {
+    "zh": "建议",
+    "py": "jiàn yì",
+    "vi": "kiến nghị, đề xuất",
+    "en": "suggestion"
+   },
+   {
+    "zh": "建筑",
+    "py": "jiàn zhù",
+    "vi": "kiến trúc",
+    "en": "building, architecture"
+   },
+   {
+    "zh": "延长",
+    "py": "yán cháng",
+    "vi": "kéo dài",
+    "en": "to extend"
+   }
+  ],
+  "sentence": {
+   "zh": "我有一个建议。",
+   "py": "Wǒ yǒu yí ge jiànyì.",
+   "vi": "Tôi có một đề xuất.",
+   "en": "I have a suggestion."
+  }
+ }
+]

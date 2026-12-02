@@ -1,0 +1,4086 @@
+[
+ {
+  "no": 109,
+  "hanviet": "Mục",
+  "pinyin": "mù",
+  "name_zh": "目字旁",
+  "meaning": {
+   "vi": "mắt",
+   "en": "eye",
+   "zh": "眼睛"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ một con mắt (vốn nằm ngang, sau dựng đứng). Chữ có bộ Mục thường liên quan đến mắt, nhìn, ngủ.",
+   "en": "The ancient form pictured an eye (originally horizontal, later turned upright). Characters with 目 relate to eyes, seeing and sleeping.",
+   "zh": "古字像一只眼睛的形状（原为横写，后竖立）。带目的字多与眼睛、看、睡眠有关。"
+  },
+  "examples": [
+   {
+    "char": "看",
+    "py": "kàn",
+    "hanviet": "khán",
+    "vi": "xem, nhìn",
+    "en": "to look, to see"
+   },
+   {
+    "char": "眼",
+    "py": "yǎn",
+    "hanviet": "nhãn",
+    "vi": "mắt",
+    "en": "eye"
+   },
+   {
+    "char": "睛",
+    "py": "jīng",
+    "hanviet": "tình",
+    "vi": "tròng mắt",
+    "en": "eyeball"
+   },
+   {
+    "char": "睡",
+    "py": "shuì",
+    "hanviet": "thụy",
+    "vi": "ngủ",
+    "en": "to sleep"
+   },
+   {
+    "char": "眠",
+    "py": "mián",
+    "hanviet": "miên",
+    "vi": "ngủ",
+    "en": "to sleep"
+   },
+   {
+    "char": "盲",
+    "py": "máng",
+    "hanviet": "manh",
+    "vi": "mù",
+    "en": "blind"
+   }
+  ],
+  "words": [
+   {
+    "zh": "看见",
+    "py": "kàn jiàn",
+    "vi": "nhìn thấy",
+    "en": "to see"
+   },
+   {
+    "zh": "眼睛",
+    "py": "yǎn jing",
+    "vi": "mắt",
+    "en": "eyes"
+   },
+   {
+    "zh": "睡觉",
+    "py": "shuì jiào",
+    "vi": "đi ngủ",
+    "en": "to sleep"
+   }
+  ],
+  "sentence": {
+   "zh": "我的眼睛有点儿累。",
+   "py": "Wǒ de yǎn jing yǒu diǎnr lèi.",
+   "vi": "Mắt tôi hơi mỏi.",
+   "en": "My eyes are a bit tired."
+  }
+ },
+ {
+  "no": 110,
+  "hanviet": "Mâu",
+  "pinyin": "máo",
+  "name_zh": "矛字旁",
+  "meaning": {
+   "vi": "cây giáo",
+   "en": "spear, lance",
+   "zh": "长矛"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ cây giáo cán dài có mũi nhọn. Bộ Mâu mang nghĩa vũ khí đâm; rất ít chữ thông dụng thuộc bộ này.",
+   "en": "The ancient form pictured a long-handled spear with a pointed head. It brings the idea of a thrusting weapon; very few common characters belong to it.",
+   "zh": "古字像一支长柄、带尖头的矛。表示刺击兵器，归入此部的常用字很少。"
+  },
+  "examples": [
+   {
+    "char": "矛",
+    "py": "máo",
+    "hanviet": "mâu",
+    "vi": "cây giáo",
+    "en": "spear"
+   },
+   {
+    "char": "矜",
+    "py": "jīn",
+    "hanviet": "căng",
+    "vi": "thương xót; kiêu căng",
+    "en": "to pity; proud"
+   }
+  ],
+  "words": [
+   {
+    "zh": "矛盾",
+    "py": "máo dùn",
+    "vi": "mâu thuẫn",
+    "en": "contradiction"
+   },
+   {
+    "zh": "自相矛盾",
+    "py": "zì xiāng máo dùn",
+    "vi": "tự mâu thuẫn",
+    "en": "self-contradictory"
+   },
+   {
+    "zh": "矛头",
+    "py": "máo tóu",
+    "vi": "mũi giáo; mũi nhọn công kích",
+    "en": "spearhead"
+   }
+  ],
+  "sentence": {
+   "zh": "他说的话前后矛盾。",
+   "py": "Tā shuō de huà qián hòu máo dùn.",
+   "vi": "Lời anh ấy nói trước sau mâu thuẫn.",
+   "en": "What he says is self-contradictory."
+  }
+ },
+ {
+  "no": 111,
+  "hanviet": "Thỉ",
+  "pinyin": "shǐ",
+  "name_zh": "矢字旁",
+  "meaning": {
+   "vi": "mũi tên",
+   "en": "arrow",
+   "zh": "箭"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ một mũi tên có đầu nhọn và đuôi lông. Bộ Thỉ thường xuất hiện bên trái chữ, gợi ý về tên, đo lường, ngắn dài.",
+   "en": "The ancient form pictured an arrow with a head and fletching. Usually on the left side, it suggests arrows, measuring and length.",
+   "zh": "古字像一支有箭头和箭羽的箭。多在字的左边，与箭、度量、长短有关。"
+  },
+  "examples": [
+   {
+    "char": "知",
+    "py": "zhī",
+    "hanviet": "tri",
+    "vi": "biết",
+    "en": "to know"
+   },
+   {
+    "char": "短",
+    "py": "duǎn",
+    "hanviet": "đoản",
+    "vi": "ngắn",
+    "en": "short"
+   },
+   {
+    "char": "矮",
+    "py": "ǎi",
+    "hanviet": "ải",
+    "vi": "thấp",
+    "en": "short (in height)"
+   },
+   {
+    "char": "矩",
+    "py": "jǔ",
+    "hanviet": "củ",
+    "vi": "thước vuông; quy tắc",
+    "en": "carpenter's square; rule"
+   },
+   {
+    "char": "矢",
+    "py": "shǐ",
+    "hanviet": "thỉ",
+    "vi": "mũi tên",
+    "en": "arrow"
+   },
+   {
+    "char": "矣",
+    "py": "yǐ",
+    "hanviet": "hĩ",
+    "vi": "trợ từ cuối câu (văn cổ)",
+    "en": "classical final particle"
+   }
+  ],
+  "words": [
+   {
+    "zh": "知道",
+    "py": "zhī dào",
+    "vi": "biết",
+    "en": "to know"
+   },
+   {
+    "zh": "短信",
+    "py": "duǎn xìn",
+    "vi": "tin nhắn",
+    "en": "text message"
+   },
+   {
+    "zh": "规矩",
+    "py": "guī ju",
+    "vi": "quy củ, phép tắc",
+    "en": "rules, manners"
+   }
+  ],
+  "sentence": {
+   "zh": "我不知道他住在哪儿。",
+   "py": "Wǒ bù zhī dào tā zhù zài nǎr.",
+   "vi": "Tôi không biết anh ấy sống ở đâu.",
+   "en": "I don't know where he lives."
+  }
+ },
+ {
+  "no": 112,
+  "hanviet": "Thạch",
+  "pinyin": "shí",
+  "name_zh": "石字旁",
+  "meaning": {
+   "vi": "đá",
+   "en": "stone, rock",
+   "zh": "石头"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ một hòn đá dưới vách núi. Chữ có bộ Thạch thường liên quan đến đá, khoáng vật, đồ cứng, hoặc hành động đập, mài.",
+   "en": "The ancient form pictured a rock at the foot of a cliff. Characters with 石 relate to stone, minerals, hard objects, or grinding and smashing.",
+   "zh": "古字像山崖下的一块石头。带石的字多与石头、矿物、坚硬的东西或研磨、打碎有关。"
+  },
+  "examples": [
+   {
+    "char": "破",
+    "py": "pò",
+    "hanviet": "phá",
+    "vi": "vỡ, rách",
+    "en": "broken; to break"
+   },
+   {
+    "char": "碗",
+    "py": "wǎn",
+    "hanviet": "oản",
+    "vi": "cái bát",
+    "en": "bowl"
+   },
+   {
+    "char": "研",
+    "py": "yán",
+    "hanviet": "nghiên",
+    "vi": "mài; nghiên cứu",
+    "en": "to grind; to study"
+   },
+   {
+    "char": "确",
+    "py": "què",
+    "hanviet": "xác",
+    "vi": "chắc chắn",
+    "en": "certain, sure"
+   },
+   {
+    "char": "码",
+    "py": "mǎ",
+    "hanviet": "mã",
+    "vi": "mã số",
+    "en": "code, number"
+   },
+   {
+    "char": "础",
+    "py": "chǔ",
+    "hanviet": "sở",
+    "vi": "đá kê chân cột; nền tảng",
+    "en": "plinth; foundation"
+   }
+  ],
+  "words": [
+   {
+    "zh": "研究",
+    "py": "yán jiū",
+    "vi": "nghiên cứu",
+    "en": "to research"
+   },
+   {
+    "zh": "确定",
+    "py": "què dìng",
+    "vi": "xác định",
+    "en": "to make sure"
+   },
+   {
+    "zh": "号码",
+    "py": "hào mǎ",
+    "vi": "số (điện thoại...)",
+    "en": "number"
+   }
+  ],
+  "sentence": {
+   "zh": "我打破了一个碗。",
+   "py": "Wǒ dǎ pò le yí ge wǎn.",
+   "vi": "Tôi làm vỡ một cái bát.",
+   "en": "I broke a bowl."
+  }
+ },
+ {
+  "no": 113,
+  "hanviet": "Thị",
+  "pinyin": "shì",
+  "name_zh": "示字旁；示字底；示字旁（礻）",
+  "meaning": {
+   "vi": "thần linh; chỉ bảo",
+   "en": "spirit, altar; to show",
+   "zh": "神祇；表示"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ bàn thờ đá dùng để cúng tế. Chữ có bộ Thị liên quan đến thần linh, cúng tế, phúc lành; khi đứng bên trái viết thành 礻.",
+   "en": "The ancient form pictured a stone altar for offerings. It brings meanings of gods, rites and blessings; on the left side it is written 礻.",
+   "zh": "古字像祭祀用的石桌（祭台）。带示的字多与神灵、祭祀、祈福有关，在左边写作“礻”。"
+  },
+  "examples": [
+   {
+    "char": "礼",
+    "py": "lǐ",
+    "hanviet": "lễ",
+    "vi": "lễ, lễ vật",
+    "en": "ceremony; gift"
+   },
+   {
+    "char": "社",
+    "py": "shè",
+    "hanviet": "xã",
+    "vi": "xã hội; thần đất",
+    "en": "society; god of the soil"
+   },
+   {
+    "char": "祝",
+    "py": "zhù",
+    "hanviet": "chúc",
+    "vi": "chúc",
+    "en": "to wish"
+   },
+   {
+    "char": "福",
+    "py": "fú",
+    "hanviet": "phúc",
+    "vi": "phúc",
+    "en": "good fortune"
+   },
+   {
+    "char": "神",
+    "py": "shén",
+    "hanviet": "thần",
+    "vi": "thần",
+    "en": "god, spirit"
+   },
+   {
+    "char": "禁",
+    "py": "jìn",
+    "hanviet": "cấm",
+    "vi": "cấm",
+    "en": "to forbid"
+   }
+  ],
+  "words": [
+   {
+    "zh": "礼物",
+    "py": "lǐ wù",
+    "vi": "quà tặng",
+    "en": "gift"
+   },
+   {
+    "zh": "祝贺",
+    "py": "zhù hè",
+    "vi": "chúc mừng",
+    "en": "to congratulate"
+   },
+   {
+    "zh": "幸福",
+    "py": "xìng fú",
+    "vi": "hạnh phúc",
+    "en": "happy, happiness"
+   }
+  ],
+  "sentence": {
+   "zh": "祝你生日快乐！",
+   "py": "Zhù nǐ shēng rì kuài lè!",
+   "vi": "Chúc bạn sinh nhật vui vẻ!",
+   "en": "Happy birthday to you!"
+  }
+ },
+ {
+  "no": 114,
+  "hanviet": "Nhựu",
+  "pinyin": "róu",
+  "name_zh": "禸字底",
+  "meaning": {
+   "vi": "dấu chân thú",
+   "en": "animal track",
+   "zh": "兽足踩地的痕迹"
+  },
+  "explain": {
+   "vi": "Hình cổ được cho là vẽ dấu chân thú in trên mặt đất. Bộ này rất hiếm, chỉ còn trong vài chữ như 离, 禽; nhiều từ điển giản thể hiện xếp các chữ này vào bộ khác (亠, 人).",
+   "en": "The ancient form is thought to show an animal's footprint on the ground. It is very rare, surviving in a few characters like 离 and 禽; many modern dictionaries file them under other radicals (亠, 人).",
+   "zh": "古字一般认为像兽足踩地的痕迹。此部极少用，只见于离、禽等少数字；现代字典多把这些字归入亠、人等部。"
+  },
+  "examples": [
+   {
+    "char": "离",
+    "py": "lí",
+    "hanviet": "ly",
+    "vi": "rời xa; cách",
+    "en": "to leave; apart from"
+   },
+   {
+    "char": "禽",
+    "py": "qín",
+    "hanviet": "cầm",
+    "vi": "loài chim",
+    "en": "bird, fowl"
+   },
+   {
+    "char": "禹",
+    "py": "yǔ",
+    "hanviet": "vũ",
+    "vi": "vua Vũ (nhà Hạ)",
+    "en": "Yu the Great"
+   }
+  ],
+  "words": [
+   {
+    "zh": "离开",
+    "py": "lí kāi",
+    "vi": "rời khỏi",
+    "en": "to leave"
+   },
+   {
+    "zh": "距离",
+    "py": "jù lí",
+    "vi": "khoảng cách",
+    "en": "distance"
+   },
+   {
+    "zh": "家禽",
+    "py": "jiā qín",
+    "vi": "gia cầm",
+    "en": "poultry"
+   }
+  ],
+  "sentence": {
+   "zh": "他明天离开北京。",
+   "py": "Tā míng tiān lí kāi Běi jīng.",
+   "vi": "Ngày mai anh ấy rời Bắc Kinh.",
+   "en": "He is leaving Beijing tomorrow."
+  }
+ },
+ {
+  "no": 115,
+  "hanviet": "Hòa",
+  "pinyin": "hé",
+  "name_zh": "禾木旁",
+  "meaning": {
+   "vi": "cây lúa",
+   "en": "grain, cereal plant",
+   "zh": "谷类植物"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ cây lúa có bông trĩu xuống. Chữ có bộ Hòa liên quan đến lúa, mùa màng, thu hoạch, thuế thóc.",
+   "en": "The ancient form pictured a stalk of grain with a drooping ear. Characters with 禾 relate to crops, harvests and grain taxes.",
+   "zh": "古字像一棵穗子下垂的禾苗。带禾的字多与庄稼、收成、谷物有关。"
+  },
+  "examples": [
+   {
+    "char": "种",
+    "py": "zhǒng",
+    "hanviet": "chủng",
+    "vi": "loại; gieo trồng",
+    "en": "kind; to plant"
+   },
+   {
+    "char": "秋",
+    "py": "qiū",
+    "hanviet": "thu",
+    "vi": "mùa thu",
+    "en": "autumn"
+   },
+   {
+    "char": "科",
+    "py": "kē",
+    "hanviet": "khoa",
+    "vi": "khoa, môn",
+    "en": "branch of study"
+   },
+   {
+    "char": "秒",
+    "py": "miǎo",
+    "hanviet": "miểu",
+    "vi": "giây",
+    "en": "second (time)"
+   },
+   {
+    "char": "租",
+    "py": "zū",
+    "hanviet": "tô",
+    "vi": "thuê",
+    "en": "to rent"
+   },
+   {
+    "char": "程",
+    "py": "chéng",
+    "hanviet": "trình",
+    "vi": "trình tự, quy trình",
+    "en": "rule; journey"
+   }
+  ],
+  "words": [
+   {
+    "zh": "秋天",
+    "py": "qiū tiān",
+    "vi": "mùa thu",
+    "en": "autumn"
+   },
+   {
+    "zh": "科学",
+    "py": "kē xué",
+    "vi": "khoa học",
+    "en": "science"
+   },
+   {
+    "zh": "种类",
+    "py": "zhǒng lèi",
+    "vi": "chủng loại",
+    "en": "type, kind"
+   }
+  ],
+  "sentence": {
+   "zh": "一分钟有六十秒。",
+   "py": "Yì fēn zhōng yǒu liù shí miǎo.",
+   "vi": "Một phút có sáu mươi giây.",
+   "en": "There are sixty seconds in a minute."
+  }
+ },
+ {
+  "no": 116,
+  "hanviet": "Huyệt",
+  "pinyin": "xué",
+  "name_zh": "穴宝盖",
+  "meaning": {
+   "vi": "hang, lỗ",
+   "en": "cave, hole",
+   "zh": "洞穴"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ một căn nhà hang đào vào đất. Bộ Huyệt thường nằm trên đầu chữ, mang nghĩa hang, lỗ, rỗng, sâu.",
+   "en": "The ancient form pictured a cave dwelling dug into the earth. Usually on top, it brings meanings of caves, holes, emptiness and depth.",
+   "zh": "古字像挖在土中的穴居房屋。多在字的上部，表示洞穴、孔、空、深等意思。"
+  },
+  "examples": [
+   {
+    "char": "空",
+    "py": "kōng",
+    "hanviet": "không",
+    "vi": "trống, rỗng",
+    "en": "empty; sky"
+   },
+   {
+    "char": "穿",
+    "py": "chuān",
+    "hanviet": "xuyên",
+    "vi": "mặc; xuyên qua",
+    "en": "to wear; to pierce"
+   },
+   {
+    "char": "窗",
+    "py": "chuāng",
+    "hanviet": "song",
+    "vi": "cửa sổ",
+    "en": "window"
+   },
+   {
+    "char": "究",
+    "py": "jiū",
+    "hanviet": "cứu",
+    "vi": "tìm tòi",
+    "en": "to investigate"
+   },
+   {
+    "char": "突",
+    "py": "tū",
+    "hanviet": "đột",
+    "vi": "đột ngột",
+    "en": "sudden"
+   },
+   {
+    "char": "穷",
+    "py": "qióng",
+    "hanviet": "cùng",
+    "vi": "nghèo",
+    "en": "poor"
+   }
+  ],
+  "words": [
+   {
+    "zh": "窗户",
+    "py": "chuāng hu",
+    "vi": "cửa sổ",
+    "en": "window"
+   },
+   {
+    "zh": "空气",
+    "py": "kōng qì",
+    "vi": "không khí",
+    "en": "air"
+   },
+   {
+    "zh": "突然",
+    "py": "tū rán",
+    "vi": "đột nhiên",
+    "en": "suddenly"
+   }
+  ],
+  "sentence": {
+   "zh": "请把窗户打开。",
+   "py": "Qǐng bǎ chuāng hu dǎ kāi.",
+   "vi": "Làm ơn mở cửa sổ ra.",
+   "en": "Please open the window."
+  }
+ },
+ {
+  "no": 117,
+  "hanviet": "Lập",
+  "pinyin": "lì",
+  "name_zh": "立字旁",
+  "meaning": {
+   "vi": "đứng",
+   "en": "to stand",
+   "zh": "站立"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ một người đứng dang tay trên mặt đất. Chữ có bộ Lập liên quan đến đứng, dựng, ngay thẳng.",
+   "en": "The ancient form pictured a person standing with arms spread on the ground. Characters with 立 relate to standing, erecting and being upright.",
+   "zh": "古字像一个人张开双臂站在地面上。带立的字多与站立、竖起、端正有关。"
+  },
+  "examples": [
+   {
+    "char": "站",
+    "py": "zhàn",
+    "hanviet": "trạm",
+    "vi": "đứng; trạm",
+    "en": "to stand; station"
+   },
+   {
+    "char": "章",
+    "py": "zhāng",
+    "hanviet": "chương",
+    "vi": "chương, bài văn",
+    "en": "chapter"
+   },
+   {
+    "char": "竞",
+    "py": "jìng",
+    "hanviet": "cạnh",
+    "vi": "tranh đua",
+    "en": "to compete"
+   },
+   {
+    "char": "童",
+    "py": "tóng",
+    "hanviet": "đồng",
+    "vi": "trẻ em",
+    "en": "child"
+   },
+   {
+    "char": "端",
+    "py": "duān",
+    "hanviet": "đoan",
+    "vi": "đầu mút; bưng",
+    "en": "end; to carry level"
+   },
+   {
+    "char": "竖",
+    "py": "shù",
+    "hanviet": "thụ",
+    "vi": "dựng đứng",
+    "en": "vertical; to erect"
+   }
+  ],
+  "words": [
+   {
+    "zh": "车站",
+    "py": "chē zhàn",
+    "vi": "bến xe, nhà ga",
+    "en": "station"
+   },
+   {
+    "zh": "文章",
+    "py": "wén zhāng",
+    "vi": "bài văn",
+    "en": "article, essay"
+   },
+   {
+    "zh": "竞争",
+    "py": "jìng zhēng",
+    "vi": "cạnh tranh",
+    "en": "competition"
+   }
+  ],
+  "sentence": {
+   "zh": "请站起来。",
+   "py": "Qǐng zhàn qǐ lái.",
+   "vi": "Mời đứng lên.",
+   "en": "Please stand up."
+  }
+ },
+ {
+  "no": 118,
+  "hanviet": "Trúc",
+  "pinyin": "zhú",
+  "name_zh": "竹字头（⺮）",
+  "meaning": {
+   "vi": "cây tre",
+   "en": "bamboo",
+   "zh": "竹子"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ hai cành tre rủ lá. Khi đứng trên đầu chữ viết thành ⺮; chữ có bộ này thường liên quan đến tre và đồ làm bằng tre như bút, đũa, thẻ tre.",
+   "en": "The ancient form pictured two bamboo twigs with hanging leaves. On top it is written ⺮; such characters relate to bamboo and bamboo objects like brushes, chopsticks and slips.",
+   "zh": "古字像两枝下垂的竹叶。在字的上部写作“⺮”，带此部的字多与竹子及竹制品（笔、筷、简）有关。"
+  },
+  "examples": [
+   {
+    "char": "第",
+    "py": "dì",
+    "hanviet": "đệ",
+    "vi": "thứ (số thứ tự)",
+    "en": "ordinal prefix"
+   },
+   {
+    "char": "笑",
+    "py": "xiào",
+    "hanviet": "tiếu",
+    "vi": "cười",
+    "en": "to laugh, to smile"
+   },
+   {
+    "char": "等",
+    "py": "děng",
+    "hanviet": "đẳng",
+    "vi": "đợi; bậc",
+    "en": "to wait; rank"
+   },
+   {
+    "char": "笔",
+    "py": "bǐ",
+    "hanviet": "bút",
+    "vi": "bút",
+    "en": "pen"
+   },
+   {
+    "char": "答",
+    "py": "dá",
+    "hanviet": "đáp",
+    "vi": "trả lời",
+    "en": "to answer"
+   },
+   {
+    "char": "筷",
+    "py": "kuài",
+    "hanviet": "khoái",
+    "vi": "đũa",
+    "en": "chopstick"
+   }
+  ],
+  "words": [
+   {
+    "zh": "回答",
+    "py": "huí dá",
+    "vi": "trả lời",
+    "en": "to answer"
+   },
+   {
+    "zh": "筷子",
+    "py": "kuài zi",
+    "vi": "đôi đũa",
+    "en": "chopsticks"
+   },
+   {
+    "zh": "第一",
+    "py": "dì yī",
+    "vi": "thứ nhất",
+    "en": "first"
+   }
+  ],
+  "sentence": {
+   "zh": "请等一下。",
+   "py": "Qǐng děng yí xià.",
+   "vi": "Vui lòng đợi một chút.",
+   "en": "Please wait a moment."
+  }
+ },
+ {
+  "no": 119,
+  "hanviet": "Mễ",
+  "pinyin": "mǐ",
+  "name_zh": "米字旁",
+  "meaning": {
+   "vi": "gạo",
+   "en": "rice, grain",
+   "zh": "米粒"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ những hạt gạo rơi quanh bông lúa. Chữ có bộ Mễ liên quan đến gạo, ngũ cốc, bột và thức ăn chế biến.",
+   "en": "The ancient form pictured grains of rice scattered around a stalk. Characters with 米 relate to rice, grain, flour and processed food.",
+   "zh": "古字像散落的米粒。带米的字多与米、粮食、粉末及食品有关。"
+  },
+  "examples": [
+   {
+    "char": "米",
+    "py": "mǐ",
+    "hanviet": "mễ",
+    "vi": "gạo; mét",
+    "en": "rice; metre"
+   },
+   {
+    "char": "糖",
+    "py": "táng",
+    "hanviet": "đường",
+    "vi": "đường; kẹo",
+    "en": "sugar; candy"
+   },
+   {
+    "char": "精",
+    "py": "jīng",
+    "hanviet": "tinh",
+    "vi": "tinh túy",
+    "en": "refined; essence"
+   },
+   {
+    "char": "粉",
+    "py": "fěn",
+    "hanviet": "phấn",
+    "vi": "bột",
+    "en": "powder"
+   },
+   {
+    "char": "粮",
+    "py": "liáng",
+    "hanviet": "lương",
+    "vi": "lương thực",
+    "en": "grain, food"
+   },
+   {
+    "char": "糕",
+    "py": "gāo",
+    "hanviet": "cao",
+    "vi": "bánh",
+    "en": "cake"
+   }
+  ],
+  "words": [
+   {
+    "zh": "米饭",
+    "py": "mǐ fàn",
+    "vi": "cơm",
+    "en": "cooked rice"
+   },
+   {
+    "zh": "蛋糕",
+    "py": "dàn gāo",
+    "vi": "bánh ngọt",
+    "en": "cake"
+   },
+   {
+    "zh": "精神",
+    "py": "jīng shen",
+    "vi": "tinh thần",
+    "en": "spirit, energy"
+   }
+  ],
+  "sentence": {
+   "zh": "我喜欢吃米饭。",
+   "py": "Wǒ xǐ huan chī mǐ fàn.",
+   "vi": "Tôi thích ăn cơm.",
+   "en": "I like eating rice."
+  }
+ },
+ {
+  "no": 120,
+  "hanviet": "Mịch",
+  "pinyin": "mì",
+  "name_zh": "绞丝旁（纟）；绞丝底（糸）",
+  "meaning": {
+   "vi": "sợi tơ nhỏ",
+   "en": "silk thread",
+   "zh": "细丝"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ một bó tơ xoắn. Chữ có bộ Mịch liên quan đến tơ, sợi, dây, dệt, buộc; trong chữ giản thể khi đứng bên trái viết thành 纟.",
+   "en": "The ancient form pictured a twisted skein of silk. Characters with it relate to silk, thread, weaving and tying; in simplified Chinese it is written 纟 on the left.",
+   "zh": "古字像一束拧在一起的丝。带此部的字多与丝线、纺织、捆绑有关，简化字在左边写作“纟”。"
+  },
+  "examples": [
+   {
+    "char": "红",
+    "py": "hóng",
+    "hanviet": "hồng",
+    "vi": "màu đỏ",
+    "en": "red"
+   },
+   {
+    "char": "给",
+    "py": "gěi",
+    "hanviet": "cấp",
+    "vi": "cho",
+    "en": "to give"
+   },
+   {
+    "char": "经",
+    "py": "jīng",
+    "hanviet": "kinh",
+    "vi": "trải qua; kinh",
+    "en": "to pass through; classic"
+   },
+   {
+    "char": "级",
+    "py": "jí",
+    "hanviet": "cấp",
+    "vi": "cấp, lớp",
+    "en": "level, grade"
+   },
+   {
+    "char": "练",
+    "py": "liàn",
+    "hanviet": "luyện",
+    "vi": "luyện tập",
+    "en": "to practise"
+   },
+   {
+    "char": "累",
+    "py": "lèi",
+    "hanviet": "lụy",
+    "vi": "mệt",
+    "en": "tired"
+   }
+  ],
+  "words": [
+   {
+    "zh": "介绍",
+    "py": "jiè shào",
+    "vi": "giới thiệu",
+    "en": "to introduce"
+   },
+   {
+    "zh": "已经",
+    "py": "yǐ jīng",
+    "vi": "đã",
+    "en": "already"
+   },
+   {
+    "zh": "练习",
+    "py": "liàn xí",
+    "vi": "luyện tập",
+    "en": "to practise"
+   }
+  ],
+  "sentence": {
+   "zh": "我给你介绍一下。",
+   "py": "Wǒ gěi nǐ jiè shào yí xià.",
+   "vi": "Để tôi giới thiệu với bạn một chút.",
+   "en": "Let me introduce you."
+  }
+ },
+ {
+  "no": 121,
+  "hanviet": "Phẫu",
+  "pinyin": "fǒu",
+  "name_zh": "缶字旁",
+  "meaning": {
+   "vi": "vò, chum sành",
+   "en": "earthenware jar",
+   "zh": "瓦罐"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ một cái vò sành có nắp. Chữ có bộ Phẫu liên quan đến đồ gốm đựng nước, rượu như vò, lọ, vại.",
+   "en": "The ancient form pictured a lidded earthenware jar. Characters with 缶 relate to pottery vessels such as jars and vats.",
+   "zh": "古字像一个有盖的瓦器。带缶的字多与盛水、盛酒的陶器有关。"
+  },
+  "examples": [
+   {
+    "char": "缺",
+    "py": "quē",
+    "hanviet": "khuyết",
+    "vi": "thiếu",
+    "en": "to lack"
+   },
+   {
+    "char": "罐",
+    "py": "guàn",
+    "hanviet": "quán",
+    "vi": "lon, hũ",
+    "en": "jar, can"
+   },
+   {
+    "char": "缸",
+    "py": "gāng",
+    "hanviet": "cang",
+    "vi": "vại, chum",
+    "en": "vat, tank"
+   },
+   {
+    "char": "缶",
+    "py": "fǒu",
+    "hanviet": "phẫu",
+    "vi": "vò sành",
+    "en": "earthen jar"
+   }
+  ],
+  "words": [
+   {
+    "zh": "缺少",
+    "py": "quē shǎo",
+    "vi": "thiếu",
+    "en": "to lack"
+   },
+   {
+    "zh": "罐头",
+    "py": "guàn tou",
+    "vi": "đồ hộp",
+    "en": "canned food"
+   },
+   {
+    "zh": "鱼缸",
+    "py": "yú gāng",
+    "vi": "bể cá",
+    "en": "fish tank"
+   }
+  ],
+  "sentence": {
+   "zh": "我们还缺一个人。",
+   "py": "Wǒ men hái quē yí ge rén.",
+   "vi": "Chúng ta còn thiếu một người.",
+   "en": "We are still one person short."
+  }
+ },
+ {
+  "no": 122,
+  "hanviet": "Võng",
+  "pinyin": "wǎng",
+  "name_zh": "四字头（罒）；网字框",
+  "meaning": {
+   "vi": "cái lưới",
+   "en": "net",
+   "zh": "网"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ tấm lưới đánh cá có mắt lưới đan chéo. Khi ở trên đầu chữ viết thành 罒; chữ có bộ này liên quan đến lưới, bắt giữ, xử phạt.",
+   "en": "The ancient form pictured a fishing net with crossed meshes. On top it is written 罒; such characters relate to nets, catching and punishment.",
+   "zh": "古字像一张交错网眼的渔网。在字的上部写作“罒”，带此部的字多与网、捕捉、惩罚有关。"
+  },
+  "examples": [
+   {
+    "char": "网",
+    "py": "wǎng",
+    "hanviet": "võng",
+    "vi": "lưới; mạng",
+    "en": "net; internet"
+   },
+   {
+    "char": "罚",
+    "py": "fá",
+    "hanviet": "phạt",
+    "vi": "phạt",
+    "en": "to punish"
+   },
+   {
+    "char": "置",
+    "py": "zhì",
+    "hanviet": "trí",
+    "vi": "đặt, để",
+    "en": "to place"
+   },
+   {
+    "char": "罪",
+    "py": "zuì",
+    "hanviet": "tội",
+    "vi": "tội",
+    "en": "crime"
+   },
+   {
+    "char": "罗",
+    "py": "luó",
+    "hanviet": "la",
+    "vi": "lưới bắt chim; bày ra",
+    "en": "bird net; to spread out"
+   },
+   {
+    "char": "罢",
+    "py": "bà",
+    "hanviet": "bãi",
+    "vi": "thôi, ngừng",
+    "en": "to stop"
+   }
+  ],
+  "words": [
+   {
+    "zh": "上网",
+    "py": "shàng wǎng",
+    "vi": "lên mạng",
+    "en": "to go online"
+   },
+   {
+    "zh": "罚款",
+    "py": "fá kuǎn",
+    "vi": "phạt tiền",
+    "en": "fine"
+   },
+   {
+    "zh": "位置",
+    "py": "wèi zhì",
+    "vi": "vị trí",
+    "en": "position"
+   }
+  ],
+  "sentence": {
+   "zh": "我每天晚上上网。",
+   "py": "Wǒ měi tiān wǎn shang shàng wǎng.",
+   "vi": "Tối nào tôi cũng lên mạng.",
+   "en": "I go online every evening."
+  }
+ },
+ {
+  "no": 123,
+  "hanviet": "Dương",
+  "pinyin": "yáng",
+  "name_zh": "羊字旁（⺶）；羊字头（⺷）",
+  "meaning": {
+   "vi": "con dê, con cừu",
+   "en": "sheep, goat",
+   "zh": "羊"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ đầu con dê với hai sừng cong. Chữ có bộ Dương liên quan đến dê cừu, và vì dê là vật tế lành nên còn mang nghĩa tốt đẹp; ở bên trái hoặc trên đầu chữ thường viết gọn thành ⺶/⺷.",
+   "en": "The ancient form pictured a ram's head with curved horns. Characters with 羊 relate to sheep and, since sheep were auspicious offerings, to goodness and beauty; on the left or top it is shortened to ⺶/⺷.",
+   "zh": "古字像羊头和两只弯角。带羊的字多与羊有关，因羊是吉祥的祭品，也表示美好；在左边或上部常写作“⺶”“⺷”。"
+  },
+  "examples": [
+   {
+    "char": "美",
+    "py": "měi",
+    "hanviet": "mỹ",
+    "vi": "đẹp",
+    "en": "beautiful"
+   },
+   {
+    "char": "羊",
+    "py": "yáng",
+    "hanviet": "dương",
+    "vi": "dê, cừu",
+    "en": "sheep, goat"
+   },
+   {
+    "char": "群",
+    "py": "qún",
+    "hanviet": "quần",
+    "vi": "bầy, nhóm",
+    "en": "group, flock"
+   },
+   {
+    "char": "羡",
+    "py": "xiàn",
+    "hanviet": "tiện",
+    "vi": "ngưỡng mộ",
+    "en": "to envy"
+   },
+   {
+    "char": "羞",
+    "py": "xiū",
+    "hanviet": "tu",
+    "vi": "xấu hổ",
+    "en": "shy, ashamed"
+   },
+   {
+    "char": "羔",
+    "py": "gāo",
+    "hanviet": "cao",
+    "vi": "cừu non",
+    "en": "lamb"
+   }
+  ],
+  "words": [
+   {
+    "zh": "美丽",
+    "py": "měi lì",
+    "vi": "xinh đẹp",
+    "en": "beautiful"
+   },
+   {
+    "zh": "羊肉",
+    "py": "yáng ròu",
+    "vi": "thịt cừu",
+    "en": "mutton"
+   },
+   {
+    "zh": "羡慕",
+    "py": "xiàn mù",
+    "vi": "ngưỡng mộ",
+    "en": "to admire, to envy"
+   }
+  ],
+  "sentence": {
+   "zh": "这里的风景很美。",
+   "py": "Zhè lǐ de fēng jǐng hěn měi.",
+   "vi": "Phong cảnh ở đây rất đẹp.",
+   "en": "The scenery here is beautiful."
+  }
+ },
+ {
+  "no": 124,
+  "hanviet": "Vũ",
+  "pinyin": "yǔ",
+  "name_zh": "羽字旁",
+  "meaning": {
+   "vi": "lông vũ",
+   "en": "feather",
+   "zh": "羽毛"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ hai chiếc lông chim (đôi cánh). Chữ có bộ Vũ liên quan đến lông, cánh và việc bay.",
+   "en": "The ancient form pictured two feathers (a pair of wings). Characters with 羽 relate to feathers, wings and flying.",
+   "zh": "古字像两根鸟的羽毛（一对翅膀）。带羽的字多与羽毛、翅膀、飞翔有关。"
+  },
+  "examples": [
+   {
+    "char": "翻",
+    "py": "fān",
+    "hanviet": "phiên",
+    "vi": "lật; dịch",
+    "en": "to turn over; to translate"
+   },
+   {
+    "char": "羽",
+    "py": "yǔ",
+    "hanviet": "vũ",
+    "vi": "lông vũ",
+    "en": "feather"
+   },
+   {
+    "char": "翅",
+    "py": "chì",
+    "hanviet": "sí",
+    "vi": "cánh",
+    "en": "wing"
+   },
+   {
+    "char": "翁",
+    "py": "wēng",
+    "hanviet": "ông",
+    "vi": "ông già",
+    "en": "old man"
+   },
+   {
+    "char": "翼",
+    "py": "yì",
+    "hanviet": "dực",
+    "vi": "cánh",
+    "en": "wing"
+   },
+   {
+    "char": "翔",
+    "py": "xiáng",
+    "hanviet": "tường",
+    "vi": "bay lượn",
+    "en": "to soar"
+   }
+  ],
+  "words": [
+   {
+    "zh": "翻译",
+    "py": "fān yì",
+    "vi": "phiên dịch",
+    "en": "to translate"
+   },
+   {
+    "zh": "羽毛球",
+    "py": "yǔ máo qiú",
+    "vi": "cầu lông",
+    "en": "badminton"
+   },
+   {
+    "zh": "翅膀",
+    "py": "chì bǎng",
+    "vi": "đôi cánh",
+    "en": "wing"
+   }
+  ],
+  "sentence": {
+   "zh": "你能帮我翻译一下吗？",
+   "py": "Nǐ néng bāng wǒ fān yì yí xià ma?",
+   "vi": "Bạn có thể dịch giúp tôi một chút không?",
+   "en": "Could you help me translate this?"
+  }
+ },
+ {
+  "no": 125,
+  "hanviet": "Lão",
+  "pinyin": "lǎo",
+  "name_zh": "老字头（耂）",
+  "meaning": {
+   "vi": "già",
+   "en": "old",
+   "zh": "年老"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ một ông già tóc dài, lưng còng, chống gậy. Khi ở trên đầu chữ viết thành 耂; chữ có bộ này liên quan đến tuổi già, người già.",
+   "en": "The ancient form pictured an old man with long hair, bent back and a walking stick. On top it is written 耂; such characters relate to old age and elders.",
+   "zh": "古字像一位长发、弯腰、拄杖的老人。在字的上部写作“耂”，带此部的字多与年老、老人有关。"
+  },
+  "examples": [
+   {
+    "char": "老",
+    "py": "lǎo",
+    "hanviet": "lão",
+    "vi": "già",
+    "en": "old"
+   },
+   {
+    "char": "考",
+    "py": "kǎo",
+    "hanviet": "khảo",
+    "vi": "thi; khảo sát",
+    "en": "to test, to examine"
+   },
+   {
+    "char": "者",
+    "py": "zhě",
+    "hanviet": "giả",
+    "vi": "người (làm việc gì)",
+    "en": "person who does sth."
+   },
+   {
+    "char": "耄",
+    "py": "mào",
+    "hanviet": "mạo",
+    "vi": "già (tám, chín mươi tuổi)",
+    "en": "very old (aged 80–90)"
+   }
+  ],
+  "words": [
+   {
+    "zh": "老师",
+    "py": "lǎo shī",
+    "vi": "giáo viên",
+    "en": "teacher"
+   },
+   {
+    "zh": "考试",
+    "py": "kǎo shì",
+    "vi": "thi, kỳ thi",
+    "en": "exam"
+   },
+   {
+    "zh": "记者",
+    "py": "jì zhě",
+    "vi": "phóng viên",
+    "en": "reporter"
+   }
+  ],
+  "sentence": {
+   "zh": "明天我们有考试。",
+   "py": "Míng tiān wǒ men yǒu kǎo shì.",
+   "vi": "Ngày mai chúng tôi có bài thi.",
+   "en": "We have an exam tomorrow."
+  }
+ },
+ {
+  "no": 126,
+  "hanviet": "Nhi",
+  "pinyin": "ér",
+  "name_zh": "而字旁",
+  "meaning": {
+   "vi": "râu; mà, và",
+   "en": "beard; and, but",
+   "zh": "胡须；连词"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ chòm râu dưới cằm. Nghĩa gốc đã mất, nay chữ 而 chủ yếu dùng làm liên từ “mà, và”; rất ít chữ thuộc bộ này.",
+   "en": "The ancient form pictured a beard hanging from the chin. The original sense is lost and 而 is now mainly a conjunction (“and, but”); very few characters belong to it.",
+   "zh": "古字像下巴上的胡须。本义已不用，现在“而”主要作连词；归入此部的字很少。"
+  },
+  "examples": [
+   {
+    "char": "而",
+    "py": "ér",
+    "hanviet": "nhi",
+    "vi": "mà, và",
+    "en": "and, but"
+   },
+   {
+    "char": "耐",
+    "py": "nài",
+    "hanviet": "nại",
+    "vi": "chịu đựng",
+    "en": "to endure"
+   }
+  ],
+  "words": [
+   {
+    "zh": "而且",
+    "py": "ér qiě",
+    "vi": "hơn nữa",
+    "en": "moreover"
+   },
+   {
+    "zh": "耐心",
+    "py": "nài xīn",
+    "vi": "kiên nhẫn",
+    "en": "patience; patient"
+   },
+   {
+    "zh": "然而",
+    "py": "rán ér",
+    "vi": "tuy nhiên",
+    "en": "however"
+   }
+  ],
+  "sentence": {
+   "zh": "她很聪明，而且很努力。",
+   "py": "Tā hěn cōng ming, ér qiě hěn nǔ lì.",
+   "vi": "Cô ấy rất thông minh, hơn nữa còn rất chăm chỉ.",
+   "en": "She is smart and also very hardworking."
+  }
+ },
+ {
+  "no": 127,
+  "hanviet": "Lỗi",
+  "pinyin": "lěi",
+  "name_zh": "耒字旁",
+  "meaning": {
+   "vi": "cái cày",
+   "en": "plough",
+   "zh": "古代翻土的农具"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ một nông cụ cán cong có răng dùng để xới đất. Chữ có bộ Lỗi liên quan đến cày cấy, làm ruộng.",
+   "en": "The ancient form pictured a curved-handled, pronged farm tool for turning the soil. Characters with 耒 relate to ploughing and farming.",
+   "zh": "古字像一种弯柄、带齿的翻土农具。带耒的字多与耕作、种地有关。"
+  },
+  "examples": [
+   {
+    "char": "耕",
+    "py": "gēng",
+    "hanviet": "canh",
+    "vi": "cày ruộng",
+    "en": "to plough"
+   },
+   {
+    "char": "耗",
+    "py": "hào",
+    "hanviet": "hao",
+    "vi": "hao tốn",
+    "en": "to consume"
+   },
+   {
+    "char": "耘",
+    "py": "yún",
+    "hanviet": "vân",
+    "vi": "làm cỏ",
+    "en": "to weed"
+   }
+  ],
+  "words": [
+   {
+    "zh": "耕地",
+    "py": "gēng dì",
+    "vi": "đất canh tác; cày ruộng",
+    "en": "farmland; to plough"
+   },
+   {
+    "zh": "消耗",
+    "py": "xiāo hào",
+    "vi": "tiêu hao",
+    "en": "to consume"
+   },
+   {
+    "zh": "耗费",
+    "py": "hào fèi",
+    "vi": "hao phí",
+    "en": "to waste"
+   }
+  ],
+  "sentence": {
+   "zh": "农民在田里耕地。",
+   "py": "Nóng mín zài tián lǐ gēng dì.",
+   "vi": "Người nông dân đang cày ruộng.",
+   "en": "The farmers are ploughing the fields."
+  }
+ },
+ {
+  "no": 128,
+  "hanviet": "Nhĩ",
+  "pinyin": "ěr",
+  "name_zh": "耳字旁",
+  "meaning": {
+   "vi": "tai",
+   "en": "ear",
+   "zh": "耳朵"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ một cái tai. Chữ có bộ Nhĩ liên quan đến tai, nghe, nói chuyện.",
+   "en": "The ancient form pictured an ear. Characters with 耳 relate to ears, hearing and talking.",
+   "zh": "古字像一只耳朵。带耳的字多与耳朵、听觉、谈话有关。"
+  },
+  "examples": [
+   {
+    "char": "耳",
+    "py": "ěr",
+    "hanviet": "nhĩ",
+    "vi": "tai",
+    "en": "ear"
+   },
+   {
+    "char": "聊",
+    "py": "liáo",
+    "hanviet": "liêu",
+    "vi": "tán gẫu",
+    "en": "to chat"
+   },
+   {
+    "char": "职",
+    "py": "zhí",
+    "hanviet": "chức",
+    "vi": "chức vụ",
+    "en": "post, job"
+   },
+   {
+    "char": "联",
+    "py": "lián",
+    "hanviet": "liên",
+    "vi": "liên kết",
+    "en": "to unite, to connect"
+   },
+   {
+    "char": "聪",
+    "py": "cōng",
+    "hanviet": "thông",
+    "vi": "thính tai; thông minh",
+    "en": "clever"
+   },
+   {
+    "char": "聚",
+    "py": "jù",
+    "hanviet": "tụ",
+    "vi": "tụ họp",
+    "en": "to gather"
+   }
+  ],
+  "words": [
+   {
+    "zh": "聊天",
+    "py": "liáo tiān",
+    "vi": "tán gẫu",
+    "en": "to chat"
+   },
+   {
+    "zh": "职业",
+    "py": "zhí yè",
+    "vi": "nghề nghiệp",
+    "en": "occupation"
+   },
+   {
+    "zh": "聪明",
+    "py": "cōng ming",
+    "vi": "thông minh",
+    "en": "clever"
+   }
+  ],
+  "sentence": {
+   "zh": "我们一起聊聊天吧。",
+   "py": "Wǒ men yì qǐ liáo liao tiān ba.",
+   "vi": "Chúng ta cùng trò chuyện chút đi.",
+   "en": "Let's have a chat."
+  }
+ },
+ {
+  "no": 129,
+  "hanviet": "Duật",
+  "pinyin": "yù",
+  "name_zh": "聿字旁（⺻）",
+  "meaning": {
+   "vi": "cây bút",
+   "en": "writing brush",
+   "zh": "笔"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ bàn tay cầm cây bút lông. Bộ Duật mang nghĩa viết; trong chữ thường viết gọn thành ⺻, số chữ thông dụng thuộc bộ này rất ít.",
+   "en": "The ancient form pictured a hand holding a writing brush. It carries the idea of writing; inside characters it is often shortened to ⺻, and few common characters belong to it.",
+   "zh": "古字像一只手握着毛笔。表示书写，在字中常写作“⺻”，归入此部的常用字很少。"
+  },
+  "examples": [
+   {
+    "char": "肃",
+    "py": "sù",
+    "hanviet": "túc",
+    "vi": "nghiêm trang",
+    "en": "solemn"
+   },
+   {
+    "char": "肆",
+    "py": "sì",
+    "hanviet": "tứ",
+    "vi": "phóng túng; cửa hàng",
+    "en": "unrestrained; shop"
+   },
+   {
+    "char": "肇",
+    "py": "zhào",
+    "hanviet": "triệu",
+    "vi": "khởi đầu",
+    "en": "to start, to cause"
+   }
+  ],
+  "words": [
+   {
+    "zh": "严肃",
+    "py": "yán sù",
+    "vi": "nghiêm túc",
+    "en": "serious"
+   },
+   {
+    "zh": "放肆",
+    "py": "fàng sì",
+    "vi": "láo xược, phóng túng",
+    "en": "impudent"
+   },
+   {
+    "zh": "肇事",
+    "py": "zhào shì",
+    "vi": "gây sự cố",
+    "en": "to cause trouble"
+   }
+  ],
+  "sentence": {
+   "zh": "老师的表情很严肃。",
+   "py": "Lǎo shī de biǎo qíng hěn yán sù.",
+   "vi": "Nét mặt thầy giáo rất nghiêm nghị.",
+   "en": "The teacher's expression is very serious."
+  }
+ },
+ {
+  "no": 130,
+  "hanviet": "Nhục",
+  "pinyin": "ròu",
+  "name_zh": "肉字旁；月字旁（⺼）",
+  "meaning": {
+   "vi": "thịt",
+   "en": "meat, flesh",
+   "zh": "肉"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ một miếng thịt có thớ. Khi làm bộ phận bên trái hoặc dưới chữ viết giống 月 (gọi là “nhục nguyệt”), nên trong từ điển hiện đại phần lớn chữ chỉ bộ phận cơ thể được xếp vào bộ 月.",
+   "en": "The ancient form pictured a slab of meat with grain lines. As a component it is written like 月 (the “flesh moon”), so modern dictionaries file most body-part characters under 月.",
+   "zh": "古字像一块带纹理的肉。作偏旁时写得和“月”一样（称“肉月”），所以现代字典把大多数表示身体部位的字归入月部。"
+  },
+  "examples": [
+   {
+    "char": "肉",
+    "py": "ròu",
+    "hanviet": "nhục",
+    "vi": "thịt",
+    "en": "meat"
+   },
+   {
+    "char": "脸",
+    "py": "liǎn",
+    "hanviet": "kiểm",
+    "vi": "mặt",
+    "en": "face"
+   },
+   {
+    "char": "脚",
+    "py": "jiǎo",
+    "hanviet": "cước",
+    "vi": "bàn chân",
+    "en": "foot"
+   },
+   {
+    "char": "胖",
+    "py": "pàng",
+    "hanviet": "bàn",
+    "vi": "béo",
+    "en": "fat, chubby"
+   },
+   {
+    "char": "腿",
+    "py": "tuǐ",
+    "hanviet": "thối",
+    "vi": "chân, đùi",
+    "en": "leg"
+   },
+   {
+    "char": "脑",
+    "py": "nǎo",
+    "hanviet": "não",
+    "vi": "não",
+    "en": "brain"
+   }
+  ],
+  "words": [
+   {
+    "zh": "牛肉",
+    "py": "niú ròu",
+    "vi": "thịt bò",
+    "en": "beef"
+   },
+   {
+    "zh": "电脑",
+    "py": "diàn nǎo",
+    "vi": "máy tính",
+    "en": "computer"
+   },
+   {
+    "zh": "洗脸",
+    "py": "xǐ liǎn",
+    "vi": "rửa mặt",
+    "en": "to wash one's face"
+   }
+  ],
+  "sentence": {
+   "zh": "他最近胖了。",
+   "py": "Tā zuì jìn pàng le.",
+   "vi": "Dạo này anh ấy béo ra.",
+   "en": "He has put on weight recently."
+  }
+ },
+ {
+  "no": 131,
+  "hanviet": "Thần",
+  "pinyin": "chén",
+  "name_zh": "臣字旁",
+  "meaning": {
+   "vi": "bề tôi",
+   "en": "minister, subject",
+   "zh": "君主时代的官吏"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ một con mắt dựng đứng, tượng trưng người cúi đầu phục tùng. Bộ Thần mang nghĩa bề tôi, kẻ phục dịch; rất ít chữ thuộc bộ này.",
+   "en": "The ancient form pictured an upright eye, symbolising a person bowing in submission. It means a subject or servant; very few characters belong to it.",
+   "zh": "古字像一只竖立的眼睛，表示低头顺从的人。表示臣子、仆人，归入此部的字很少。"
+  },
+  "examples": [
+   {
+    "char": "臣",
+    "py": "chén",
+    "hanviet": "thần",
+    "vi": "bề tôi",
+    "en": "minister, subject"
+   },
+   {
+    "char": "卧",
+    "py": "wò",
+    "hanviet": "ngọa",
+    "vi": "nằm",
+    "en": "to lie down"
+   }
+  ],
+  "words": [
+   {
+    "zh": "大臣",
+    "py": "dà chén",
+    "vi": "đại thần",
+    "en": "minister"
+   },
+   {
+    "zh": "卧室",
+    "py": "wò shì",
+    "vi": "phòng ngủ",
+    "en": "bedroom"
+   },
+   {
+    "zh": "卧铺",
+    "py": "wò pù",
+    "vi": "giường nằm (trên tàu)",
+    "en": "sleeper berth"
+   }
+  ],
+  "sentence": {
+   "zh": "我的卧室不大。",
+   "py": "Wǒ de wò shì bú dà.",
+   "vi": "Phòng ngủ của tôi không lớn.",
+   "en": "My bedroom isn't big."
+  }
+ },
+ {
+  "no": 132,
+  "hanviet": "Tự",
+  "pinyin": "zì",
+  "name_zh": "自字旁",
+  "meaning": {
+   "vi": "tự mình; cái mũi",
+   "en": "self; nose",
+   "zh": "自己；鼻子"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ cái mũi (người Trung Quốc chỉ vào mũi khi nói “tôi”), từ đó mang nghĩa “tự mình”. Bộ Tự liên quan đến mũi, hơi thở, bản thân.",
+   "en": "The ancient form pictured a nose (Chinese people point to their nose when saying “me”), hence the meaning “self”. It relates to the nose, breath and oneself.",
+   "zh": "古字像鼻子的形状（人们说“我”时常指着鼻子），引申为“自己”。带自的字与鼻子、气息、自身有关。"
+  },
+  "examples": [
+   {
+    "char": "自",
+    "py": "zì",
+    "hanviet": "tự",
+    "vi": "tự mình; từ",
+    "en": "self; from"
+   },
+   {
+    "char": "臭",
+    "py": "chòu",
+    "hanviet": "xú",
+    "vi": "hôi, thối",
+    "en": "smelly"
+   }
+  ],
+  "words": [
+   {
+    "zh": "自己",
+    "py": "zì jǐ",
+    "vi": "bản thân, tự mình",
+    "en": "oneself"
+   },
+   {
+    "zh": "自行车",
+    "py": "zì xíng chē",
+    "vi": "xe đạp",
+    "en": "bicycle"
+   },
+   {
+    "zh": "臭豆腐",
+    "py": "chòu dòu fu",
+    "vi": "đậu phụ thối",
+    "en": "stinky tofu"
+   }
+  ],
+  "sentence": {
+   "zh": "我自己去吧。",
+   "py": "Wǒ zì jǐ qù ba.",
+   "vi": "Để tôi tự đi vậy.",
+   "en": "I'll go by myself."
+  }
+ },
+ {
+  "no": 133,
+  "hanviet": "Chí",
+  "pinyin": "zhì",
+  "name_zh": "至字旁",
+  "meaning": {
+   "vi": "đến",
+   "en": "to arrive, to reach",
+   "zh": "到达"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ mũi tên cắm xuống mặt đất, nghĩa là “bay tới nơi”. Bộ Chí mang nghĩa đến, tới cực điểm.",
+   "en": "The ancient form pictured an arrow landing in the ground, meaning “to arrive”. It brings meanings of reaching and of the utmost.",
+   "zh": "古字像一支箭落到地面，表示“到达”。带至的字有到达、极点的意思。"
+  },
+  "examples": [
+   {
+    "char": "至",
+    "py": "zhì",
+    "hanviet": "chí",
+    "vi": "đến; cực kỳ",
+    "en": "to; extremely"
+   },
+   {
+    "char": "致",
+    "py": "zhì",
+    "hanviet": "trí",
+    "vi": "gửi tới; dẫn đến",
+    "en": "to send; to cause"
+   },
+   {
+    "char": "臻",
+    "py": "zhēn",
+    "hanviet": "trăn",
+    "vi": "đạt tới",
+    "en": "to reach (perfection)"
+   }
+  ],
+  "words": [
+   {
+    "zh": "至少",
+    "py": "zhì shǎo",
+    "vi": "ít nhất",
+    "en": "at least"
+   },
+   {
+    "zh": "甚至",
+    "py": "shèn zhì",
+    "vi": "thậm chí",
+    "en": "even"
+   },
+   {
+    "zh": "一致",
+    "py": "yí zhì",
+    "vi": "nhất trí",
+    "en": "unanimous"
+   }
+  ],
+  "sentence": {
+   "zh": "我每天至少学两个小时。",
+   "py": "Wǒ měi tiān zhì shǎo xué liǎng ge xiǎo shí.",
+   "vi": "Mỗi ngày tôi học ít nhất hai tiếng.",
+   "en": "I study at least two hours a day."
+  }
+ },
+ {
+  "no": 134,
+  "hanviet": "Cữu",
+  "pinyin": "jiù",
+  "name_zh": "臼字旁",
+  "meaning": {
+   "vi": "cái cối",
+   "en": "mortar",
+   "zh": "舂米的器具"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ cái cối giã gạo, bên trong có răng. Bộ Cữu liên quan đến cối, giã, múc; ít chữ thông dụng thuộc bộ này.",
+   "en": "The ancient form pictured a mortar for pounding grain, with ridges inside. It relates to mortars, pounding and scooping; few common characters belong to it.",
+   "zh": "古字像舂米的石臼，内有齿纹。带臼的字与臼、舂、舀有关，常用字不多。"
+  },
+  "examples": [
+   {
+    "char": "舅",
+    "py": "jiù",
+    "hanviet": "cữu",
+    "vi": "cậu (anh em của mẹ)",
+    "en": "maternal uncle"
+   },
+   {
+    "char": "臼",
+    "py": "jiù",
+    "hanviet": "cữu",
+    "vi": "cái cối",
+    "en": "mortar"
+   },
+   {
+    "char": "舀",
+    "py": "yǎo",
+    "hanviet": "yểu",
+    "vi": "múc",
+    "en": "to ladle"
+   },
+   {
+    "char": "舂",
+    "py": "chōng",
+    "hanviet": "thung",
+    "vi": "giã",
+    "en": "to pound (grain)"
+   }
+  ],
+  "words": [
+   {
+    "zh": "舅舅",
+    "py": "jiù jiu",
+    "vi": "cậu",
+    "en": "maternal uncle"
+   },
+   {
+    "zh": "舅妈",
+    "py": "jiù mā",
+    "vi": "mợ",
+    "en": "maternal uncle's wife"
+   },
+   {
+    "zh": "石臼",
+    "py": "shí jiù",
+    "vi": "cối đá",
+    "en": "stone mortar"
+   }
+  ],
+  "sentence": {
+   "zh": "我舅舅住在上海。",
+   "py": "Wǒ jiù jiu zhù zài Shàng hǎi.",
+   "vi": "Cậu tôi sống ở Thượng Hải.",
+   "en": "My uncle lives in Shanghai."
+  }
+ },
+ {
+  "no": 135,
+  "hanviet": "Thiệt",
+  "pinyin": "shé",
+  "name_zh": "舌字旁",
+  "meaning": {
+   "vi": "cái lưỡi",
+   "en": "tongue",
+   "zh": "舌头"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ cái lưỡi thè ra khỏi miệng. Chữ có bộ Thiệt liên quan đến lưỡi, vị giác, liếm.",
+   "en": "The ancient form pictured a tongue sticking out of a mouth. Characters with 舌 relate to the tongue, taste and licking.",
+   "zh": "古字像从口中伸出的舌头。带舌的字多与舌头、味觉、舔有关。"
+  },
+  "examples": [
+   {
+    "char": "舌",
+    "py": "shé",
+    "hanviet": "thiệt",
+    "vi": "lưỡi",
+    "en": "tongue"
+   },
+   {
+    "char": "舒",
+    "py": "shū",
+    "hanviet": "thư",
+    "vi": "thư thái",
+    "en": "to stretch; comfortable"
+   },
+   {
+    "char": "舍",
+    "py": "shè",
+    "hanviet": "xá",
+    "vi": "nhà ở; bỏ",
+    "en": "house; to give up"
+   },
+   {
+    "char": "舔",
+    "py": "tiǎn",
+    "hanviet": "thiểm",
+    "vi": "liếm",
+    "en": "to lick"
+   }
+  ],
+  "words": [
+   {
+    "zh": "舒服",
+    "py": "shū fu",
+    "vi": "thoải mái",
+    "en": "comfortable"
+   },
+   {
+    "zh": "舌头",
+    "py": "shé tou",
+    "vi": "cái lưỡi",
+    "en": "tongue"
+   },
+   {
+    "zh": "宿舍",
+    "py": "sù shè",
+    "vi": "ký túc xá",
+    "en": "dormitory"
+   }
+  ],
+  "sentence": {
+   "zh": "这张床很舒服。",
+   "py": "Zhè zhāng chuáng hěn shū fu.",
+   "vi": "Chiếc giường này rất thoải mái.",
+   "en": "This bed is very comfortable."
+  }
+ },
+ {
+  "no": 136,
+  "hanviet": "Suyễn",
+  "pinyin": "chuǎn",
+  "name_zh": "舛字底",
+  "meaning": {
+   "vi": "trái ngược, sai lầm",
+   "en": "to oppose, mistaken",
+   "zh": "违背；错乱"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ hai bàn chân quay ngược chiều nhau. Bộ Suyễn mang nghĩa trái ngược, rối loạn, và thường đứng dưới chữ như trong 舞 (bước chân múa).",
+   "en": "The ancient form pictured two feet pointing in opposite directions. It means opposing or confused, and usually stands at the bottom, as in 舞 (dancing steps).",
+   "zh": "古字像两只方向相反的脚。表示相违背、错乱，常在字的下部，如“舞”（舞步）。"
+  },
+  "examples": [
+   {
+    "char": "舞",
+    "py": "wǔ",
+    "hanviet": "vũ",
+    "vi": "múa",
+    "en": "to dance"
+   },
+   {
+    "char": "舜",
+    "py": "shùn",
+    "hanviet": "thuấn",
+    "vi": "vua Thuấn",
+    "en": "Shun (legendary ruler)"
+   },
+   {
+    "char": "舛",
+    "py": "chuǎn",
+    "hanviet": "suyễn",
+    "vi": "sai lầm, trắc trở",
+    "en": "error; misfortune"
+   }
+  ],
+  "words": [
+   {
+    "zh": "跳舞",
+    "py": "tiào wǔ",
+    "vi": "khiêu vũ, nhảy múa",
+    "en": "to dance"
+   },
+   {
+    "zh": "舞台",
+    "py": "wǔ tái",
+    "vi": "sân khấu",
+    "en": "stage"
+   },
+   {
+    "zh": "舞蹈",
+    "py": "wǔ dǎo",
+    "vi": "vũ đạo, múa",
+    "en": "dance"
+   }
+  ],
+  "sentence": {
+   "zh": "她很喜欢跳舞。",
+   "py": "Tā hěn xǐ huan tiào wǔ.",
+   "vi": "Cô ấy rất thích nhảy múa.",
+   "en": "She loves dancing."
+  }
+ },
+ {
+  "no": 137,
+  "hanviet": "Chu",
+  "pinyin": "zhōu",
+  "name_zh": "舟字旁",
+  "meaning": {
+   "vi": "thuyền",
+   "en": "boat",
+   "zh": "船"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ một chiếc thuyền độc mộc. Chữ có bộ Chu liên quan đến thuyền bè, tàu, đi trên nước.",
+   "en": "The ancient form pictured a dugout boat. Characters with 舟 relate to boats, ships and travel on water.",
+   "zh": "古字像一只独木船。带舟的字多与船只、航行有关。"
+  },
+  "examples": [
+   {
+    "char": "船",
+    "py": "chuán",
+    "hanviet": "thuyền",
+    "vi": "thuyền, tàu",
+    "en": "boat, ship"
+   },
+   {
+    "char": "航",
+    "py": "háng",
+    "hanviet": "hàng",
+    "vi": "đi thuyền; bay",
+    "en": "to sail; to fly"
+   },
+   {
+    "char": "般",
+    "py": "bān",
+    "hanviet": "ban",
+    "vi": "loại, cách",
+    "en": "kind, sort"
+   },
+   {
+    "char": "舰",
+    "py": "jiàn",
+    "hanviet": "hạm",
+    "vi": "tàu chiến",
+    "en": "warship"
+   },
+   {
+    "char": "舱",
+    "py": "cāng",
+    "hanviet": "khoang",
+    "vi": "khoang tàu",
+    "en": "cabin"
+   },
+   {
+    "char": "艇",
+    "py": "tǐng",
+    "hanviet": "đĩnh",
+    "vi": "thuyền nhỏ",
+    "en": "light boat"
+   }
+  ],
+  "words": [
+   {
+    "zh": "航班",
+    "py": "háng bān",
+    "vi": "chuyến bay",
+    "en": "flight"
+   },
+   {
+    "zh": "一般",
+    "py": "yì bān",
+    "vi": "thông thường",
+    "en": "usually, ordinary"
+   },
+   {
+    "zh": "坐船",
+    "py": "zuò chuán",
+    "vi": "đi thuyền",
+    "en": "to take a boat"
+   }
+  ],
+  "sentence": {
+   "zh": "我们坐船去那个小岛吧。",
+   "py": "Wǒ men zuò chuán qù nà ge xiǎo dǎo ba.",
+   "vi": "Chúng ta đi thuyền ra hòn đảo nhỏ kia nhé.",
+   "en": "Let's take a boat to that little island."
+  }
+ },
+ {
+  "no": 138,
+  "hanviet": "Cấn",
+  "pinyin": "gèn",
+  "name_zh": "艮字旁",
+  "meaning": {
+   "vi": "dừng lại; bền, cứng",
+   "en": "to stop; hard, tough",
+   "zh": "止；坚硬"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ người quay đầu nhìn lại với con mắt to, mang nghĩa dừng lại, chống đối; cũng là tên một quẻ trong Bát quái. Bộ này rất ít chữ.",
+   "en": "The ancient form pictured a person turning back with a large eye, meaning to stop or resist; it is also a trigram of the Eight Trigrams. Few characters belong to it.",
+   "zh": "古字像人回头怒目而视，表示停止、违逆；也是八卦之一。归入此部的字很少。"
+  },
+  "examples": [
+   {
+    "char": "良",
+    "py": "liáng",
+    "hanviet": "lương",
+    "vi": "tốt, lành",
+    "en": "good"
+   },
+   {
+    "char": "艰",
+    "py": "jiān",
+    "hanviet": "gian",
+    "vi": "khó khăn",
+    "en": "difficult"
+   },
+   {
+    "char": "艮",
+    "py": "gèn",
+    "hanviet": "cấn",
+    "vi": "cứng; quẻ Cấn",
+    "en": "tough; Gen trigram"
+   }
+  ],
+  "words": [
+   {
+    "zh": "良好",
+    "py": "liáng hǎo",
+    "vi": "tốt",
+    "en": "good, fine"
+   },
+   {
+    "zh": "善良",
+    "py": "shàn liáng",
+    "vi": "lương thiện",
+    "en": "kind-hearted"
+   },
+   {
+    "zh": "艰难",
+    "py": "jiān nán",
+    "vi": "gian nan",
+    "en": "hard, difficult"
+   }
+  ],
+  "sentence": {
+   "zh": "她是一个善良的人。",
+   "py": "Tā shì yí ge shàn liáng de rén.",
+   "vi": "Cô ấy là một người lương thiện.",
+   "en": "She is a kind person."
+  }
+ },
+ {
+  "no": 139,
+  "hanviet": "Sắc",
+  "pinyin": "sè",
+  "name_zh": "色字旁",
+  "meaning": {
+   "vi": "màu sắc; sắc mặt",
+   "en": "colour; facial expression",
+   "zh": "颜色；脸色"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ hai người kề sát nhau, gợi sắc mặt, vẻ mặt; sau mở rộng thành màu sắc. Bộ này chỉ có rất ít chữ.",
+   "en": "The ancient form shows two people close together, suggesting facial expression; it later extended to colour in general. Very few characters belong to it.",
+   "zh": "古字像两人相依，表示脸色、神色，后引申为颜色。归入此部的字很少。"
+  },
+  "examples": [
+   {
+    "char": "色",
+    "py": "sè",
+    "hanviet": "sắc",
+    "vi": "màu; sắc mặt",
+    "en": "colour; look"
+   },
+   {
+    "char": "艳",
+    "py": "yàn",
+    "hanviet": "diễm",
+    "vi": "tươi đẹp, rực rỡ",
+    "en": "gorgeous, colourful"
+   }
+  ],
+  "words": [
+   {
+    "zh": "颜色",
+    "py": "yán sè",
+    "vi": "màu sắc",
+    "en": "colour"
+   },
+   {
+    "zh": "红色",
+    "py": "hóng sè",
+    "vi": "màu đỏ",
+    "en": "red"
+   },
+   {
+    "zh": "鲜艳",
+    "py": "xiān yàn",
+    "vi": "tươi tắn, rực rỡ",
+    "en": "bright-coloured"
+   }
+  ],
+  "sentence": {
+   "zh": "你喜欢什么颜色？",
+   "py": "Nǐ xǐ huan shén me yán sè?",
+   "vi": "Bạn thích màu gì?",
+   "en": "What colour do you like?"
+  }
+ },
+ {
+  "no": 140,
+  "hanviet": "Thảo",
+  "pinyin": "cǎo",
+  "name_zh": "草字头（艹）",
+  "meaning": {
+   "vi": "cỏ",
+   "en": "grass, plant",
+   "zh": "草"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ hai cây cỏ mọc cạnh nhau. Khi đứng trên đầu chữ viết thành 艹; chữ có bộ Thảo liên quan đến cỏ, hoa, rau, cây thuốc.",
+   "en": "The ancient form pictured two sprouts of grass side by side. On top it is written 艹; such characters relate to grass, flowers, vegetables and herbs.",
+   "zh": "古字像两棵并生的小草。在字的上部写作“艹”，带此部的字多与草、花、蔬菜、药草有关。"
+  },
+  "examples": [
+   {
+    "char": "菜",
+    "py": "cài",
+    "hanviet": "thái",
+    "vi": "rau; món ăn",
+    "en": "vegetable; dish"
+   },
+   {
+    "char": "茶",
+    "py": "chá",
+    "hanviet": "trà",
+    "vi": "trà",
+    "en": "tea"
+   },
+   {
+    "char": "花",
+    "py": "huā",
+    "hanviet": "hoa",
+    "vi": "hoa",
+    "en": "flower"
+   },
+   {
+    "char": "草",
+    "py": "cǎo",
+    "hanviet": "thảo",
+    "vi": "cỏ",
+    "en": "grass"
+   },
+   {
+    "char": "药",
+    "py": "yào",
+    "hanviet": "dược",
+    "vi": "thuốc",
+    "en": "medicine"
+   },
+   {
+    "char": "苹",
+    "py": "píng",
+    "hanviet": "bình",
+    "vi": "quả táo (苹果)",
+    "en": "apple (in 苹果)"
+   }
+  ],
+  "words": [
+   {
+    "zh": "喝茶",
+    "py": "hē chá",
+    "vi": "uống trà",
+    "en": "to drink tea"
+   },
+   {
+    "zh": "苹果",
+    "py": "píng guǒ",
+    "vi": "quả táo",
+    "en": "apple"
+   },
+   {
+    "zh": "花园",
+    "py": "huā yuán",
+    "vi": "vườn hoa",
+    "en": "garden"
+   }
+  ],
+  "sentence": {
+   "zh": "你想喝茶还是喝咖啡？",
+   "py": "Nǐ xiǎng hē chá hái shi hē kā fēi?",
+   "vi": "Bạn muốn uống trà hay cà phê?",
+   "en": "Would you like tea or coffee?"
+  }
+ },
+ {
+  "no": 141,
+  "hanviet": "Hô",
+  "pinyin": "hū",
+  "name_zh": "虎字头",
+  "meaning": {
+   "vi": "vằn da hổ",
+   "en": "tiger stripes",
+   "zh": "虎皮花纹"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ đầu con hổ với hàm răng và vằn. Bộ Hô luôn nằm trên hoặc bao ngoài chữ, liên quan đến hổ và sự hung dữ.",
+   "en": "The ancient form pictured a tiger's head with fangs and stripes. It always sits on top or outside, relating to tigers and ferocity.",
+   "zh": "古字像老虎的头部、牙齿和斑纹。总在字的上部或外框，与老虎、凶猛有关。"
+  },
+  "examples": [
+   {
+    "char": "虎",
+    "py": "hǔ",
+    "hanviet": "hổ",
+    "vi": "con hổ",
+    "en": "tiger"
+   },
+   {
+    "char": "虑",
+    "py": "lǜ",
+    "hanviet": "lự",
+    "vi": "lo nghĩ",
+    "en": "to consider, to worry"
+   },
+   {
+    "char": "虚",
+    "py": "xū",
+    "hanviet": "hư",
+    "vi": "trống rỗng; giả",
+    "en": "empty; false"
+   },
+   {
+    "char": "虐",
+    "py": "nüè",
+    "hanviet": "ngược",
+    "vi": "tàn ác",
+    "en": "cruel"
+   }
+  ],
+  "words": [
+   {
+    "zh": "老虎",
+    "py": "lǎo hǔ",
+    "vi": "con hổ",
+    "en": "tiger"
+   },
+   {
+    "zh": "考虑",
+    "py": "kǎo lǜ",
+    "vi": "cân nhắc",
+    "en": "to consider"
+   },
+   {
+    "zh": "谦虚",
+    "py": "qiān xū",
+    "vi": "khiêm tốn",
+    "en": "modest"
+   }
+  ],
+  "sentence": {
+   "zh": "让我考虑一下。",
+   "py": "Ràng wǒ kǎo lǜ yí xià.",
+   "vi": "Để tôi cân nhắc một chút.",
+   "en": "Let me think about it."
+  }
+ },
+ {
+  "no": 142,
+  "hanviet": "Trùng",
+  "pinyin": "chóng",
+  "name_zh": "虫字旁",
+  "meaning": {
+   "vi": "sâu bọ",
+   "en": "insect, worm",
+   "zh": "昆虫"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ một con rắn hoặc sâu có đầu to. Chữ có bộ Trùng liên quan đến côn trùng, bò sát, các loài nhỏ như tôm, rắn.",
+   "en": "The ancient form pictured a snake or worm with a big head. Characters with 虫 relate to insects, reptiles and small creatures such as shrimps and snakes.",
+   "zh": "古字像一条大头的蛇或虫。带虫的字多与昆虫、爬行动物及虾、蛇等小动物有关。"
+  },
+  "examples": [
+   {
+    "char": "蛋",
+    "py": "dàn",
+    "hanviet": "đản",
+    "vi": "trứng",
+    "en": "egg"
+   },
+   {
+    "char": "虫",
+    "py": "chóng",
+    "hanviet": "trùng",
+    "vi": "sâu bọ",
+    "en": "insect, worm"
+   },
+   {
+    "char": "虾",
+    "py": "xiā",
+    "hanviet": "hà",
+    "vi": "con tôm",
+    "en": "shrimp"
+   },
+   {
+    "char": "蛇",
+    "py": "shé",
+    "hanviet": "xà",
+    "vi": "con rắn",
+    "en": "snake"
+   },
+   {
+    "char": "蚊",
+    "py": "wén",
+    "hanviet": "văn",
+    "vi": "con muỗi",
+    "en": "mosquito"
+   },
+   {
+    "char": "蜜",
+    "py": "mì",
+    "hanviet": "mật",
+    "vi": "mật ong",
+    "en": "honey"
+   }
+  ],
+  "words": [
+   {
+    "zh": "鸡蛋",
+    "py": "jī dàn",
+    "vi": "trứng gà",
+    "en": "egg"
+   },
+   {
+    "zh": "虫子",
+    "py": "chóng zi",
+    "vi": "con sâu",
+    "en": "insect, bug"
+   },
+   {
+    "zh": "蜂蜜",
+    "py": "fēng mì",
+    "vi": "mật ong",
+    "en": "honey"
+   }
+  ],
+  "sentence": {
+   "zh": "我早饭吃了两个鸡蛋。",
+   "py": "Wǒ zǎo fàn chī le liǎng ge jī dàn.",
+   "vi": "Bữa sáng tôi ăn hai quả trứng.",
+   "en": "I ate two eggs for breakfast."
+  }
+ },
+ {
+  "no": 143,
+  "hanviet": "Huyết",
+  "pinyin": "xuè",
+  "name_zh": "血字旁",
+  "meaning": {
+   "vi": "máu",
+   "en": "blood",
+   "zh": "血液"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ cái bát đựng máu dâng lên khi cúng tế (một chấm trên chữ 皿). Bộ Huyết liên quan đến máu; rất ít chữ thuộc bộ này.",
+   "en": "The ancient form pictured a sacrificial vessel holding blood (a dot above 皿). It relates to blood; very few characters belong to it.",
+   "zh": "古字像祭祀时器皿中盛的血（皿上加一点）。与血有关，归入此部的字很少。"
+  },
+  "examples": [
+   {
+    "char": "血",
+    "py": "xuè",
+    "hanviet": "huyết",
+    "vi": "máu",
+    "en": "blood"
+   },
+   {
+    "char": "衅",
+    "py": "xìn",
+    "hanviet": "hấn",
+    "vi": "hiềm khích, gây sự",
+    "en": "quarrel, provocation"
+   }
+  ],
+  "words": [
+   {
+    "zh": "血液",
+    "py": "xuè yè",
+    "vi": "máu, huyết dịch",
+    "en": "blood"
+   },
+   {
+    "zh": "流血",
+    "py": "liú xuè",
+    "vi": "chảy máu",
+    "en": "to bleed"
+   },
+   {
+    "zh": "挑衅",
+    "py": "tiǎo xìn",
+    "vi": "khiêu khích",
+    "en": "to provoke"
+   }
+  ],
+  "sentence": {
+   "zh": "他的手流血了。",
+   "py": "Tā de shǒu liú xuè le.",
+   "vi": "Tay anh ấy chảy máu rồi.",
+   "en": "His hand is bleeding."
+  }
+ },
+ {
+  "no": 144,
+  "hanviet": "Hành",
+  "pinyin": "xíng",
+  "name_zh": "行字旁",
+  "meaning": {
+   "vi": "đi; ngã tư đường",
+   "en": "to walk; crossroads",
+   "zh": "行走；道路"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ ngã tư đường. Chữ có bộ Hành thường kẹp phần giữa (彳 bên trái, 亍 bên phải), liên quan đến đường sá, đi lại.",
+   "en": "The ancient form pictured a crossroads. In characters it usually wraps around a middle part (彳 on the left, 亍 on the right), relating to roads and travel.",
+   "zh": "古字像十字路口。带行的字常把中间部分夹在“彳”“亍”之间，与道路、行走有关。"
+  },
+  "examples": [
+   {
+    "char": "行",
+    "py": "xíng",
+    "hanviet": "hành",
+    "vi": "đi; được",
+    "en": "to walk; OK"
+   },
+   {
+    "char": "街",
+    "py": "jiē",
+    "hanviet": "nhai",
+    "vi": "đường phố",
+    "en": "street"
+   },
+   {
+    "char": "衡",
+    "py": "héng",
+    "hanviet": "hành",
+    "vi": "cân",
+    "en": "to weigh; balance"
+   },
+   {
+    "char": "衔",
+    "py": "xián",
+    "hanviet": "hàm",
+    "vi": "ngậm; chức hàm",
+    "en": "to hold in the mouth; rank"
+   }
+  ],
+  "words": [
+   {
+    "zh": "银行",
+    "py": "yín háng",
+    "vi": "ngân hàng",
+    "en": "bank"
+   },
+   {
+    "zh": "街道",
+    "py": "jiē dào",
+    "vi": "đường phố",
+    "en": "street"
+   },
+   {
+    "zh": "平衡",
+    "py": "píng héng",
+    "vi": "cân bằng",
+    "en": "balance"
+   }
+  ],
+  "sentence": {
+   "zh": "我们去街上走走吧。",
+   "py": "Wǒ men qù jiē shang zǒu zou ba.",
+   "vi": "Chúng ta ra phố đi dạo một chút nhé.",
+   "en": "Let's take a walk in the street."
+  }
+ },
+ {
+  "no": 145,
+  "hanviet": "Y",
+  "pinyin": "yī",
+  "name_zh": "衣字旁（衤）；衣字底",
+  "meaning": {
+   "vi": "áo, quần áo",
+   "en": "clothing",
+   "zh": "衣服"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ chiếc áo có cổ và hai vạt. Khi đứng bên trái chữ viết thành 衤 (hai chấm, khác với 礻 một chấm); chữ có bộ Y liên quan đến quần áo, vải vóc.",
+   "en": "The ancient form pictured a garment with a collar and two flaps. On the left it is written 衤 (two dots, unlike 礻 with one); such characters relate to clothing and cloth.",
+   "zh": "古字像一件有领、有两襟的上衣。在左边写作“衤”（两点，与一点的“礻”不同），带此部的字多与衣服、布料有关。"
+  },
+  "examples": [
+   {
+    "char": "衣",
+    "py": "yī",
+    "hanviet": "y",
+    "vi": "áo, quần áo",
+    "en": "clothes"
+   },
+   {
+    "char": "裤",
+    "py": "kù",
+    "hanviet": "khố",
+    "vi": "quần",
+    "en": "trousers"
+   },
+   {
+    "char": "裙",
+    "py": "qún",
+    "hanviet": "quần",
+    "vi": "váy",
+    "en": "skirt"
+   },
+   {
+    "char": "被",
+    "py": "bèi",
+    "hanviet": "bị",
+    "vi": "chăn; bị (câu bị động)",
+    "en": "quilt; passive marker"
+   },
+   {
+    "char": "袜",
+    "py": "wà",
+    "hanviet": "miệt",
+    "vi": "tất",
+    "en": "sock"
+   },
+   {
+    "char": "装",
+    "py": "zhuāng",
+    "hanviet": "trang",
+    "vi": "quần áo; lắp đặt",
+    "en": "clothing; to install"
+   }
+  ],
+  "words": [
+   {
+    "zh": "衣服",
+    "py": "yī fu",
+    "vi": "quần áo",
+    "en": "clothes"
+   },
+   {
+    "zh": "裙子",
+    "py": "qún zi",
+    "vi": "cái váy",
+    "en": "skirt"
+   },
+   {
+    "zh": "被子",
+    "py": "bèi zi",
+    "vi": "cái chăn",
+    "en": "quilt"
+   }
+  ],
+  "sentence": {
+   "zh": "这件衣服很漂亮。",
+   "py": "Zhè jiàn yī fu hěn piào liang.",
+   "vi": "Bộ quần áo này rất đẹp.",
+   "en": "These clothes are very pretty."
+  }
+ },
+ {
+  "no": 146,
+  "hanviet": "Á",
+  "pinyin": "yà",
+  "name_zh": "西字头（覀）",
+  "meaning": {
+   "vi": "che, đậy",
+   "en": "to cover",
+   "zh": "覆盖"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ cái nắp đậy úp xuống. Trên đầu chữ thường viết thành 覀 hoặc giống chữ 西; chữ thuộc bộ này mang nghĩa che đậy hoặc chỉ là thành phần hình thể.",
+   "en": "The ancient form pictured a lid covering something. On top it is usually written 覀 or like 西; its characters carry the idea of covering or use it only as a shape component.",
+   "zh": "古字像向下覆盖的盖子。在字的上部常写作“覀”或像“西”，表示覆盖，或只作字形部件。"
+  },
+  "examples": [
+   {
+    "char": "要",
+    "py": "yào",
+    "hanviet": "yếu",
+    "vi": "muốn; cần",
+    "en": "to want; to need"
+   },
+   {
+    "char": "西",
+    "py": "xī",
+    "hanviet": "tây",
+    "vi": "phía tây",
+    "en": "west"
+   },
+   {
+    "char": "票",
+    "py": "piào",
+    "hanviet": "phiếu",
+    "vi": "vé",
+    "en": "ticket"
+   },
+   {
+    "char": "覆",
+    "py": "fù",
+    "hanviet": "phúc",
+    "vi": "che phủ; lật",
+    "en": "to cover; to overturn"
+   }
+  ],
+  "words": [
+   {
+    "zh": "东西",
+    "py": "dōng xi",
+    "vi": "đồ vật",
+    "en": "thing"
+   },
+   {
+    "zh": "需要",
+    "py": "xū yào",
+    "vi": "cần",
+    "en": "to need"
+   },
+   {
+    "zh": "车票",
+    "py": "chē piào",
+    "vi": "vé xe",
+    "en": "ticket"
+   }
+  ],
+  "sentence": {
+   "zh": "我要去买火车票。",
+   "py": "Wǒ yào qù mǎi huǒ chē piào.",
+   "vi": "Tôi phải đi mua vé tàu hỏa.",
+   "en": "I'm going to buy a train ticket."
+  }
+ },
+ {
+  "no": 147,
+  "hanviet": "Kiến",
+  "pinyin": "jiàn",
+  "name_zh": "见字旁",
+  "meaning": {
+   "vi": "thấy",
+   "en": "to see",
+   "zh": "看见"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ một người với con mắt to ở trên, nghĩa là nhìn thấy. Chữ có bộ Kiến liên quan đến nhìn, xem, cảm nhận; trong chữ giản thể viết thành 见.",
+   "en": "The ancient form pictured a person topped by a big eye, meaning to see. Characters with it relate to seeing, viewing and perceiving; in simplified Chinese it is written 见.",
+   "zh": "古字像一个人头上有一只大眼睛，表示看见。带此部的字多与看、观察、感知有关，简化字写作“见”。"
+  },
+  "examples": [
+   {
+    "char": "见",
+    "py": "jiàn",
+    "hanviet": "kiến",
+    "vi": "thấy, gặp",
+    "en": "to see, to meet"
+   },
+   {
+    "char": "觉",
+    "py": "jué",
+    "hanviet": "giác",
+    "vi": "cảm thấy",
+    "en": "to feel"
+   },
+   {
+    "char": "观",
+    "py": "guān",
+    "hanviet": "quan",
+    "vi": "xem",
+    "en": "to watch"
+   },
+   {
+    "char": "视",
+    "py": "shì",
+    "hanviet": "thị",
+    "vi": "nhìn",
+    "en": "to look at"
+   },
+   {
+    "char": "规",
+    "py": "guī",
+    "hanviet": "quy",
+    "vi": "quy tắc",
+    "en": "rule"
+   },
+   {
+    "char": "览",
+    "py": "lǎn",
+    "hanviet": "lãm",
+    "vi": "xem",
+    "en": "to view"
+   }
+  ],
+  "words": [
+   {
+    "zh": "再见",
+    "py": "zài jiàn",
+    "vi": "tạm biệt",
+    "en": "goodbye"
+   },
+   {
+    "zh": "觉得",
+    "py": "jué de",
+    "vi": "cảm thấy",
+    "en": "to feel, to think"
+   },
+   {
+    "zh": "电视",
+    "py": "diàn shì",
+    "vi": "tivi",
+    "en": "television"
+   }
+  ],
+  "sentence": {
+   "zh": "我觉得这个电影很好看。",
+   "py": "Wǒ jué de zhè ge diàn yǐng hěn hǎo kàn.",
+   "vi": "Tôi thấy bộ phim này rất hay.",
+   "en": "I think this film is very good."
+  }
+ },
+ {
+  "no": 148,
+  "hanviet": "Giác",
+  "pinyin": "jiǎo",
+  "name_zh": "角字旁",
+  "meaning": {
+   "vi": "sừng; góc",
+   "en": "horn; angle",
+   "zh": "兽角；角落"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ chiếc sừng thú có vân. Chữ có bộ Giác liên quan đến sừng, góc, hoặc đồ dùng bằng sừng.",
+   "en": "The ancient form pictured an animal horn with ridges. Characters with 角 relate to horns, angles and things made of horn.",
+   "zh": "古字像带纹理的兽角。带角的字多与角、角度或角制器物有关。"
+  },
+  "examples": [
+   {
+    "char": "角",
+    "py": "jiǎo",
+    "hanviet": "giác",
+    "vi": "sừng; góc; hào",
+    "en": "horn; corner; 0.1 yuan"
+   },
+   {
+    "char": "解",
+    "py": "jiě",
+    "hanviet": "giải",
+    "vi": "cởi; giải thích",
+    "en": "to untie; to explain"
+   },
+   {
+    "char": "触",
+    "py": "chù",
+    "hanviet": "xúc",
+    "vi": "chạm",
+    "en": "to touch"
+   }
+  ],
+  "words": [
+   {
+    "zh": "了解",
+    "py": "liǎo jiě",
+    "vi": "hiểu rõ",
+    "en": "to understand"
+   },
+   {
+    "zh": "解决",
+    "py": "jiě jué",
+    "vi": "giải quyết",
+    "en": "to solve"
+   },
+   {
+    "zh": "角色",
+    "py": "jué sè",
+    "vi": "vai diễn",
+    "en": "role"
+   }
+  ],
+  "sentence": {
+   "zh": "这个问题很难解决。",
+   "py": "Zhè ge wèn tí hěn nán jiě jué.",
+   "vi": "Vấn đề này rất khó giải quyết.",
+   "en": "This problem is hard to solve."
+  }
+ },
+ {
+  "no": 149,
+  "hanviet": "Ngôn",
+  "pinyin": "yán",
+  "name_zh": "言字旁；言字底；言字旁（讠）",
+  "meaning": {
+   "vi": "lời nói",
+   "en": "speech, words",
+   "zh": "言语"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ cái lưỡi thè ra khỏi miệng kèm một nét chỉ lời phát ra. Chữ có bộ Ngôn liên quan đến nói, ngôn ngữ, lời lẽ; trong chữ giản thể khi đứng bên trái viết thành 讠.",
+   "en": "The ancient form pictured a tongue coming out of a mouth with a stroke for the sound uttered. Characters with it relate to speaking, language and words; in simplified Chinese it is written 讠 on the left.",
+   "zh": "古字像舌头从口中伸出并加一画表示说出的话。带此部的字多与说话、语言有关，简化字在左边写作“讠”。"
+  },
+  "examples": [
+   {
+    "char": "说",
+    "py": "shuō",
+    "hanviet": "thuyết",
+    "vi": "nói",
+    "en": "to speak"
+   },
+   {
+    "char": "话",
+    "py": "huà",
+    "hanviet": "thoại",
+    "vi": "lời nói",
+    "en": "speech, words"
+   },
+   {
+    "char": "请",
+    "py": "qǐng",
+    "hanviet": "thỉnh",
+    "vi": "mời; xin",
+    "en": "to invite; please"
+   },
+   {
+    "char": "谢",
+    "py": "xiè",
+    "hanviet": "tạ",
+    "vi": "cảm ơn",
+    "en": "to thank"
+   },
+   {
+    "char": "认",
+    "py": "rèn",
+    "hanviet": "nhận",
+    "vi": "nhận biết",
+    "en": "to recognise"
+   },
+   {
+    "char": "语",
+    "py": "yǔ",
+    "hanviet": "ngữ",
+    "vi": "ngôn ngữ",
+    "en": "language"
+   }
+  ],
+  "words": [
+   {
+    "zh": "语言",
+    "py": "yǔ yán",
+    "vi": "ngôn ngữ",
+    "en": "language"
+   },
+   {
+    "zh": "认识",
+    "py": "rèn shi",
+    "vi": "quen biết",
+    "en": "to know (sb.)"
+   },
+   {
+    "zh": "谢谢",
+    "py": "xiè xie",
+    "vi": "cảm ơn",
+    "en": "thank you"
+   }
+  ],
+  "sentence": {
+   "zh": "请你再说一遍。",
+   "py": "Qǐng nǐ zài shuō yí biàn.",
+   "vi": "Bạn vui lòng nói lại một lần nữa.",
+   "en": "Please say it again."
+  }
+ },
+ {
+  "no": 150,
+  "hanviet": "Cốc",
+  "pinyin": "gǔ",
+  "name_zh": "谷字旁",
+  "meaning": {
+   "vi": "khe núi, thung lũng",
+   "en": "valley",
+   "zh": "山谷"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ dòng nước chảy ra từ khe núi. Bộ Cốc liên quan đến thung lũng, khe núi; trong chữ giản thể 谷 còn dùng thay cho 穀 (thóc lúa). Rất ít chữ thuộc bộ này.",
+   "en": "The ancient form pictured water flowing out of a mountain gap. It relates to valleys and ravines; in simplified Chinese 谷 also replaces 穀 (grain). Very few characters belong to it.",
+   "zh": "古字像水从山口流出。与山谷有关；简化字中“谷”也代替“穀”（谷物）。归入此部的字很少。"
+  },
+  "examples": [
+   {
+    "char": "谷",
+    "py": "gǔ",
+    "hanviet": "cốc",
+    "vi": "thung lũng; thóc",
+    "en": "valley; grain"
+   },
+   {
+    "char": "豁",
+    "py": "huò",
+    "hanviet": "khoát",
+    "vi": "rộng mở, thông suốt",
+    "en": "open, clear"
+   }
+  ],
+  "words": [
+   {
+    "zh": "山谷",
+    "py": "shān gǔ",
+    "vi": "thung lũng",
+    "en": "valley"
+   },
+   {
+    "zh": "稻谷",
+    "py": "dào gǔ",
+    "vi": "thóc lúa",
+    "en": "paddy, unhusked rice"
+   },
+   {
+    "zh": "豁达",
+    "py": "huò dá",
+    "vi": "khoáng đạt, rộng lượng",
+    "en": "open-minded"
+   }
+  ],
+  "sentence": {
+   "zh": "山谷里很安静。",
+   "py": "Shān gǔ lǐ hěn ān jìng.",
+   "vi": "Trong thung lũng rất yên tĩnh.",
+   "en": "It is very quiet in the valley."
+  }
+ },
+ {
+  "no": 151,
+  "hanviet": "Đậu",
+  "pinyin": "dòu",
+  "name_zh": "豆字旁",
+  "meaning": {
+   "vi": "hạt đậu; bát có chân",
+   "en": "bean; ritual vessel",
+   "zh": "豆子；古代食器"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ cái bát cao chân dùng đựng thức ăn khi cúng tế; về sau mượn để chỉ hạt đậu. Chữ có bộ Đậu liên quan đến các loại đậu.",
+   "en": "The ancient form pictured a tall-footed food vessel used in rites; it was later borrowed for “bean”. Characters with 豆 relate to beans and pulses.",
+   "zh": "古字像一种高脚的盛食器，后借指豆子。带豆的字多与豆类有关。"
+  },
+  "examples": [
+   {
+    "char": "豆",
+    "py": "dòu",
+    "hanviet": "đậu",
+    "vi": "hạt đậu",
+    "en": "bean"
+   },
+   {
+    "char": "豌",
+    "py": "wān",
+    "hanviet": "oản",
+    "vi": "đậu Hà Lan",
+    "en": "pea"
+   },
+   {
+    "char": "豉",
+    "py": "chǐ",
+    "hanviet": "thị",
+    "vi": "đậu xị (đậu lên men)",
+    "en": "fermented black bean"
+   }
+  ],
+  "words": [
+   {
+    "zh": "土豆",
+    "py": "tǔ dòu",
+    "vi": "khoai tây",
+    "en": "potato"
+   },
+   {
+    "zh": "豆腐",
+    "py": "dòu fu",
+    "vi": "đậu phụ",
+    "en": "tofu"
+   },
+   {
+    "zh": "豌豆",
+    "py": "wān dòu",
+    "vi": "đậu Hà Lan",
+    "en": "pea"
+   }
+  ],
+  "sentence": {
+   "zh": "我很喜欢吃豆腐。",
+   "py": "Wǒ hěn xǐ huan chī dòu fu.",
+   "vi": "Tôi rất thích ăn đậu phụ.",
+   "en": "I really like eating tofu."
+  }
+ },
+ {
+  "no": 152,
+  "hanviet": "Thỉ",
+  "pinyin": "shǐ",
+  "name_zh": "豕字旁",
+  "meaning": {
+   "vi": "con lợn",
+   "en": "pig, swine",
+   "zh": "猪"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ con lợn với bụng to, chân ngắn và cái đuôi. Chữ có bộ Thỉ liên quan đến lợn và một số loài thú lớn; nhiều chữ chỉ lợn nay dùng bộ 犭 (như 猪).",
+   "en": "The ancient form pictured a pig with a big belly, short legs and a tail. It relates to pigs and some large animals; many pig characters now use 犭 instead (e.g. 猪).",
+   "zh": "古字像一头大肚、短腿、有尾巴的猪。与猪及一些大型野兽有关；许多表示猪的字现在改用“犭”（如猪）。"
+  },
+  "examples": [
+   {
+    "char": "象",
+    "py": "xiàng",
+    "hanviet": "tượng",
+    "vi": "con voi; hình ảnh",
+    "en": "elephant; image"
+   },
+   {
+    "char": "豪",
+    "py": "háo",
+    "hanviet": "hào",
+    "vi": "hào kiệt; xa hoa",
+    "en": "heroic; luxurious"
+   },
+   {
+    "char": "豫",
+    "py": "yù",
+    "hanviet": "dự",
+    "vi": "do dự; vui",
+    "en": "hesitant; happy"
+   },
+   {
+    "char": "豚",
+    "py": "tún",
+    "hanviet": "đồn",
+    "vi": "lợn con",
+    "en": "piglet"
+   }
+  ],
+  "words": [
+   {
+    "zh": "大象",
+    "py": "dà xiàng",
+    "vi": "con voi",
+    "en": "elephant"
+   },
+   {
+    "zh": "自豪",
+    "py": "zì háo",
+    "vi": "tự hào",
+    "en": "proud"
+   },
+   {
+    "zh": "犹豫",
+    "py": "yóu yù",
+    "vi": "do dự",
+    "en": "to hesitate"
+   }
+  ],
+  "sentence": {
+   "zh": "我为你感到自豪。",
+   "py": "Wǒ wèi nǐ gǎn dào zì háo.",
+   "vi": "Tôi cảm thấy tự hào về bạn.",
+   "en": "I'm proud of you."
+  }
+ },
+ {
+  "no": 153,
+  "hanviet": "Trãi",
+  "pinyin": "zhì",
+  "name_zh": "豸字旁",
+  "meaning": {
+   "vi": "loài thú rình mồi",
+   "en": "crouching beast of prey",
+   "zh": "长脊猛兽"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ con thú lưng dài đang rình vồ mồi. Chữ có bộ Trãi thường chỉ các loài thú họ mèo, chồn như báo, điêu.",
+   "en": "The ancient form pictured a long-backed beast crouching to pounce. Characters with 豸 usually name cat- and weasel-like animals such as leopards and martens.",
+   "zh": "古字像一只长脊、伺机扑食的野兽。带豸的字多指豹、貂等猫科、鼬科动物。"
+  },
+  "examples": [
+   {
+    "char": "貌",
+    "py": "mào",
+    "hanviet": "mạo",
+    "vi": "dáng vẻ",
+    "en": "appearance"
+   },
+   {
+    "char": "豹",
+    "py": "bào",
+    "hanviet": "báo",
+    "vi": "con báo",
+    "en": "leopard"
+   },
+   {
+    "char": "貂",
+    "py": "diāo",
+    "hanviet": "điêu",
+    "vi": "con chồn điêu",
+    "en": "marten"
+   },
+   {
+    "char": "豺",
+    "py": "chái",
+    "hanviet": "sài",
+    "vi": "chó sói rừng",
+    "en": "jackal"
+   }
+  ],
+  "words": [
+   {
+    "zh": "礼貌",
+    "py": "lǐ mào",
+    "vi": "lễ phép",
+    "en": "polite; manners"
+   },
+   {
+    "zh": "外貌",
+    "py": "wài mào",
+    "vi": "diện mạo",
+    "en": "appearance"
+   },
+   {
+    "zh": "豹子",
+    "py": "bào zi",
+    "vi": "con báo",
+    "en": "leopard"
+   }
+  ],
+  "sentence": {
+   "zh": "这个孩子很有礼貌。",
+   "py": "Zhè ge hái zi hěn yǒu lǐ mào.",
+   "vi": "Đứa trẻ này rất lễ phép.",
+   "en": "This child is very polite."
+  }
+ },
+ {
+  "no": 154,
+  "hanviet": "Bối",
+  "pinyin": "bèi",
+  "name_zh": "贝字旁",
+  "meaning": {
+   "vi": "vỏ sò; tiền của",
+   "en": "shell; money, treasure",
+   "zh": "贝壳；钱财"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ vỏ ốc tiền (bối) mà người xưa dùng làm tiền. Chữ có bộ Bối liên quan đến tiền bạc, buôn bán, của cải; trong chữ giản thể viết thành 贝.",
+   "en": "The ancient form pictured a cowrie shell, once used as money. Characters with it relate to money, trade and wealth; in simplified Chinese it is written 贝.",
+   "zh": "古字像古人当作货币的贝壳。带此部的字多与钱财、买卖有关，简化字写作“贝”。"
+  },
+  "examples": [
+   {
+    "char": "贵",
+    "py": "guì",
+    "hanviet": "quý",
+    "vi": "đắt; quý",
+    "en": "expensive; noble"
+   },
+   {
+    "char": "费",
+    "py": "fèi",
+    "hanviet": "phí",
+    "vi": "chi phí",
+    "en": "fee; to spend"
+   },
+   {
+    "char": "货",
+    "py": "huò",
+    "hanviet": "hóa",
+    "vi": "hàng hóa",
+    "en": "goods"
+   },
+   {
+    "char": "购",
+    "py": "gòu",
+    "hanviet": "cấu",
+    "vi": "mua",
+    "en": "to buy"
+   },
+   {
+    "char": "贺",
+    "py": "hè",
+    "hanviet": "hạ",
+    "vi": "chúc mừng",
+    "en": "to congratulate"
+   },
+   {
+    "char": "贝",
+    "py": "bèi",
+    "hanviet": "bối",
+    "vi": "vỏ sò",
+    "en": "shell"
+   }
+  ],
+  "words": [
+   {
+    "zh": "免费",
+    "py": "miǎn fèi",
+    "vi": "miễn phí",
+    "en": "free of charge"
+   },
+   {
+    "zh": "购物",
+    "py": "gòu wù",
+    "vi": "mua sắm",
+    "en": "shopping"
+   },
+   {
+    "zh": "宝贝",
+    "py": "bǎo bèi",
+    "vi": "bảo bối; cục cưng",
+    "en": "treasure; darling"
+   }
+  ],
+  "sentence": {
+   "zh": "这件衣服太贵了。",
+   "py": "Zhè jiàn yī fu tài guì le.",
+   "vi": "Bộ quần áo này đắt quá.",
+   "en": "This piece of clothing is too expensive."
+  }
+ },
+ {
+  "no": 155,
+  "hanviet": "Xích",
+  "pinyin": "chì",
+  "name_zh": "赤字旁",
+  "meaning": {
+   "vi": "màu đỏ",
+   "en": "red",
+   "zh": "红色"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ một người đứng trên ngọn lửa lớn (大 + 火), gợi màu đỏ rực. Bộ Xích mang nghĩa màu đỏ, trần trụi; rất ít chữ thuộc bộ này.",
+   "en": "The ancient form pictured a person above a big fire (大 + 火), suggesting fiery red. It means red or bare; very few characters belong to it.",
+   "zh": "古字由“大”和“火”组成，像人在大火上，表示火红色。表示红色、光着，归入此部的字很少。"
+  },
+  "examples": [
+   {
+    "char": "赤",
+    "py": "chì",
+    "hanviet": "xích",
+    "vi": "màu đỏ; trần",
+    "en": "red; bare"
+   },
+   {
+    "char": "赫",
+    "py": "hè",
+    "hanviet": "hách",
+    "vi": "hiển hách",
+    "en": "conspicuous, grand"
+   },
+   {
+    "char": "赦",
+    "py": "shè",
+    "hanviet": "xá",
+    "vi": "tha tội",
+    "en": "to pardon"
+   }
+  ],
+  "words": [
+   {
+    "zh": "赤道",
+    "py": "chì dào",
+    "vi": "xích đạo",
+    "en": "equator"
+   },
+   {
+    "zh": "赤字",
+    "py": "chì zì",
+    "vi": "thâm hụt",
+    "en": "deficit"
+   },
+   {
+    "zh": "显赫",
+    "py": "xiǎn hè",
+    "vi": "hiển hách",
+    "en": "illustrious"
+   }
+  ],
+  "sentence": {
+   "zh": "新加坡离赤道很近。",
+   "py": "Xīn jiā pō lí chì dào hěn jìn.",
+   "vi": "Singapore rất gần xích đạo.",
+   "en": "Singapore is very close to the equator."
+  }
+ },
+ {
+  "no": 156,
+  "hanviet": "Tẩu",
+  "pinyin": "zǒu",
+  "name_zh": "走字旁",
+  "meaning": {
+   "vi": "chạy, đi",
+   "en": "to walk, to run",
+   "zh": "行走；奔跑"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ người vung tay chạy ở trên và bàn chân ở dưới. Nghĩa gốc là chạy, nay là đi; chữ có bộ Tẩu liên quan đến đi, chạy, vượt.",
+   "en": "The ancient form pictured a person swinging their arms above a foot. It originally meant to run and now means to walk; its characters relate to going, running and overtaking.",
+   "zh": "古字上像摆臂奔跑的人，下像一只脚。本义是跑，现在指走；带走的字多与行走、奔跑、超越有关。"
+  },
+  "examples": [
+   {
+    "char": "走",
+    "py": "zǒu",
+    "hanviet": "tẩu",
+    "vi": "đi",
+    "en": "to walk"
+   },
+   {
+    "char": "起",
+    "py": "qǐ",
+    "hanviet": "khởi",
+    "vi": "dậy; bắt đầu",
+    "en": "to rise; to start"
+   },
+   {
+    "char": "越",
+    "py": "yuè",
+    "hanviet": "việt",
+    "vi": "vượt; càng",
+    "en": "to cross; the more"
+   },
+   {
+    "char": "超",
+    "py": "chāo",
+    "hanviet": "siêu",
+    "vi": "vượt qua",
+    "en": "to surpass"
+   },
+   {
+    "char": "趣",
+    "py": "qù",
+    "hanviet": "thú",
+    "vi": "thú vị",
+    "en": "interest"
+   },
+   {
+    "char": "赶",
+    "py": "gǎn",
+    "hanviet": "cản",
+    "vi": "đuổi; vội",
+    "en": "to chase; to hurry"
+   }
+  ],
+  "words": [
+   {
+    "zh": "起床",
+    "py": "qǐ chuáng",
+    "vi": "thức dậy",
+    "en": "to get up"
+   },
+   {
+    "zh": "超市",
+    "py": "chāo shì",
+    "vi": "siêu thị",
+    "en": "supermarket"
+   },
+   {
+    "zh": "有趣",
+    "py": "yǒu qù",
+    "vi": "thú vị",
+    "en": "interesting"
+   }
+  ],
+  "sentence": {
+   "zh": "我每天七点起床。",
+   "py": "Wǒ měi tiān qī diǎn qǐ chuáng.",
+   "vi": "Mỗi ngày tôi dậy lúc bảy giờ.",
+   "en": "I get up at seven every day."
+  }
+ },
+ {
+  "no": 157,
+  "hanviet": "Túc",
+  "pinyin": "zú",
+  "name_zh": "足字旁（⻊）",
+  "meaning": {
+   "vi": "chân",
+   "en": "foot",
+   "zh": "脚"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ bắp chân và bàn chân. Khi đứng bên trái chữ viết thành ⻊; chữ có bộ Túc liên quan đến chân và các động tác chạy, nhảy, đá.",
+   "en": "The ancient form pictured the leg and foot. On the left it is written ⻊; such characters relate to feet and actions like running, jumping and kicking.",
+   "zh": "古字像小腿和脚。在左边写作“⻊”，带此部的字多与脚及跑、跳、踢等动作有关。"
+  },
+  "examples": [
+   {
+    "char": "跑",
+    "py": "pǎo",
+    "hanviet": "bào",
+    "vi": "chạy",
+    "en": "to run"
+   },
+   {
+    "char": "跟",
+    "py": "gēn",
+    "hanviet": "căn",
+    "vi": "theo; với",
+    "en": "to follow; with"
+   },
+   {
+    "char": "路",
+    "py": "lù",
+    "hanviet": "lộ",
+    "vi": "đường",
+    "en": "road"
+   },
+   {
+    "char": "跳",
+    "py": "tiào",
+    "hanviet": "khiêu",
+    "vi": "nhảy",
+    "en": "to jump"
+   },
+   {
+    "char": "踢",
+    "py": "tī",
+    "hanviet": "dịch",
+    "vi": "đá",
+    "en": "to kick"
+   },
+   {
+    "char": "足",
+    "py": "zú",
+    "hanviet": "túc",
+    "vi": "chân; đủ",
+    "en": "foot; enough"
+   }
+  ],
+  "words": [
+   {
+    "zh": "跑步",
+    "py": "pǎo bù",
+    "vi": "chạy bộ",
+    "en": "to jog"
+   },
+   {
+    "zh": "足球",
+    "py": "zú qiú",
+    "vi": "bóng đá",
+    "en": "football"
+   },
+   {
+    "zh": "走路",
+    "py": "zǒu lù",
+    "vi": "đi bộ",
+    "en": "to walk"
+   }
+  ],
+  "sentence": {
+   "zh": "我们一起去踢足球吧。",
+   "py": "Wǒ men yì qǐ qù tī zú qiú ba.",
+   "vi": "Chúng ta cùng đi đá bóng nhé.",
+   "en": "Let's go and play football together."
+  }
+ },
+ {
+  "no": 158,
+  "hanviet": "Thân",
+  "pinyin": "shēn",
+  "name_zh": "身字旁",
+  "meaning": {
+   "vi": "thân thể",
+   "en": "body",
+   "zh": "身体"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ một người bụng to (người mang thai), từ đó chỉ thân mình. Chữ có bộ Thân liên quan đến cơ thể và tư thế như nằm, cúi, trốn.",
+   "en": "The ancient form pictured a person with a big belly (a pregnant woman), hence “body”. Characters with 身 relate to the body and postures such as lying, bowing and hiding.",
+   "zh": "古字像一个腹部隆起的人（孕妇），引申为身体。带身的字多与身体及躺、躬、躲等姿态有关。"
+  },
+  "examples": [
+   {
+    "char": "身",
+    "py": "shēn",
+    "hanviet": "thân",
+    "vi": "thân thể",
+    "en": "body"
+   },
+   {
+    "char": "躺",
+    "py": "tǎng",
+    "hanviet": "thảng",
+    "vi": "nằm",
+    "en": "to lie down"
+   },
+   {
+    "char": "躲",
+    "py": "duǒ",
+    "hanviet": "đóa",
+    "vi": "trốn, tránh",
+    "en": "to hide, to dodge"
+   },
+   {
+    "char": "躬",
+    "py": "gōng",
+    "hanviet": "cung",
+    "vi": "cúi mình",
+    "en": "to bow"
+   }
+  ],
+  "words": [
+   {
+    "zh": "身体",
+    "py": "shēn tǐ",
+    "vi": "thân thể, sức khỏe",
+    "en": "body; health"
+   },
+   {
+    "zh": "躲藏",
+    "py": "duǒ cáng",
+    "vi": "ẩn nấp",
+    "en": "to hide"
+   },
+   {
+    "zh": "鞠躬",
+    "py": "jū gōng",
+    "vi": "cúi chào",
+    "en": "to bow"
+   }
+  ],
+  "sentence": {
+   "zh": "祝你身体健康！",
+   "py": "Zhù nǐ shēn tǐ jiàn kāng!",
+   "vi": "Chúc bạn sức khỏe dồi dào!",
+   "en": "Wishing you good health!"
+  }
+ },
+ {
+  "no": 159,
+  "hanviet": "Xa",
+  "pinyin": "chē",
+  "name_zh": "车字旁",
+  "meaning": {
+   "vi": "xe",
+   "en": "vehicle, cart",
+   "zh": "车辆"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ cỗ xe nhìn từ trên xuống với thùng xe, trục và hai bánh. Chữ có bộ Xa liên quan đến xe cộ, bánh xe, vận chuyển; trong chữ giản thể viết thành 车.",
+   "en": "The ancient form pictured a cart seen from above, with its box, axle and two wheels. Characters with it relate to vehicles, wheels and transport; in simplified Chinese it is written 车.",
+   "zh": "古字像从上往下看的车子，有车厢、车轴和两个轮子。带此部的字多与车辆、车轮、运输有关，简化字写作“车”。"
+  },
+  "examples": [
+   {
+    "char": "车",
+    "py": "chē",
+    "hanviet": "xa",
+    "vi": "xe",
+    "en": "vehicle"
+   },
+   {
+    "char": "辆",
+    "py": "liàng",
+    "hanviet": "lượng",
+    "vi": "chiếc (lượng từ cho xe)",
+    "en": "measure word for vehicles"
+   },
+   {
+    "char": "轻",
+    "py": "qīng",
+    "hanviet": "khinh",
+    "vi": "nhẹ",
+    "en": "light"
+   },
+   {
+    "char": "较",
+    "py": "jiào",
+    "hanviet": "giảo",
+    "vi": "so sánh; khá",
+    "en": "to compare; relatively"
+   },
+   {
+    "char": "输",
+    "py": "shū",
+    "hanviet": "thâu",
+    "vi": "thua; vận chuyển",
+    "en": "to lose; to transport"
+   },
+   {
+    "char": "轮",
+    "py": "lún",
+    "hanviet": "luân",
+    "vi": "bánh xe; lượt",
+    "en": "wheel; turn"
+   }
+  ],
+  "words": [
+   {
+    "zh": "出租车",
+    "py": "chū zū chē",
+    "vi": "xe taxi",
+    "en": "taxi"
+   },
+   {
+    "zh": "比较",
+    "py": "bǐ jiào",
+    "vi": "so sánh; khá",
+    "en": "to compare; fairly"
+   },
+   {
+    "zh": "年轻",
+    "py": "nián qīng",
+    "vi": "trẻ",
+    "en": "young"
+   }
+  ],
+  "sentence": {
+   "zh": "他是坐出租车来的。",
+   "py": "Tā shì zuò chū zū chē lái de.",
+   "vi": "Anh ấy đến bằng taxi.",
+   "en": "He came by taxi."
+  }
+ },
+ {
+  "no": 160,
+  "hanviet": "Tân",
+  "pinyin": "xīn",
+  "name_zh": "辛字旁",
+  "meaning": {
+   "vi": "cay; vất vả",
+   "en": "pungent; hardship",
+   "zh": "辣；辛苦"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ một con dao khắc dùng để thích chữ lên mặt tội nhân, gợi nghĩa đau đớn, cay đắng. Chữ có bộ Tân liên quan đến tội lỗi, khổ sở, vị cay.",
+   "en": "The ancient form pictured a carving knife used to tattoo criminals, suggesting pain and bitterness. Characters with 辛 relate to crime, hardship and spicy taste.",
+   "zh": "古字像一种给罪人刺字用的刻刀，表示痛苦、辛辣。带辛的字多与罪过、辛苦、辣味有关。"
+  },
+  "examples": [
+   {
+    "char": "辣",
+    "py": "là",
+    "hanviet": "lạt",
+    "vi": "cay",
+    "en": "spicy"
+   },
+   {
+    "char": "辛",
+    "py": "xīn",
+    "hanviet": "tân",
+    "vi": "cay; vất vả",
+    "en": "pungent; hard"
+   },
+   {
+    "char": "辞",
+    "py": "cí",
+    "hanviet": "từ",
+    "vi": "từ biệt; lời văn",
+    "en": "to resign; words"
+   },
+   {
+    "char": "辩",
+    "py": "biàn",
+    "hanviet": "biện",
+    "vi": "tranh luận",
+    "en": "to debate"
+   },
+   {
+    "char": "辨",
+    "py": "biàn",
+    "hanviet": "biện",
+    "vi": "phân biệt",
+    "en": "to distinguish"
+   }
+  ],
+  "words": [
+   {
+    "zh": "辛苦",
+    "py": "xīn kǔ",
+    "vi": "vất vả",
+    "en": "hard, toilsome"
+   },
+   {
+    "zh": "辞职",
+    "py": "cí zhí",
+    "vi": "từ chức",
+    "en": "to resign"
+   },
+   {
+    "zh": "辣椒",
+    "py": "là jiāo",
+    "vi": "quả ớt",
+    "en": "chili pepper"
+   }
+  ],
+  "sentence": {
+   "zh": "这道菜太辣了。",
+   "py": "Zhè dào cài tài là le.",
+   "vi": "Món này cay quá.",
+   "en": "This dish is too spicy."
+  }
+ },
+ {
+  "no": 161,
+  "hanviet": "Thần",
+  "pinyin": "chén",
+  "name_zh": "辰字旁",
+  "meaning": {
+   "vi": "thời gian; chi Thìn",
+   "en": "time; 5th Earthly Branch",
+   "zh": "时辰；地支第五位"
+  },
+  "explain": {
+   "vi": "Hình cổ vẽ một công cụ làm nông bằng vỏ sò lớn; sau mượn chỉ thời gian và chi Thìn. Bộ này rất ít chữ; chữ phồn thể 農 (giản thể 农) vốn thuộc bộ này.",
+   "en": "The ancient form pictured a farming tool made from a large shell; it was later borrowed for time and the 5th Earthly Branch. Very few characters belong to it; traditional 農 (simplified 农) was one.",
+   "zh": "古字像用大蚌壳做的农具，后借指时间和地支第五位。归入此部的字很少，繁体“農”（简化为农）原属此部。"
+  },
+  "examples": [
+   {
+    "char": "辰",
+    "py": "chén",
+    "hanviet": "thần",
+    "vi": "giờ; chi Thìn",
+    "en": "time; 5th Earthly Branch"
+   },
+   {
+    "char": "辱",
+    "py": "rǔ",
+    "hanviet": "nhục",
+    "vi": "nhục nhã",
+    "en": "disgrace, to insult"
+   }
+  ],
+  "words": [
+   {
+    "zh": "生辰",
+    "py": "shēng chén",
+    "vi": "ngày sinh",
+    "en": "birthday (formal)"
+   },
+   {
+    "zh": "侮辱",
+    "py": "wǔ rǔ",
+    "vi": "sỉ nhục",
+    "en": "to insult"
+   },
+   {
+    "zh": "耻辱",
+    "py": "chǐ rǔ",
+    "vi": "sự nhục nhã",
+    "en": "shame, humiliation"
+   }
+  ],
+  "sentence": {
+   "zh": "他觉得这是一种侮辱。",
+   "py": "Tā jué de zhè shì yì zhǒng wǔ rǔ.",
+   "vi": "Anh ấy cảm thấy đây là một sự sỉ nhục.",
+   "en": "He felt it was an insult."
+  }
+ },
+ {
+  "no": 162,
+  "hanviet": "Sước",
+  "pinyin": "chuò",
+  "name_zh": "走之底（辶）",
+  "meaning": {
+   "vi": "chợt đi chợt dừng",
+   "en": "to walk, to go",
+   "zh": "走走停停"
+  },
+  "explain": {
+   "vi": "Hình cổ ghép ngã tư đường (彳) với bàn chân (止), chỉ việc đi lại. Trong chữ viết thành 辶 nằm bao bên trái và dưới; chữ có bộ Sước liên quan đến đi, đến, xa gần.",
+   "en": "The ancient form combined a road (彳) with a foot (止), meaning to go. In characters it is written 辶 wrapping the left and bottom; such characters relate to going, arriving and distance.",
+   "zh": "古字由“彳”（道路）和“止”（脚）组成，表示行走。在字中写作“辶”，包在左下方，带此部的字多与行走、到达、远近有关。"
+  },
+  "examples": [
+   {
+    "char": "这",
+    "py": "zhè",
+    "hanviet": "giá",
+    "vi": "này",
+    "en": "this"
+   },
+   {
+    "char": "还",
+    "py": "hái",
+    "hanviet": "hoàn",
+    "vi": "vẫn, còn",
+    "en": "still, also"
+   },
+   {
+    "char": "过",
+    "py": "guò",
+    "hanviet": "quá",
+    "vi": "qua",
+    "en": "to pass"
+   },
+   {
+    "char": "进",
+    "py": "jìn",
+    "hanviet": "tiến",
+    "vi": "vào",
+    "en": "to enter"
+   },
+   {
+    "char": "近",
+    "py": "jìn",
+    "hanviet": "cận",
+    "vi": "gần",
+    "en": "near"
+   },
+   {
+    "char": "远",
+    "py": "yuǎn",
+    "hanviet": "viễn",
+    "vi": "xa",
+    "en": "far"
+   }
+  ],
+  "words": [
+   {
+    "zh": "进来",
+    "py": "jìn lái",
+    "vi": "đi vào",
+    "en": "to come in"
+   },
+   {
+    "zh": "过去",
+    "py": "guò qù",
+    "vi": "quá khứ; đi qua",
+    "en": "the past; to go over"
+   },
+   {
+    "zh": "附近",
+    "py": "fù jìn",
+    "vi": "gần đây",
+    "en": "nearby"
+   }
+  ],
+  "sentence": {
+   "zh": "我家离学校很近。",
+   "py": "Wǒ jiā lí xué xiào hěn jìn.",
+   "vi": "Nhà tôi rất gần trường.",
+   "en": "My home is very close to school."
+  }
+ }
+]

@@ -176,3 +176,10 @@ export function guideSvg(data, i, size, padding) {
     <circle cx="${sx.toFixed(1)}" cy="${sy.toFixed(1)}" r="${r.toFixed(1)}" class="g-dot"/>
     <text x="${sx.toFixed(1)}" y="${(sy + r * 0.38).toFixed(1)}" text-anchor="middle" class="g-num" font-size="${(r * 1.1).toFixed(1)}">${i + 1}</text>`;
 }
+
+// Small static picture of a character with its radical strokes in red (uses hanzi-writer-data radStrokes).
+export function radicalSvg(data, color = 'var(--red)') {
+  const rad = new Set(data.radStrokes || []);
+  const paths = data.strokes.map((d, i) => `<path d="${d}" fill="${rad.has(i) ? color : 'var(--ink)'}"/>`).join('');
+  return `<svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0,900) scale(1,-1)">${paths}</g></svg>`;
+}
