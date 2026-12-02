@@ -67,6 +67,12 @@ for p, lst in cands.items():
 # extra drills: tone sandhi and contrast pairs (text -> audio key)
 EXTRA = ["你好", "很好", "老虎", "水果", "不是", "不要", "不对", "不好", "不来", "一样", "一定", "一起", "一天", "一年",
          "妈妈", "爸爸", "朋友", "东西", "谢谢", "学生", "老师", "中国", "汉字", "电话", "飞机"]
+# example words of the initials / finals tables and the review list (renderer/pinyin_info.js, `w: '...'`)
+import re
+INFO = io.open(os.path.join(ROOT, "renderer", "pinyin_info.js"), encoding="utf-8").read()
+for w in re.findall(r"(?<![a-z])w: '([^']+)'", INFO):
+    if w not in EXTRA:
+        EXTRA.append(w)
 json.dump({"initials": INITIALS, "finals": FINALS, "cells": cells, "extra": {w: key(w) for w in EXTRA}},
           io.open(os.path.join(D, "pinyin.json"), "w", encoding="utf-8"), ensure_ascii=False)
 n = sum(len(c["t"]) for c in cells.values())

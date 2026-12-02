@@ -1,7 +1,7 @@
 // Pronunciation page: tones, initials, finals, tone sandhi, listening drill and the full syllable chart.
 import { t, tt, getLang, getPair } from './i18n.js';
 import { speak, stopAudio } from './audio.js';
-import { TONES, TONE_EX, INITIALS, FINALS, SANDHI, markTone } from './pinyin_info.js';
+import { TONES, TONE_EX, INITIALS, FINALS, PRACTICE, SANDHI, markTone, baseSyllable } from './pinyin_info.js';
 
 const $ = (s, r = document) => r.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -36,6 +36,42 @@ function contourSvg(c, n) {
   return `<svg viewBox="0 0 ${W} ${H}" class="tone-curve t${n}">${grid}
     <polyline points="${pts}" class="tc-line"/><circle cx="${xs[last]}" cy="${y(c[last])}" r="5" class="tc-dot"/></svg>`;
 }
+// language used for the "≈ sounds like" line: Vietnamese / English (none for the Chinese-only view)
+function likeLang() {
+  const pair = getPair(); if (pair) return pair;
+  const l = getLang(); return l === 'zh' ? '' : l;
+}
+// "hǎo" -> 3, "me" -> 0 (neutral tone)
+function toneOf(syl) {
+  const d = String(syl).normalize('NFD');
+  return d.includes('\u0304') ? 1 : d.includes('\u0301') ? 2 : d.includes('\u030C') ? 3 : d.includes('\u0300') ? 4 : 0;
+}
+// one row of the initials / finals tables: sound (+ its syllable) | how to say it | example word
+function soundRow(it, P) {
+  const x = lookup(it.ex);
+  const ll = likeLang();
+  const tag = it.spell ? `<span class="pyt-tag spell">${tt('pySpellTag')}</span>`
+    : it.asp === 0 ? `<span class="pyt-tag unasp">${tt('pyUnasp')}</span>`
+    : it.asp === 1 ? `<span class="pyt-tag asp">${tt('pyAsp')}</span>` : '';
+  return `<div class="pyt-row">
+    <div class="pyt-sound">
+      <button class="pyt-letter" data-say="${esc(x?.char || '')}" data-key="${esc(x?.key || '')}" title="${esc(x ? markTone(x.syl, x.tone) : '')}">
+        <b>${esc(it.k)}</b><span class="pyt-spk">🔊</span></button>
+      <small class="muted">${x ? markTone(x.syl, x.tone) : ''} <span class="cjk">${esc(x?.char || '')}</span></small>${tag}
+    </div>
+    <div class="pyt-how">${note(it.how)}${ll && it.like?.[ll] ? `<div class="pyt-like">≈ ${esc(it.like[ll])}</div>` : ''}</div>
+    <div class="pyt-ex">
+      <button class="pyt-word" data-say="${esc(it.w)}" data-key="${esc(P.extra[it.w] || '')}"><span class="cjk">${esc(it.w)}</span><span class="pyt-spk">🔊</span></button>
+      <div><span class="pyt-py">/${esc(it.wp)}/</span> <span>${esc(it.m.vi)}</span> <span class="muted">· ${esc(it.m.en)}</span></div>
+    </div>
+  </div>`;
+}
+function soundTable(items, P, id) {
+  return `<div class="pyt" id="${id}">
+    <div class="pyt-row pyt-head"><div>${tt('pyColSound')}</div><div>${tt('pyColHow')}</div><div>${tt('pyColEx')}</div></div>
+    ${items.map(it => soundRow(it, P)).join('')}
+  </div>`;
+}
 function sayBtn(text, key, label, cls = '') {
   return `<button class="py-say ${cls}" data-say="${esc(text)}" data-key="${esc(key || '')}">${label}</button>`;
 }
@@ -53,23 +89,38 @@ export async function renderPinyin(v, focus) {
       <div class="tone-tip">${note(tn.tip)}</div>
     </div>`;
   }).join('');
-  const initTiles = INITIALS.map(it => {
-    const x = lookup(it.ex);
-    return `<div class="py-tile" data-say="${esc(x?.char || '')}" data-key="${esc(x?.key || '')}">
-      <div class="py-big">${it.k}</div>
-      <div class="py-ex">${x ? markTone(x.syl, x.tone) : ''} <span class="cjk">${esc(x?.char || '')}</span></div>
-      <div class="py-hint">${note(it)}</div>
-    </div>`;
-  }).join('');
-  const finalGroups = FINALS.map(g => `<div class="label" style="margin:14px 0 6px">${tt(g.g)}</div>
-    <div class="py-tiles small">${g.items.map(it => {
-      const x = lookup(it.ex);
-      return `<div class="py-tile" data-say="${esc(x?.char || '')}" data-key="${esc(x?.key || '')}">
-        <div class="py-big">${it.k}</div>
-        <div class="py-ex">${x ? markTone(x.syl, x.tone) : ''} <span class="cjk">${esc(x?.char || '')}</span></div>
-        <div class="py-hint">${note({ vi: '≈ ' + it.vi, en: '≈ ' + it.en, zh: '' })}</div>
+  const initTable = soundTable(INITIALS, P, 'pytInit');
+  const finalGroups = FINALS.map((g, gi) => `<div class="pyt-group">
+      <div class="pyt-group-head"><span class="label">${tt(g.g)}</span>
+        <button class="btn sm" data-readtable="pytFin${gi}">▶ ${tt('readAll')}</button></div>
+      <p class="muted pyt-intro">${tt(g.intro)}</p>
+      ${soundTable(g.items, P, 'pytFin' + gi)}
+    </div>`).join('');
+  // review words: each syllable split into initial + final + tone (click = four tones of that syllable)
+  const practice = `<div class="pyt pyt-practice" id="pytPractice">
+    <div class="pyt-row pyt-head"><div>${tt('pyColEx')}</div><div>${tt('pyColParts')}</div><div>${tt('pyColMean')}</div></div>
+    ${PRACTICE.map(it => {
+      const parts = it.wp.split(/\s+/).map(sy => {
+        const base = baseSyllable(sy), n = toneOf(sy);
+        // syllables only said in the neutral tone (me, de…) are not in the chart: split by the longest initial
+        const c = P.cells[base] || (() => {
+          const ini = [...P.initials].sort((a, b) => b.length - a.length).find(i => i && base.startsWith(i)) || '';
+          return { i: ini, f: base.slice(ini.length), none: true };
+        })();
+        // with no initial, show the full final: you = iou, wei = uei, wen = uen
+        const fin = !c.i ? ({ iu: 'iou', ui: 'uei', un: 'uen' }[c.f] || c.f) : c.f;
+        const inner = `<b>${esc(c.i || '∅')}</b><i>+</i><b>${esc(fin)}</b><sup class="t${n}">${n || tt('pyNeutral')}</sup>`;
+        return c.none ? `<span class="pyt-part" title="${esc(sy)}">${inner}</span>`
+          : `<button class="pyt-part" data-syl="${esc(base)}" title="${esc(sy)}">${inner}</button>`;
+      }).join('');
+      return `<div class="pyt-row">
+        <div class="pyt-ex"><button class="pyt-word" data-say="${esc(it.w)}" data-key="${esc(P.extra[it.w] || '')}"><span class="cjk">${esc(it.w)}</span><span class="pyt-spk">🔊</span></button>
+          <span class="pyt-py">${esc(it.wp)}</span></div>
+        <div class="pyt-parts">${parts}</div>
+        <div><span>${esc(it.m.vi)}</span> <span class="muted">· ${esc(it.m.en)}</span></div>
       </div>`;
-    }).join('')}</div>`).join('');
+    }).join('')}
+  </div>`;
   const sandhi = SANDHI.map(s => `<div class="sandhi">
       <div class="sandhi-rule">${note(s.rule)}</div>
       <div class="sandhi-words">${s.words.map(([w, py]) => sayBtn(w, P.extra[w], `<span class="cjk">${esc(w)}</span><small>${esc(py)}</small>`, 'word')).join('')}</div>
@@ -91,8 +142,13 @@ export async function renderPinyin(v, focus) {
     <div class="card section"><h3><span class="ico">🎵</span>${tt('pyTones')}
       <button class="btn sm" id="playTones" style="margin-left:auto">▶ ${tt('readAll')}</button></h3>
       <div class="tone-cards">${toneCards}</div></div>
-    <div class="card section"><h3><span class="ico">🅱️</span>${tt('pyInitials')}</h3><div class="py-tiles">${initTiles}</div></div>
+    <div class="card section"><h3><span class="ico">🅱️</span>${tt('pyInitials')}
+      <button class="btn sm" data-readtable="pytInit" style="margin-left:auto">▶ ${tt('readAll')}</button></h3>
+      <p class="muted pyt-intro">${tt('pyInitIntro')}</p>${initTable}</div>
     <div class="card section"><h3><span class="ico">🅰️</span>${tt('pyFinals')}</h3>${finalGroups}</div>
+    <div class="card section"><h3><span class="ico">📝</span>${tt('pyPractice')}
+      <button class="btn sm" data-readtable="pytPractice" style="margin-left:auto">▶ ${tt('readAll')}</button></h3>
+      <p class="muted pyt-intro">${tt('pyPracticeHint')}</p>${practice}</div>
     <div class="card section"><h3><span class="ico">🔁</span>${tt('pySandhi')}</h3>${sandhi}</div>
     <div class="card section" id="quizCard"><h3><span class="ico">🎧</span>${tt('pyQuiz')}
       <span class="muted" style="margin-left:auto;font-weight:400;font-size:14px">${tt('pyScore')}: <b id="pqScore">0 / 0</b></span></h3>
@@ -107,11 +163,24 @@ export async function renderPinyin(v, focus) {
       <p class="muted" style="margin:0 0 10px">${tt('pyChartHint')}</p>
       <div class="py-pop" id="pyPop" hidden></div>
       <div class="py-chart-wrap">${chart}</div></div>
+    <p class="muted pyt-source">${tt('pySource')}</p>
   </div>`;
 
   // play anything with data-say
-  v.addEventListener('click', e => {
+  let readTok = 0;
+  v.addEventListener('click', async e => {
+    const rt = e.target.closest('[data-readtable]');
+    if (rt) {
+      const tok = ++readTok;
+      for (const b of v.querySelectorAll(`#${rt.dataset.readtable} [data-say]`)) {
+        if (tok !== readTok || !b.isConnected) return;
+        flash(b); b.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        await speak(b.dataset.say, b.dataset.key); await new Promise(r => setTimeout(r, 220));
+      }
+      return;
+    }
     const s = e.target.closest('[data-say]');
+    if (s) readTok++; // a manual click stops a running "read all"
     if (s && s.dataset.say) { speak(s.dataset.say, s.dataset.key); flash(s); return; }
     const c = e.target.closest('[data-syl]');
     if (c) openSyl(c.dataset.syl, c);

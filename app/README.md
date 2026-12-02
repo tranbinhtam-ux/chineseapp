@@ -10,7 +10,7 @@ hoạt hình từng nét viết, giải thích nguồn gốc chữ bằng 3 ngô
 - **Đọc tiếng Hoa**: nút 🔊 cho chữ, từ, câu ví dụ, nghĩa / giải thích / mẹo nhớ tiếng Hoa; nút **Đọc tất cả** đọc lần lượt và tô sáng; nút 🐢 để đọc chậm.
 - **Luyện viết có chỉ dẫn thứ tự nét**: nét cần viết tiếp được tô màu, có mũi tên chỉ hướng và số thứ tự ở điểm đặt bút; **Xem viết mẫu** viết lần lượt từng nét.
 - **Bộ thủ (214 bộ Khang Hy)**: danh sách theo số nét, lọc *Thường gặp* (60 bộ hay gặp nhất) / *Có trong sách*, tìm theo chữ, tên Hán Việt, pinyin, nghĩa. Mỗi bộ có: hoạt hình nét viết cho từng dạng (人 → 亻, 言 → 讠…), tên Hán Việt và tên tiếng Hoa, nghĩa 3 thứ tiếng, giải thích nguồn gốc, tối đa 6 chữ ví dụ (bộ thủ tô đỏ trong chữ, có phát âm), 3 từ + 1 câu ví dụ có âm thanh, và danh sách chữ trong sách thuộc bộ đó. Trang mỗi chữ có nhãn **Bộ …** dẫn sang bộ thủ của chữ.
-- **Phát âm – bảng Pinyin**: 4 thanh điệu, 23 thanh mẫu, 36 vận mẫu kèm mẹo đọc cho người Việt, quy tắc biến điệu, bảng ghép vần đầy đủ (bấm để nghe 4 thanh), bài luyện nghe thanh điệu.
+- **Phát âm – bảng Pinyin**: 4 thanh điệu; bảng **thanh mẫu** (23 âm, gắn nhãn bật hơi / không bật hơi) và **vận mẫu** chia 4 nhóm (nguyên âm đơn, nguyên âm đôi, nguyên âm mũi, âm er). Mỗi dòng gồm 3 cột *Âm – Cách phát âm – Ví dụ*: nghe âm, mô tả vị trí môi/lưỡi/luồng hơi (Việt/Anh/Hoa), so sánh gần đúng với tiếng Việt, một từ ví dụ có phát âm + pinyin + nghĩa Việt/Anh. Thêm bảng *Ví dụ tổng hợp* tách mỗi âm tiết thành thanh mẫu + vận mẫu + thanh, quy tắc biến điệu, bảng ghép vần đầy đủ (bấm để nghe 4 thanh), bài luyện nghe thanh điệu. Cấu trúc bảng tham khảo ZIM Academy – *Bảng phiên âm tiếng Trung Pinyin* (zim.vn); lời mô tả được biên soạn lại.
 - **Ngôn ngữ**: VI / EN / 中 hoặc **song ngữ 中·VI, 中·EN** (tiếng Hoa ở trên, bản dịch bên dưới).
 - **Cỡ chữ**: A− / A+ trên thanh tiêu đề hoặc Ctrl − / Ctrl + / Ctrl 0.
 
@@ -30,8 +30,8 @@ npm run dist
 ```
 
 Kết quả nằm trong `app/dist/`:
-- `Han Tu Sinh Dong Setup 1.2.0.exe` – bộ cài (NSIS)
-- `HanTuSinhDong-portable-1.2.0.exe` – chạy trực tiếp, không cần cài
+- `Han Tu Sinh Dong Setup 1.2.1.exe` – bộ cài (NSIS)
+- `HanTuSinhDong-portable-1.2.1.exe` – chạy trực tiếp, không cần cài
 
 ## Cấu trúc
 
@@ -44,7 +44,8 @@ Kết quả nằm trong `app/dist/`:
 | `data/enrich/part_XX.json` | Phần bổ sung: âm Hán Việt, nghĩa Việt/Hoa, giải thích 3 ngôn ngữ, mẹo nhớ, ví dụ thêm |
 | `data/characters.json` | File gộp mà ứng dụng dùng (tạo bởi `tools/build_data.py`) |
 | `data/strokes/*.json` | Dữ liệu nét chữ (Make Me a Hanzi, Arphic Public License) cho các chữ cần dùng |
-| `data/pinyin.json` | Bảng ghép vần: thanh mẫu × vận mẫu, mỗi âm tiết/thanh một chữ thông dụng + khoá âm thanh (`tools/build_pinyin.py`) |
+| `renderer/pinyin_info.js` | Nội dung trang Phát âm: thanh điệu, bảng thanh mẫu / vận mẫu (cách phát âm vi/en/zh, so sánh, từ ví dụ), từ tổng hợp, biến điệu |
+| `data/pinyin.json` | Bảng ghép vần: thanh mẫu × vận mẫu, mỗi âm tiết/thanh một chữ thông dụng + khoá âm thanh; `extra` = từ ví dụ lấy từ `pinyin_info.js` (`tools/build_pinyin.py`) |
 | `data/radicals_skeleton.json` | 214 bộ Khang Hy: số thứ tự, dạng chính, số nét, các dạng biến thể/giản thể (`tools/radicals_skeleton.py`) |
 | `data/radicals/part_1..4.json` | Nội dung từng bộ: tên Hán Việt, pinyin, tên tiếng Hoa, nghĩa & giải thích (vi/en/zh), chữ ví dụ, từ, câu ví dụ |
 | `data/radicals.json` | File gộp ứng dụng dùng: 214 bộ + bộ thủ của từng chữ trong sách (`tools/build_radicals.py`) |
@@ -56,7 +57,7 @@ Kết quả nằm trong `app/dist/`:
 
 ```powershell
 cd app
-python tools/build_pinyin.py   # bảng pinyin -> data/pinyin.json (cần: pip install pypinyin)
+python tools/build_pinyin.py   # bảng pinyin + từ ví dụ của trang Phát âm -> data/pinyin.json (cần: pip install pypinyin)
 python tools/radicals_skeleton.py  # danh sách 214 bộ -> data/radicals_skeleton.json
 python tools/build_radicals.py # gộp nội dung bộ thủ, xác định bộ của từng chữ -> data/radicals.json (cần: pip install cnradical pypinyin)
 python tools/gen_audio.py      # tạo mp3 còn thiếu (cần mạng), ghi data/audio_index.json

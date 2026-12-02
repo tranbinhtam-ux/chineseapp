@@ -377,14 +377,44 @@ tr.reading td { background: color-mix(in srgb, var(--gold) 18%, transparent); }
 .tone-syl .cjk { font-size: 26px; color: var(--ink); }
 .tone-name { font-weight: 700; margin: 4px 0; }
 .tone-tip { font-size: 13.5px; color: var(--ink-2); }
-.py-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
-.py-tiles.small { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
-.py-tile { border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; cursor: pointer; background: var(--bg-2); transition: transform .15s, border-color .15s; }
-.py-tile:hover { transform: translateY(-2px); border-color: var(--gold); }
-.py-big { font-size: 28px; font-weight: 800; color: var(--red); line-height: 1.1; }
-.py-ex { font-weight: 700; margin: 2px 0 4px; }
-.py-ex .cjk { font-size: 18px; }
-.py-hint { font-size: 12.5px; color: var(--ink-2); line-height: 1.35; }
+/* pronunciation tables (initials / finals / review words): sound | how to say it | example */
+.pyt { border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--bg-2); }
+.pyt-row { display: grid; grid-template-columns: 150px minmax(0, 1fr) minmax(0, .8fr); gap: 14px; padding: 10px 14px; border-top: 1px solid var(--line); align-items: start; }
+.pyt-row > * { min-width: 0; }
+.pyt-row:first-child { border-top: 0; }
+.pyt-head { font-size: 12.5px; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; color: var(--ink-2); background: color-mix(in srgb, var(--gold) 14%, transparent); }
+.pyt-sound { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; }
+.pyt-letter, .pyt-word { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: var(--bg, #fff); border-radius: 10px; padding: 3px 10px; cursor: pointer; font: inherit; color: inherit; transition: border-color .15s, transform .15s; }
+.pyt-letter:hover, .pyt-word:hover { border-color: var(--gold); transform: translateY(-1px); }
+.pyt-letter b { font-size: 26px; font-weight: 800; color: var(--red); line-height: 1.15; }
+.pyt-word .cjk { font-size: 22px; }
+.pyt-spk { font-size: 14px; opacity: .75; }
+.pyt-tag { font-size: 11.5px; font-weight: 700; border-radius: 8px; padding: 1px 8px; margin-top: 2px; line-height: 1.35; }
+.pyt-tag.unasp { background: color-mix(in srgb, #3b82f6 16%, transparent); color: #2563eb; }
+.pyt-tag.asp { background: color-mix(in srgb, #ef4444 16%, transparent); color: #dc2626; }
+.pyt-tag.spell { background: color-mix(in srgb, var(--gold) 22%, transparent); color: var(--ink-2); }
+.pyt-how { line-height: 1.5; }
+.pyt-like { margin-top: 4px; font-size: 13px; color: var(--ink-2); font-style: italic; }
+.pyt-ex { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; line-height: 1.45; }
+.pyt-py { font-weight: 700; color: var(--red); }
+.pyt-intro { margin: 0 0 10px; line-height: 1.5; }
+.pyt-group + .pyt-group { margin-top: 18px; }
+.pyt-group-head { display: flex; align-items: center; gap: 10px; margin-bottom: 4px; }
+.pyt-group-head .btn { margin-left: auto; }
+.pyt-parts { display: flex; flex-wrap: wrap; gap: 6px; }
+.pyt-part { display: inline-flex; align-items: baseline; gap: 3px; border: 1px dashed var(--line); border-radius: 10px; padding: 4px 9px; background: var(--bg, #fff); cursor: pointer; font: inherit; color: inherit; }
+.pyt-part:hover { border-color: var(--gold); border-style: solid; }
+.pyt-part b { font-weight: 800; }
+.pyt-part i { font-style: normal; opacity: .5; }
+.pyt-part sup { font-size: 11px; font-weight: 800; margin-left: 2px; }
+.pyt-part sup.t1 { color: #2563eb; } .pyt-part sup.t2 { color: #16a34a; } .pyt-part sup.t3 { color: #d97706; } .pyt-part sup.t4 { color: #dc2626; } .pyt-part sup.t0 { color: var(--ink-2); font-weight: 600; }
+.pyt-source { font-size: 12.5px; text-align: center; margin: 6px 0 0; }
+.pyt-letter.ping, .pyt-word.ping { border-color: var(--red); box-shadow: 0 0 0 3px color-mix(in srgb, var(--red) 25%, transparent); }
+@media (max-width: 760px) {
+  .pyt-row { grid-template-columns: 1fr; gap: 6px; }
+  .pyt-head { display: none; }
+  .pyt-sound { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 8px; }
+}
 .ping { animation: ping .5s; }
 @keyframes ping { 40% { box-shadow: 0 0 0 6px color-mix(in srgb, var(--gold) 45%, transparent); } }
 .sandhi { padding: 10px 0; border-bottom: 1px dashed var(--line); }
