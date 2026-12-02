@@ -3,7 +3,7 @@
 Ứng dụng Windows học 469 chữ Hán từ bộ sách *Fun With Chinese Characters* (tập 1–3): hoạt hình nét viết,
 tranh tượng hình màu, tranh minh hoạ gốc, giải thích Hoa – Việt – Anh, âm Hán Việt, từ ghép, ví dụ và phát âm.
 
-**Tính năng chính (v1.2.4)**
+**Tính năng chính (v1.2.5)**
 
 - **Thư viện 469 chữ**: hoạt hình nét viết, tranh tượng hình, giải nghĩa 3 ngôn ngữ, từ ghép, câu ví dụ có đọc.
 - **Luyện viết**: mô phỏng thứ tự nét (nét kế tiếp, hướng viết, số thứ tự), chấm điểm từng nét.

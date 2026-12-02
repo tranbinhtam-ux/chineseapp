@@ -17,7 +17,8 @@ export const TONE_EX = 'ma'; // 妈 麻 马 骂
 //   k    the letter(s)               sc / sp  how teachers recite it (b = bō 波, a = ā 啊 …): the character the
 //        voice reads and its pinyin, played by the 🔊 next to the letter. Finals without a syllable of their own
 //        borrow a common one (eng = hēng 亨, ong = hōng 轰).
-//        b p m f / d t n l / g k h are all recited in the 1st tone (bō pō mō fō, dē tē nē lē, gē kē hē). fō dē tē nē lē
+//        All initials are recited in the 1st tone (bō pō mō fō, dē tē nē lē, gē kē hē, jī qī xī, zhī chī shī rī, zī cī sī);
+//        finals too (ē, ēi, yūn …), except er = ér. fō dē tē nē lē rī
 //        have no common character, so `noch` hides the character: it is only the generated-voice fallback (the
 //        human recording of the syllable is played).
 //   how  articulation (vi/en/zh)     w / wp / m  example word, its pinyin and its meaning (vi/en)
@@ -70,7 +71,7 @@ export const INITIALS = [
   { k: 'z', sc: '资', sp: 'zī', asp: 0, w: '在', wp: 'zài', m: { vi: 'ở, tại', en: 'at, in' },
     how: { vi: 'Đầu lưỡi đặt thẳng sau răng cửa trên, chặn hơi rồi hé ra cho hơi xì qua. Không bật hơi.', en: 'Tongue tip flat behind the upper front teeth; block, then let the air hiss out – unaspirated.', zh: '舌尖平伸抵住上齿背，再稍放开，气流挤出，不送气（平舌）。' },
     like: { vi: 'như "ts" nhẹ', en: 'like "ds" in "kids"' } },
-  { k: 'c', sc: '词', sp: 'cí', asp: 1, w: '菜', wp: 'cài', m: { vi: 'món ăn, rau', en: 'dish, vegetable' },
+  { k: 'c', sc: '疵', sp: 'cī', asp: 1, w: '菜', wp: 'cài', m: { vi: 'món ăn, rau', en: 'dish, vegetable' },
     how: { vi: 'Như z, nhưng bật một luồng hơi mạnh khi hé lưỡi.', en: 'Like z, but with a strong puff – aspirated.', zh: '同 z，但送气（平舌）。' },
     like: { vi: '"ts" bật hơi mạnh', en: 'like "ts" in "cats"' } },
   { k: 's', sc: '思', sp: 'sī', w: '四', wp: 'sì', m: { vi: 'số bốn', en: 'four' },
@@ -85,7 +86,7 @@ export const INITIALS = [
   { k: 'sh', sc: '诗', sp: 'shī', w: '是', wp: 'shì', m: { vi: 'là, phải', en: 'to be (is, am, are)' },
     how: { vi: 'Uốn đầu lưỡi lên gần ngạc cứng nhưng không chạm, hơi xát qua khe hở.', en: 'Curl the tongue tip up near the hard palate without touching; air rubs through.', zh: '舌尖上翘接近硬腭，气流摩擦而出（翘舌）。' },
     like: { vi: 'như "s" cong lưỡi', en: 'like "sh" in "shirt", tongue curled' } },
-  { k: 'r', sc: '日', sp: 'rì', w: '人', wp: 'rén', m: { vi: 'người', en: 'person' },
+  { k: 'r', sc: '日', sp: 'rī', noch: 1, w: '人', wp: 'rén', m: { vi: 'người', en: 'person' },
     how: { vi: 'Khẩu hình như sh nhưng dây thanh rung (âm hữu thanh), đọc êm và kéo dài được.', en: 'Same position as sh, but voiced (the vocal cords vibrate).', zh: '口形同 sh，但声带振动（浊音）。' },
     like: { vi: 'như "r" nhẹ, cong lưỡi', en: 'like "r" in "run", tongue curled' } },
   { k: 'y', sc: '衣', sp: 'yī', spell: 1, w: '一', wp: 'yī', m: { vi: 'số một', en: 'one' },
@@ -102,7 +103,7 @@ export const FINALS = [
       how: { vi: 'Mở miệng to nhất, lưỡi hạ thấp, môi không tròn.', en: 'Mouth wide open, tongue low, lips relaxed.', zh: '口大开，舌位最低，不圆唇。' }, like: { vi: 'a', en: 'a in "father"' } },
     { k: 'o', sc: '喔', sp: 'ō', w: '我', wp: 'wǒ', m: { vi: 'tôi', en: 'I, me' },
       how: { vi: 'Môi tròn, miệng mở vừa, cuống lưỡi hơi nâng lên.', en: 'Lips rounded, mouth half open, back of the tongue slightly raised.', zh: '圆唇，口半开，舌根稍抬起。' }, like: { vi: 'ô → ua (môi tròn)', en: 'aw in "law"' } },
-    { k: 'e', sc: '鹅', sp: 'é', w: '喝', wp: 'hē', m: { vi: 'uống', en: 'drink' },
+    { k: 'e', sc: '婀', sp: 'ē', w: '喝', wp: 'hē', m: { vi: 'uống', en: 'drink' },
       how: { vi: 'Miệng mở vừa, khóe môi hơi kéo dẹt, không tròn môi.', en: 'Mouth half open, lips spread, not rounded.', zh: '口半开，嘴角向两边展开，不圆唇。' }, like: { vi: 'ưa / ơ', en: 'u in "duh", lips unrounded' } },
     { k: 'i', sc: '衣', sp: 'yī', w: '一', wp: 'yī', m: { vi: 'số một', en: 'one' },
       how: { vi: 'Môi kéo dẹt như đang cười, miệng mở hẹp, lưỡi đưa cao ra trước. Sau z c s zh ch sh r chữ i đọc gần "ư".', en: 'Lips spread as in a smile, mouth nearly closed, tongue high and forward. After z c s zh ch sh r it is a buzzy "rr".', zh: '嘴角展开如微笑，开口很小，舌尖前伸抬高。在 z c s zh ch sh r 后读舌尖元音。' }, like: { vi: 'i', en: 'ee in "see"' } },
@@ -114,7 +115,7 @@ export const FINALS = [
   { g: 'pyGroupCompound', intro: 'pyFinCompoundIntro', items: [
     { k: 'ai', sc: '哀', sp: 'āi', w: '爱', wp: 'ài', m: { vi: 'yêu', en: 'love' },
       how: { vi: 'Bắt đầu bằng a mở rộng rồi lướt nhanh về i.', en: 'Start on an open a and glide quickly to i.', zh: '从 a 滑向 i。' }, like: { vi: 'ai', en: 'eye' } },
-    { k: 'ei', sc: '诶', sp: 'éi', w: '谁', wp: 'shéi', m: { vi: 'ai', en: 'who' },
+    { k: 'ei', sc: '诶', sp: 'ēi', w: '谁', wp: 'shéi', m: { vi: 'ai', en: 'who' },
       how: { vi: 'Từ e (miệng dẹt, đọc như "ê") lướt lên i.', en: 'Start on e (like "eh") and glide up to i.', zh: '从 e 滑向 i。' }, like: { vi: 'ây', en: 'ay in "say"' } },
     { k: 'ao', sc: '凹', sp: 'āo', w: '高', wp: 'gāo', m: { vi: 'cao', en: 'tall, high' },
       how: { vi: 'Từ a mở rộng lướt sang o, môi tròn dần.', en: 'From an open a, glide to o, rounding the lips.', zh: '从 a 滑向 o，嘴唇逐渐拢圆。' }, like: { vi: 'ao', en: 'ow in "cow"' } },
@@ -146,7 +147,7 @@ export const FINALS = [
       how: { vi: 'Đọc e (gần "â") rồi đầu lưỡi chạm lợi trên kết thúc bằng n.', en: 'Say e (like "uh"), then end on n with the tongue tip.', zh: '先发 e，再收 n。' }, like: { vi: 'ân', en: 'un in "under"' } },
     { k: 'in', sc: '音', sp: 'yīn', w: '心', wp: 'xīn', m: { vi: 'tim, lòng', en: 'heart' },
       how: { vi: 'Đọc i rồi đầu lưỡi chạm lợi trên kết thúc bằng n.', en: 'Say i, then end on n.', zh: '先发 i，再收 n。' }, like: { vi: 'in', en: 'een' } },
-    { k: 'ün', sc: '云', sp: 'yún', w: '云', wp: 'yún', m: { vi: 'mây', en: 'cloud' },
+    { k: 'ün', sc: '晕', sp: 'yūn', w: '云', wp: 'yún', m: { vi: 'mây', en: 'cloud' },
       how: { vi: 'Đọc ü (môi tròn) rồi kết thúc bằng n. Sau j q x y viết là un (jun, qun, xun, yun).', en: 'Say ü, then end on n. Written un after j q x y.', zh: '先发 ü，再收 n；在 j q x y 后写作 un。' }, like: { vi: 'uyn tròn môi', en: 'ü + n' } },
     { k: 'ian', sc: '烟', sp: 'yān', w: '天', wp: 'tiān', m: { vi: 'trời, ngày', en: 'sky, day' },
       how: { vi: 'Đọc i rồi chuyển sang an; a ở đây đọc gần "ê".', en: 'i, then an; the a sounds close to "eh".', zh: '由 i 过渡到 an，a 读得较窄。' }, like: { vi: 'iên', en: 'yen' } },
