@@ -1,0 +1,2837 @@
+[
+ {
+  "id": "b1_p096",
+  "book": 1,
+  "pdfPage": 96,
+  "printedPage": "81",
+  "char": "土",
+  "trad": "",
+  "pinyin": "tǔ",
+  "meaning_en": "earth; soil; ground",
+  "strokes": 3,
+  "strokes_note": "3",
+  "etymology_en": "Earth is shown by its two layers (二), topsoil and subsoil, with a growing plant sprouting (丨) from them: the good earth that produces all things.",
+  "components": "二 (two layers of soil), 丨 (sprouting plant)",
+  "compounds": [
+   {
+    "zh": "土产",
+    "py": "tǔ chǎn",
+    "en": "local commodities (natural produces)"
+   },
+   {
+    "zh": "土地",
+    "py": "tǔ dì",
+    "en": "land"
+   },
+   {
+    "zh": "土匪",
+    "py": "tǔ fěi",
+    "en": "bandit"
+   },
+   {
+    "zh": "土话",
+    "py": "tǔ huà",
+    "en": "local dialect"
+   },
+   {
+    "zh": "土壤",
+    "py": "tǔ rǎng",
+    "en": "soil"
+   },
+   {
+    "zh": "土人",
+    "py": "tǔ rén",
+    "en": "native"
+   },
+   {
+    "zh": "土质",
+    "py": "tǔ zhì",
+    "en": "property of soil"
+   },
+   {
+    "zh": "土包子",
+    "py": "tǔ bāo zi",
+    "en": "country bumpkin"
+   },
+   {
+    "zh": "土耳其",
+    "py": "Tǔ Ěr Qí",
+    "en": "Turkey"
+   },
+   {
+    "zh": "土木工程",
+    "py": "tǔ mù gōng chéng",
+    "en": "civil engineering"
+   },
+   {
+    "zh": "泥土",
+    "py": "ní tǔ",
+    "en": "soil, earth"
+   },
+   {
+    "zh": "**Example:** 这是一块肥沃的土地。",
+    "py": "Zhè shì yí kuài féi wò de tǔ dì.",
+    "en": "This piece of land is fertile."
+   }
+  ],
+  "example": {
+   "zh": "这是一块肥沃的土地。",
+   "py": "Zhè shì yí kuài féi wò de tǔ dì.",
+   "en": "This piece of land is fertile."
+  }
+ },
+ {
+  "id": "b1_p097",
+  "book": 1,
+  "pdfPage": 97,
+  "printedPage": "82",
+  "char": "坐",
+  "trad": "",
+  "pinyin": "zuò",
+  "meaning_en": "to sit; a seat",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "An ideograph showing two people (人人) seated face to face talking, on top of the earth (土) which serves as the ground they sit on. The cartoon jokes that sitting around chatting can be unproductive.",
+  "components": "人人 (two men), 土 (earth)",
+  "compounds": [
+   {
+    "zh": "坐牢",
+    "py": "zuò láo",
+    "en": "be imprisoned"
+   },
+   {
+    "zh": "坐落",
+    "py": "zuò luò",
+    "en": "locate; situate"
+   },
+   {
+    "zh": "坐视",
+    "py": "zuò shì",
+    "en": "sit by and watch"
+   },
+   {
+    "zh": "坐位",
+    "py": "zuò wèi",
+    "en": "seat"
+   },
+   {
+    "zh": "坐下",
+    "py": "zuò xià",
+    "en": "sit down"
+   },
+   {
+    "zh": "坐立不安",
+    "py": "zuò lì bù ān",
+    "en": "be fidgety"
+   },
+   {
+    "zh": "坐井观天",
+    "py": "zuò jǐng guān tiān",
+    "en": "(literally) see the sky from the bottom of a well—take a narrow view of"
+   },
+   {
+    "zh": "请坐",
+    "py": "qǐng zuò",
+    "en": "please sit down"
+   },
+   {
+    "zh": "**Example:** 他请客人坐下。",
+    "py": "Tā qǐng kè rén zuò xià.",
+    "en": "He invited the guest to sit down."
+   }
+  ],
+  "example": {
+   "zh": "他请客人坐下。",
+   "py": "Tā qǐng kè rén zuò xià.",
+   "en": "He invited the guest to sit down."
+  }
+ },
+ {
+  "id": "b1_p098",
+  "book": 1,
+  "pdfPage": 98,
+  "printedPage": "83",
+  "char": "出",
+  "trad": "",
+  "pinyin": "chū",
+  "meaning_en": "go out; issue; produce",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "Originally pictured a plant stalk (屮) pushing up and out of its container (凵) and bursting into bloom, hence the sense of \"out\". The cartoon shows \"out\" both actively (kicking someone out) and passively (being thrown out).",
+  "components": "屮 (stalk), 凵 (receptacle)",
+  "compounds": [
+   {
+    "zh": "出版",
+    "py": "chū bǎn",
+    "en": "publish"
+   },
+   {
+    "zh": "出产",
+    "py": "chū chǎn",
+    "en": "produce"
+   },
+   {
+    "zh": "出丑",
+    "py": "chū chǒu",
+    "en": "make a fool of oneself"
+   },
+   {
+    "zh": "出国",
+    "py": "chū guó",
+    "en": "go abroad"
+   },
+   {
+    "zh": "出境",
+    "py": "chū jìng",
+    "en": "leave a country"
+   },
+   {
+    "zh": "出口",
+    "py": "chū kǒu",
+    "en": "export"
+   },
+   {
+    "zh": "出来",
+    "py": "chū lai",
+    "en": "come out"
+   },
+   {
+    "zh": "出卖",
+    "py": "chū mài",
+    "en": "betray"
+   },
+   {
+    "zh": "出门",
+    "py": "chū mén",
+    "en": "be away from home"
+   },
+   {
+    "zh": "出去",
+    "py": "chū qù",
+    "en": "go out"
+   },
+   {
+    "zh": "出身",
+    "py": "chū shēn",
+    "en": "family background"
+   },
+   {
+    "zh": "出现",
+    "py": "chū xiàn",
+    "en": "appear; emerge"
+   },
+   {
+    "zh": "出乎意料",
+    "py": "chū hū yì liào",
+    "en": "unexpected"
+   },
+   {
+    "zh": "出人头地",
+    "py": "chū rén tóu dì",
+    "en": "stand above others"
+   },
+   {
+    "zh": "出生入死",
+    "py": "chū shēng rù sǐ",
+    "en": "go through thick and thin"
+   },
+   {
+    "zh": "**Example:** 他出版了一本书。",
+    "py": "Tā chū bǎn le yì běn shū.",
+    "en": "He has published a book."
+   }
+  ],
+  "example": {
+   "zh": "他出版了一本书。",
+   "py": "Tā chū bǎn le yì běn shū.",
+   "en": "He has published a book."
+  }
+ },
+ {
+  "id": "b1_p099",
+  "book": 1,
+  "pdfPage": 99,
+  "printedPage": "84",
+  "char": "生",
+  "trad": "",
+  "pinyin": "shēng",
+  "meaning_en": "produce; bear; grow",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "The earth (土) producing a plant (屮) gives the idea of growth; the modified form 生 means to produce, bear or grow. The cartoon shows three generations growing in different directions (vertically, horizontally, diagonally).",
+  "components": "土 (earth), 屮 (plant)",
+  "compounds": [
+   {
+    "zh": "生病",
+    "py": "shēng bìng",
+    "en": "fall ill"
+   },
+   {
+    "zh": "生存",
+    "py": "shēng cún",
+    "en": "survive"
+   },
+   {
+    "zh": "生动",
+    "py": "shēng dòng",
+    "en": "vivid"
+   },
+   {
+    "zh": "生活",
+    "py": "shēng huó",
+    "en": "livelihood"
+   },
+   {
+    "zh": "生理",
+    "py": "shēng lǐ",
+    "en": "physiology"
+   },
+   {
+    "zh": "生命",
+    "py": "shēng mìng",
+    "en": "life"
+   },
+   {
+    "zh": "生气",
+    "py": "shēng qì",
+    "en": "angry"
+   },
+   {
+    "zh": "生日",
+    "py": "shēng rì",
+    "en": "birthday"
+   },
+   {
+    "zh": "生疏",
+    "py": "shēng shū",
+    "en": "unfamiliar"
+   },
+   {
+    "zh": "生物",
+    "py": "shēng wù",
+    "en": "biology"
+   },
+   {
+    "zh": "生效",
+    "py": "shēng xiào",
+    "en": "become effective"
+   },
+   {
+    "zh": "生意",
+    "py": "shēng yì",
+    "en": "business"
+   },
+   {
+    "zh": "生硬",
+    "py": "shēng yìng",
+    "en": "rigid"
+   },
+   {
+    "zh": "生长",
+    "py": "shēng zhǎng",
+    "en": "grow up"
+   },
+   {
+    "zh": "生气勃勃",
+    "py": "shēng qì bó bó",
+    "en": "full of vigour and vitality"
+   },
+   {
+    "zh": "**Example:** 明天是她的生日。",
+    "py": "Míng tiān shì tā de shēng rì.",
+    "en": "Tomorrow is her birthday."
+   }
+  ],
+  "example": {
+   "zh": "明天是她的生日。",
+   "py": "Míng tiān shì tā de shēng rì.",
+   "en": "Tomorrow is her birthday."
+  }
+ },
+ {
+  "id": "b1_p100",
+  "book": 1,
+  "pdfPage": 100,
+  "printedPage": "85",
+  "char": "姓",
+  "trad": "",
+  "pinyin": "xìng",
+  "meaning_en": "surname",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "Combines 女 (woman) and 生 (born), literally \"born of woman\", suggesting that in a remote matriarchal era a person's name came from the mother; hence \"surname\". The cartoon shows Mama Li's (李) family with the father's surname forgotten.",
+  "components": "女 (woman), 生 (born)",
+  "compounds": [
+   {
+    "zh": "姓名",
+    "py": "xìng míng",
+    "en": "surname and name"
+   },
+   {
+    "zh": "姓谱",
+    "py": "xìng pǔ",
+    "en": "genealogical record; family register"
+   },
+   {
+    "zh": "姓氏",
+    "py": "xìng shì",
+    "en": "surname"
+   },
+   {
+    "zh": "百姓",
+    "py": "bǎi xìng",
+    "en": "common people"
+   },
+   {
+    "zh": "贵姓",
+    "py": "guì xìng",
+    "en": "what is your surname?"
+   },
+   {
+    "zh": "**Example:** 请问您姓什么？",
+    "py": "Qǐng wèn nín xìng shén me?",
+    "en": "What is your surname, please?"
+   }
+  ],
+  "example": {
+   "zh": "请问您姓什么？",
+   "py": "Qǐng wèn nín xìng shén me?",
+   "en": "What is your surname, please?"
+  }
+ },
+ {
+  "id": "b1_p101",
+  "book": 1,
+  "pdfPage": 101,
+  "printedPage": "86",
+  "char": "贝",
+  "trad": "貝",
+  "pinyin": "bèi",
+  "meaning_en": "shells; valuables",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "A pictograph of the cowrie shell, which served as money in early feudal times and so also came to mean \"valuables\". The regular form 貝 shows a live shell with feelers, while the simplified form 贝 is hollowed out, like the money it once stood for.",
+  "components": "貝 (regular form), 贝 (simplified form)",
+  "compounds": [
+   {
+    "zh": "贝雕",
+    "py": "bèi diāo",
+    "en": "shell carving"
+   },
+   {
+    "zh": "贝壳",
+    "py": "bèi kè",
+    "en": "shell"
+   },
+   {
+    "zh": "贝类",
+    "py": "bèi lèi",
+    "en": "shellfish"
+   },
+   {
+    "zh": "贝玉",
+    "py": "bèi yù",
+    "en": "valuables; gems"
+   },
+   {
+    "zh": "贝子",
+    "py": "bèi zi",
+    "en": "cowries—used as currency in ancient times"
+   },
+   {
+    "zh": "宝贝",
+    "py": "bǎo bèi",
+    "en": "precious; darling"
+   },
+   {
+    "zh": "**Example:** 这贝壳很美。",
+    "py": "Zhè bèi kè hěn měi.",
+    "en": "This shell is very beautiful."
+   }
+  ],
+  "example": {
+   "zh": "这贝壳很美。",
+   "py": "Zhè bèi kè hěn měi.",
+   "en": "This shell is very beautiful."
+  }
+ },
+ {
+  "id": "b1_p102",
+  "book": 1,
+  "pdfPage": 102,
+  "printedPage": "87",
+  "char": "贱",
+  "trad": "賤",
+  "pinyin": "jiàn",
+  "meaning_en": "cheap; mean; worthless",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "Two spears (戔) smashing and destroying the value of shells (貝), once used as money, gives the idea of cheap, worthless, mean or humble. People applied it to anything of little value and, in mock humility, to themselves.",
+  "components": "戔 (two spears), 貝 (shells)",
+  "compounds": [
+   {
+    "zh": "贱价",
+    "py": "jiàn jià",
+    "en": "cheap; low-priced"
+   },
+   {
+    "zh": "贱卖",
+    "py": "jiàn mài",
+    "en": "cheap-sale"
+   },
+   {
+    "zh": "贱物（货）",
+    "py": "jiàn wù (huò)",
+    "en": "cheap and common things; inferior quality goods"
+   },
+   {
+    "zh": "贫贱",
+    "py": "pín jiàn",
+    "en": "poor and humble"
+   },
+   {
+    "zh": "贱骨头",
+    "py": "jiàn gú tóu",
+    "en": "miserable (or contemptible) wretch"
+   },
+   {
+    "zh": "**Example:** 她出生贫贱。",
+    "py": "Tā chū shēng pín jiàn.",
+    "en": "She comes from a poor and humble family."
+   }
+  ],
+  "example": {
+   "zh": "她出生贫贱。",
+   "py": "Tā chū shēng pín jiàn.",
+   "en": "She comes from a poor and humble family."
+  }
+ },
+ {
+  "id": "b1_p103",
+  "book": 1,
+  "pdfPage": 103,
+  "printedPage": "88",
+  "char": "贵",
+  "trad": "貴",
+  "pinyin": "guì",
+  "meaning_en": "expensive; dear; honourable",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "A basket or container (虫 or 史 form) filled with precious cowries (貝, once used as money) means dear or expensive; by extension, high-class or honourable. The humble self (贱) thanks the honourable readers (贵).",
+  "components": "虫/史 (basket or container), 貝 (cowries)",
+  "compounds": [
+   {
+    "zh": "贵宾",
+    "py": "guì bīn",
+    "en": "guest of honour"
+   },
+   {
+    "zh": "贵妇",
+    "py": "guì fù",
+    "en": "noblewoman"
+   },
+   {
+    "zh": "贵国",
+    "py": "guì guó",
+    "en": "your nation (a polite expression)"
+   },
+   {
+    "zh": "贵贱",
+    "py": "guì jiàn",
+    "en": "the eminent and the humble"
+   },
+   {
+    "zh": "贵人",
+    "py": "guì rén",
+    "en": "distinguished person"
+   },
+   {
+    "zh": "贵姓",
+    "py": "guì xìng",
+    "en": "your name, please"
+   },
+   {
+    "zh": "贵重",
+    "py": "guì zhòng",
+    "en": "valuable; precious"
+   },
+   {
+    "zh": "贵族",
+    "py": "guì zú",
+    "en": "aristocrat; noble"
+   },
+   {
+    "zh": "宝贵",
+    "py": "bǎo guì",
+    "en": "precious"
+   },
+   {
+    "zh": "**Example:** 英国有许多贵族人家。",
+    "py": "Yīng Guó yǒu xǔ duō guì zú rén jiā.",
+    "en": "There are many aristocratic families in England."
+   }
+  ],
+  "example": {
+   "zh": "英国有许多贵族人家。",
+   "py": "Yīng Guó yǒu xǔ duō guì zú rén jiā.",
+   "en": "There are many aristocratic families in England."
+  }
+ },
+ {
+  "id": "b1_p104",
+  "book": 1,
+  "pdfPage": 104,
+  "printedPage": "89",
+  "char": "买",
+  "trad": "買",
+  "pinyin": "mǎi",
+  "meaning_en": "buy",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "An ideograph of a net (罒, modified from 网) over shells (貝, cowrie money): to buy is to net goods by paying the price in cowries, often with bargaining. The simplified form 买 replaces the regular 買.",
+  "components": "罒 (net, from 网), 貝 (money-cowrie)",
+  "compounds": [
+   {
+    "zh": "买方",
+    "py": "mǎi fāng",
+    "en": "buyer"
+   },
+   {
+    "zh": "买好",
+    "py": "mǎi hǎo",
+    "en": "try to win somebody's favour"
+   },
+   {
+    "zh": "买价",
+    "py": "mǎi jià",
+    "en": "buying price"
+   },
+   {
+    "zh": "买卖",
+    "py": "mǎi mài",
+    "en": "buying and selling"
+   },
+   {
+    "zh": "买通",
+    "py": "mǎi tōng",
+    "en": "bribe; buy over"
+   },
+   {
+    "zh": "买主",
+    "py": "mǎi zhǔ",
+    "en": "buyer"
+   },
+   {
+    "zh": "买空卖空",
+    "py": "mǎi kōng mài kōng",
+    "en": "speculate (in stocks, etc.)"
+   },
+   {
+    "zh": "**Example:** 他是这辆新车的买主。",
+    "py": "Tā shì zhè liàng xīn chē de mǎi zhǔ.",
+    "en": "He is the buyer of this new car."
+   }
+  ],
+  "example": {
+   "zh": "他是这辆新车的买主。",
+   "py": "Tā shì zhè liàng xīn chē de mǎi zhǔ.",
+   "en": "He is the buyer of this new car."
+  }
+ },
+ {
+  "id": "b1_p105",
+  "book": 1,
+  "pdfPage": 105,
+  "printedPage": "90",
+  "char": "卖",
+  "trad": "賣",
+  "pinyin": "mài",
+  "meaning_en": "sell",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "Formed by adding 士 (a contraction of 出, \"out\") on top of 買 (netting in cowries): to sell is to push goods out while netting in cowrie money. The cartoon shows a fishy business of pushing and netting.",
+  "components": "買 (buy / netting in cowries), 士 (contraction of 出, out), 罒/网 (net), 貝 (cowrie-money)",
+  "compounds": [
+   {
+    "zh": "卖唱",
+    "py": "mài chàng",
+    "en": "sing for a living"
+   },
+   {
+    "zh": "卖方",
+    "py": "mài fāng",
+    "en": "seller"
+   },
+   {
+    "zh": "卖国",
+    "py": "mài guó",
+    "en": "betray one's country"
+   },
+   {
+    "zh": "卖价",
+    "py": "mài jià",
+    "en": "selling price"
+   },
+   {
+    "zh": "卖力",
+    "py": "mài lì",
+    "en": "spare no effort"
+   },
+   {
+    "zh": "卖命",
+    "py": "mài mìng",
+    "en": "sweat one's guts out"
+   },
+   {
+    "zh": "卖弄",
+    "py": "mài nòng",
+    "en": "show off"
+   },
+   {
+    "zh": "卖笑",
+    "py": "mài xiào",
+    "en": "prostitution"
+   },
+   {
+    "zh": "卖艺",
+    "py": "mài yì",
+    "en": "make a living as a performer"
+   },
+   {
+    "zh": "卖淫",
+    "py": "mài yín",
+    "en": "prostitution"
+   },
+   {
+    "zh": "卖国贼",
+    "py": "mài guó zéi",
+    "en": "traitor"
+   },
+   {
+    "zh": "卖人情",
+    "py": "mài rén qíng",
+    "en": "grant a favour"
+   },
+   {
+    "zh": "卖身契",
+    "py": "mài shēn qì",
+    "en": "indenture by which one sells oneself or family"
+   },
+   {
+    "zh": "出卖",
+    "py": "chū mài",
+    "en": "betray"
+   },
+   {
+    "zh": "非卖品",
+    "py": "fēi mài pǐn",
+    "en": "not for sale"
+   },
+   {
+    "zh": "拍卖",
+    "py": "pāi mài",
+    "en": "sale by auction"
+   },
+   {
+    "zh": "**Example:** 他出卖了自己的哥哥。",
+    "py": "Tā chū mài le zì jǐ de gē gē.",
+    "en": "He has betrayed his own brother."
+   }
+  ],
+  "example": {
+   "zh": "他出卖了自己的哥哥。",
+   "py": "Tā chū mài le zì jǐ de gē gē.",
+   "en": "He has betrayed his own brother."
+  }
+ },
+ {
+  "id": "b1_p106",
+  "book": 1,
+  "pdfPage": 106,
+  "printedPage": "91",
+  "char": "水",
+  "trad": "",
+  "pinyin": "shuǐ",
+  "meaning_en": "water",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "A pictograph of surging water with a central current and four swirls on either side. The three-drop variant (氵) serves as the radical in a flood of water-related characters. The book quotes the saying that water can both carry and capsize a ship.",
+  "components": "氵 (three drops, water radical)",
+  "compounds": [
+   {
+    "zh": "水彩",
+    "py": "shuǐ cǎi",
+    "en": "water colour"
+   },
+   {
+    "zh": "水池",
+    "py": "shuǐ chí",
+    "en": "pond; pool"
+   },
+   {
+    "zh": "水沟",
+    "py": "shuǐ gōu",
+    "en": "drain; ditch"
+   },
+   {
+    "zh": "水管",
+    "py": "shuǐ guǎn",
+    "en": "water pipe"
+   },
+   {
+    "zh": "水果",
+    "py": "shuǐ guǒ",
+    "en": "fruit"
+   },
+   {
+    "zh": "水库",
+    "py": "shuǐ kù",
+    "en": "reservoir; dam"
+   },
+   {
+    "zh": "水泥",
+    "py": "shuǐ ní",
+    "en": "cement"
+   },
+   {
+    "zh": "水手",
+    "py": "shuǐ shǒu",
+    "en": "sailor; seaman"
+   },
+   {
+    "zh": "水塔",
+    "py": "shuǐ tǎ",
+    "en": "water tower"
+   },
+   {
+    "zh": "水星",
+    "py": "Shuǐ Xīng",
+    "en": "Mercury"
+   },
+   {
+    "zh": "水银",
+    "py": "shuǐ yín",
+    "en": "mercury"
+   },
+   {
+    "zh": "水灾",
+    "py": "shuǐ zāi",
+    "en": "flood"
+   },
+   {
+    "zh": "水龙头",
+    "py": "shuǐ lóng tóu",
+    "en": "tap; faucet"
+   },
+   {
+    "zh": "水深火热",
+    "py": "shuǐ shēn huǒ rè",
+    "en": "(figuratively) an abyss of suffering"
+   },
+   {
+    "zh": "水蒸气",
+    "py": "shuǐ zhēng qì",
+    "en": "steam"
+   },
+   {
+    "zh": "水泄不通",
+    "py": "shuǐ xiè bù tōng",
+    "en": "(figuratively) very crowded"
+   },
+   {
+    "zh": "喝水",
+    "py": "hē shuǐ",
+    "en": "drink water"
+   },
+   {
+    "zh": "**Example:** 吃水果对身体有益。",
+    "py": "Chī shuǐ guǒ duì shēn tǐ yǒu yì.",
+    "en": "Eating fruits is good for our health."
+   }
+  ],
+  "example": {
+   "zh": "吃水果对身体有益。",
+   "py": "Chī shuǐ guǒ duì shēn tǐ yǒu yì.",
+   "en": "Eating fruits is good for our health."
+  }
+ },
+ {
+  "id": "b1_p107",
+  "book": 1,
+  "pdfPage": 107,
+  "printedPage": "92",
+  "char": "永",
+  "trad": "",
+  "pinyin": "yǒng",
+  "meaning_en": "everlasting; perpetual; forever",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "Water flows on endlessly in a continuous cycle while generations come and go; from this unceasing flow came the ideograph for \"everlasting\", a variation of 水 with foam and ripples added. The book notes that 永 embodies the eight fundamental calligraphy strokes.",
+  "components": "水 (water)",
+  "compounds": [
+   {
+    "zh": "永生",
+    "py": "yǒng shēng",
+    "en": "eternal life"
+   },
+   {
+    "zh": "永远",
+    "py": "yǒng yuǎn",
+    "en": "forever; everlasting"
+   },
+   {
+    "zh": "永不分离",
+    "py": "yǒng bù fēn lí",
+    "en": "inseparable"
+   },
+   {
+    "zh": "永垂不朽",
+    "py": "yǒng chuí bù xiǔ",
+    "en": "eternal glory"
+   },
+   {
+    "zh": "永别",
+    "py": "yǒng bié",
+    "en": "part forever"
+   },
+   {
+    "zh": "永不",
+    "py": "yǒng bù",
+    "en": "never"
+   },
+   {
+    "zh": "永固",
+    "py": "yǒng gù",
+    "en": "permanently fixed"
+   },
+   {
+    "zh": "永恒",
+    "py": "yǒng héng",
+    "en": "eternal; everlasting"
+   },
+   {
+    "zh": "永久",
+    "py": "yǒng jiǔ",
+    "en": "permanent"
+   },
+   {
+    "zh": "**Example:** 他们的爱情是永恒的。",
+    "py": "Tā men de ài qíng shì yǒng héng de.",
+    "en": "Their love is everlasting."
+   }
+  ],
+  "example": {
+   "zh": "他们的爱情是永恒的。",
+   "py": "Tā men de ài qíng shì yǒng héng de.",
+   "en": "Their love is everlasting."
+  }
+ },
+ {
+  "id": "b1_p108",
+  "book": 1,
+  "pdfPage": 108,
+  "printedPage": "93",
+  "char": "冰",
+  "trad": "氷",
+  "pinyin": "bīng",
+  "meaning_en": "ice",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "The original character showed cracks or crystals on an ice surface; the radical 冫 depicts water dripping and freezing into an icicle. Adding 冫 to 水 (water) freezes it into \"frozen water\", i.e. ice. The cartoon contrasts icy coldness with fiery passion.",
+  "components": "冫 (ice radical, icicle), 水 (water)",
+  "compounds": [
+   {
+    "zh": "冰雹",
+    "py": "bīng báo",
+    "en": "hailstones"
+   },
+   {
+    "zh": "冰川",
+    "py": "bīng chuān",
+    "en": "glacier"
+   },
+   {
+    "zh": "冰岛",
+    "py": "Bīng dǎo",
+    "en": "Iceland"
+   },
+   {
+    "zh": "冰冻",
+    "py": "bīng dòng",
+    "en": "freeze"
+   },
+   {
+    "zh": "冰块",
+    "py": "bīng kuài",
+    "en": "ice-cube"
+   },
+   {
+    "zh": "冰冷",
+    "py": "bīng lěng",
+    "en": "ice-cold"
+   },
+   {
+    "zh": "冰凉",
+    "py": "bīng liáng",
+    "en": "ice-cold"
+   },
+   {
+    "zh": "冰山",
+    "py": "bīng shān",
+    "en": "iceberg"
+   },
+   {
+    "zh": "冰水",
+    "py": "bīng shuǐ",
+    "en": "ice-water"
+   },
+   {
+    "zh": "冰箱",
+    "py": "bīng xiāng",
+    "en": "refrigerator"
+   },
+   {
+    "zh": "冰淇淋",
+    "py": "bīng qí lín",
+    "en": "ice-cream"
+   },
+   {
+    "zh": "冰上运动",
+    "py": "bīng shàng yùn dòng",
+    "en": "ice-sports"
+   },
+   {
+    "zh": "冰天雪地",
+    "py": "bīng tiān xuě dì",
+    "en": "a world of ice and snow"
+   },
+   {
+    "zh": "**Example:** 她喜欢吃冰淇淋。",
+    "py": "Tā xǐ huān chī bīng qí lín.",
+    "en": "She likes ice-cream."
+   }
+  ],
+  "example": {
+   "zh": "她喜欢吃冰淇淋。",
+   "py": "Tā xǐ huān chī bīng qí lín.",
+   "en": "She likes ice-cream."
+  }
+ },
+ {
+  "id": "b1_p109",
+  "book": 1,
+  "pdfPage": 109,
+  "printedPage": "94",
+  "char": "泉",
+  "trad": "",
+  "pinyin": "quán",
+  "meaning_en": "spring; fountain",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "Early forms pictured water gushing out of a mountain spring. The modern form combines 白 (pure) and 水 (water), symbolising a spring or fountain as the source of pure drinking water; hence the saying \"when you drink water, think of the source\".",
+  "components": "白 (pure), 水 (water)",
+  "compounds": [
+   {
+    "zh": "泉水",
+    "py": "quán shuǐ",
+    "en": "spring water"
+   },
+   {
+    "zh": "泉源",
+    "py": "quán yuán",
+    "en": "source of spring; source"
+   },
+   {
+    "zh": "喷泉",
+    "py": "pēn quán",
+    "en": "fountain"
+   },
+   {
+    "zh": "**Example:** 这个喷泉很美。",
+    "py": "Zhè gè pēn quán hěn měi.",
+    "en": "This is a very beautiful fountain."
+   }
+  ],
+  "example": {
+   "zh": "这个喷泉很美。",
+   "py": "Zhè gè pēn quán hěn měi.",
+   "en": "This is a very beautiful fountain."
+  }
+ },
+ {
+  "id": "b1_p110",
+  "book": 1,
+  "pdfPage": 110,
+  "printedPage": "95",
+  "char": "雨",
+  "trad": "",
+  "pinyin": "yǔ",
+  "meaning_en": "rain",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "A picture of raindrops falling straight down (丨) from a cloud (冂) hanging in the heavens (一). The book quotes the saying that the farmer hopes for rain while the traveller hopes for fine weather.",
+  "components": "一 (heavens), 冂 (cloud), 丨 (falling), raindrops",
+  "compounds": [
+   {
+    "zh": "雨点",
+    "py": "yǔ diǎn",
+    "en": "raindrop"
+   },
+   {
+    "zh": "雨季",
+    "py": "yǔ jì",
+    "en": "rainy season"
+   },
+   {
+    "zh": "雨量",
+    "py": "yǔ liàng",
+    "en": "rainfall"
+   },
+   {
+    "zh": "雨伞",
+    "py": "yǔ sǎn",
+    "en": "umbrella"
+   },
+   {
+    "zh": "雨水",
+    "py": "yǔ shuǐ",
+    "en": "rain water"
+   },
+   {
+    "zh": "雨天",
+    "py": "yǔ tiān",
+    "en": "rainy day"
+   },
+   {
+    "zh": "雨衣",
+    "py": "yǔ yī",
+    "en": "raincoat"
+   },
+   {
+    "zh": "雨过天晴",
+    "py": "yǔ guò tiān qíng",
+    "en": "the sun shines again after the rain"
+   },
+   {
+    "zh": "雨后春笋",
+    "py": "yǔ hòu chūn sǔn",
+    "en": "(spring up like) bamboo shoots after a spring rain"
+   },
+   {
+    "zh": "下雨",
+    "py": "xià yǔ",
+    "en": "raining"
+   },
+   {
+    "zh": "**Example:** 下雨了，快进来吧！",
+    "py": "Xià yǔ le, kuài jìn lái ba!",
+    "en": "It's raining, come in quickly!"
+   }
+  ],
+  "example": {
+   "zh": "下雨了，快进来吧！",
+   "py": "Xià yǔ le, kuài jìn lái ba!",
+   "en": "It's raining, come in quickly!"
+  }
+ },
+ {
+  "id": "b1_p111",
+  "book": 1,
+  "pdfPage": 111,
+  "printedPage": "96",
+  "char": "漏",
+  "trad": "",
+  "pinyin": "lòu",
+  "meaning_en": "leak",
+  "strokes": 14,
+  "strokes_note": "14",
+  "etymology_en": "The original character 屚 put rain (雨) under a roof (尸, short for 屋, house), i.e. rain seeping through the roof into the house. The modern form adds the water radical 氵 to reinforce the idea of leaking.",
+  "components": "雨 (rain), 尸 (roof, abbreviation of 屋 house), 氵 (water)",
+  "compounds": [
+   {
+    "zh": "漏电",
+    "py": "lòu diàn",
+    "en": "leakage of electricity"
+   },
+   {
+    "zh": "漏洞",
+    "py": "lòu dòng",
+    "en": "flaw; loophole"
+   },
+   {
+    "zh": "漏斗",
+    "py": "lòu dǒu",
+    "en": "funnel for liquids"
+   },
+   {
+    "zh": "漏风",
+    "py": "lòu fēng",
+    "en": "air leak"
+   },
+   {
+    "zh": "漏光",
+    "py": "lòu guāng",
+    "en": "light leak"
+   },
+   {
+    "zh": "漏税",
+    "py": "lòu shuì",
+    "en": "evade taxation"
+   },
+   {
+    "zh": "漏雨",
+    "py": "lòu yǔ",
+    "en": "rain leaking through"
+   },
+   {
+    "zh": "漏风声",
+    "py": "lòu fēng shēng",
+    "en": "leak out a secret"
+   },
+   {
+    "zh": "漏洞百出",
+    "py": "lòu dòng bǎi chū",
+    "en": "full of loopholes"
+   },
+   {
+    "zh": "失漏",
+    "py": "shī lòu",
+    "en": "lose track of"
+   },
+   {
+    "zh": "**Example:** 他漏了一条重要新闻。",
+    "py": "Tā lòu le yì tiáo zhòng yào xīn wén.",
+    "en": "He missed an important piece of news."
+   }
+  ],
+  "example": {
+   "zh": "他漏了一条重要新闻。",
+   "py": "Tā lòu le yì tiáo zhòng yào xīn wén.",
+   "en": "He missed an important piece of news."
+  }
+ },
+ {
+  "id": "b1_p112",
+  "book": 1,
+  "pdfPage": 112,
+  "printedPage": "97",
+  "char": "云",
+  "trad": "雲",
+  "pinyin": "yún",
+  "meaning_en": "cloud",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "Warm humid vapours (the curling form, or 厶) rise (上 or 二) to colder regions and condense into clouds, giving 云. The regular form 雲 loads the cloud with rain (雨); the simplified form drops that load and returns to the original 云.",
+  "components": "厶 (vapour), 二/上 (rising), 雨 (rain)",
+  "compounds": [
+   {
+    "zh": "云彩",
+    "py": "yún cǎi",
+    "en": "cloud"
+   },
+   {
+    "zh": "云层",
+    "py": "yún céng",
+    "en": "layers of cloud"
+   },
+   {
+    "zh": "云集",
+    "py": "yún jí",
+    "en": "gather together in crowds"
+   },
+   {
+    "zh": "云外",
+    "py": "yún wài",
+    "en": "beyond the clouds"
+   },
+   {
+    "zh": "云雾",
+    "py": "yún wù",
+    "en": "mist; fog"
+   },
+   {
+    "zh": "云霞",
+    "py": "yún xiá",
+    "en": "rosy clouds"
+   },
+   {
+    "zh": "云霄",
+    "py": "yún xiāo",
+    "en": "the skies"
+   },
+   {
+    "zh": "云烟",
+    "py": "yún yān",
+    "en": "cloud and mist"
+   },
+   {
+    "zh": "云消雾散",
+    "py": "yún xiāo wù sàn",
+    "en": "the clouds have cleared and the mist dispersed—(figuratively) troubles have been cleared up"
+   },
+   {
+    "zh": "白云",
+    "py": "bái yún",
+    "en": "white clouds"
+   },
+   {
+    "zh": "浮云",
+    "py": "fú yún",
+    "en": "passing cloud"
+   },
+   {
+    "zh": "乌云满布",
+    "py": "wū yún mǎn bù",
+    "en": "black clouds gather in the sky"
+   },
+   {
+    "zh": "**Example:** 天上有朵朵白云。",
+    "py": "Tiān shàng yǒu duǒ duǒ bái yún.",
+    "en": "Billows of white clouds float in the sky."
+   }
+  ],
+  "example": {
+   "zh": "天上有朵朵白云。",
+   "py": "Tiān shàng yǒu duǒ duǒ bái yún.",
+   "en": "Billows of white clouds float in the sky."
+  }
+ },
+ {
+  "id": "b1_p113",
+  "book": 1,
+  "pdfPage": 113,
+  "printedPage": "98",
+  "char": "雪",
+  "trad": "",
+  "pinyin": "xuě",
+  "meaning_en": "snow",
+  "strokes": 11,
+  "strokes_note": "11",
+  "etymology_en": "The seal form pairs rain (雨) with a broom (彗); the modern form pairs rain with a hand (彐, a contraction of 彗). Either way it fits snow: rain that can be scooped up in the hand or swept away with a broom.",
+  "components": "雨 (rain), 彗 (broom), 彐 (hand)",
+  "compounds": [
+   {
+    "zh": "雪白",
+    "py": "xuě bái",
+    "en": "snow-white"
+   },
+   {
+    "zh": "雪崩",
+    "py": "xuě bēng",
+    "en": "snowslide"
+   },
+   {
+    "zh": "雪恨",
+    "py": "xuě hèn",
+    "en": "avenge"
+   },
+   {
+    "zh": "雪花",
+    "py": "xuě huā",
+    "en": "snowflake"
+   },
+   {
+    "zh": "雪茄",
+    "py": "xuě jiā",
+    "en": "cigar"
+   },
+   {
+    "zh": "雪景",
+    "py": "xuě jǐng",
+    "en": "snow scenery"
+   },
+   {
+    "zh": "雪亮",
+    "py": "xuě liàng",
+    "en": "bright as snow"
+   },
+   {
+    "zh": "雪球",
+    "py": "xuě qiú",
+    "en": "snowball"
+   },
+   {
+    "zh": "雪人",
+    "py": "xuě rén",
+    "en": "snowman"
+   },
+   {
+    "zh": "雪山",
+    "py": "xuě shān",
+    "en": "snow-covered mountain"
+   },
+   {
+    "zh": "雪花膏",
+    "py": "xuě huā gāo",
+    "en": "vanishing cream"
+   },
+   {
+    "zh": "雪中送炭",
+    "py": "xuě zhōng sòng tàn",
+    "en": "(figuratively) timely assistance"
+   },
+   {
+    "zh": "下雪",
+    "py": "xià xuě",
+    "en": "to snow"
+   },
+   {
+    "zh": "**Example:** 冬天，小孩子喜欢造雪人。",
+    "py": "Dōng tiān, xiǎo hái zi xǐ huān zào xuě rén.",
+    "en": "In winter, children like to make snowmen."
+   }
+  ],
+  "example": {
+   "zh": "冬天，小孩子喜欢造雪人。",
+   "py": "Dōng tiān, xiǎo hái zi xǐ huān zào xuě rén.",
+   "en": "In winter, children like to make snowmen."
+  }
+ },
+ {
+  "id": "b1_p114",
+  "book": 1,
+  "pdfPage": 114,
+  "printedPage": "99",
+  "char": "电",
+  "trad": "電",
+  "pinyin": "diàn",
+  "meaning_en": "lightning; electricity",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "A streak of lightning (电) amid falling rain (雨) formed 電, lightning; since lightning is a visible discharge of electricity the character also came to mean electricity. The simplified form drops the rain, shedding eight of the thirteen strokes.",
+  "components": "雨 (rain), 电 (lightning streak)",
+  "compounds": [
+   {
+    "zh": "电报",
+    "py": "diàn bào",
+    "en": "telegram; cable"
+   },
+   {
+    "zh": "电池",
+    "py": "diàn chí",
+    "en": "battery"
+   },
+   {
+    "zh": "电工",
+    "py": "diàn gōng",
+    "en": "electrician"
+   },
+   {
+    "zh": "电话",
+    "py": "diàn huà",
+    "en": "telephone"
+   },
+   {
+    "zh": "电流",
+    "py": "diàn liú",
+    "en": "electric current"
+   },
+   {
+    "zh": "电脑",
+    "py": "diàn nǎo",
+    "en": "computer"
+   },
+   {
+    "zh": "电视",
+    "py": "diàn shì",
+    "en": "television"
+   },
+   {
+    "zh": "电梯",
+    "py": "diàn tī",
+    "en": "elevator"
+   },
+   {
+    "zh": "电线",
+    "py": "diàn xiàn",
+    "en": "wire; cable"
+   },
+   {
+    "zh": "电讯",
+    "py": "diàn xùn",
+    "en": "telegraphic message"
+   },
+   {
+    "zh": "电影",
+    "py": "diàn yǐng",
+    "en": "movie-show; film"
+   },
+   {
+    "zh": "电唱机",
+    "py": "diàn chàng jī",
+    "en": "record player"
+   },
+   {
+    "zh": "电单车",
+    "py": "diàn dān chē",
+    "en": "motorcycle"
+   },
+   {
+    "zh": "电子计算机",
+    "py": "diàn zǐ jì suàn jī",
+    "en": "electronic calculator"
+   },
+   {
+    "zh": "手电筒",
+    "py": "shǒu diàn tǒng",
+    "en": "torch"
+   },
+   {
+    "zh": "无线电",
+    "py": "wú xiàn diàn",
+    "en": "wireless"
+   },
+   {
+    "zh": "**Example:** 他喜欢骑电单车。",
+    "py": "Tā xǐ huān qí diàn dān chē.",
+    "en": "He likes riding motorcycle."
+   }
+  ],
+  "example": {
+   "zh": "他喜欢骑电单车。",
+   "py": "Tā xǐ huān qí diàn dān chē.",
+   "en": "He likes riding motorcycle."
+  }
+ },
+ {
+  "id": "b1_p115",
+  "book": 1,
+  "pdfPage": 115,
+  "printedPage": "100",
+  "char": "雷",
+  "trad": "",
+  "pinyin": "léi",
+  "meaning_en": "thunder",
+  "strokes": 13,
+  "strokes_note": "13",
+  "etymology_en": "Rain clouds (雨) over the fields (田) signal thunder, the voice of lightning. The original version had three or four 田 fields arranged in a pattern to suggest thunder's reverberation. Thunder impresses, but lightning does the work.",
+  "components": "雨 (rain), 田 (field)",
+  "compounds": [
+   {
+    "zh": "雷达",
+    "py": "léi dá",
+    "en": "radar"
+   },
+   {
+    "zh": "雷击",
+    "py": "léi jī",
+    "en": "be struck by lightning"
+   },
+   {
+    "zh": "雷鸣",
+    "py": "léi míng",
+    "en": "thunderous"
+   },
+   {
+    "zh": "雷声",
+    "py": "léi shēng",
+    "en": "thunderclap"
+   },
+   {
+    "zh": "雷雨",
+    "py": "léi yǔ",
+    "en": "thunderstorm"
+   },
+   {
+    "zh": "雷达网",
+    "py": "léi dá wǎng",
+    "en": "radar service network"
+   },
+   {
+    "zh": "雷同前人",
+    "py": "léi tóng qián rén",
+    "en": "mere follower of predecessors"
+   },
+   {
+    "zh": "打雷",
+    "py": "dǎ léi",
+    "en": "to thunder"
+   },
+   {
+    "zh": "地雷",
+    "py": "dì léi",
+    "en": "land-mine"
+   },
+   {
+    "zh": "水雷",
+    "py": "shuǐ léi",
+    "en": "sea-mine"
+   },
+   {
+    "zh": "鱼雷",
+    "py": "yú léi",
+    "en": "torpedo"
+   },
+   {
+    "zh": "鱼雷艇",
+    "py": "yú léi tǐng",
+    "en": "torpedo boat"
+   },
+   {
+    "zh": "大发雷霆",
+    "py": "dà fā léi tíng",
+    "en": "fly into a rage"
+   },
+   {
+    "zh": "**Example:** 管工对工人大发雷霆。",
+    "py": "Guǎn gōng duì gōng rén dà fā léi tíng.",
+    "en": "The supervisor flies into a rage at the workers."
+   }
+  ],
+  "example": {
+   "zh": "管工对工人大发雷霆。",
+   "py": "Guǎn gōng duì gōng rén dà fā léi tíng.",
+   "en": "The supervisor flies into a rage at the workers."
+  }
+ },
+ {
+  "id": "b1_p116",
+  "book": 1,
+  "pdfPage": 116,
+  "printedPage": "101",
+  "char": "伞",
+  "trad": "傘",
+  "pinyin": "sǎn",
+  "meaning_en": "umbrella",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "A pictograph of an umbrella. Its radical 人 (man) has no connection to the original pictograph, yet the regular form 傘 looks as if it shelters four people (㐺) who are dropped in the simplified form 伞. The book adds a proverb about carrying an umbrella (and provisions) even when not needed.",
+  "components": "人 (man), 㐺 (four persons)",
+  "compounds": [
+   {
+    "zh": "伞兵",
+    "py": "sǎn bīng",
+    "en": "paratroop; parachuter"
+   },
+   {
+    "zh": "雨伞",
+    "py": "yǔ sǎn",
+    "en": "umbrella"
+   },
+   {
+    "zh": "降落伞",
+    "py": "jiàng luò sǎn",
+    "en": "parachute"
+   },
+   {
+    "zh": "**Example:** 快要下雨了，记得带一把雨伞。",
+    "py": "Kuài yào xià yǔ le, jì de dài yì bǎ yǔ sǎn.",
+    "en": "It's going to rain. Don't forget to bring an umbrella."
+   }
+  ],
+  "example": {
+   "zh": "快要下雨了，记得带一把雨伞。",
+   "py": "Kuài yào xià yǔ le, jì de dài yì bǎ yǔ sǎn.",
+   "en": "It's going to rain. Don't forget to bring an umbrella."
+  }
+ },
+ {
+  "id": "b1_p117",
+  "book": 1,
+  "pdfPage": 117,
+  "printedPage": "102",
+  "char": "川",
+  "trad": "",
+  "pinyin": "chuān",
+  "meaning_en": "river; stream",
+  "strokes": 3,
+  "strokes_note": "3",
+  "etymology_en": "The river is drawn as flowing water formed by the merging of little streams on which it depends (the ancient form shows wavy lines). The modern independent form is 川, while the variant 巛 serves as the component in related characters. The book cites the saying that a great river does not reject small streams.",
+  "components": "巛 (variant form used as a component)",
+  "compounds": [
+   {
+    "zh": "川资",
+    "py": "chuān zī",
+    "en": "travelling expenses"
+   },
+   {
+    "zh": "川流不息",
+    "py": "chuān liú bù xī",
+    "en": "uninterrupted flow; continuous flow"
+   },
+   {
+    "zh": "四川",
+    "py": "Sì Chuān",
+    "en": "Sichuan, China"
+   },
+   {
+    "zh": "**Example:** 路上车辆川流不息。",
+    "py": "Lù shàng chē liàng chuān liú bù xī.",
+    "en": "There is a continuous flow of traffic on the road."
+   }
+  ],
+  "example": {
+   "zh": "路上车辆川流不息。",
+   "py": "Lù shàng chē liàng chuān liú bù xī.",
+   "en": "There is a continuous flow of traffic on the road."
+  }
+ },
+ {
+  "id": "b1_p118",
+  "book": 1,
+  "pdfPage": 118,
+  "printedPage": "103",
+  "char": "山",
+  "trad": "",
+  "pinyin": "shān",
+  "meaning_en": "mountain; hill",
+  "strokes": 3,
+  "strokes_note": "3",
+  "etymology_en": "A pictograph of a mountain range with three towering peaks. From a high vantage point one can see what is overlooked lower down, hence the proverb that you cannot view the plain without climbing the mountain.",
+  "components": "(none beyond the pictograph itself)",
+  "compounds": [
+   {
+    "zh": "山川",
+    "py": "shān chuān",
+    "en": "mountains and rivers"
+   },
+   {
+    "zh": "山峰",
+    "py": "shān fēng",
+    "en": "summit of a mountain"
+   },
+   {
+    "zh": "山东",
+    "py": "Shān Dōng",
+    "en": "Shandong, China"
+   },
+   {
+    "zh": "山顶",
+    "py": "shān dǐng",
+    "en": "mountain top"
+   },
+   {
+    "zh": "山歌",
+    "py": "shān gē",
+    "en": "folk song"
+   },
+   {
+    "zh": "山谷",
+    "py": "shān gǔ",
+    "en": "valley"
+   },
+   {
+    "zh": "山脉",
+    "py": "shān mài",
+    "en": "mountain range"
+   },
+   {
+    "zh": "山坡",
+    "py": "shān pō",
+    "en": "hill slope"
+   },
+   {
+    "zh": "山头",
+    "py": "shān tóu",
+    "en": "hilltop"
+   },
+   {
+    "zh": "山西",
+    "py": "Shān Xī",
+    "en": "Shanxi, China"
+   },
+   {
+    "zh": "山崖",
+    "py": "shān yá",
+    "en": "cliff"
+   },
+   {
+    "zh": "山盟海誓",
+    "py": "shān méng hǎi shì",
+    "en": "solemn oath"
+   },
+   {
+    "zh": "山明水秀",
+    "py": "shān míng shuǐ xiù",
+    "en": "beautiful scenery"
+   },
+   {
+    "zh": "山穷水尽",
+    "py": "shān qióng shuǐ jìn",
+    "en": "circumstances of extreme need"
+   },
+   {
+    "zh": "山珍海味",
+    "py": "shān zhēn hǎi wèi",
+    "en": "delicacies"
+   },
+   {
+    "zh": "**Example:** 他被山明水秀的西湖迷住了。",
+    "py": "Tā bèi shān míng shuǐ xiù de Xī Hú mí zhù le.",
+    "en": "He was enchanted by the beautiful scenery of the West Lake."
+   }
+  ],
+  "example": {
+   "zh": "他被山明水秀的西湖迷住了。",
+   "py": "Tā bèi shān míng shuǐ xiù de Xī Hú mí zhù le.",
+   "en": "He was enchanted by the beautiful scenery of the West Lake."
+  }
+ },
+ {
+  "id": "b1_p119",
+  "book": 1,
+  "pdfPage": 119,
+  "printedPage": "104",
+  "char": "鸟",
+  "trad": "鳥",
+  "pinyin": "niǎo",
+  "meaning_en": "bird",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "The regular form 鳥 depicts a long-tailed bird showing off its beauty in freedom; the simplified form 鸟 strips the bird of its plumage. The book quotes the saying that it is the beautiful bird that gets caged.",
+  "components": "鳥 (regular form), 鸟 (simplified form)",
+  "compounds": [
+   {
+    "zh": "鸟巢",
+    "py": "niǎo cháo",
+    "en": "bird's nest"
+   },
+   {
+    "zh": "鸟瞰",
+    "py": "niǎo kàn",
+    "en": "bird's eye view"
+   },
+   {
+    "zh": "鸟类",
+    "py": "niǎo lèi",
+    "en": "birds"
+   },
+   {
+    "zh": "鸟笼",
+    "py": "niǎo lóng",
+    "en": "bird cage"
+   },
+   {
+    "zh": "鸟兽",
+    "py": "niǎo shòu",
+    "en": "birds and animals"
+   },
+   {
+    "zh": "鸟爪",
+    "py": "niǎo zhǎo",
+    "en": "bird's claws"
+   },
+   {
+    "zh": "鸟语花香",
+    "py": "niǎo yǔ huā xiāng",
+    "en": "birds sing and flowers give forth their fragrance—characterizing a fine spring day"
+   },
+   {
+    "zh": "小鸟",
+    "py": "xiǎo niǎo",
+    "en": "small bird"
+   },
+   {
+    "zh": "**Example:** 你家里有养鸟吗？",
+    "py": "Nǐ jiā lǐ yǒu yǎng niǎo ma?",
+    "en": "Do you rear birds at home?"
+   }
+  ],
+  "example": {
+   "zh": "你家里有养鸟吗？",
+   "py": "Nǐ jiā lǐ yǒu yǎng niǎo ma?",
+   "en": "Do you rear birds at home?"
+  }
+ },
+ {
+  "id": "b1_p120",
+  "book": 1,
+  "pdfPage": 120,
+  "printedPage": "105",
+  "char": "岛",
+  "trad": "島",
+  "pinyin": "dǎo",
+  "meaning_en": "island",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "Sea-birds nest on rocky peaks rising from the sea, so a bird (鳥) over a mountain (山) gives \"island\". The ancient form shows the bird hovering with feet visible; the modern form has it settled with feet hidden, and the simplified form 岛 follows from that.",
+  "components": "鳥/鸟 (bird), 山 (mountain)",
+  "compounds": [
+   {
+    "zh": "岛国",
+    "py": "dǎo guó",
+    "en": "island state"
+   },
+   {
+    "zh": "岛屿",
+    "py": "dǎo yǔ",
+    "en": "islands"
+   },
+   {
+    "zh": "半岛",
+    "py": "bàn dǎo",
+    "en": "peninsula"
+   },
+   {
+    "zh": "群岛",
+    "py": "qún dǎo",
+    "en": "archipelago"
+   },
+   {
+    "zh": "**Example:** 新加坡是一个岛国。",
+    "py": "Xīn Jiā Pō shì yí gè dǎo guó.",
+    "en": "Singapore is an island state."
+   }
+  ],
+  "example": {
+   "zh": "新加坡是一个岛国。",
+   "py": "Xīn Jiā Pō shì yí gè dǎo guó.",
+   "en": "Singapore is an island state."
+  }
+ },
+ {
+  "id": "b1_p121",
+  "book": 1,
+  "pdfPage": 121,
+  "printedPage": "106",
+  "char": "乌",
+  "trad": "烏",
+  "pinyin": "wū",
+  "meaning_en": "crow",
+  "strokes": 3,
+  "strokes_note": "3",
+  "etymology_en": "The crow character is the bird character (鳥) with the eye stroke left out, probably because black eyes cannot be seen against black feathers. The crow is regarded as a lowly bird of ill omen, and the simplified form cannot make it any blacker.",
+  "components": "鳥 (bird)",
+  "compounds": [
+   {
+    "zh": "乌龟",
+    "py": "wū guī",
+    "en": "tortoise"
+   },
+   {
+    "zh": "乌黑",
+    "py": "wū hēi",
+    "en": "jet black"
+   },
+   {
+    "zh": "乌鸦",
+    "py": "wū yā",
+    "en": "crow"
+   },
+   {
+    "zh": "乌有",
+    "py": "wū yǒu",
+    "en": "naught"
+   },
+   {
+    "zh": "乌云",
+    "py": "wū yún",
+    "en": "dark clouds"
+   },
+   {
+    "zh": "乌贼",
+    "py": "wū zéi",
+    "en": "cuttlefish"
+   },
+   {
+    "zh": "乌干达",
+    "py": "Wū Gān Dá",
+    "en": "Uganda (Africa)"
+   },
+   {
+    "zh": "乌拉圭",
+    "py": "Wū Lā Guī",
+    "en": "Uruguay (Latin America)"
+   },
+   {
+    "zh": "乌托邦",
+    "py": "Wū Tuō Bāng",
+    "en": "Utopia"
+   },
+   {
+    "zh": "乌合之众",
+    "py": "wū hé zhī zhòng",
+    "en": "disorderly band"
+   },
+   {
+    "zh": "乌烟瘴气",
+    "py": "wū yān zhàng qì",
+    "en": "foul atmosphere"
+   },
+   {
+    "zh": "**Example:** 乌龟是两栖动物。",
+    "py": "Wū guī shì liǎng qī dòng wù.",
+    "en": "The tortoise is an amphibian."
+   }
+  ],
+  "example": {
+   "zh": "乌龟是两栖动物。",
+   "py": "Wū guī shì liǎng qī dòng wù.",
+   "en": "The tortoise is an amphibian."
+  }
+ },
+ {
+  "id": "b1_p122",
+  "book": 1,
+  "pdfPage": 122,
+  "printedPage": "107",
+  "char": "飞",
+  "trad": "飛",
+  "pinyin": "fēi",
+  "meaning_en": "fly",
+  "strokes": 3,
+  "strokes_note": "3",
+  "etymology_en": "Inspired by the migratory flight of the crane, with its long neck folded back on itself. The simplified form speeds up the flight by cutting the regular form's nine strokes down to three.",
+  "components": "(none named; crane pictograph)",
+  "compounds": [
+   {
+    "zh": "飞机师",
+    "py": "fēi jī shī",
+    "en": "pilot"
+   },
+   {
+    "zh": "飞禽走兽",
+    "py": "fēi qín zǒu shòu",
+    "en": "birds and beasts"
+   },
+   {
+    "zh": "**Example:** 他要做个飞机师",
+    "py": "Tā yào zuò gè fēi jī shī.",
+    "en": "He wants to be a pilot."
+   }
+  ],
+  "example": {
+   "zh": "他要做个飞机师",
+   "py": "Tā yào zuò gè fēi jī shī.",
+   "en": "He wants to be a pilot."
+  }
+ },
+ {
+  "id": "b1_p123",
+  "book": 1,
+  "pdfPage": 123,
+  "printedPage": "108",
+  "char": "羽",
+  "trad": "",
+  "pinyin": "yǔ",
+  "meaning_en": "feathers; wings",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "Feathers, the showy plumage of birds, are represented by a pair of wings. The character has changed little from its original form through the ages, all versions looking much alike.",
+  "components": "(none beyond the pair of wings)",
+  "compounds": [
+   {
+    "zh": "羽毛",
+    "py": "yǔ máo",
+    "en": "feather"
+   },
+   {
+    "zh": "羽毛球",
+    "py": "yǔ máo qiú",
+    "en": "badminton"
+   },
+   {
+    "zh": "羽毛球拍",
+    "py": "yǔ máo qiú pāi",
+    "en": "badminton racket"
+   },
+   {
+    "zh": "羽毛未丰",
+    "py": "yǔ máo wèi fēng",
+    "en": "still young and immature"
+   },
+   {
+    "zh": "**Example:** 我喜欢打羽毛球。",
+    "py": "Wǒ xǐ huān dǎ yǔ máo qiú.",
+    "en": "I like to play badminton."
+   }
+  ],
+  "example": {
+   "zh": "我喜欢打羽毛球。",
+   "py": "Wǒ xǐ huān dǎ yǔ máo qiú.",
+   "en": "I like to play badminton."
+  }
+ },
+ {
+  "id": "b1_p124",
+  "book": 1,
+  "pdfPage": 124,
+  "printedPage": "109",
+  "char": "习",
+  "trad": "習",
+  "pinyin": "xí",
+  "meaning_en": "practise",
+  "strokes": 3,
+  "strokes_note": "3",
+  "etymology_en": "Wings (羽) over self (白, a contraction of 自) suggest a young bird learning to fly by itself, hence \"to practise\". The simplified form keeps only one wing.",
+  "components": "羽 (wings), 白 (self, contraction of 自)",
+  "compounds": [
+   {
+    "zh": "习惯",
+    "py": "xí guàn",
+    "en": "habit"
+   },
+   {
+    "zh": "习气",
+    "py": "xí qì",
+    "en": "bad habit"
+   },
+   {
+    "zh": "习俗",
+    "py": "xí sú",
+    "en": "custom; tradition"
+   },
+   {
+    "zh": "习题",
+    "py": "xí tí",
+    "en": "exercise (of school work)"
+   },
+   {
+    "zh": "习性",
+    "py": "xí xìng",
+    "en": "habits and characteristics"
+   },
+   {
+    "zh": "习用",
+    "py": "xí yòng",
+    "en": "use habitually"
+   },
+   {
+    "zh": "习语",
+    "py": "xí yǔ",
+    "en": "idiom"
+   },
+   {
+    "zh": "习作",
+    "py": "xí zuò",
+    "en": "exercises in composition, drawing, etc."
+   },
+   {
+    "zh": "习以为常",
+    "py": "xí yǐ wéi cháng",
+    "en": "be used (or accustomed) to"
+   },
+   {
+    "zh": "习惯成自然",
+    "py": "xí guàn chéng zì rán",
+    "en": "habit becomes second nature"
+   },
+   {
+    "zh": "练习",
+    "py": "liàn xí",
+    "en": "practise; exercise"
+   },
+   {
+    "zh": "学习",
+    "py": "xué xí",
+    "en": "learning"
+   },
+   {
+    "zh": "**Example:** 我们应该向伟人学习。",
+    "py": "Wǒ men yīng gāi xiàng wěi rén xué xí.",
+    "en": "We should learn from great men."
+   }
+  ],
+  "example": {
+   "zh": "我们应该向伟人学习。",
+   "py": "Wǒ men yīng gāi xiàng wěi rén xué xí.",
+   "en": "We should learn from great men."
+  }
+ },
+ {
+  "id": "b1_p125",
+  "book": 1,
+  "pdfPage": 125,
+  "printedPage": "110",
+  "char": "扇",
+  "trad": "",
+  "pinyin": "shàn",
+  "meaning_en": "fan",
+  "strokes": 10,
+  "strokes_note": "10",
+  "etymology_en": "A wing (羽) is likened to the leaf of a door (户): both are attached at one end and both can swing and spread out like a fan. Combining the two gives \"fan\", a device often made of feathers.",
+  "components": "羽 (wing), 户 (door leaf)",
+  "compounds": [
+   {
+    "zh": "扇动",
+    "py": "shàn dòng",
+    "en": "fan; flap"
+   },
+   {
+    "zh": "扇惑",
+    "py": "shàn huò",
+    "en": "incite; agitate"
+   },
+   {
+    "zh": "扇形",
+    "py": "shàn xíng",
+    "en": "fan-shaped"
+   },
+   {
+    "zh": "扇子",
+    "py": "shàn zi",
+    "en": "fan"
+   },
+   {
+    "zh": "一扇门",
+    "py": "yí shàn mén",
+    "en": "a door"
+   },
+   {
+    "zh": "**Example:** 这扇子真美丽。",
+    "py": "Zhè shàn zi zhēng měi lì.",
+    "en": "This is a beautiful fan."
+   }
+  ],
+  "example": {
+   "zh": "这扇子真美丽。",
+   "py": "Zhè shàn zi zhēng měi lì.",
+   "en": "This is a beautiful fan."
+  }
+ },
+ {
+  "id": "b1_p126",
+  "book": 1,
+  "pdfPage": 126,
+  "printedPage": "111",
+  "char": "鱼",
+  "trad": "魚",
+  "pinyin": "yú",
+  "meaning_en": "fish",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "A pictograph of a fish. The four dots of the tail in the regular form are a form of fire (火), supposedly kindled as man prepares to cook the big fish. The book quotes the saying about big fish eating small fish, and so on down the chain.",
+  "components": "灬 (four dots, a form of 火 fire)",
+  "compounds": [
+   {
+    "zh": "鱼翅",
+    "py": "yú chì",
+    "en": "shark's fin (a delicacy)"
+   },
+   {
+    "zh": "鱼饵",
+    "py": "yú ěr",
+    "en": "fish-bait"
+   },
+   {
+    "zh": "鱼钩",
+    "py": "yú gōu",
+    "en": "fish-hook"
+   },
+   {
+    "zh": "鱼雷",
+    "py": "yú léi",
+    "en": "torpedo"
+   },
+   {
+    "zh": "鱼鳞",
+    "py": "yú lín",
+    "en": "fish-scales"
+   },
+   {
+    "zh": "鱼群",
+    "py": "yú qún",
+    "en": "shoal of fish"
+   },
+   {
+    "zh": "鱼网",
+    "py": "yú wǎng",
+    "en": "fishing net"
+   },
+   {
+    "zh": "鱼肝油",
+    "py": "yú gān yóu",
+    "en": "cod-liver oil"
+   },
+   {
+    "zh": "鱼米之乡",
+    "py": "yú mǐ zhī xiāng",
+    "en": "district where fish and rice are abundant"
+   },
+   {
+    "zh": "**Example:** 鱼翅是珍贵的食品。",
+    "py": "Yú chì shì zhēn guì de shí pǐn.",
+    "en": "Shark's fin is an expensive delicacy."
+   }
+  ],
+  "example": {
+   "zh": "鱼翅是珍贵的食品。",
+   "py": "Yú chì shì zhēn guì de shí pǐn.",
+   "en": "Shark's fin is an expensive delicacy."
+  }
+ },
+ {
+  "id": "b1_p127",
+  "book": 1,
+  "pdfPage": 127,
+  "printedPage": "112",
+  "char": "渔",
+  "trad": "漁",
+  "pinyin": "yú",
+  "meaning_en": "fishing",
+  "strokes": 11,
+  "strokes_note": "11",
+  "etymology_en": "Fish (魚) and water (氵) are the requisites of fishing. The ancient form showed water teeming with several fish; the later form reduces them to one, perhaps because fishing was successful.",
+  "components": "魚 (fish), 氵 (water)",
+  "compounds": [
+   {
+    "zh": "渔村",
+    "py": "yú cūn",
+    "en": "fishing-village"
+   },
+   {
+    "zh": "渔夫",
+    "py": "yú fū",
+    "en": "fisherman"
+   },
+   {
+    "zh": "渔港",
+    "py": "yú gǎng",
+    "en": "fishing port"
+   },
+   {
+    "zh": "渔歌",
+    "py": "yú gē",
+    "en": "fisherman's song"
+   },
+   {
+    "zh": "渔利",
+    "py": "yú lì",
+    "en": "reap unfair gains"
+   },
+   {
+    "zh": "渔民",
+    "py": "yú mín",
+    "en": "fisherman"
+   },
+   {
+    "zh": "渔业",
+    "py": "yú yè",
+    "en": "fishery"
+   },
+   {
+    "zh": "渔舟",
+    "py": "yú zhōu",
+    "en": "fishing boat"
+   },
+   {
+    "zh": "**Example:** 他是一个勤劳的渔夫。",
+    "py": "Tā shì yí gè qín láo de yú fū.",
+    "en": "He is a hardworking fisherman."
+   }
+  ],
+  "example": {
+   "zh": "他是一个勤劳的渔夫。",
+   "py": "Tā shì yí gè qín láo de yú fū.",
+   "en": "He is a hardworking fisherman."
+  }
+ },
+ {
+  "id": "b1_p128",
+  "book": 1,
+  "pdfPage": 128,
+  "printedPage": "113",
+  "char": "鲁",
+  "trad": "魯",
+  "pinyin": "lǔ",
+  "meaning_en": "stupid; simple",
+  "strokes": 12,
+  "strokes_note": "12",
+  "etymology_en": "A fish (魚) with a nose (自) appended underneath, later corrupted to 曰 (speak): a \"dumb\" fish that cannot speak and a \"nosey\" one without scent or sense, hence stupid or simple. Like a stupid fish, the simple man sees the bait but not the hook.",
+  "components": "魚 (fish), 自 (nose), 曰 (speak)",
+  "compounds": [
+   {
+    "zh": "鲁钝",
+    "py": "lǔ dùn",
+    "en": "stupid"
+   },
+   {
+    "zh": "鲁莽",
+    "py": "lǔ mǎng",
+    "en": "reckless; careless"
+   },
+   {
+    "zh": "**Example:** 他做事很鲁莽。",
+    "py": "Tā zuò shì hěn lǔ mǎng.",
+    "en": "He does his work carelessly."
+   }
+  ],
+  "example": {
+   "zh": "他做事很鲁莽。",
+   "py": "Tā zuò shì hěn lǔ mǎng.",
+   "en": "He does his work carelessly."
+  }
+ },
+ {
+  "id": "b1_p129",
+  "book": 1,
+  "pdfPage": 129,
+  "printedPage": "114",
+  "char": "羊",
+  "trad": "",
+  "pinyin": "yáng",
+  "meaning_en": "sheep; goat",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "A pictograph of the sheep, a symbol of meekness; early versions show a frontal view of the head, later ones add horns, ears, legs and tail. When used as a component the tail is often dropped (⺶).",
+  "components": "⺶ (sheep without tail, component form)",
+  "compounds": [
+   {
+    "zh": "羊角",
+    "py": "yáng jiǎo",
+    "en": "ram's horn"
+   },
+   {
+    "zh": "羊毛",
+    "py": "yáng máo",
+    "en": "sheep's wool"
+   },
+   {
+    "zh": "羊排",
+    "py": "yáng pái",
+    "en": "mutton chop"
+   },
+   {
+    "zh": "羊皮",
+    "py": "yáng pí",
+    "en": "sheep skin"
+   },
+   {
+    "zh": "羊群",
+    "py": "yáng qún",
+    "en": "flock of sheep"
+   },
+   {
+    "zh": "羊肉",
+    "py": "yáng ròu",
+    "en": "mutton"
+   },
+   {
+    "zh": "羊毛衫",
+    "py": "yáng mǎo shān",
+    "en": "knitted sweater"
+   },
+   {
+    "zh": "羊肠小道",
+    "py": "yáng cháng xiǎo dào",
+    "en": "winding path"
+   },
+   {
+    "zh": "羊毛出在羊身上",
+    "py": "yáng máo chū zài yáng shēng shàng",
+    "en": "in the long run, you pay for whatever you are given"
+   },
+   {
+    "zh": "羔羊",
+    "py": "gāo yáng",
+    "en": "lamb; kid"
+   },
+   {
+    "zh": "**Example:** 他不吃羊肉。",
+    "py": "Tā bù chī yáng ròu.",
+    "en": "He does not eat mutton."
+   }
+  ],
+  "example": {
+   "zh": "他不吃羊肉。",
+   "py": "Tā bù chī yáng ròu.",
+   "en": "He does not eat mutton."
+  }
+ },
+ {
+  "id": "b1_p130",
+  "book": 1,
+  "pdfPage": 130,
+  "printedPage": "115",
+  "char": "鲜",
+  "trad": "鮮",
+  "pinyin": "xiān",
+  "meaning_en": "fresh",
+  "strokes": 14,
+  "strokes_note": "14",
+  "etymology_en": "Combines two kinds of flesh, fish (魚) and sheep (羊). Although meat was usually salted, dried or smoked, the ancients preferred fish and mutton fresh, so the pair came to mean \"fresh\".",
+  "components": "魚 (fish), 羊 (sheep)",
+  "compounds": [
+   {
+    "zh": "鲜果",
+    "py": "xiān guǒ",
+    "en": "fresh fruit"
+   },
+   {
+    "zh": "鲜红",
+    "py": "xiān hóng",
+    "en": "bright red"
+   },
+   {
+    "zh": "鲜花",
+    "py": "xiān huā",
+    "en": "fresh flower"
+   },
+   {
+    "zh": "鲜美",
+    "py": "xiān měi",
+    "en": "delicious; tasty"
+   },
+   {
+    "zh": "鲜明",
+    "py": "xiān míng",
+    "en": "vividness"
+   },
+   {
+    "zh": "鲜奶",
+    "py": "xiān nǎi",
+    "en": "fresh milk"
+   },
+   {
+    "zh": "鲜血",
+    "py": "xiān xuè",
+    "en": "blood"
+   },
+   {
+    "zh": "鲜艳",
+    "py": "xiān yàn",
+    "en": "colourful; bright-coloured"
+   },
+   {
+    "zh": "鲜艳夺目",
+    "py": "xiān yàn duó mù",
+    "en": "attractive to the eyes"
+   },
+   {
+    "zh": "新鲜",
+    "py": "xīn xiān",
+    "en": "fresh"
+   },
+   {
+    "zh": "**Example:** 植物园里，花儿鲜艳夺目。",
+    "py": "Zhí wù yuán lǐ, huā ér xiān yàn duó mù.",
+    "en": "The flowers in the Botanic Gardens are very attractive."
+   }
+  ],
+  "example": {
+   "zh": "植物园里，花儿鲜艳夺目。",
+   "py": "Zhí wù yuán lǐ, huā ér xiān yàn duó mù.",
+   "en": "The flowers in the Botanic Gardens are very attractive."
+  }
+ },
+ {
+  "id": "b1_p131",
+  "book": 1,
+  "pdfPage": 131,
+  "printedPage": "116",
+  "char": "羔",
+  "trad": "",
+  "pinyin": "gāo",
+  "meaning_en": "lamb; kid",
+  "strokes": 10,
+  "strokes_note": "10",
+  "etymology_en": "A lamb is a sheep (羊) ready to stand on its feet (the four strokes 灬). Since those four strokes also stand for fire, it is equally a sheep ready for roasting.",
+  "components": "羊 (sheep), 灬 (feet / fire)",
+  "compounds": [
+   {
+    "zh": "羔皮",
+    "py": "gāo pí",
+    "en": "lamb skin"
+   },
+   {
+    "zh": "羔羊",
+    "py": "gāo yáng",
+    "en": "kid; lamb"
+   },
+   {
+    "zh": "羔子",
+    "py": "gāo zi",
+    "en": "lamb; fawn"
+   },
+   {
+    "zh": "**Example:** 母羊不见了羔羊。",
+    "py": "Mǔ yáng bú jiàn le gāo yáng.",
+    "en": "The ewe has lost her lamb."
+   }
+  ],
+  "example": {
+   "zh": "母羊不见了羔羊。",
+   "py": "Mǔ yáng bú jiàn le gāo yáng.",
+   "en": "The ewe has lost her lamb."
+  }
+ },
+ {
+  "id": "b1_p132",
+  "book": 1,
+  "pdfPage": 132,
+  "printedPage": "117",
+  "char": "美",
+  "trad": "",
+  "pinyin": "měi",
+  "meaning_en": "beautiful; admirable",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "Formed from 羊 (sheep) and 大 (big; originally a grown person). A mature person with the mild, gentle disposition of a sheep is considered beautiful and admirable.",
+  "components": "羊 (sheep), 大 (big; grown person)",
+  "compounds": [
+   {
+    "zh": "美观",
+    "py": "měi guān",
+    "en": "nice looking"
+   },
+   {
+    "zh": "美国",
+    "py": "Měi Guó",
+    "en": "America"
+   },
+   {
+    "zh": "美好",
+    "py": "měi hǎo",
+    "en": "fine; glorious"
+   },
+   {
+    "zh": "美化",
+    "py": "měi huà",
+    "en": "beautify"
+   },
+   {
+    "zh": "美景",
+    "py": "měi jǐng",
+    "en": "beautiful scenery"
+   },
+   {
+    "zh": "美丽",
+    "py": "měi lì",
+    "en": "beautiful"
+   },
+   {
+    "zh": "美梦",
+    "py": "měi mèng",
+    "en": "fond dream"
+   },
+   {
+    "zh": "美妙",
+    "py": "měi miào",
+    "en": "splendid"
+   },
+   {
+    "zh": "美满",
+    "py": "měi mǎn",
+    "en": "happy"
+   },
+   {
+    "zh": "美术",
+    "py": "měi shù",
+    "en": "fine arts"
+   },
+   {
+    "zh": "美味",
+    "py": "měi wèi",
+    "en": "delicious"
+   },
+   {
+    "zh": "美元",
+    "py": "měi yuán",
+    "en": "U.S. dollar"
+   },
+   {
+    "zh": "美联社",
+    "py": "Měi Lián Shè",
+    "en": "Associated Press"
+   },
+   {
+    "zh": "美容院",
+    "py": "měi róng yuàn",
+    "en": "beauty-parlour"
+   },
+   {
+    "zh": "美术家",
+    "py": "měi shù jiā",
+    "en": "artist"
+   },
+   {
+    "zh": "**Example:** 她的脸型很美。",
+    "py": "Tā de liǎn xíng hěn měi.",
+    "en": "She has a pretty face."
+   }
+  ],
+  "example": {
+   "zh": "她的脸型很美。",
+   "py": "Tā de liǎn xíng hěn měi.",
+   "en": "She has a pretty face."
+  }
+ },
+ {
+  "id": "b1_p133",
+  "book": 1,
+  "pdfPage": 133,
+  "printedPage": "118",
+  "char": "义",
+  "trad": "義",
+  "pinyin": "yì",
+  "meaning_en": "justice; righteousness",
+  "strokes": 3,
+  "strokes_note": "3",
+  "etymology_en": "When justice prevails, the aggressive \"I\" (我, a hand 手 holding a spear 戈) is tamed into a docile sheep (羊), so 義 stands for right conduct. The simplified form cuts it down to three balanced strokes.",
+  "components": "羊 (sheep), 我 (I), 戈 (spear), 手 (hand)",
+  "compounds": [
+   {
+    "zh": "义愤",
+    "py": "yì fèn",
+    "en": "indignation"
+   },
+   {
+    "zh": "义气",
+    "py": "yì qì",
+    "en": "code of brotherhood"
+   },
+   {
+    "zh": "义士",
+    "py": "yì shì",
+    "en": "high-minded or chivalrous person"
+   },
+   {
+    "zh": "义务",
+    "py": "yì wù",
+    "en": "obligation; duty"
+   },
+   {
+    "zh": "义演",
+    "py": "yì yǎn",
+    "en": "benefit performance"
+   },
+   {
+    "zh": "义不容辞",
+    "py": "yì bù róng cí",
+    "en": "be duty-bound"
+   },
+   {
+    "zh": "义务劳动",
+    "py": "yì wù láo dòng",
+    "en": "voluntary labour"
+   },
+   {
+    "zh": "意义",
+    "py": "yì yì",
+    "en": "meaning"
+   },
+   {
+    "zh": "正义",
+    "py": "zhèn yì",
+    "en": "justice"
+   },
+   {
+    "zh": "**Example:** 保卫国家是人民的义务。",
+    "py": "Bǎo wèi guó jiā shì rén mín de yì wù.",
+    "en": "It is the duty of the people to defend their own country."
+   }
+  ],
+  "example": {
+   "zh": "保卫国家是人民的义务。",
+   "py": "Bǎo wèi guó jiā shì rén mín de yì wù.",
+   "en": "It is the duty of the people to defend their own country."
+  }
+ },
+ {
+  "id": "b1_p134",
+  "book": 1,
+  "pdfPage": 134,
+  "printedPage": "119",
+  "char": "洋",
+  "trad": "",
+  "pinyin": "yáng",
+  "meaning_en": "ocean; foreign",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "羊 is the phonetic but also reinforces the meaning: sheep graze inland, far from the sea, so water (氵) far away from the sheep is the ocean. By extension it also means \"foreign\", from beyond the ocean.",
+  "components": "羊 (sheep, phonetic), 氵 (water)",
+  "compounds": [
+   {
+    "zh": "洋葱",
+    "py": "yáng cōng",
+    "en": "onion"
+   },
+   {
+    "zh": "洋服",
+    "py": "yáng fú",
+    "en": "Western-style clothes"
+   },
+   {
+    "zh": "洋行",
+    "py": "yáng háng",
+    "en": "foreign firm"
+   },
+   {
+    "zh": "洋化",
+    "py": "yáng huà",
+    "en": "westernized"
+   },
+   {
+    "zh": "洋灰",
+    "py": "yáng huī",
+    "en": "cement"
+   },
+   {
+    "zh": "洋货",
+    "py": "yáng huò",
+    "en": "imported goods; foreign goods"
+   },
+   {
+    "zh": "洋人",
+    "py": "yáng rén",
+    "en": "foreigner"
+   },
+   {
+    "zh": "洋溢",
+    "py": "yáng yì",
+    "en": "fill with"
+   },
+   {
+    "zh": "洋洋得意",
+    "py": "yáng yáng dé yì",
+    "en": "be very pleased with oneself"
+   },
+   {
+    "zh": "海洋",
+    "py": "hǎi yáng",
+    "en": "ocean"
+   },
+   {
+    "zh": "大西洋",
+    "py": "Dà Xī Yáng",
+    "en": "Atlantic Ocean"
+   },
+   {
+    "zh": "太平洋",
+    "py": "Tài Píng Yáng",
+    "en": "Pacific Ocean"
+   },
+   {
+    "zh": "**Example:** 他的女朋友很洋化。",
+    "py": "Tā de nǚ péng yǒu hěn yáng huà.",
+    "en": "His girlfriend is very westernized."
+   }
+  ],
+  "example": {
+   "zh": "他的女朋友很洋化。",
+   "py": "Tā de nǚ péng yǒu hěn yáng huà.",
+   "en": "His girlfriend is very westernized."
+  }
+ },
+ {
+  "id": "b1_p135",
+  "book": 1,
+  "pdfPage": 135,
+  "printedPage": "120",
+  "char": "羡",
+  "trad": "羨",
+  "pinyin": "xiàn",
+  "meaning_en": "covet; desire",
+  "strokes": 12,
+  "strokes_note": "12",
+  "etymology_en": "Combines 羊 (sheep) with 次 (an old form of 涎, saliva): the mouth watering at the sight or smell of mutton, hence the extended meaning of coveting or desiring.",
+  "components": "羊 (sheep), 次 (old form of 涎, saliva)",
+  "compounds": [
+   {
+    "zh": "羡慕",
+    "py": "xiàn mù",
+    "en": "admire; envy"
+   },
+   {
+    "zh": "**Example:** 他很羡慕我有这么一个好教师。",
+    "py": "Tā hěn xiàn mù wǒ yǒu zhè me yí gè hǎo jiào shī.",
+    "en": "He envied me for having such a good teacher."
+   }
+  ],
+  "example": {
+   "zh": "他很羡慕我有这么一个好教师。",
+   "py": "Tā hěn xiàn mù wǒ yǒu zhè me yí gè hǎo jiào shī.",
+   "en": "He envied me for having such a good teacher."
+  }
+ }
+]

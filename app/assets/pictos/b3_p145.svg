@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="128" cy="222" rx="110" ry="8" fill="#e9dccb" stroke="none"/>
+<path d="M20 212 L20 162 L45 162 L45 108 L95 108 L95 162 L120 162 L120 212 Z" fill="#c98b52"/>
+<path d="M45 108 L95 108 M20 162 L45 162 M95 162 L120 162" fill="none" stroke="#5bb35b" stroke-width="7"/>
+<path d="M70 108 L70 66" fill="none" stroke="#a86b3c" stroke-width="4"/>
+<path d="M72 66 L96 74 L72 84 Z" fill="#e8554a"/>
+<path d="M70 50 L70 30 M60 40 L70 30 L80 40" fill="none" stroke="#f2b632" stroke-width="4"/>
+<path d="M136 212 L136 108 L161 108 L161 162 L211 162 L211 108 L236 108 L236 212 Z" fill="#c98b52"/>
+<path d="M136 108 L161 108 M211 108 L236 108" fill="none" stroke="#5bb35b" stroke-width="7"/>
+<rect x="161" y="144" width="50" height="18" fill="#4aa3df" stroke="none"/>
+<path d="M161 144 L211 144" fill="none" stroke="#3a2a1e" stroke-width="2"/>
+<path d="M161 108 L161 162 L211 162 L211 108" fill="none"/>
+<path d="M186 86 L186 126 M176 116 L186 126 L196 116" fill="none" stroke="#f2b632" stroke-width="4"/>
+<path d="M48 186 l8 0 M80 196 l10 0 M160 186 l10 0 M200 196 l8 0" fill="none" stroke="#a86b3c"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 134"/><path d="M281 132 L292 134 L293 123"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M310 190 L310 142 L330 142 L330 92 L362 92"/>
+<path class="st" d="M362 92 L362 142 L382 142 L382 190 L310 190"/>
+<path class="st" d="M394 190 L394 92 L414 92 L414 142 L446 142"/>
+<path class="st" d="M446 142 L446 92 L466 92 L466 190 L394 190"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 134"/><path d="M501 132 L512 134 L513 123"/></g>
+<g class="s3"><text x="568" y="172" text-anchor="middle" font-size="110" class="hz" fill="#c8372d">凸</text>
+<text x="670" y="172" text-anchor="middle" font-size="110" class="hz" fill="#c8372d">凹</text></g>
+</svg>

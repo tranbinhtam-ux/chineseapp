@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; connect-src 'self'; font-src 'self' data:" />
+  <title>Hán Tự Sinh Động</title>
+  <link rel="stylesheet" href="vendor/lxgw/lxgwwenkai-regular.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand" id="brand">
+      <span class="brand-logo">字</span>
+      <div class="brand-text">
+        <div class="brand-title" data-i18n="appTitle">Hán Tự Sinh Động</div>
+        <div class="brand-sub" data-i18n="appSub">469 chữ Hán · 3 tập · Hoa – Việt – Anh</div>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="#/library" data-route="library" data-i18n="navLibrary">Thư viện</a>
+      <a href="#/practice" data-route="practice" data-i18n="navPractice">Luyện viết</a>
+      <a href="#/flashcards" data-route="flashcards" data-i18n="navFlash">Thẻ ghi nhớ</a>
+      <a href="#/about" data-route="about" data-i18n="navAbout">Giới thiệu</a>
+    </nav>
+    <div class="top-actions">
+      <div class="lang-switch" id="langSwitch">
+        <button data-lang="vi" class="active">VI</button>
+        <button data-lang="en">EN</button>
+        <button data-lang="zh">中</button>
+      </div>
+      <button class="icon-btn" id="themeBtn" title="Theme">☀</button>
+    </div>
+  </header>
+  <main id="view" class="view"></main>
+  <div id="toast" class="toast"></div>
+  <script src="vendor/hanzi-writer.min.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

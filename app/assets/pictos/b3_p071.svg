@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M14 226 L236 226" fill="none"/>
+<ellipse cx="34" cy="216" rx="9" ry="5" fill="#c9b8a6" stroke="none"/><ellipse cx="62" cy="210" rx="9" ry="5" fill="#c9b8a6" stroke="none"/>
+<path d="M140 160 L124 224 M156 160 L182 224" fill="none" stroke-width="9"/>
+<path d="M114 96 L170 96 L176 168 L108 168 Z" fill="#e8554a"/>
+<path d="M114 110 L132 132 L168 120 M170 110 L150 136" fill="none" stroke-width="8"/>
+<path d="M114 110 L132 132 L168 120 M170 110 L150 136" fill="none" stroke="#f6c9a0" stroke-width="3"/>
+<circle cx="132" cy="64" r="32" fill="#f6c9a0"/>
+<path d="M102 56 Q108 26 138 30 Q164 34 164 58 Q150 44 132 46 L130 36 Q120 50 102 56 Z" fill="#3a2a1e"/>
+<ellipse cx="116" cy="68" rx="12" ry="10" fill="#ffffff"/>
+<circle cx="111" cy="68" r="6" fill="#3a2a1e"/>
+<path d="M100 50 L128 58" fill="none" stroke-width="6"/>
+<path d="M108 88 L124 84" fill="none" stroke-width="4"/>
+<path d="M58 66 L80 70 M60 86 L82 80 M64 46 L82 58" fill="none" stroke="#c8372d" stroke-width="4"/>
+<path d="M196 56 Q216 40 226 62 Q234 80 214 86" fill="none" stroke="#c9b8a6" stroke-width="4"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M257 138 Q275 108 293 138"/><path d="M282 132 L293 138 L296 126"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M346 40 L320 78"/>
+<path class="st" d="M350 88 L318 130"/>
+<path class="st" d="M336 110 L336 218"/>
+<path class="st" d="M384 44 L444 44 L444 124 L384 124 Z"/>
+<path class="st" d="M384 70 L444 70 M384 97 L444 97"/>
+<path class="st" d="M384 124 L384 210 L418 190"/>
+<path class="st" d="M414 138 Q430 184 462 210"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M477 138 Q495 108 513 138"/><path d="M502 132 L513 138 L516 126"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">很</text></g>
+</svg>

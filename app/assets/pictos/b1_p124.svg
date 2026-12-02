@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M18 214 Q120 206 238 220 L238 228 Q120 214 18 222 Z" fill="#a86b3c"/>
+<path d="M70 196 Q128 236 186 196 Q128 186 70 196 Z" fill="#c48a4a"/>
+<path d="M80 202 L100 210 M112 206 L130 214 M146 206 L166 200" fill="none" stroke="#7a4e28" stroke-width="2.5"/>
+<path d="M106 108 Q70 78 52 46 Q88 58 112 94 Z" fill="#f7d27a"/>
+<path d="M150 108 Q186 78 204 46 Q168 58 144 94 Z" fill="#f7d27a"/>
+<path d="M66 60 L80 72 M180 72 L194 60" fill="none" stroke="#c98a1e" stroke-width="2.5"/>
+<circle cx="128" cy="116" r="28" fill="#f2b632"/>
+<circle cx="118" cy="108" r="4" fill="#3a2a1e" stroke="none"/>
+<circle cx="138" cy="108" r="4" fill="#3a2a1e" stroke="none"/>
+<path d="M122 118 L128 128 L134 118 Z" fill="#f29a3c" stroke-width="2.5"/>
+<path d="M120 144 L116 160 M136 144 L140 160" fill="none" stroke="#f29a3c" stroke-width="3"/>
+<path d="M40 82 Q34 96 42 108 M216 82 Q222 96 214 108 M46 30 Q40 40 44 50 M210 30 Q216 40 212 50" fill="none" stroke="#c9b8a6" stroke-width="3"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 138"/><path d="M281 134 L292 138 L293 126"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M322 48 L370 48 L370 108"/>
+<path class="st" d="M334 68 L356 80"/>
+<path class="st" d="M332 90 L356 102"/>
+<path class="st" d="M400 48 L448 48 L448 108"/>
+<path class="st" d="M412 68 L434 80"/>
+<path class="st" d="M410 90 L434 102"/>
+<path class="st" d="M388 118 L378 134"/>
+<path class="st" d="M350 136 L420 136 L420 208 L350 208 Z"/>
+<path class="st" d="M352 172 L418 172"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 138"/><path d="M501 134 L512 138 L513 126"/></g>
+<g class="s3">
+<text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">习</text>
+</g>
+</svg>

@@ -1,0 +1,2622 @@
+[
+ {
+  "id": "b1_p176",
+  "book": 1,
+  "pdfPage": 176,
+  "printedPage": "161",
+  "char": "来",
+  "trad": "來",
+  "pinyin": "lái",
+  "meaning_en": "come",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "A good grain harvest was thankfully seen as having \"come\" from heaven, so 來, originally a pictograph of growing wheat or barley, came to mean \"come\". The simplified form grafts rice (米) onto tree (木).",
+  "components": "米 (rice), 木 (tree)",
+  "compounds": [
+   {
+    "zh": "来宾",
+    "py": "lái bīn",
+    "en": "guest"
+   },
+   {
+    "zh": "来到",
+    "py": "lái dào",
+    "en": "arrive; come"
+   },
+   {
+    "zh": "来电",
+    "py": "lái diàn",
+    "en": "incoming telegram"
+   },
+   {
+    "zh": "来访",
+    "py": "lái fǎng",
+    "en": "come to visit"
+   },
+   {
+    "zh": "来回",
+    "py": "lái huí",
+    "en": "make a round trip"
+   },
+   {
+    "zh": "来件",
+    "py": "lái jiàn",
+    "en": "communication or parcel received"
+   },
+   {
+    "zh": "来客",
+    "py": "lái kè",
+    "en": "guest"
+   },
+   {
+    "zh": "来临",
+    "py": "lái lín",
+    "en": "approach; come"
+   },
+   {
+    "zh": "来年",
+    "py": "lái nián",
+    "en": "next year"
+   },
+   {
+    "zh": "来生",
+    "py": "lái shēng",
+    "en": "next life"
+   },
+   {
+    "zh": "来往",
+    "py": "lái wǎng",
+    "en": "come and go"
+   },
+   {
+    "zh": "来信",
+    "py": "lái xìn",
+    "en": "incoming letters"
+   },
+   {
+    "zh": "来源",
+    "py": "lái yuán",
+    "en": "source; origin"
+   },
+   {
+    "zh": "来自",
+    "py": "lái zi",
+    "en": "come from"
+   },
+   {
+    "zh": "来日方长",
+    "py": "lái rì fāng cháng",
+    "en": "there is ample time ahead"
+   },
+   {
+    "zh": "出来",
+    "py": "chū lái",
+    "en": "come out"
+   },
+   {
+    "zh": "**Example:** 这些水果是来自澳洲的。",
+    "py": "Zhè xiē shuǐ guǒ shì lái zi Ào Zhōu de.",
+    "en": "These fruits are from Australia."
+   }
+  ],
+  "example": {
+   "zh": "这些水果是来自澳洲的。",
+   "py": "Zhè xiē shuǐ guǒ shì lái zi Ào Zhōu de.",
+   "en": "These fruits are from Australia."
+  }
+ },
+ {
+  "id": "b1_p177",
+  "book": 1,
+  "pdfPage": 177,
+  "printedPage": "162",
+  "char": "本",
+  "trad": "",
+  "pinyin": "běn",
+  "meaning_en": "root; origin; source",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "A pictograph of a tree (木) whose root and stump are marked by a horizontal stroke (一) showing ground level. The root, though lowest, is most vital; 本 is also the classifier for books, the \"root\" of knowledge.",
+  "components": "木 (tree), 一 (earth level)",
+  "compounds": [
+   {
+    "zh": "本地",
+    "py": "běn dì",
+    "en": "this locality"
+   },
+   {
+    "zh": "本分",
+    "py": "běn fèn",
+    "en": "one's duty"
+   },
+   {
+    "zh": "本国",
+    "py": "běn guó",
+    "en": "one's own country"
+   },
+   {
+    "zh": "本行",
+    "py": "běn háng",
+    "en": "one's own profession"
+   },
+   {
+    "zh": "本来; 原本",
+    "py": "běn lái; yuán běn",
+    "en": "originally"
+   },
+   {
+    "zh": "本领",
+    "py": "běn lǐng",
+    "en": "skill; ability"
+   },
+   {
+    "zh": "本能",
+    "py": "běn néng",
+    "en": "instinct"
+   },
+   {
+    "zh": "本人",
+    "py": "běn rén",
+    "en": "I (me; myself)"
+   },
+   {
+    "zh": "本身",
+    "py": "běn shēn",
+    "en": "itself; in itself"
+   },
+   {
+    "zh": "本文",
+    "py": "běn wén",
+    "en": "this text"
+   },
+   {
+    "zh": "本性",
+    "py": "běn xìng",
+    "en": "natural instincts"
+   },
+   {
+    "zh": "本意",
+    "py": "běn yì",
+    "en": "original intention"
+   },
+   {
+    "zh": "本义",
+    "py": "běn yì",
+    "en": "original meaning"
+   },
+   {
+    "zh": "本质",
+    "py": "běn zhì",
+    "en": "innate character"
+   },
+   {
+    "zh": "本子",
+    "py": "běn zi",
+    "en": "book; notebook"
+   },
+   {
+    "zh": "**Example:** 这件事情根本和我无关。",
+    "py": "Zhè jiàn shì qíng gēn běn hé wǒ wú guān.",
+    "en": "This matter has nothing to do with me at all."
+   }
+  ],
+  "example": {
+   "zh": "这件事情根本和我无关。",
+   "py": "Zhè jiàn shì qíng gēn běn hé wǒ wú guān.",
+   "en": "This matter has nothing to do with me at all."
+  }
+ },
+ {
+  "id": "b1_p178",
+  "book": 1,
+  "pdfPage": 178,
+  "printedPage": "163",
+  "char": "体",
+  "trad": "體",
+  "pinyin": "tǐ",
+  "meaning_en": "the body",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "The regular 體 combines 骨 (bone, itself skeleton 冎 plus flesh 月) with 豊, a precious vessel symbolizing plenty: body from skeleton, flesh and plenty. The simplified 体 reduces man (亻) to his root (本), a mere skeleton character.",
+  "components": "骨 (bone), 冎 (skeleton), 月 (flesh), 豊 (plenty), 亻 (man), 本 (root)",
+  "compounds": [
+   {
+    "zh": "体裁",
+    "py": "tǐ cái",
+    "en": "types or forms of literature"
+   },
+   {
+    "zh": "体操",
+    "py": "tǐ cāo",
+    "en": "gymnastics"
+   },
+   {
+    "zh": "体罚",
+    "py": "tǐ fá",
+    "en": "physical punishment"
+   },
+   {
+    "zh": "体格",
+    "py": "tǐ gé",
+    "en": "physique; body"
+   },
+   {
+    "zh": "体会",
+    "py": "tǐ huì",
+    "en": "realise"
+   },
+   {
+    "zh": "体力",
+    "py": "tǐ lì",
+    "en": "physical (bodily) strength"
+   },
+   {
+    "zh": "体面",
+    "py": "tǐ miàn",
+    "en": "dignity; face"
+   },
+   {
+    "zh": "体贴",
+    "py": "tǐ tiē",
+    "en": "show consideration for"
+   },
+   {
+    "zh": "体统",
+    "py": "tǐ tǒng",
+    "en": "propriety; decency"
+   },
+   {
+    "zh": "体温",
+    "py": "tǐ wēn",
+    "en": "body temperature"
+   },
+   {
+    "zh": "体系",
+    "py": "tǐ xì",
+    "en": "system; set-up"
+   },
+   {
+    "zh": "体形",
+    "py": "tǐ xíng",
+    "en": "bodily form; build"
+   },
+   {
+    "zh": "体验",
+    "py": "tǐ yàn",
+    "en": "learn through practice"
+   },
+   {
+    "zh": "体育",
+    "py": "tǐ yù",
+    "en": "physical training"
+   },
+   {
+    "zh": "体重",
+    "py": "tǐ zhòng",
+    "en": "body weight"
+   },
+   {
+    "zh": "**Example:** 他体重六十公斤。",
+    "py": "Tā tǐ zhòng liù shí gōng jīn.",
+    "en": "He weighs sixty kilograms."
+   }
+  ],
+  "example": {
+   "zh": "他体重六十公斤。",
+   "py": "Tā tǐ zhòng liù shí gōng jīn.",
+   "en": "He weighs sixty kilograms."
+  }
+ },
+ {
+  "id": "b1_p179",
+  "book": 1,
+  "pdfPage": 179,
+  "printedPage": "164",
+  "char": "果",
+  "trad": "",
+  "pinyin": "guǒ",
+  "meaning_en": "fruit",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "The earliest form was a stylised tree displaying its fruit; later forms showed even more fruit, though this is hard to see in the modern 果 (fruit over tree 木).",
+  "components": "木 (tree) [implicit in the pictograph]",
+  "compounds": [
+   {
+    "zh": "果断",
+    "py": "guǒ duàn",
+    "en": "resolute; decisive"
+   },
+   {
+    "zh": "果敢",
+    "py": "guǒ gǎn",
+    "en": "resolute and daring"
+   },
+   {
+    "zh": "果酱",
+    "py": "guǒ jiàng",
+    "en": "jam"
+   },
+   {
+    "zh": "果皮",
+    "py": "guǒ pí",
+    "en": "skin of fruit"
+   },
+   {
+    "zh": "果品",
+    "py": "guǒ pǐn",
+    "en": "fruit"
+   },
+   {
+    "zh": "果然",
+    "py": "guǒ rán",
+    "en": "as expected; sure enough"
+   },
+   {
+    "zh": "果肉",
+    "py": "guǒ ròu",
+    "en": "flesh of fruit"
+   },
+   {
+    "zh": "果实",
+    "py": "guǒ shí",
+    "en": "fruit; gain"
+   },
+   {
+    "zh": "果树",
+    "py": "guǒ shù",
+    "en": "fruit tree"
+   },
+   {
+    "zh": "果园",
+    "py": "guǒ yuán",
+    "en": "orchard"
+   },
+   {
+    "zh": "果汁",
+    "py": "guǒ zhī",
+    "en": "fruit juice"
+   },
+   {
+    "zh": "果子",
+    "py": "guǒ zǐ",
+    "en": "fruit"
+   },
+   {
+    "zh": "**Example:** 这果汁太甜了！",
+    "py": "Zhè guǒ zhī tài tián le!",
+    "en": "This fruit juice is too sweet!"
+   }
+  ],
+  "example": {
+   "zh": "这果汁太甜了！",
+   "py": "Zhè guǒ zhī tài tián le!",
+   "en": "This fruit juice is too sweet!"
+  }
+ },
+ {
+  "id": "b1_p180",
+  "book": 1,
+  "pdfPage": 180,
+  "printedPage": "165",
+  "char": "课",
+  "trad": "課",
+  "pinyin": "kè",
+  "meaning_en": "lesson",
+  "strokes": 10,
+  "strokes_note": "10",
+  "etymology_en": "課 is built from words (言) and fruit (果): a lesson uses words of instruction to produce results, i.e. bear fruit.",
+  "components": "言 (words), 果 (fruit)",
+  "compounds": [
+   {
+    "zh": "课本",
+    "py": "kè běn",
+    "en": "textbook"
+   },
+   {
+    "zh": "课程",
+    "py": "kè chéng",
+    "en": "course; curriculum"
+   },
+   {
+    "zh": "课堂; 课室",
+    "py": "kè táng; kè shì",
+    "en": "classroom"
+   },
+   {
+    "zh": "课外",
+    "py": "kè wài",
+    "en": "outside class"
+   },
+   {
+    "zh": "课文",
+    "py": "kè wén",
+    "en": "text"
+   },
+   {
+    "zh": "课余",
+    "py": "kè yú",
+    "en": "after school"
+   },
+   {
+    "zh": "课外活动",
+    "py": "kè wài huó dòng",
+    "en": "extra-curricular activities"
+   },
+   {
+    "zh": "功课",
+    "py": "gōng kè",
+    "en": "homework"
+   },
+   {
+    "zh": "上课",
+    "py": "shàng kè",
+    "en": "attend class"
+   },
+   {
+    "zh": "下课",
+    "py": "xià kè",
+    "en": "finish class"
+   },
+   {
+    "zh": "功课表",
+    "py": "gōng kè biǎo",
+    "en": "time-table"
+   },
+   {
+    "zh": "**Example:** 上课时要注意听讲。",
+    "py": "Shàng kè shí yào zhù yì tīng jiǎng.",
+    "en": "Please pay attention in class."
+   }
+  ],
+  "example": {
+   "zh": "上课时要注意听讲。",
+   "py": "Shàng kè shí yào zhù yì tīng jiǎng.",
+   "en": "Please pay attention in class."
+  }
+ },
+ {
+  "id": "b1_p181",
+  "book": 1,
+  "pdfPage": 181,
+  "printedPage": "166",
+  "char": "巢",
+  "trad": "",
+  "pinyin": "cháo",
+  "meaning_en": "nest",
+  "strokes": 11,
+  "strokes_note": "11",
+  "etymology_en": "The seal form shows three fledglings in a nest on top of a tree. In the regular form the birds remain but the nest has been displaced by fruit (果).",
+  "components": "果 (fruit), 木 (tree)",
+  "compounds": [
+   {
+    "zh": "巢穴",
+    "py": "cháo xué",
+    "en": "den; lair"
+   },
+   {
+    "zh": "匪巢",
+    "py": "fěi cháo",
+    "en": "bandits' lair"
+   },
+   {
+    "zh": "鸟巢",
+    "py": "niǎo cháo",
+    "en": "bird's nest"
+   },
+   {
+    "zh": "**Example:** 树上有一个鸟巢。",
+    "py": "Shù shàng yǒu yí gè niǎo cháo.",
+    "en": "There is a bird's nest on the tree."
+   }
+  ],
+  "example": {
+   "zh": "树上有一个鸟巢。",
+   "py": "Shù shàng yǒu yí gè niǎo cháo.",
+   "en": "There is a bird's nest on the tree."
+  }
+ },
+ {
+  "id": "b1_p182",
+  "book": 1,
+  "pdfPage": 182,
+  "printedPage": "167",
+  "char": "末",
+  "trad": "",
+  "pinyin": "mò",
+  "meaning_en": "tip; end",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "Just as 本 marks a tree's root with a stroke at the base, 末 marks the top of the tree (木) with a long horizontal line (一), indicating the tip or end, its limit.",
+  "components": "木 (tree), 一 (top line), 本 (root)",
+  "compounds": [
+   {
+    "zh": "末代",
+    "py": "mò dài",
+    "en": "last reign of a dynasty"
+   },
+   {
+    "zh": "末后",
+    "py": "mò hòu",
+    "en": "finally"
+   },
+   {
+    "zh": "末了",
+    "py": "mò liǎo",
+    "en": "last; finally"
+   },
+   {
+    "zh": "末路",
+    "py": "mò lù",
+    "en": "dead end"
+   },
+   {
+    "zh": "末期",
+    "py": "mò qī",
+    "en": "last stage; final phase"
+   },
+   {
+    "zh": "末日",
+    "py": "mò rì",
+    "en": "end; doomsday"
+   },
+   {
+    "zh": "周末",
+    "py": "zhōu mò",
+    "en": "weekend"
+   },
+   {
+    "zh": "末流",
+    "py": "mò liú",
+    "en": "the later and decadent stage of a school of thoughts, etc."
+   },
+   {
+    "zh": "**Example:** 他喜欢在周末带孩子去玩。",
+    "py": "Tā xǐ huān zài zhōu mò dài hái zi qù wán.",
+    "en": "He likes to bring his children out during weekends."
+   }
+  ],
+  "example": {
+   "zh": "他喜欢在周末带孩子去玩。",
+   "py": "Tā xǐ huān zài zhōu mò dài hái zi qù wán.",
+   "en": "He likes to bring his children out during weekends."
+  }
+ },
+ {
+  "id": "b1_p183",
+  "book": 1,
+  "pdfPage": 183,
+  "printedPage": "168",
+  "char": "未",
+  "trad": "",
+  "pinyin": "wèi",
+  "meaning_en": "not; not yet",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "Distinguished from 末 (limit) by its much shorter upper stroke: in 末 the top line is emphasized, in 未 it is subdued, not fully grown, hence \"not yet\".",
+  "components": "末 (limit), 木 (tree)",
+  "compounds": [
+   {
+    "zh": "未必",
+    "py": "wèi bì",
+    "en": "not necessarily; may not"
+   },
+   {
+    "zh": "未曾",
+    "py": "wèi céng",
+    "en": "have not; never"
+   },
+   {
+    "zh": "未定",
+    "py": "wèi dìng",
+    "en": "uncertain; undecided"
+   },
+   {
+    "zh": "未婚",
+    "py": "wèi hūn",
+    "en": "unmarried"
+   },
+   {
+    "zh": "未来",
+    "py": "wèi lái",
+    "en": "future"
+   },
+   {
+    "zh": "未完",
+    "py": "wèi wán",
+    "en": "unfinished"
+   },
+   {
+    "zh": "未详",
+    "py": "wèi xiáng",
+    "en": "unknown"
+   },
+   {
+    "zh": "未知数",
+    "py": "wèi zhī shù",
+    "en": "unknown number"
+   },
+   {
+    "zh": "未雨绸缪",
+    "py": "wèi yǔ chóu móu",
+    "en": "take precautions"
+   },
+   {
+    "zh": "**Example:** 他对未来感到茫然。",
+    "py": "Tā duì wèi lái gǎn dào máng rán.",
+    "en": "He is at a loss over his future."
+   }
+  ],
+  "example": {
+   "zh": "他对未来感到茫然。",
+   "py": "Tā duì wèi lái gǎn dào máng rán.",
+   "en": "He is at a loss over his future."
+  }
+ },
+ {
+  "id": "b1_p184",
+  "book": 1,
+  "pdfPage": 184,
+  "printedPage": "169",
+  "char": "妹",
+  "trad": "",
+  "pinyin": "mèi",
+  "meaning_en": "younger sister",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "The phonetic 未 is a tree in full leaf but not yet mature, meaning \"not\". With the girl radical (女) added, 妹 is a girl who has not yet reached maturity, a younger sister.",
+  "components": "未 (not yet), 女 (girl)",
+  "compounds": [
+   {
+    "zh": "妹夫",
+    "py": "mèi fū",
+    "en": "younger sister's husband"
+   },
+   {
+    "zh": "妹妹",
+    "py": "mèi mei",
+    "en": "younger sister"
+   },
+   {
+    "zh": "表妹",
+    "py": "biǎo mèi",
+    "en": "younger female cousin"
+   },
+   {
+    "zh": "**Example:** 我的表妹长得很漂亮。",
+    "py": "Wǒ de biǎo mèi zhǎng de hěn piào liàng.",
+    "en": "My cousin is very pretty."
+   }
+  ],
+  "example": {
+   "zh": "我的表妹长得很漂亮。",
+   "py": "Wǒ de biǎo mèi zhǎng de hěn piào liàng.",
+   "en": "My cousin is very pretty."
+  }
+ },
+ {
+  "id": "b1_p185",
+  "book": 1,
+  "pdfPage": 185,
+  "printedPage": "170",
+  "char": "姐",
+  "trad": "",
+  "pinyin": "jiě",
+  "meaning_en": "elder sister",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "女 is the girl/woman radical; the phonetic 且 pictures a stool (冂) with two rungs (二) standing on the ground (一), now borrowed for the conjunction \"moreover\". Together they form the character for elder sister.",
+  "components": "女 (girl/woman), 且 (stool; moreover), 冂 (stool frame), 二 (rungs), 一 (ground)",
+  "compounds": [
+   {
+    "zh": "姐夫",
+    "py": "jiě fū",
+    "en": "elder sister's husband"
+   },
+   {
+    "zh": "姐姐",
+    "py": "jiě jie",
+    "en": "elder sister"
+   },
+   {
+    "zh": "姐妹",
+    "py": "jiě mèi",
+    "en": "sisters"
+   },
+   {
+    "zh": "表姐",
+    "py": "biǎo jiě",
+    "en": "elder female cousin"
+   },
+   {
+    "zh": "**Example:** 我的姐姐喜欢吃榴梿。",
+    "py": "Wǒ de jiě jie xǐ huān chī liú lián.",
+    "en": "My elder sister likes durians."
+   }
+  ],
+  "example": {
+   "zh": "我的姐姐喜欢吃榴梿。",
+   "py": "Wǒ de jiě jie xǐ huān chī liú lián.",
+   "en": "My elder sister likes durians."
+  }
+ },
+ {
+  "id": "b1_p186",
+  "book": 1,
+  "pdfPage": 186,
+  "printedPage": "171",
+  "char": "爱",
+  "trad": "愛",
+  "pinyin": "ài",
+  "meaning_en": "love; affection",
+  "strokes": 10,
+  "strokes_note": "10",
+  "etymology_en": "The regular 愛 combines 旡 (breathe into), 心 (heart) and 夂 (gracious motion): what gives breath to the heart and inspires gracious action is love, an idealistic love. The simplified 爱 instead features 友 (friendship: hand 𠂇 in hand 又), a more realistic, cooperative love.",
+  "components": "旡 (breathe into), 心 (heart), 夂 (gracious motion), 友 (friendship), 𠂇 (hand), 又 (hand)",
+  "compounds": [
+   {
+    "zh": "爱国",
+    "py": "ài guó",
+    "en": "patriotic"
+   },
+   {
+    "zh": "爱好",
+    "py": "ài hào",
+    "en": "interest; hobby"
+   },
+   {
+    "zh": "爱护",
+    "py": "ài hù",
+    "en": "cherish; take good care of"
+   },
+   {
+    "zh": "爱怜",
+    "py": "ài lián",
+    "en": "show tender affection for"
+   },
+   {
+    "zh": "爱恋",
+    "py": "ài liàn",
+    "en": "be in love with"
+   },
+   {
+    "zh": "爱慕",
+    "py": "ài mù",
+    "en": "adore; admire"
+   },
+   {
+    "zh": "爱情",
+    "py": "ài qíng",
+    "en": "love (between man and woman)"
+   },
+   {
+    "zh": "爱人",
+    "py": "ài rén",
+    "en": "sweetheart"
+   },
+   {
+    "zh": "爱惜",
+    "py": "ài xī",
+    "en": "treasure; cherish"
+   },
+   {
+    "zh": "爱憎",
+    "py": "ài zēng",
+    "en": "love and hate"
+   },
+   {
+    "zh": "爱尔兰",
+    "py": "Ài'ěr Lán",
+    "en": "Ireland"
+   },
+   {
+    "zh": "爱不释手",
+    "py": "ài bù shì shǒu",
+    "en": "fondle admiringly"
+   },
+   {
+    "zh": "**Example:** 小梅喜欢看爱情小说。",
+    "py": "Xiǎo Méi xǐ huān kàn ài qíng xiǎo shuō.",
+    "en": "Xiao Mei likes to read romances."
+   }
+  ],
+  "example": {
+   "zh": "小梅喜欢看爱情小说。",
+   "py": "Xiǎo Méi xǐ huān kàn ài qíng xiǎo shuō.",
+   "en": "Xiao Mei likes to read romances."
+  }
+ },
+ {
+  "id": "b1_p187",
+  "book": 1,
+  "pdfPage": 187,
+  "printedPage": "172",
+  "char": "想",
+  "trad": "",
+  "pinyin": "xiǎng",
+  "meaning_en": "think; hope",
+  "strokes": 13,
+  "strokes_note": "13",
+  "etymology_en": "Composed of 相 (inspect) and 心 (heart). The phonetic 相 shows an eye (目) behind a tree (木) watching for danger, i.e. to examine; with the heart/mind radical it means to examine in the mind: to think, ponder or hope.",
+  "components": "相 (inspect), 目 (eye), 木 (tree), 心 (heart, mind)",
+  "compounds": [
+   {
+    "zh": "想到",
+    "py": "xiǎng dào",
+    "en": "think of; call to mind"
+   },
+   {
+    "zh": "想法",
+    "py": "xiǎng fǎ",
+    "en": "think of a way; what one has in mind"
+   },
+   {
+    "zh": "想来",
+    "py": "xiǎng lái",
+    "en": "it may be assumed that"
+   },
+   {
+    "zh": "想念",
+    "py": "xiǎng niàn",
+    "en": "remember with longing; miss"
+   },
+   {
+    "zh": "想起",
+    "py": "xiǎng qǐ",
+    "en": "recall"
+   },
+   {
+    "zh": "想象",
+    "py": "xiǎng xiàng",
+    "en": "imagine; fancy"
+   },
+   {
+    "zh": "想不到",
+    "py": "xiǎng bu dào",
+    "en": "unexpected"
+   },
+   {
+    "zh": "想不开",
+    "py": "xiǎng bu kāi",
+    "en": "take things too hard; take a matter to heart"
+   },
+   {
+    "zh": "想当然",
+    "py": "xiǎng dāng rán",
+    "en": "take for granted"
+   },
+   {
+    "zh": "想得开",
+    "py": "xiǎng de kāi",
+    "en": "not take to heart"
+   },
+   {
+    "zh": "想入非非",
+    "py": "xiǎng rù fēi fēi",
+    "en": "indulge in fantasy"
+   },
+   {
+    "zh": "**Example:** 我想我该走了。",
+    "py": "Wǒ xiǎng wǒ gāi zǒu le.",
+    "en": "I'm afraid I must be going now."
+   }
+  ],
+  "example": {
+   "zh": "我想我该走了。",
+   "py": "Wǒ xiǎng wǒ gāi zǒu le.",
+   "en": "I'm afraid I must be going now."
+  }
+ },
+ {
+  "id": "b1_p188",
+  "book": 1,
+  "pdfPage": 188,
+  "printedPage": "173",
+  "char": "忆",
+  "trad": "憶",
+  "pinyin": "yì",
+  "meaning_en": "recall; remember; reflect",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "The phonetic 意 is sound (音) in the heart (心), i.e. intention or thought; adding another heart (忄) to thought suggests thinking again, to reflect or remember (憶). The simplified 忆 combines heart (忄) with 乙 (second) as a mnemonic.",
+  "components": "意 (thought), 音 (sound), 心 (heart), 忄 (heart radical), 乙 (second)",
+  "compounds": [
+   {
+    "zh": "回忆",
+    "py": "huí yì",
+    "en": "recollect"
+   },
+   {
+    "zh": "记忆",
+    "py": "jì yì",
+    "en": "remember"
+   },
+   {
+    "zh": "记忆力",
+    "py": "jì yì lì",
+    "en": "memory"
+   },
+   {
+    "zh": "记忆犹新",
+    "py": "jì yì yóu xīn",
+    "en": "remain fresh in one's memory"
+   },
+   {
+    "zh": "**Example:** 我的记忆力很差。",
+    "py": "Wǒ de jì yì lì hěn chà.",
+    "en": "My memory is very poor."
+   }
+  ],
+  "example": {
+   "zh": "我的记忆力很差。",
+   "py": "Wǒ de jì yì lì hěn chà.",
+   "en": "My memory is very poor."
+  }
+ },
+ {
+  "id": "b1_p189",
+  "book": 1,
+  "pdfPage": 189,
+  "printedPage": "174",
+  "char": "忘",
+  "trad": "",
+  "pinyin": "wàng",
+  "meaning_en": "forget",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "The old form of the phonetic 亡 shows someone entering (入) a hiding place (乚), meaning to disappear or perish. Adding the heart radical (心) gives the idea of a \"lost mind\", one that stops functioning: to forget.",
+  "components": "亡 (disappear, perish), 入 (enter), 乚 (concealment), 心 (heart)",
+  "compounds": [
+   {
+    "zh": "忘本",
+    "py": "wàng běn",
+    "en": "forget one's origin"
+   },
+   {
+    "zh": "忘掉",
+    "py": "wàng diào",
+    "en": "forget"
+   },
+   {
+    "zh": "忘怀",
+    "py": "wàng huái",
+    "en": "forget"
+   },
+   {
+    "zh": "忘记",
+    "py": "wàng jì",
+    "en": "forget"
+   },
+   {
+    "zh": "忘情",
+    "py": "wàng qíng",
+    "en": "be unmoved"
+   },
+   {
+    "zh": "忘我",
+    "py": "wàng wǒ",
+    "en": "selfless"
+   },
+   {
+    "zh": "忘形",
+    "py": "wàng xíng",
+    "en": "be beside oneself"
+   },
+   {
+    "zh": "忘年交",
+    "py": "wàng nián jiāo",
+    "en": "friendship between generations"
+   },
+   {
+    "zh": "忘恩负义",
+    "py": "wàng'ēn fù yì",
+    "en": "ungrateful"
+   },
+   {
+    "zh": "健忘",
+    "py": "jiàn wàng",
+    "en": "forgetful"
+   },
+   {
+    "zh": "**Example:** 别忘记替我买水果。",
+    "py": "Bié wàng jì tì wǒ mǎi shuǐ guǒ.",
+    "en": "Don't forget to buy fruits for me."
+   }
+  ],
+  "example": {
+   "zh": "别忘记替我买水果。",
+   "py": "Bié wàng jì tì wǒ mǎi shuǐ guǒ.",
+   "en": "Don't forget to buy fruits for me."
+  }
+ },
+ {
+  "id": "b1_p190",
+  "book": 1,
+  "pdfPage": 190,
+  "printedPage": "175",
+  "char": "快",
+  "trad": "",
+  "pinyin": "kuài",
+  "meaning_en": "quick; fast",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "快 has two parts: 忄 (heart) and 夬. An old form of 夬 shows a hand (又) holding half (㐅/中) of a two-sided object that splits easily and quickly; another form shows a hand drawing a bowstring ready to shoot. Since quickness depends on the mind, the heart component reinforces the idea of fast.",
+  "components": "忄 (heart), 夬 (split quickly / draw a bow), 又 (hand), 中 (bilateral object)",
+  "compounds": [
+   {
+    "zh": "快步",
+    "py": "kuài bù",
+    "en": "trot"
+   },
+   {
+    "zh": "快餐",
+    "py": "kuài cān",
+    "en": "quick meal; snack"
+   },
+   {
+    "zh": "快车",
+    "py": "kuài chē",
+    "en": "express train or bus"
+   },
+   {
+    "zh": "快感",
+    "py": "kuài gǎn",
+    "en": "pleasant sensation"
+   },
+   {
+    "zh": "快活",
+    "py": "kuài huó",
+    "en": "merry"
+   },
+   {
+    "zh": "快乐",
+    "py": "kuài lè",
+    "en": "happy"
+   },
+   {
+    "zh": "快慢",
+    "py": "kuài màn",
+    "en": "speed"
+   },
+   {
+    "zh": "快速",
+    "py": "kuài sù",
+    "en": "fast"
+   },
+   {
+    "zh": "快艇",
+    "py": "kuài tǐng",
+    "en": "speedboat"
+   },
+   {
+    "zh": "快马加鞭",
+    "py": "kuài mǎ jiā biān",
+    "en": "at high speed"
+   },
+   {
+    "zh": "**Example:** 我有一个快乐的家庭。",
+    "py": "Wǒ yǒu yí gè kuài lè de jiā tíng.",
+    "en": "I have a happy family."
+   }
+  ],
+  "example": {
+   "zh": "我有一个快乐的家庭。",
+   "py": "Wǒ yǒu yí gè kuài lè de jiā tíng.",
+   "en": "I have a happy family."
+  }
+ },
+ {
+  "id": "b1_p191",
+  "book": 1,
+  "pdfPage": 191,
+  "printedPage": "176",
+  "char": "匆",
+  "trad": "怱",
+  "pinyin": "cōng",
+  "meaning_en": "haste; hurry; alarm",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "The original ideograph showed a restless heart (心) prompting someone to peep anxiously through a window (囱), hence haste, excitement or alarm. Over its evolution the character shed the heart entirely, leaving the hurried final form 匆.",
+  "components": "心 (heart), 囱 (window)",
+  "compounds": [
+   {
+    "zh": "匆匆",
+    "py": "cōng cōng",
+    "en": "hurriedly"
+   },
+   {
+    "zh": "匆促",
+    "py": "cōng cù",
+    "en": "hastily"
+   },
+   {
+    "zh": "匆忙",
+    "py": "cōng máng",
+    "en": "hastily; hurrie[dly] (last letters cut off at the scan edge)"
+   },
+   {
+    "zh": "**Example:** 他匆匆吃了早餐便上学。",
+    "py": "Tā cōng cōng chī le zǎo cān biàn shàng xué.",
+    "en": "After hurrying through his breakfast, he went to school."
+   }
+  ],
+  "example": {
+   "zh": "他匆匆吃了早餐便上学。",
+   "py": "Tā cōng cōng chī le zǎo cān biàn shàng xué.",
+   "en": "After hurrying through his breakfast, he went to school."
+  }
+ },
+ {
+  "id": "b2_p006",
+  "book": 2,
+  "pdfPage": 6,
+  "printedPage": "1",
+  "char": "聪",
+  "trad": "聰",
+  "pinyin": "cōng",
+  "meaning_en": "intelligent; clever",
+  "strokes": 15,
+  "strokes_note": "15",
+  "etymology_en": "The traditional form adds the ear radical to 悤 (excitement, haste), suggesting quickness in hearing and grasping ideas. The simplified form pairs 耳 (ear) with 总 (general, comprehensive) to express cleverness at hearing and understanding things in general.",
+  "components": "耳 (ear), 悤 (excitement, haste), 总 (general, comprehensive)",
+  "compounds": [
+   {
+    "zh": "聪慧",
+    "py": "cōng huì",
+    "en": "bright; intelligent"
+   },
+   {
+    "zh": "聪明",
+    "py": "cōng míng",
+    "en": "intelligent"
+   },
+   {
+    "zh": "聪颖",
+    "py": "cōng yǐng",
+    "en": "bright; clever"
+   },
+   {
+    "zh": "**Example:** 他很聪明。",
+    "py": "Tā hěn cōng míng.",
+    "en": "He is very intelligent."
+   }
+  ],
+  "example": {
+   "zh": "他很聪明。",
+   "py": "Tā hěn cōng míng.",
+   "en": "He is very intelligent."
+  }
+ },
+ {
+  "id": "b2_p007",
+  "book": 2,
+  "pdfPage": 7,
+  "printedPage": "2",
+  "char": "慧",
+  "trad": "",
+  "pinyin": "huì",
+  "meaning_en": "wit; wisdom",
+  "strokes": 15,
+  "strokes_note": "15",
+  "etymology_en": "Two leafy branches (丰丰) held in a hand (彐) form a broom (彗). A broom placed over the heart (心) sweeps it clean, making way for wit and wisdom, echoing the saying that a man who combs his hair every morning should comb his heart too.",
+  "components": "丰丰 (leafy branches), 彐 (hand), 彗 (broom), 心 (heart)",
+  "compounds": [
+   {
+    "zh": "慧心",
+    "py": "huì xīn",
+    "en": "wisdom"
+   },
+   {
+    "zh": "慧眼",
+    "py": "huì yǎn",
+    "en": "mental discernment"
+   },
+   {
+    "zh": "智慧",
+    "py": "zhì huì",
+    "en": "wisdom"
+   },
+   {
+    "zh": "**Example:** 你的话充满智慧。",
+    "py": "Nǐ de huà chōng mǎn zhì huì.",
+    "en": "Your words are full of wisdom."
+   }
+  ],
+  "example": {
+   "zh": "你的话充满智慧。",
+   "py": "Nǐ de huà chōng mǎn zhì huì.",
+   "en": "Your words are full of wisdom."
+  }
+ },
+ {
+  "id": "b2_p008",
+  "book": 2,
+  "pdfPage": 8,
+  "printedPage": "3",
+  "char": "恶",
+  "trad": "惡",
+  "pinyin": "è or wù",
+  "meaning_en": "evil",
+  "strokes": 10,
+  "strokes_note": "10",
+  "etymology_en": "The phonetic 亚 (ugly) doubles the vertical line to suggest imperfection and deformity, with the two horizontal lines (二) meaning second-rate or inferior; it pictures two hunchbacks facing each other, i.e. ugliness. Ugliness (亚) joined with the heart (心) breeds evil, recalling the \"see no evil, hear no evil, speak no evil, do no evil\" exhortation.",
+  "components": "亚 (ugly), 二 (second; inferior), 心 (heart)",
+  "compounds": [
+   {
+    "zh": "恶毒",
+    "py": "è dú",
+    "en": "malicious"
+   },
+   {
+    "zh": "恶化",
+    "py": "è huà",
+    "en": "worsen"
+   },
+   {
+    "zh": "恶劣",
+    "py": "è liè",
+    "en": "harsh; abominable"
+   },
+   {
+    "zh": "恶习",
+    "py": "è xí",
+    "en": "bad habits"
+   },
+   {
+    "zh": "恶心",
+    "py": "è xīn",
+    "en": "nauseating"
+   },
+   {
+    "zh": "恶意",
+    "py": "è yì",
+    "en": "ill-will"
+   },
+   {
+    "zh": "可恶",
+    "py": "kě wù",
+    "en": "hateful"
+   },
+   {
+    "zh": "**Example:** 他很可恶。",
+    "py": "Tā hěn kě wù.",
+    "en": "He is very hateful."
+   }
+  ],
+  "example": {
+   "zh": "他很可恶。",
+   "py": "Tā hěn kě wù.",
+   "en": "He is very hateful."
+  }
+ },
+ {
+  "id": "b2_p009",
+  "book": 2,
+  "pdfPage": 9,
+  "printedPage": "4",
+  "char": "恩",
+  "trad": "",
+  "pinyin": "ēn",
+  "meaning_en": "mercy; kindness; grace",
+  "strokes": 10,
+  "strokes_note": "10",
+  "etymology_en": "A grown man (大) shut inside an enclosure (囗) gives 因, \"cause/reason\". Seeing such a confined man stirs pity in the heart (心); if that feeling moves one to free him, that is grace or mercy — reason (因) tempered by sentiment (心).",
+  "components": "大 (mature man), 囗 (cell, enclosure), 因 (cause, reason), 心 (heart)",
+  "compounds": [
+   {
+    "zh": "恩爱",
+    "py": "ēn ài",
+    "en": "conjugal love; loving"
+   },
+   {
+    "zh": "恩赐",
+    "py": "ēn cì",
+    "en": "bestow (favours, charity, etc)"
+   },
+   {
+    "zh": "恩德",
+    "py": "ēn dé",
+    "en": "kindness; grace"
+   },
+   {
+    "zh": "恩典",
+    "py": "ēn diǎn",
+    "en": "favour; grace"
+   },
+   {
+    "zh": "恩惠",
+    "py": "ēn huì",
+    "en": "favour; kindness"
+   },
+   {
+    "zh": "恩情",
+    "py": "ēn qíng",
+    "en": "loving-kindness"
+   },
+   {
+    "zh": "恩人",
+    "py": "ēn rén",
+    "en": "benefactor"
+   },
+   {
+    "zh": "恩怨",
+    "py": "ēn yuàn",
+    "en": "resentment; grievance"
+   },
+   {
+    "zh": "恩泽",
+    "py": "ēn zé",
+    "en": "bounties bestowed by a monarch or an official"
+   },
+   {
+    "zh": "恩将仇报",
+    "py": "ēn jiāng chóu bào",
+    "en": "requite kindness with enmity"
+   },
+   {
+    "zh": "**Example:** 他们是一对恩爱的夫妻。",
+    "py": "Tā men shì yí duì ēn ài de fū qī.",
+    "en": "They are an affectionate couple."
+   }
+  ],
+  "example": {
+   "zh": "他们是一对恩爱的夫妻。",
+   "py": "Tā men shì yí duì ēn ài de fū qī.",
+   "en": "They are an affectionate couple."
+  }
+ },
+ {
+  "id": "b2_p010",
+  "book": 2,
+  "pdfPage": 10,
+  "printedPage": "5",
+  "char": "合",
+  "trad": "",
+  "pinyin": "hé",
+  "meaning_en": "unite; join",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "The top is three lines joined into a balanced triangle (亼), meaning \"together\"; the bottom is 口 (mouth). Three mouths speaking together means unity and understanding — a rare thing, as the saying goes that if three people agree entirely, earth can be turned to gold.",
+  "components": "亼 (together), 口 (mouth)",
+  "compounds": [
+   {
+    "zh": "合唱",
+    "py": "hé chàng",
+    "en": "chorus"
+   },
+   {
+    "zh": "合法",
+    "py": "hé fǎ",
+    "en": "legal; lawful"
+   },
+   {
+    "zh": "合格",
+    "py": "hé gé",
+    "en": "qualified; up to standard"
+   },
+   {
+    "zh": "合伙",
+    "py": "hé huǒ",
+    "en": "form a partnership"
+   },
+   {
+    "zh": "合计",
+    "py": "hé jì",
+    "en": "add up to; amount to; total"
+   },
+   {
+    "zh": "合理",
+    "py": "hé lǐ",
+    "en": "reasonable; rational"
+   },
+   {
+    "zh": "合身",
+    "py": "hé shēn",
+    "en": "fit"
+   },
+   {
+    "zh": "合同",
+    "py": "hé tóng",
+    "en": "contract"
+   },
+   {
+    "zh": "合意",
+    "py": "hé yì",
+    "en": "be to one's liking"
+   },
+   {
+    "zh": "合作",
+    "py": "hé zuò",
+    "en": "cooperate; work together"
+   },
+   {
+    "zh": "**Example:** 他是一个合格的记者。",
+    "py": "Tā shì yī gè hé gé de jì zhě.",
+    "en": "He is a qualified reporter."
+   }
+  ],
+  "example": {
+   "zh": "他是一个合格的记者。",
+   "py": "Tā shì yī gè hé gé de jì zhě.",
+   "en": "He is a qualified reporter."
+  }
+ },
+ {
+  "id": "b2_p011",
+  "book": 2,
+  "pdfPage": 11,
+  "printedPage": "6",
+  "char": "佥",
+  "trad": "僉",
+  "pinyin": "qiān",
+  "meaning_en": "unanimous; all together",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "The traditional form is a gathering (亼, together) of mouths (口口, clamour of voices) and persons (人人, one following another), hence \"unanimous, all together\". It also happens to look like a face in a crowd, and with the flesh radical (月) it forms 臉 (face).",
+  "components": "亼 (together), 口口 (mouths), 人人 (persons), 月 (flesh radical), 臉 (face)",
+  "compounds": [
+   {
+    "zh": "佥谋",
+    "py": "qiān móu",
+    "en": "plan decided by all"
+   },
+   {
+    "zh": "佥议",
+    "py": "qiān yì",
+    "en": "public opinion"
+   },
+   {
+    "zh": "**Example:** 这是一项佥谋。",
+    "py": "Zhè shì yí xiàng qiān móu.",
+    "en": "This is a plan decided by all."
+   }
+  ],
+  "example": {
+   "zh": "这是一项佥谋。",
+   "py": "Zhè shì yí xiàng qiān móu.",
+   "en": "This is a plan decided by all."
+  }
+ },
+ {
+  "id": "b2_p012",
+  "book": 2,
+  "pdfPage": 12,
+  "printedPage": "7",
+  "char": "今",
+  "trad": "",
+  "pinyin": "jīn",
+  "meaning_en": "now; present",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "Made of 亼 and 乛 (a contraction of 及). 亼 shows the continuity and unity of time's three elements — past, present, future — and 及 is a hand (又) holding a person (人), suggesting contact. So 今 is the time we are always in touch with: the present.",
+  "components": "亼 (unity of time), 乛 / 及 (reach, contact), 又 (hand), 人 (person)",
+  "compounds": [
+   {
+    "zh": "今后",
+    "py": "jīn hòu",
+    "en": "from now on"
+   },
+   {
+    "zh": "今年",
+    "py": "jīn nián",
+    "en": "this year"
+   },
+   {
+    "zh": "今天",
+    "py": "jīn tiān",
+    "en": "today"
+   },
+   {
+    "zh": "今生",
+    "py": "jīn shēng",
+    "en": "this life"
+   },
+   {
+    "zh": "今昔",
+    "py": "jīn xī",
+    "en": "the present and the past"
+   },
+   {
+    "zh": "今译",
+    "py": "jīn yì",
+    "en": "modern translation"
+   },
+   {
+    "zh": "**Example:** 今天的天气真好。",
+    "py": "Jīn tiān de tiān qì zhēn hǎo.",
+    "en": "The weather today is very good."
+   }
+  ],
+  "example": {
+   "zh": "今天的天气真好。",
+   "py": "Jīn tiān de tiān qì zhēn hǎo.",
+   "en": "The weather today is very good."
+  }
+ },
+ {
+  "id": "b2_p013",
+  "book": 2,
+  "pdfPage": 13,
+  "printedPage": "8",
+  "char": "念",
+  "trad": "",
+  "pinyin": "niàn",
+  "meaning_en": "read; recite",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "Combines 今 (present) and 心 (heart): bringing the past to mind in the present through reading, reciting or chanting. Extended meanings cover thinking, studying, remembering and wishing to revive the past.",
+  "components": "今 (present), 心 (heart)",
+  "compounds": [
+   {
+    "zh": "念经",
+    "py": "niàn jīng",
+    "en": "recite or chant scriptures"
+   },
+   {
+    "zh": "念头",
+    "py": "niàn tóu",
+    "en": "thought"
+   },
+   {
+    "zh": "念珠",
+    "py": "niàn zhū",
+    "en": "beads; rosary"
+   },
+   {
+    "zh": "观念",
+    "py": "guān niàn",
+    "en": "sense; idea; concept"
+   },
+   {
+    "zh": "怀念",
+    "py": "huái niàn",
+    "en": "cherish"
+   },
+   {
+    "zh": "纪念",
+    "py": "jì niàn",
+    "en": "in memory"
+   },
+   {
+    "zh": "想念",
+    "py": "xiǎng niàn",
+    "en": "miss (someone or something)"
+   },
+   {
+    "zh": "念念不忘",
+    "py": "niàn niàn bù wàng",
+    "en": "bear in mind constantly"
+   },
+   {
+    "zh": "**Example:** 在外国求学时，我很想念妈妈。",
+    "py": "Zài wài guó qiú xué shí, wǒ hěn xiǎng niàn mā ma.",
+    "en": "I missed my mother very much while I was studying abroad."
+   }
+  ],
+  "example": {
+   "zh": "在外国求学时，我很想念妈妈。",
+   "py": "Zài wài guó qiú xué shí, wǒ hěn xiǎng niàn mā ma.",
+   "en": "I missed my mother very much while I was studying abroad."
+  }
+ },
+ {
+  "id": "b2_p014",
+  "book": 2,
+  "pdfPage": 14,
+  "printedPage": "9",
+  "char": "贪",
+  "trad": "貪",
+  "pinyin": "tān",
+  "meaning_en": "covet; greedy",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "The presence (今) of something precious (贝, cowrie money) stirs covetousness, hence \"to covet\". Such greed lets a person gain what money can buy and lose what it cannot.",
+  "components": "今 (presence), 贝 (cowrie money, precious)",
+  "compounds": [
+   {
+    "zh": "贪婪",
+    "py": "tān lán",
+    "en": "avaricious; greedy"
+   },
+   {
+    "zh": "贪图",
+    "py": "tān tú",
+    "en": "covet"
+   },
+   {
+    "zh": "贪污",
+    "py": "tān wū",
+    "en": "corruption"
+   },
+   {
+    "zh": "贪心",
+    "py": "tān xīn",
+    "en": "greedy"
+   },
+   {
+    "zh": "贪赃",
+    "py": "tān zāng",
+    "en": "take bribes; practise graft"
+   },
+   {
+    "zh": "贪便宜",
+    "py": "tān pián yi",
+    "en": "keep on gaining petty advantages"
+   },
+   {
+    "zh": "贪生怕死",
+    "py": "tān shēng pà sǐ",
+    "en": "be mortally afraid of death"
+   },
+   {
+    "zh": "贪污调查局",
+    "py": "tān wū diào chá jú",
+    "en": "Corrupt Practices Investigation Board (CPIB)"
+   },
+   {
+    "zh": "**Example:** 他在法庭被控贪污。",
+    "py": "Tā zài fǎ tíng bèi kòng tān wū.",
+    "en": "He is charged in court for corruption."
+   }
+  ],
+  "example": {
+   "zh": "他在法庭被控贪污。",
+   "py": "Tā zài fǎ tíng bèi kòng tān wū.",
+   "en": "He is charged in court for corruption."
+  }
+ },
+ {
+  "id": "b2_p015",
+  "book": 2,
+  "pdfPage": 15,
+  "printedPage": "10",
+  "char": "金",
+  "trad": "",
+  "pinyin": "jīn",
+  "meaning_en": "gold; metal",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "The old seal form showed the presence (今) of four gold nuggets hidden in the earth (土); the regular form keeps only two nuggets, and the simplified radical form 钅 loses even those. The proverb says true gold fears no fire — only thieves.",
+  "components": "今 (presence), 土 (earth), 钅 (metal radical)",
+  "compounds": [
+   {
+    "zh": "金融",
+    "py": "jīn róng",
+    "en": "finance"
+   },
+   {
+    "zh": "金色",
+    "py": "jīn sè",
+    "en": "golden"
+   },
+   {
+    "zh": "金鱼",
+    "py": "jīn yú",
+    "en": "goldfish"
+   },
+   {
+    "zh": "白金",
+    "py": "bái jīn",
+    "en": "platinum"
+   },
+   {
+    "zh": "黄金",
+    "py": "huáng jīn",
+    "en": "gold"
+   },
+   {
+    "zh": "金字塔",
+    "py": "jīn zì tǎ",
+    "en": "pyramid"
+   },
+   {
+    "zh": "金缕玉衣",
+    "py": "jīn lǚ yù yī",
+    "en": "jade clothes sewn with gold thread"
+   },
+   {
+    "zh": "金碧辉煌",
+    "py": "jīn bì huī huáng",
+    "en": "grand and magnificent"
+   },
+   {
+    "zh": "**Example:** 他喜欢穿金色的衣服。",
+    "py": "Tā xǐ huān chuān jīn sè de yī fú.",
+    "en": "He likes to wear clothes of a golden colour."
+   }
+  ],
+  "example": {
+   "zh": "他喜欢穿金色的衣服。",
+   "py": "Tā xǐ huān chuān jīn sè de yī fú.",
+   "en": "He likes to wear clothes of a golden colour."
+  }
+ },
+ {
+  "id": "b2_p016",
+  "book": 2,
+  "pdfPage": 16,
+  "printedPage": "11",
+  "char": "银",
+  "trad": "銀",
+  "pinyin": "yín",
+  "meaning_en": "silver",
+  "strokes": 11,
+  "strokes_note": "11",
+  "etymology_en": "Silver is formed by joining 金 (gold/metal) with 艮 (hard). 艮 was originally an eye (目) turned suddenly around (匕) to stare a man defiantly in the face, meaning \"obstinate\". Silver is a hard metal, less precious than gold but more than copper; the saying notes that even one with ten thousand taels of silver cannot take half a copper with him at death.",
+  "components": "金 (gold, metal), 艮 (hard, obstinate), 目 (eye), 匕 (turned around)",
+  "compounds": [
+   {
+    "zh": "银杯",
+    "py": "yín bēi",
+    "en": "silver cup; trophy"
+   },
+   {
+    "zh": "银币",
+    "py": "yín bì",
+    "en": "silver coin"
+   },
+   {
+    "zh": "银行",
+    "py": "yín háng",
+    "en": "bank"
+   },
+   {
+    "zh": "银河",
+    "py": "yín hé",
+    "en": "the Milky Way (sky)"
+   },
+   {
+    "zh": "银婚",
+    "py": "yín hūn",
+    "en": "silver wedding"
+   },
+   {
+    "zh": "银幕",
+    "py": "yín mù",
+    "en": "(motion-picture) screen"
+   },
+   {
+    "zh": "银牌",
+    "py": "yín pái",
+    "en": "silver medal"
+   },
+   {
+    "zh": "银色",
+    "py": "yín sè",
+    "en": "silvery"
+   },
+   {
+    "zh": "水银",
+    "py": "shuǐ yín",
+    "en": "mercury"
+   },
+   {
+    "zh": "**Example:** 他在一间银行工作。",
+    "py": "Tā zài yī jiān yín háng gōng zuò.",
+    "en": "He works in a bank."
+   }
+  ],
+  "example": {
+   "zh": "他在一间银行工作。",
+   "py": "Tā zài yī jiān yín háng gōng zuò.",
+   "en": "He works in a bank."
+  }
+ },
+ {
+  "id": "b2_p017",
+  "book": 2,
+  "pdfPage": 17,
+  "printedPage": "12",
+  "char": "钱",
+  "trad": "錢",
+  "pinyin": "qián",
+  "meaning_en": "money",
+  "strokes": 10,
+  "strokes_note": "10",
+  "etymology_en": "Two spears (戔) breaking gold (金) into pieces gives \"money\". Money, taking on the vicious nature of spears, also means power — when money talks, people listen in silence.",
+  "components": "戔 (two spears), 金 (gold)",
+  "compounds": [
+   {
+    "zh": "钱币",
+    "py": "qián bì",
+    "en": "coin"
+   },
+   {
+    "zh": "钱包",
+    "py": "qián bāo",
+    "en": "wallet; purse"
+   },
+   {
+    "zh": "钱财",
+    "py": "qián cái",
+    "en": "wealth"
+   },
+   {
+    "zh": "钱柜",
+    "py": "qián guì",
+    "en": "money-locker; money-box; till"
+   },
+   {
+    "zh": "捐钱",
+    "py": "juān qián",
+    "en": "donate money"
+   },
+   {
+    "zh": "零钱",
+    "py": "líng qián",
+    "en": "small change"
+   },
+   {
+    "zh": "赚钱",
+    "py": "zhuàn qián",
+    "en": "earn money"
+   },
+   {
+    "zh": "**Example:** 这个手表多少钱？",
+    "py": "Zhè gè shǒu biǎo duō shǎo qián?",
+    "en": "How much is this watch?"
+   }
+  ],
+  "example": {
+   "zh": "这个手表多少钱？",
+   "py": "Zhè gè shǒu biǎo duō shǎo qián?",
+   "en": "How much is this watch?"
+  }
+ },
+ {
+  "id": "b2_p018",
+  "book": 2,
+  "pdfPage": 18,
+  "printedPage": "13",
+  "char": "针",
+  "trad": "針",
+  "pinyin": "zhēn",
+  "meaning_en": "needle",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "Originally written 鍼, from 金 (metal) and 咸 (bite): the needle takes mouthfuls of cloth, biting its way along. The regular form 針 substitutes the phonetic 十, which looks like a threaded needle — a reminder not to bite off more than one can chew.",
+  "components": "金 (metal), 咸 (bite), 十 (phonetic, threaded needle)",
+  "compounds": [
+   {
+    "zh": "针对",
+    "py": "zhēn duì",
+    "en": "directed at"
+   },
+   {
+    "zh": "针灸",
+    "py": "zhēn jiǔ",
+    "en": "acupuncture"
+   },
+   {
+    "zh": "针线",
+    "py": "zhēn xiàn",
+    "en": "needlework"
+   },
+   {
+    "zh": "针眼",
+    "py": "zhēn yǎn",
+    "en": "the eye of a needle"
+   },
+   {
+    "zh": "针织",
+    "py": "zhēn zhī",
+    "en": "knitting"
+   },
+   {
+    "zh": "打针",
+    "py": "dǎ zhēn",
+    "en": "an injection"
+   },
+   {
+    "zh": "针刺麻醉",
+    "py": "zhēn cì má zuì",
+    "en": "acupuncture anaesthesia"
+   },
+   {
+    "zh": "**Example:** 针灸是中国人发明的。",
+    "py": "Zhēn jiǔ shì Zhōng Guó rén fā míng de.",
+    "en": "Acupuncture was invented by the Chinese."
+   }
+  ],
+  "example": {
+   "zh": "针灸是中国人发明的。",
+   "py": "Zhēn jiǔ shì Zhōng Guó rén fā míng de.",
+   "en": "Acupuncture was invented by the Chinese."
+  }
+ },
+ {
+  "id": "b2_p019",
+  "book": 2,
+  "pdfPage": 19,
+  "printedPage": "14",
+  "char": "钉",
+  "trad": "釘",
+  "pinyin": "dīng",
+  "meaning_en": "nail",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "Originally a pictograph of a nail, 丁; the metal radical (金) was added for clarity, giving 釘, simplified to 钉. 丁 itself now means a strong adult male or soldier — nails, like soldiers, are strong and useful but never truly valued, as the saying about not using good iron for nails nor good men for soldiers goes.",
+  "components": "丁 (nail; strong male adult, soldier), 金 (metal radical)",
+  "compounds": [
+   {
+    "zh": "钉锤",
+    "py": "dīng chuí",
+    "en": "hammer"
+   },
+   {
+    "zh": "钉帽",
+    "py": "dīng mào",
+    "en": "the head of a nail"
+   },
+   {
+    "zh": "钉耙",
+    "py": "dīng pá",
+    "en": "(iron-toothed) rake"
+   },
+   {
+    "zh": "钉人",
+    "py": "dīng rén",
+    "en": "watch (or mark) an opponent in a game"
+   },
+   {
+    "zh": "钉鞋",
+    "py": "dīng xié",
+    "en": "spiked shoes"
+   },
+   {
+    "zh": "钉子",
+    "py": "dīng zi",
+    "en": "nail"
+   },
+   {
+    "zh": "碰钉子",
+    "py": "pèng dīng zi",
+    "en": "meet with a rebuff"
+   },
+   {
+    "zh": "眼中钉",
+    "py": "yǎn zhōng dīng",
+    "en": "thorn in one's flesh"
+   },
+   {
+    "zh": "**Example:** 我想买一把钉锤。",
+    "py": "Wǒ xiǎng mǎi yì bǎ dīng chuí.",
+    "en": "I wish to buy a hammer."
+   }
+  ],
+  "example": {
+   "zh": "我想买一把钉锤。",
+   "py": "Wǒ xiǎng mǎi yì bǎ dīng chuí.",
+   "en": "I wish to buy a hammer."
+  }
+ },
+ {
+  "id": "b2_p020",
+  "book": 2,
+  "pdfPage": 20,
+  "printedPage": "15",
+  "char": "户",
+  "trad": "",
+  "pinyin": "hù",
+  "meaning_en": "door",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "A pictograph of a one-leafed door, serving as the radical for many characters about doors and spaces, and symbolic of house and family. The ancient door's hinge was a vertical pivot beam whose constant movement inspired the saying that a door hinge is never crowded with insects.",
+  "components": "户 (one-leafed door pictograph)",
+  "compounds": [
+   {
+    "zh": "户口",
+    "py": "hù kǒu",
+    "en": "household; (bank) account"
+   },
+   {
+    "zh": "户外",
+    "py": "hù wài",
+    "en": "outdoor"
+   },
+   {
+    "zh": "户主",
+    "py": "hù zhǔ",
+    "en": "head of a family"
+   },
+   {
+    "zh": "住户",
+    "py": "zhù hù",
+    "en": "occupants"
+   },
+   {
+    "zh": "家家户户",
+    "py": "jiā jiā hù hù",
+    "en": "every household"
+   },
+   {
+    "zh": "**Example:** 他喜欢户外活动。",
+    "py": "Tā xǐ huān hù wài huó dòng.",
+    "en": "He likes outdoor activities."
+   }
+  ],
+  "example": {
+   "zh": "他喜欢户外活动。",
+   "py": "Tā xǐ huān hù wài huó dòng.",
+   "en": "He likes outdoor activities."
+  }
+ },
+ {
+  "id": "b2_p021",
+  "book": 2,
+  "pdfPage": 21,
+  "printedPage": "16",
+  "char": "方",
+  "trad": "",
+  "pinyin": "fāng",
+  "meaning_en": "square",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "The earliest form pictured two boats lashed together into a square barge; this was replaced by a symbol showing the four regions of a square in two dimensions (the earth's surface), later modified into the present 方. Its meaning widened to region, direction and even upright or puritanical.",
+  "components": "(two boats lashed together; four-region square symbol)",
+  "compounds": [
+   {
+    "zh": "方便",
+    "py": "fāng biàn",
+    "en": "convenient"
+   },
+   {
+    "zh": "方法",
+    "py": "fāng fǎ",
+    "en": "method; way"
+   },
+   {
+    "zh": "方格",
+    "py": "fāng gé",
+    "en": "checks"
+   },
+   {
+    "zh": "方略",
+    "py": "fāng lüè",
+    "en": "general plan"
+   },
+   {
+    "zh": "方向",
+    "py": "fāng xiàng",
+    "en": "direction"
+   },
+   {
+    "zh": "方形",
+    "py": "fāng xíng",
+    "en": "square"
+   },
+   {
+    "zh": "方言",
+    "py": "fāng yán",
+    "en": "dialect"
+   },
+   {
+    "zh": "方正",
+    "py": "fāng zhèng",
+    "en": "upright"
+   },
+   {
+    "zh": "**Example:** 这张桌子是方形的。",
+    "py": "Zhè zhāng zhuō zi shì fāng xíng de.",
+    "en": "This is a square table."
+   }
+  ],
+  "example": {
+   "zh": "这张桌子是方形的。",
+   "py": "Zhè zhāng zhuō zi shì fāng xíng de.",
+   "en": "This is a square table."
+  }
+ },
+ {
+  "id": "b2_p022",
+  "book": 2,
+  "pdfPage": 22,
+  "printedPage": "17",
+  "char": "房",
+  "trad": "",
+  "pinyin": "fáng",
+  "meaning_en": "room; house",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "Combines 户 (door) with 方 (square): something squarish with a door, i.e. a house or room. A proverb observes that even with a thousand rooms, one can only use eight feet of space a night.",
+  "components": "户 (door), 方 (square)",
+  "compounds": [
+   {
+    "zh": "房舱",
+    "py": "fáng cāng",
+    "en": "passenger's cabin in a ship"
+   },
+   {
+    "zh": "房产",
+    "py": "fáng chǎn",
+    "en": "house property"
+   },
+   {
+    "zh": "房顶",
+    "py": "fáng dǐng",
+    "en": "roof"
+   },
+   {
+    "zh": "房基",
+    "py": "fáng jī",
+    "en": "foundations (of a building)"
+   },
+   {
+    "zh": "房间",
+    "py": "fáng jiān",
+    "en": "room"
+   },
+   {
+    "zh": "房客",
+    "py": "fáng kè",
+    "en": "tenant; lodger"
+   },
+   {
+    "zh": "房契",
+    "py": "fáng qì",
+    "en": "title deed"
+   },
+   {
+    "zh": "房屋",
+    "py": "fáng wū",
+    "en": "houses; buildings"
+   },
+   {
+    "zh": "房主",
+    "py": "fáng zhǔ",
+    "en": "house-owner"
+   },
+   {
+    "zh": "房地产",
+    "py": "fáng dì chǎn",
+    "en": "real estate"
+   },
+   {
+    "zh": "**Example:** 他将房产抵押给银行。",
+    "py": "Tā jiāng fáng chǎn dǐ yā gěi yín háng.",
+    "en": "He mortgaged his house to a bank."
+   }
+  ],
+  "example": {
+   "zh": "他将房产抵押给银行。",
+   "py": "Tā jiāng fáng chǎn dǐ yā gěi yín háng.",
+   "en": "He mortgaged his house to a bank."
+  }
+ },
+ {
+  "id": "b2_p023",
+  "book": 2,
+  "pdfPage": 23,
+  "printedPage": "18",
+  "char": "斤",
+  "trad": "",
+  "pinyin": "jīn",
+  "meaning_en": "kati",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "A pictograph of an axe. From \"axe\" it came to mean a standard unit of weight (a kati), probably because the ancient balance weight was shaped like an axe-head. Wielding an axe skilfully takes initiative and personal effort, as in the saying that the axe strikes the chisel and the chisel strikes the wood.",
+  "components": "斤 (axe pictograph)",
+  "compounds": [
+   {
+    "zh": "斤两",
+    "py": "jīn liǎng",
+    "en": "weight"
+   },
+   {
+    "zh": "斤斤计较",
+    "py": "jīn jīn jì jiào",
+    "en": "be calculating"
+   },
+   {
+    "zh": "半斤八两",
+    "py": "bàn jīn bā liǎng",
+    "en": "not much to choose between the two"
+   },
+   {
+    "zh": "**Example:** 这块石头重一斤。",
+    "py": "Zhè kuài shí tóu zhòng yī jīn.",
+    "en": "This stone weighs one kati."
+   }
+  ],
+  "example": {
+   "zh": "这块石头重一斤。",
+   "py": "Zhè kuài shí tóu zhòng yī jīn.",
+   "en": "This stone weighs one kati."
+  }
+ },
+ {
+  "id": "b2_p024",
+  "book": 2,
+  "pdfPage": 24,
+  "printedPage": "19",
+  "char": "所",
+  "trad": "",
+  "pinyin": "suǒ",
+  "meaning_en": "place",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "Juxtaposes 户 (door) and 斤 (axe): the place where fuel was prepared, since firewood was chopped with an axe near the door of the house. Hence an axe beside the house means a place or location.",
+  "components": "户 (door), 斤 (axe)",
+  "compounds": [
+   {
+    "zh": "所部",
+    "py": "suǒ bù",
+    "en": "troops under one's command"
+   },
+   {
+    "zh": "所得",
+    "py": "suǒ dé",
+    "en": "income; earnings"
+   },
+   {
+    "zh": "所谓",
+    "py": "suǒ wèi",
+    "en": "what is called; so-called"
+   },
+   {
+    "zh": "所以",
+    "py": "suǒ yǐ",
+    "en": "so; therefore; as a result"
+   },
+   {
+    "zh": "所有",
+    "py": "suǒ yǒu",
+    "en": "own; possess"
+   },
+   {
+    "zh": "所在",
+    "py": "suǒ zài",
+    "en": "place; location"
+   },
+   {
+    "zh": "所致",
+    "py": "suǒ zhì",
+    "en": "be the result of"
+   },
+   {
+    "zh": "所以然",
+    "py": "suǒ yǐ rán",
+    "en": "the reason why"
+   },
+   {
+    "zh": "所向无前",
+    "py": "suǒ xiàng wú qián",
+    "en": "be invincible"
+   },
+   {
+    "zh": "**Example:** 他所得的薪金有限。",
+    "py": "Tā suǒ dé de xīn jīn yǒu xiàn.",
+    "en": "He earns a small salary."
+   }
+  ],
+  "example": {
+   "zh": "他所得的薪金有限。",
+   "py": "Tā suǒ dé de xīn jīn yǒu xiàn.",
+   "en": "He earns a small salary."
+  }
+ },
+ {
+  "id": "b2_p025",
+  "book": 2,
+  "pdfPage": 25,
+  "printedPage": "20",
+  "char": "匠",
+  "trad": "",
+  "pinyin": "jiàng",
+  "meaning_en": "artisan; craftsman",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "The artisan is shown by his tool, 斤 (an axe), and his work, 匚 (a hollowed-out log, vessel or box). His dependence on tools recalls the saying that a workman who wants to do good work must first sharpen his tools.",
+  "components": "斤 (axe), 匚 (hollowed-out log, vessel, box)",
+  "compounds": [
+   {
+    "zh": "匠人",
+    "py": "jiàng rén",
+    "en": "artisan; craftsman"
+   },
+   {
+    "zh": "匠心",
+    "py": "jiàng xīn",
+    "en": "ingenuity; craftsmanship"
+   },
+   {
+    "zh": "木匠",
+    "py": "mù jiàng",
+    "en": "carpenter"
+   },
+   {
+    "zh": "石匠",
+    "py": "shí jiàng",
+    "en": "stonemason"
+   },
+   {
+    "zh": "铁匠",
+    "py": "tiě jiàng",
+    "en": "blacksmith"
+   },
+   {
+    "zh": "**Example:** 他的作品独具匠心。",
+    "py": "Tā de zuò pǐng dú jù jiàng xīn.",
+    "en": "His works show ingenuity."
+   }
+  ],
+  "example": {
+   "zh": "他的作品独具匠心。",
+   "py": "Tā de zuò pǐng dú jù jiàng xīn.",
+   "en": "His works show ingenuity."
+  }
+ },
+ {
+  "id": "b2_p026",
+  "book": 2,
+  "pdfPage": 26,
+  "printedPage": "21",
+  "char": "兵",
+  "trad": "",
+  "pinyin": "bīng",
+  "meaning_en": "soldier; army",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "Two hands (廾) brandishing a battle-axe (斤) — the symbol of a soldier. A proverb laments the need to keep an army: soldiers are fed for a thousand days to be used for one.",
+  "components": "廾 (two hands), 斤 (battle-axe)",
+  "compounds": [
+   {
+    "zh": "兵变",
+    "py": "bīng biàn",
+    "en": "mutiny"
+   },
+   {
+    "zh": "兵器",
+    "py": "bīng qì",
+    "en": "arms"
+   },
+   {
+    "zh": "兵役",
+    "py": "bīng yì",
+    "en": "military service"
+   },
+   {
+    "zh": "兵营",
+    "py": "bīng yíng",
+    "en": "barracks"
+   },
+   {
+    "zh": "步兵",
+    "py": "bù bīng",
+    "en": "infantry"
+   },
+   {
+    "zh": "工兵",
+    "py": "gōng bīng",
+    "en": "engineer (soldier)"
+   },
+   {
+    "zh": "士兵",
+    "py": "shì bīng",
+    "en": "soldier"
+   },
+   {
+    "zh": "兵荒马乱",
+    "py": "bīng huāng mǎ luàn",
+    "en": "turmoil and chaos of war"
+   },
+   {
+    "zh": "**Example:** 他是一个勇敢的士兵。",
+    "py": "Tā shì yī gè yǒng gǎn de shì bīng.",
+    "en": "He is a brave soldier."
+   }
+  ],
+  "example": {
+   "zh": "他是一个勇敢的士兵。",
+   "py": "Tā shì yī gè yǒng gǎn de shì bīng.",
+   "en": "He is a brave soldier."
+  }
+ },
+ {
+  "id": "b2_p027",
+  "book": 2,
+  "pdfPage": 27,
+  "printedPage": "22",
+  "char": "近",
+  "trad": "",
+  "pinyin": "jìn",
+  "meaning_en": "near",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "Shows the proper way for a warrior to advance (辶) into battle — with battle-axe (斤) in hand, i.e. at close range, hence \"near\". By contrast, \"far\" (遠) combines 辶 (walk) with 袁 (a long robe needed for a long journey).",
+  "components": "辶 (advance, walk), 斤 (battle-axe), 遠 (far), 袁 (long robe)",
+  "compounds": [
+   {
+    "zh": "近海",
+    "py": "jìn hǎi",
+    "en": "coastal waters"
+   },
+   {
+    "zh": "近乎",
+    "py": "jìn hū",
+    "en": "close to"
+   },
+   {
+    "zh": "近况",
+    "py": "jìn kuàng",
+    "en": "recent development"
+   },
+   {
+    "zh": "近来",
+    "py": "jìn lái",
+    "en": "recently"
+   },
+   {
+    "zh": "近邻",
+    "py": "jìn lín",
+    "en": "neighbour"
+   },
+   {
+    "zh": "近亲",
+    "py": "jìn qīn",
+    "en": "close relatives"
+   },
+   {
+    "zh": "近视",
+    "py": "jìn shì",
+    "en": "myopia"
+   },
+   {
+    "zh": "附近",
+    "py": "fù jìn",
+    "en": "nearby"
+   },
+   {
+    "zh": "**Example:** 我家附近有一间戏院。",
+    "py": "Wǒ jiā fù jìn yǒu yī jiān xì yuàn.",
+    "en": "There is a cinema near my house."
+   }
+  ],
+  "example": {
+   "zh": "我家附近有一间戏院。",
+   "py": "Wǒ jiā fù jìn yǒu yī jiān xì yuàn.",
+   "en": "There is a cinema near my house."
+  }
+ },
+ {
+  "id": "b2_p028",
+  "book": 2,
+  "pdfPage": 28,
+  "printedPage": "23",
+  "char": "质",
+  "trad": "質",
+  "pinyin": "zhì",
+  "meaning_en": "character; quality",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "Two axes (斦) poised over a cowrie shell (贝, something precious) are ready to dissect it and determine its worth, doing a complete and thorough job. Hence value, quality, nature or character.",
+  "components": "斦 (two axes), 贝 (cowrie shell, precious)",
+  "compounds": [
+   {
+    "zh": "质地",
+    "py": "zhì dì",
+    "en": "texture"
+   },
+   {
+    "zh": "质料",
+    "py": "zhì liào",
+    "en": "material"
+   },
+   {
+    "zh": "质问",
+    "py": "zhì wèn",
+    "en": "question"
+   },
+   {
+    "zh": "质疑",
+    "py": "zhì yí",
+    "en": "query"
+   },
+   {
+    "zh": "本质",
+    "py": "běn zhì",
+    "en": "innate character"
+   },
+   {
+    "zh": "品质",
+    "py": "pǐn zhì",
+    "en": "quality; character"
+   },
+   {
+    "zh": "人质",
+    "py": "rén zhì",
+    "en": "hostage"
+   },
+   {
+    "zh": "性质",
+    "py": "xìng zhì",
+    "en": "nature; character"
+   },
+   {
+    "zh": "**Example:** 这衣服的质料很好。",
+    "py": "Zhè yī fú de zhì liào hěn hǎo.",
+    "en": "The material of this dress is of a high quality."
+   }
+  ],
+  "example": {
+   "zh": "这衣服的质料很好。",
+   "py": "Zhè yī fú de zhì liào hěn hǎo.",
+   "en": "The material of this dress is of a high quality."
+  }
+ },
+ {
+  "id": "b2_p029",
+  "book": 2,
+  "pdfPage": 29,
+  "printedPage": "24",
+  "char": "新",
+  "trad": "",
+  "pinyin": "xīn",
+  "meaning_en": "new",
+  "strokes": 13,
+  "strokes_note": "13",
+  "etymology_en": "Rods freshly cut from the hazel bush (亲) for their flexibility were once used to flog criminals into confessing. So \"new\" is shown by hazel rods (亲) and the axe (斤) that cuts them.",
+  "components": "亲 (hazel bush/rods), 斤 (axe)",
+  "compounds": [
+   {
+    "zh": "新兵",
+    "py": "xīn bīng",
+    "en": "new recruit"
+   },
+   {
+    "zh": "新婚",
+    "py": "xīn hūn",
+    "en": "newly-married"
+   },
+   {
+    "zh": "新郎",
+    "py": "xīn láng",
+    "en": "bridegroom"
+   },
+   {
+    "zh": "新年",
+    "py": "xīn nián",
+    "en": "New Year"
+   },
+   {
+    "zh": "新娘",
+    "py": "xīn niáng",
+    "en": "bride"
+   },
+   {
+    "zh": "新奇",
+    "py": "xīn qí",
+    "en": "strange; new; novel"
+   },
+   {
+    "zh": "新式",
+    "py": "xīn shì",
+    "en": "new type; latest type"
+   },
+   {
+    "zh": "新闻",
+    "py": "xīn wén",
+    "en": "news"
+   },
+   {
+    "zh": "新鲜",
+    "py": "xīn xiān",
+    "en": "fresh"
+   },
+   {
+    "zh": "新大陆",
+    "py": "xīn dà lù",
+    "en": "the New World – the Americas"
+   },
+   {
+    "zh": "**Example:** 这是一座新建的工厂。",
+    "py": "Zhè shì yī zuò xīn jiàn de gōng chǎng.",
+    "en": "This is a newly-built factory."
+   }
+  ],
+  "example": {
+   "zh": "这是一座新建的工厂。",
+   "py": "Zhè shì yī zuò xīn jiàn de gōng chǎng.",
+   "en": "This is a newly-built factory."
+  }
+ }
+]

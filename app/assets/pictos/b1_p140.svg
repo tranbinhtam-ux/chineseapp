@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<g fill="#8f8f8f" stroke="none">
+<circle cx="170" cy="48" r="12"/><circle cx="186" cy="34" r="10"/><circle cx="198" cy="22" r="7"/>
+</g>
+<rect x="50" y="108" width="154" height="104" fill="#f3e6c8"/>
+<path d="M32 116 L127 44 L222 116Z" fill="#c8372d"/>
+<rect x="88" y="138" width="78" height="74" fill="#4a2e22"/>
+<g transform="translate(127 210) scale(0.45)" stroke-width="7.8">
+<path fill="#e8554a" d="M0 -150 C23 -113 55 -93 51 -48 C48 -10 25 5 0 5 C-27 5 -51 -10 -51 -46 C-51 -76 -31 -90 -27 -118 C-15 -100 -9 -94 0 -150Z"/>
+<path fill="#f28c28" stroke="none" d="M0 -98 C15 -73 31 -58 28 -33 C25 -10 13 0 0 0 C-15 0 -27 -10 -27 -32 C-27 -53 -11 -63 0 -98Z"/>
+<path fill="#f9d64a" stroke="none" d="M0 -53 C9 -38 16 -28 14 -16 C12 -5 6 -1 0 -1 C-7 -1 -14 -6 -14 -16 C-14 -28 -5 -36 0 -53Z"/>
+</g>
+<g transform="translate(168 92) scale(0.3)" stroke-width="11">
+<path fill="#e8554a" d="M0 -150 C23 -113 55 -93 51 -48 C48 -10 25 5 0 5 C-27 5 -51 -10 -51 -46 C-51 -76 -31 -90 -27 -118 C-15 -100 -9 -94 0 -150Z"/>
+<path fill="#f9d64a" stroke="none" d="M0 -98 C15 -73 31 -58 28 -33 C25 -10 13 0 0 0 C-15 0 -27 -10 -27 -32 C-27 -53 -11 -63 0 -98Z"/>
+</g>
+<rect x="60" y="128" width="20" height="22" fill="#f28c28"/>
+<rect x="176" y="128" width="20" height="22" fill="#f28c28"/>
+<path d="M15 222 Q35 208 55 222 T95 222 T135 222 T175 222 T215 222 Q228 214 240 220 L240 240 L15 240Z" fill="#4aa3df"/>
+<path d="M30 232 Q45 226 60 232 M110 232 Q125 226 140 232 M190 232 Q205 226 220 232" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 135 Q275 105 292 128"/><path d="M281 124 L292 128 L292 117"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M385 40 L385 58"/>
+<path class="st" d="M328 108 L334 74 L436 74 L442 108"/>
+<path class="st" d="M385 112 Q375 160 385 205"/>
+<path class="st" d="M350 140 Q340 175 358 200"/>
+<path class="st" d="M420 140 Q430 175 412 200"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 135 Q495 105 512 128"/><path d="M501 124 L512 128 L512 117"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">灾</text></g>
+</svg>

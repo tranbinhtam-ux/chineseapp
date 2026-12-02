@@ -1,0 +1,1893 @@
+[
+ {
+  "id": "b3_p117",
+  "book": 3,
+  "pdfPage": 117,
+  "printedPage": "112",
+  "char": "吐",
+  "trad": "",
+  "pinyin": "tǔ / tù",
+  "meaning_en": "tǔ: spit out; tù: vomit",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "Literally from mouth (口) to earth (土): to spit or vomit, and figuratively to disclose or reveal the truth.",
+  "components": "口 (mouth), 土 (earth)",
+  "compounds": [
+   {
+    "zh": "吐露",
+    "py": "tǔ lù",
+    "en": "reveal; tell"
+   },
+   {
+    "zh": "吐气",
+    "py": "tǔ qì",
+    "en": "feel elated after unburdening oneself of resentment"
+   },
+   {
+    "zh": "吐沫",
+    "py": "tù mo",
+    "en": "saliva; spittle; spit"
+   },
+   {
+    "zh": "吐血",
+    "py": "tù xiě",
+    "en": "spitting blood; haematemesis"
+   },
+   {
+    "zh": "吐泻",
+    "py": "tù xiè",
+    "en": "vomitting and diarrhoea"
+   },
+   {
+    "zh": "**Example:** 他不愿意吐露真情。",
+    "py": "Tā bù yuàn yì tǔ lù zhēn qíng.",
+    "en": "He was reluctant to reveal the truth."
+   }
+  ],
+  "example": {
+   "zh": "他不愿意吐露真情。",
+   "py": "Tā bù yuàn yì tǔ lù zhēn qíng.",
+   "en": "He was reluctant to reveal the truth."
+  }
+ },
+ {
+  "id": "b3_p118",
+  "book": 3,
+  "pdfPage": 118,
+  "printedPage": "113",
+  "char": "如",
+  "trad": "",
+  "pinyin": "rú",
+  "meaning_en": "like; as",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "To speak (口) like or as a woman (女), i.e. in a way suited to the circumstances and to the disposition of the person she wants to persuade.",
+  "components": "口 (mouth; speak), 女 (woman)",
+  "compounds": [
+   {
+    "zh": "如常",
+    "py": "rú cháng",
+    "en": "as usual"
+   },
+   {
+    "zh": "如此",
+    "py": "rú cǐ",
+    "en": "so; such; in this way"
+   },
+   {
+    "zh": "如此而已",
+    "py": "rú cǐ ér yǐ",
+    "en": "that's what it all adds up to"
+   },
+   {
+    "zh": "如果",
+    "py": "rú guǒ",
+    "en": "if; in case; in the event of"
+   },
+   {
+    "zh": "如何",
+    "py": "rú hé",
+    "en": "how; what"
+   },
+   {
+    "zh": "如今",
+    "py": "rú jīn",
+    "en": "nowadays; now"
+   },
+   {
+    "zh": "如期",
+    "py": "rú qī",
+    "en": "as scheduled; on schedule"
+   },
+   {
+    "zh": "如意",
+    "py": "rú yì",
+    "en": "as one wishes"
+   },
+   {
+    "zh": "如意算盘",
+    "py": "rú yì suàn pan",
+    "en": "wishful thinking"
+   },
+   {
+    "zh": "如鱼得水",
+    "py": "rú yú dé shuǐ",
+    "en": "feel just like fish in water; be in one's element"
+   },
+   {
+    "zh": "如愿以偿",
+    "py": "rú yuàn yǐ cháng",
+    "en": "have one's wish fulfilled; achieve what one wishes"
+   },
+   {
+    "zh": "**Example:** 会议将如期召开。",
+    "py": "Huì yì jiāng rú qī zhào kāi.",
+    "en": "The conference will be convened as scheduled."
+   }
+  ],
+  "example": {
+   "zh": "会议将如期召开。",
+   "py": "Huì yì jiāng rú qī zhào kāi.",
+   "en": "The conference will be convened as scheduled."
+  }
+ },
+ {
+  "id": "b3_p119",
+  "book": 3,
+  "pdfPage": 119,
+  "printedPage": "114",
+  "char": "娘",
+  "trad": "孃",
+  "pinyin": "niáng",
+  "meaning_en": "mother; young mother",
+  "strokes": 10,
+  "strokes_note": "10",
+  "etymology_en": "The modern form is a woman (女) who is virtuous and respectable (良): a good woman, mother or young woman. The old form 孃 was a homely, helpful (襄) woman (女).",
+  "components": "女 (woman), 良 (virtuous; good), 襄 (helpful)",
+  "compounds": [
+   {
+    "zh": "新娘",
+    "py": "xīn niáng",
+    "en": "bride"
+   },
+   {
+    "zh": "娘家",
+    "py": "niáng jia",
+    "en": "a married woman's parents' home"
+   },
+   {
+    "zh": "娘娘",
+    "py": "niáng niang",
+    "en": "empress or imperial concubine of the first rank; goddess"
+   },
+   {
+    "zh": "娘胎",
+    "py": "niáng tāi",
+    "en": "mother's womb"
+   },
+   {
+    "zh": "**Example:** 嫂嫂回娘家去了。",
+    "py": "Sǎo sao huí niáng jia qù le.",
+    "en": "My sister-in-low has gone to visit her parents. [sic: \"sister-in-low\" as printed]"
+   }
+  ],
+  "example": {
+   "zh": "嫂嫂回娘家去了。",
+   "py": "Sǎo sao huí niáng jia qù le.",
+   "en": "My sister-in-low has gone to visit her parents. [sic: \"sister-in-low\" as printed]"
+  },
+  "trad_note": "old form"
+ },
+ {
+  "id": "b3_p120",
+  "book": 3,
+  "pdfPage": 120,
+  "printedPage": "115",
+  "char": "妙",
+  "trad": "",
+  "pinyin": "miào",
+  "meaning_en": "wonderful",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "Young (少) and woman (女) combine into an adjective of admiration meaning wonderful, excellent, beautiful, on the idea that there are no ugly girls at 17 or 18.",
+  "components": "少 (young), 女 (woman)",
+  "compounds": [
+   {
+    "zh": "妙不可言",
+    "py": "miào bù kě yán",
+    "en": "too wonderful for words; most intriguing"
+   },
+   {
+    "zh": "妙计",
+    "py": "miào jì",
+    "en": "excellent plan; brilliant scheme"
+   },
+   {
+    "zh": "妙诀",
+    "py": "miào jué",
+    "en": "a clever way of doing something; knack"
+   },
+   {
+    "zh": "妙趣横生",
+    "py": "miào qù héng shēng",
+    "en": "full of wit and humour; very witty"
+   },
+   {
+    "zh": "妙手回春",
+    "py": "miào shǒu huí chūn",
+    "en": "(of a doctor) effect a miraculous cure and bring the dying back to life"
+   },
+   {
+    "zh": "妙用",
+    "py": "miào yòng",
+    "en": "magical effect"
+   },
+   {
+    "zh": "妙语",
+    "py": "miào yǔ",
+    "en": "witty remark; witticism"
+   },
+   {
+    "zh": "**Example:** 他回答得很妙。",
+    "py": "Tā huí dá dé hěn miào.",
+    "en": "He made a clever answer."
+   }
+  ],
+  "example": {
+   "zh": "他回答得很妙。",
+   "py": "Tā huí dá dé hěn miào.",
+   "en": "He made a clever answer."
+  }
+ },
+ {
+  "id": "b3_p121",
+  "book": 3,
+  "pdfPage": 121,
+  "printedPage": "116",
+  "char": "客",
+  "trad": "",
+  "pinyin": "kè",
+  "meaning_en": "guest; visitor",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "夂 is a man following his own way; 各 is going one's way (夂) without heeding advice (口), hence \"each\". A guest (客) is one who has his way under another's roof (宀).",
+  "components": "夂 (man going his own way), 口 (mouth; advice), 各 (each), 宀 (roof)",
+  "compounds": [
+   {
+    "zh": "客船",
+    "py": "kè chuán",
+    "en": "passenger ship"
+   },
+   {
+    "zh": "客串",
+    "py": "kè chuàn",
+    "en": "be a guest performer"
+   },
+   {
+    "zh": "客队",
+    "py": "kè duì",
+    "en": "(sports) visiting team"
+   },
+   {
+    "zh": "客房",
+    "py": "kè fáng",
+    "en": "guest room"
+   },
+   {
+    "zh": "客观",
+    "py": "kè guān",
+    "en": "objective"
+   },
+   {
+    "zh": "客机",
+    "py": "kè jī",
+    "en": "passenger plane; airliner"
+   },
+   {
+    "zh": "客满",
+    "py": "kè mǎn",
+    "en": "(of theatre tickets, etc.) sold out; full house"
+   },
+   {
+    "zh": "客气",
+    "py": "kè qi",
+    "en": "polite; courteous; dest [sic: printed as \"dest\", apparently a truncated \"modest\"]"
+   },
+   {
+    "zh": "客人",
+    "py": "kè rén",
+    "en": "visitor; guest"
+   },
+   {
+    "zh": "客套",
+    "py": "kè tào",
+    "en": "polite formula; civilities"
+   },
+   {
+    "zh": "**Example:** 他对人很客气。",
+    "py": "Tā duì rén hěn kè qi.",
+    "en": "He is very polite to people."
+   }
+  ],
+  "example": {
+   "zh": "他对人很客气。",
+   "py": "Tā duì rén hěn kè qi.",
+   "en": "He is very polite to people."
+  }
+ },
+ {
+  "id": "b3_p122",
+  "book": 3,
+  "pdfPage": 122,
+  "printedPage": "117",
+  "char": "比",
+  "trad": "",
+  "pinyin": "bǐ",
+  "meaning_en": "compare",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "The seal form is an inverted 从 (follow): two men standing side by side as if comparing heights.",
+  "components": "从 (follow; two men)",
+  "compounds": [
+   {
+    "zh": "比方",
+    "py": "bǐ fang",
+    "en": "analogy; instance"
+   },
+   {
+    "zh": "比分",
+    "py": "bǐ fēn",
+    "en": "score"
+   },
+   {
+    "zh": "比价",
+    "py": "bǐ jià",
+    "en": "price relations; parity; rate of exchange"
+   },
+   {
+    "zh": "比较",
+    "py": "bǐ jiào",
+    "en": "compare; contrast; fairly; comparatively; quite; rather"
+   },
+   {
+    "zh": "比率",
+    "py": "bǐ lǜ",
+    "en": "ratio; rate"
+   },
+   {
+    "zh": "比如",
+    "py": "bǐ rú",
+    "en": "for example; for instance"
+   },
+   {
+    "zh": "比赛",
+    "py": "bǐ sài",
+    "en": "match; competition"
+   },
+   {
+    "zh": "比喻",
+    "py": "bǐ yù",
+    "en": "metaphor; analogy"
+   },
+   {
+    "zh": "**Example:** 这只是一个比喻的说法。",
+    "py": "Zhè zhǐ shì yī ge bǐ yù de shuō fa.",
+    "en": "This is just a figure of speech."
+   }
+  ],
+  "example": {
+   "zh": "这只是一个比喻的说法。",
+   "py": "Zhè zhǐ shì yī ge bǐ yù de shuō fa.",
+   "en": "This is just a figure of speech."
+  }
+ },
+ {
+  "id": "b3_p123",
+  "book": 3,
+  "pdfPage": 123,
+  "printedPage": "118",
+  "char": "背",
+  "trad": "",
+  "pinyin": "bèi / bēi",
+  "meaning_en": "bèi: back; oppose; bēi: carry on the back",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "北 (north) shows a person sitting facing south with another back to back; turning one's back signifies opposition. With the flesh radical (月), 背 refers to the back of the body, hence to oppose or to carry on the back.",
+  "components": "北 (north; back to back), 月 (flesh/body)",
+  "compounds": [
+   {
+    "zh": "背痛",
+    "py": "bèi tòng",
+    "en": "backache"
+   },
+   {
+    "zh": "背地里",
+    "py": "bèi dì li",
+    "en": "behind somebody's back; privately; on the sly"
+   },
+   {
+    "zh": "背后",
+    "py": "bèi hòu",
+    "en": "behind; at the back; in the rear"
+   },
+   {
+    "zh": "背脊",
+    "py": "bèi jǐ",
+    "en": "the back of the human body"
+   },
+   {
+    "zh": "背井离乡",
+    "py": "bèi jǐng lí xiāng",
+    "en": "leave one's native place (especially against one's will)"
+   },
+   {
+    "zh": "背景",
+    "py": "bèi jǐng",
+    "en": "background; backdrop"
+   },
+   {
+    "zh": "背叛",
+    "py": "bèi pàn",
+    "en": "betray; forsake"
+   },
+   {
+    "zh": "背诵",
+    "py": "bèi sòng",
+    "en": "recite; repeat from memory"
+   },
+   {
+    "zh": "**Example:** 我怕背不起这样的责任。",
+    "py": "Wǒ pà bēi bù qǐ zhè yàng de zé rèn.",
+    "en": "I'm afraid I can't shoulder such a responsibility"
+   }
+  ],
+  "example": {
+   "zh": "我怕背不起这样的责任。",
+   "py": "Wǒ pà bēi bù qǐ zhè yàng de zé rèn.",
+   "en": "I'm afraid I can't shoulder such a responsibility"
+  }
+ },
+ {
+  "id": "b3_p124",
+  "book": 3,
+  "pdfPage": 124,
+  "printedPage": "119",
+  "char": "凶",
+  "trad": "",
+  "pinyin": "xiōng",
+  "meaning_en": "unfortunate; ominous",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "A man falling upside down (㐅) into a pit (凵) symbolizes misfortune.",
+  "components": "㐅 (fallen man), 凵 (pit)",
+  "compounds": [
+   {
+    "zh": "凶残",
+    "py": "xiōng cán",
+    "en": "fierce and cruel; savage and cruel"
+   },
+   {
+    "zh": "凶多吉少",
+    "py": "xiōng duō jí shǎo",
+    "en": "bode ill rather than well; be fraught with grim possibilities"
+   },
+   {
+    "zh": "凶恶",
+    "py": "xiōng è",
+    "en": "fierce, ferocious; fiendish"
+   },
+   {
+    "zh": "凶犯",
+    "py": "xiōng fàn",
+    "en": "one who has committed homicide; murderer"
+   },
+   {
+    "zh": "凶猛",
+    "py": "xiōng měng",
+    "en": "violent; ferocious"
+   },
+   {
+    "zh": "凶器",
+    "py": "xiōng qì",
+    "en": "tool or weapon for criminal purposes; lethal weapon"
+   },
+   {
+    "zh": "凶杀",
+    "py": "xiōng shā",
+    "en": "homicide; murder"
+   },
+   {
+    "zh": "凶手",
+    "py": "xiōng shǒu",
+    "en": "murderer; assassin; assailant"
+   },
+   {
+    "zh": "**Example:** 这个人样子真凶。",
+    "py": "Zhè ge rén yàng zi zhēn xiōng.",
+    "en": "This chap looks really fierce."
+   }
+  ],
+  "example": {
+   "zh": "这个人样子真凶。",
+   "py": "Zhè ge rén yàng zi zhēn xiōng.",
+   "en": "This chap looks really fierce."
+  }
+ },
+ {
+  "id": "b3_p125",
+  "book": 3,
+  "pdfPage": 125,
+  "printedPage": "120",
+  "char": "答",
+  "trad": "",
+  "pinyin": "dá",
+  "meaning_en": "reply; answer",
+  "strokes": 12,
+  "strokes_note": "12",
+  "etymology_en": "Bamboo (竹), admired for its beauty, design and harmony (合), serves as the model of a fitting answer or reply.",
+  "components": "竹 (bamboo), 合 (harmony)",
+  "compounds": [
+   {
+    "zh": "答非所问",
+    "py": "dá fēi suǒ wèn",
+    "en": "an irrelevent answer"
+   },
+   {
+    "zh": "答案",
+    "py": "dá àn",
+    "en": "answer; solution; key"
+   },
+   {
+    "zh": "答辩",
+    "py": "dá biàn",
+    "en": "reply (to a charge, query or an argument)"
+   },
+   {
+    "zh": "答词",
+    "py": "dá cí",
+    "en": "thank-you speech; answering speech; reply"
+   },
+   {
+    "zh": "答复",
+    "py": "dá fù",
+    "en": "answer; reply"
+   },
+   {
+    "zh": "答谢",
+    "py": "dá xiè",
+    "en": "express appreciation; acknowledge"
+   },
+   {
+    "zh": "答应",
+    "py": "dá ying",
+    "en": "answer; respond; agree; promise; comply with"
+   },
+   {
+    "zh": "**Example:** 你怎么不答话？",
+    "py": "Nǐ zěn me bù dá huà?",
+    "en": "Why don't you answer?"
+   }
+  ],
+  "example": {
+   "zh": "你怎么不答话？",
+   "py": "Nǐ zěn me bù dá huà?",
+   "en": "Why don't you answer?"
+  }
+ },
+ {
+  "id": "b3_p126",
+  "book": 3,
+  "pdfPage": 126,
+  "printedPage": "121",
+  "char": "篮",
+  "trad": "籃",
+  "pinyin": "lán",
+  "meaning_en": "basket",
+  "strokes": 16,
+  "strokes_note": "16",
+  "etymology_en": "监 is to bend over (臥) a full vase (皿) to inspect its contents, by extension to oversee prisoners; adding the bamboo radical (竹) gives a bamboo container that confines goods for safe carrying, a basket.",
+  "components": "监/監 (oversee), 臥 (bend over), 皿 (vase), 竹 (bamboo)",
+  "compounds": [
+   {
+    "zh": "投篮",
+    "py": "tóu lán",
+    "en": "(basketball) shoot a basket"
+   },
+   {
+    "zh": "篮球",
+    "py": "lán qiú",
+    "en": "basketball"
+   },
+   {
+    "zh": "篮圈",
+    "py": "lán quān",
+    "en": "(basketball) ring; hoop"
+   },
+   {
+    "zh": "篮子",
+    "py": "lán zi",
+    "en": "basket"
+   },
+   {
+    "zh": "**Example:** 今天学校举行了一场篮球比赛。",
+    "py": "Jīn tiān xué xiào jǔ xíng le yī chǎng lán qiú bǐ sài.",
+    "en": "A basketball match was held in the school today."
+   }
+  ],
+  "example": {
+   "zh": "今天学校举行了一场篮球比赛。",
+   "py": "Jīn tiān xué xiào jǔ xíng le yī chǎng lán qiú bǐ sài.",
+   "en": "A basketball match was held in the school today."
+  }
+ },
+ {
+  "id": "b3_p127",
+  "book": 3,
+  "pdfPage": 127,
+  "printedPage": "122",
+  "char": "井",
+  "trad": "",
+  "pinyin": "jǐng",
+  "meaning_en": "well",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "The seal form pictured fields divided among eight families, with the public well in the middle plot.",
+  "components": "(none named; pictograph of divided fields with a well)",
+  "compounds": [
+   {
+    "zh": "矿井",
+    "py": "kuàng jǐng",
+    "en": "pit; mine"
+   },
+   {
+    "zh": "油井",
+    "py": "yóu jǐng",
+    "en": "oil well; neat; orderly"
+   },
+   {
+    "zh": "井场",
+    "py": "jǐng cháng [sic, printed thus]",
+    "en": "well site"
+   },
+   {
+    "zh": "井底之蛙",
+    "py": "jǐng dǐ zhī wā",
+    "en": "a frog in a well — a person with a very limited outlook"
+   },
+   {
+    "zh": "井架",
+    "py": "jǐng jià",
+    "en": "derrick"
+   },
+   {
+    "zh": "井井有条",
+    "py": "jǐng jǐng yǒu tiáo",
+    "en": "in perfect order; shipshape; methodical"
+   },
+   {
+    "zh": "井水不犯河水",
+    "py": "jǐng shuǐ bù fàn hé shuǐ",
+    "en": "well water does not intrude into river water — I'll mind my own business, you mind yours"
+   },
+   {
+    "zh": "**Example:** 各种仪器、工具摆得井井有条。",
+    "py": "Gè zhǒng yí qì, gōng jù bǎi de jǐng jǐng yǒu tiáo.",
+    "en": "All the instruments and tools are kept in perfect order."
+   }
+  ],
+  "example": {
+   "zh": "各种仪器、工具摆得井井有条。",
+   "py": "Gè zhǒng yí qì, gōng jù bǎi de jǐng jǐng yǒu tiáo.",
+   "en": "All the instruments and tools are kept in perfect order."
+  }
+ },
+ {
+  "id": "b3_p128",
+  "book": 3,
+  "pdfPage": 128,
+  "printedPage": "123",
+  "char": "石",
+  "trad": "",
+  "pinyin": "shí",
+  "meaning_en": "stone",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "A picture of a piece of stone or rock (口) falling from a cliff (厂). The related 岩 is a steep rock (石) or cliff that looks like a hill (山).",
+  "components": "口 (stone/rock), 厂 (cliff), 岩 (steep rock), 山 (hill)",
+  "compounds": [
+   {
+    "zh": "石斑鱼",
+    "py": "shí bān yú",
+    "en": "grouper"
+   },
+   {
+    "zh": "石壁",
+    "py": "shí bì",
+    "en": "cliff; precipice"
+   },
+   {
+    "zh": "石沉大海",
+    "py": "shí chén dà hǎi",
+    "en": "like a stone dropped into the sea — disappear forever"
+   },
+   {
+    "zh": "石雕",
+    "py": "shí diāo",
+    "en": "stone carving; carved stone"
+   },
+   {
+    "zh": "石膏",
+    "py": "shí gāo",
+    "en": "gypsum; plaster stone"
+   },
+   {
+    "zh": "石工",
+    "py": "shí gōng",
+    "en": "masonry; stonemason; mason"
+   },
+   {
+    "zh": "石灰",
+    "py": "shí huī",
+    "en": "lime"
+   },
+   {
+    "zh": "石榴",
+    "py": "shí liu",
+    "en": "pomegranate"
+   },
+   {
+    "zh": "石头",
+    "py": "shí tou",
+    "en": "stone; rock"
+   },
+   {
+    "zh": "石印",
+    "py": "shí yìn",
+    "en": "lithographic printing; lithography"
+   },
+   {
+    "zh": "石英",
+    "py": "shí yīng",
+    "en": "quartz"
+   },
+   {
+    "zh": "石油",
+    "py": "shí yóu",
+    "en": "petroleum; oil"
+   },
+   {
+    "zh": "石子",
+    "py": "shí zǐ",
+    "en": "cobblestone; cobble; pebble"
+   },
+   {
+    "zh": "**Example:** 这块石头是从山上拾回来的。",
+    "py": "Zhè kuài shí tou shì cóng shān shàng shí huí lai de.",
+    "en": "This stone was picked up from the mountain."
+   }
+  ],
+  "example": {
+   "zh": "这块石头是从山上拾回来的。",
+   "py": "Zhè kuài shí tou shì cóng shān shàng shí huí lai de.",
+   "en": "This stone was picked up from the mountain."
+  }
+ },
+ {
+  "id": "b3_p129",
+  "book": 3,
+  "pdfPage": 129,
+  "printedPage": "124",
+  "char": "仙",
+  "trad": "",
+  "pinyin": "xiān",
+  "meaning_en": "fairy; recluse",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "The ancient form 僊 showed a human (人) climbing up with the head and four hands like a monkey, plus an official seal (㔾) denoting promotion. The modern form pairs person (亻) with mountain (山), suggesting a recluse or fairy.",
+  "components": "人/亻 (person), 囟 (head), 𦥑 (four hands), 㔾 (seal), 山 (mountain)",
+  "compounds": [
+   {
+    "zh": "仙丹",
+    "py": "xiān dān",
+    "en": "elixir of life"
+   },
+   {
+    "zh": "仙姑",
+    "py": "xiāng gū [sic, printed thus; should be xiān gū]",
+    "en": "female immortal; sorceress"
+   },
+   {
+    "zh": "仙鹤",
+    "py": "xiān hè",
+    "en": "red-crowned crane"
+   },
+   {
+    "zh": "仙境",
+    "py": "xiān jìng",
+    "en": "fairyland; wonderland; paradise"
+   },
+   {
+    "zh": "仙女",
+    "py": "xiān nǚ",
+    "en": "female celestial; fairy maiden"
+   },
+   {
+    "zh": "仙人掌",
+    "py": "xiān rén zhǎng",
+    "en": "cactus"
+   },
+   {
+    "zh": "**Example:** 这棵仙人掌有很多刺。",
+    "py": "Zhè kē xiān rén zhǎng yǒu hěn duō cì.",
+    "en": "This cactus is covered with prickles."
+   }
+  ],
+  "example": {
+   "zh": "这棵仙人掌有很多刺。",
+   "py": "Zhè kē xiān rén zhǎng yǒu hěn duō cì.",
+   "en": "This cactus is covered with prickles."
+  }
+ },
+ {
+  "id": "b3_p130",
+  "book": 3,
+  "pdfPage": 130,
+  "printedPage": "125",
+  "char": "高",
+  "trad": "",
+  "pinyin": "gāo",
+  "meaning_en": "high; tall",
+  "strokes": 10,
+  "strokes_note": "10",
+  "etymology_en": "A pictograph of a high tower or pavilion (𠆢/亠口) standing on a lofty substructure (冂) fitted with a hall (口).",
+  "components": "吉-like tower top, 冂 (substructure), 口 (hall)",
+  "compounds": [
+   {
+    "zh": "高傲",
+    "py": "gāo ào",
+    "en": "supercilious; arrogant"
+   },
+   {
+    "zh": "高超音速",
+    "py": "gāo chāo yīn sù",
+    "en": "hypersonic speed"
+   },
+   {
+    "zh": "高潮",
+    "py": "gāo cháo",
+    "en": "high tide; upsurge; climax"
+   },
+   {
+    "zh": "高大",
+    "py": "gāo dà",
+    "en": "tall and big; tall"
+   },
+   {
+    "zh": "高度",
+    "py": "gāo dù",
+    "en": "altitude; height"
+   },
+   {
+    "zh": "高峰",
+    "py": "gāo fēng",
+    "en": "peak; summit; height"
+   },
+   {
+    "zh": "高贵",
+    "py": "gāo guì",
+    "en": "noble; high; elitist"
+   },
+   {
+    "zh": "高级",
+    "py": "gāo jí",
+    "en": "senior; high-ranking"
+   },
+   {
+    "zh": "高见",
+    "py": "gāo jiàn",
+    "en": "your brilliant idea"
+   },
+   {
+    "zh": "高举",
+    "py": "gāo jǔ",
+    "en": "hold high; hold aloft"
+   },
+   {
+    "zh": "高烧",
+    "py": "gāo shāo",
+    "en": "high fever"
+   },
+   {
+    "zh": "高兴",
+    "py": "gāo xìng",
+    "en": "glad; happy; cheerful"
+   },
+   {
+    "zh": "高血压",
+    "py": "gāo xuè yā",
+    "en": "hypertension"
+   },
+   {
+    "zh": "高原",
+    "py": "gāo yuán",
+    "en": "plateau; highland"
+   },
+   {
+    "zh": "**Example:** 你不高兴去就甭去了。",
+    "py": "Nǐ bù gāo xìng qù jiù béng qù le.",
+    "en": "You needn't go if you don't feel like it."
+   }
+  ],
+  "example": {
+   "zh": "你不高兴去就甭去了。",
+   "py": "Nǐ bù gāo xìng qù jiù béng qù le.",
+   "en": "You needn't go if you don't feel like it."
+  }
+ },
+ {
+  "id": "b3_p131",
+  "book": 3,
+  "pdfPage": 131,
+  "printedPage": "126",
+  "char": "京",
+  "trad": "",
+  "pinyin": "jīng",
+  "meaning_en": "capital city",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "Derived from 高 (high) by contraction, with the lower part replaced by 小, a pivot, conveying loftiness and centrality, hence the capital.",
+  "components": "高 (high), 小 (pivot)",
+  "compounds": [
+   {
+    "zh": "京城",
+    "py": "jīng chéng",
+    "en": "the capital of a country"
+   },
+   {
+    "zh": "京剧",
+    "py": "jīng jù",
+    "en": "Beijing opera"
+   },
+   {
+    "zh": "**Example:** 妈妈最喜欢看京剧。",
+    "py": "Mā ma zuì xǐ huan kàn jīng jù.",
+    "en": "My mother especially likes to watch Beijing opera."
+   }
+  ],
+  "example": {
+   "zh": "妈妈最喜欢看京剧。",
+   "py": "Mā ma zuì xǐ huan kàn jīng jù.",
+   "en": "My mother especially likes to watch Beijing opera."
+  }
+ },
+ {
+  "id": "b3_p132",
+  "book": 3,
+  "pdfPage": 132,
+  "printedPage": "127",
+  "char": "空",
+  "trad": "",
+  "pinyin": "kōng / kòng",
+  "meaning_en": "kōng: empty; kòng: spare time",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "The radical 穴 (cave) is a space (宀) obtained by removing or separating (八) rock or earth; a cave excavated by labour (工) is empty, and 空 also means free from work.",
+  "components": "穴 (cave), 宀 (space/roof), 八 (separation), 工 (labour)",
+  "compounds": [
+   {
+    "zh": "空洞",
+    "py": "kōng dòng",
+    "en": "cavity; empty"
+   },
+   {
+    "zh": "空防",
+    "py": "kōng fáng",
+    "en": "air defence"
+   },
+   {
+    "zh": "空话",
+    "py": "kōng huà",
+    "en": "empty talk; idle talk"
+   },
+   {
+    "zh": "空欢喜",
+    "py": "kōng huān xǐ",
+    "en": "rejoice too soon"
+   },
+   {
+    "zh": "空间",
+    "py": "kōng jiān",
+    "en": "space"
+   },
+   {
+    "zh": "空军",
+    "py": "kōng jūn",
+    "en": "air force"
+   },
+   {
+    "zh": "空阔",
+    "py": "kōng kuò",
+    "en": "open; spacious"
+   },
+   {
+    "zh": "空前绝后",
+    "py": "kōng qián jué hòu",
+    "en": "unprecedented"
+   },
+   {
+    "zh": "空头支票",
+    "py": "kōng tóu zhī piào",
+    "en": "dud cheque"
+   },
+   {
+    "zh": "空想",
+    "py": "kōng xiǎng",
+    "en": "idle dream; fantasy"
+   },
+   {
+    "zh": "空运",
+    "py": "kōng yùn",
+    "en": "air transport; airlift"
+   },
+   {
+    "zh": "空中",
+    "py": "kōng zhōng",
+    "en": "in the sky; aerial; overhead"
+   },
+   {
+    "zh": "**Example:** 别空想了，还是从实际出发吧。",
+    "py": "Bié kōng xiǎng le, hái shì cóng shí jì chū fā ba.",
+    "en": "Stop daydreaming. Be realistic."
+   }
+  ],
+  "example": {
+   "zh": "别空想了，还是从实际出发吧。",
+   "py": "Bié kōng xiǎng le, hái shì cóng shí jì chū fā ba.",
+   "en": "Stop daydreaming. Be realistic."
+  }
+ },
+ {
+  "id": "b3_p133",
+  "book": 3,
+  "pdfPage": 133,
+  "printedPage": "128",
+  "char": "船",
+  "trad": "",
+  "pinyin": "chuán",
+  "meaning_en": "boat; ship",
+  "strokes": 11,
+  "strokes_note": "11",
+  "etymology_en": "The radical 舟 is a picture of a boat; the phonetic 㕣 probably means a coast, so 船 is a coastal vessel. As a memory aid, it can be read as a boat with eight (八) mouths/survivors (口), an allusion to Noah's Ark.",
+  "components": "舟 (boat), 㕣 (coast; phonetic), 八 (eight), 口 (mouth)",
+  "compounds": [
+   {
+    "zh": "船埠",
+    "py": "chuán bù",
+    "en": "wharf; quay"
+   },
+   {
+    "zh": "船壳",
+    "py": "chuán ké",
+    "en": "hull"
+   },
+   {
+    "zh": "船尾",
+    "py": "chuán wěi",
+    "en": "stern"
+   },
+   {
+    "zh": "船坞",
+    "py": "chuán wù",
+    "en": "dock; shipyard"
+   },
+   {
+    "zh": "船员",
+    "py": "chuán yuán",
+    "en": "(ship's) crew"
+   },
+   {
+    "zh": "船长",
+    "py": "chuán zhǎng",
+    "en": "captain; skipper"
+   },
+   {
+    "zh": "船只",
+    "py": "chuán zhī",
+    "en": "shipping; vessels"
+   },
+   {
+    "zh": "**Example:** 这艘船的船员们都很勤劳。",
+    "py": "Zhè sōu chuán de chuán yuán men dōu hěn qín láo.",
+    "en": "The sailors on this ship are hardworking."
+   }
+  ],
+  "example": {
+   "zh": "这艘船的船员们都很勤劳。",
+   "py": "Zhè sōu chuán de chuán yuán men dōu hěn qín láo.",
+   "en": "The sailors on this ship are hardworking."
+  }
+ },
+ {
+  "id": "b3_p134",
+  "book": 3,
+  "pdfPage": 134,
+  "printedPage": "129",
+  "char": "贫",
+  "trad": "貧",
+  "pinyin": "pín",
+  "meaning_en": "poor",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "贝 (cowrie shells once used as money) stands for wealth and 分 is to divide or scatter; to squander one's wealth is to be poor.",
+  "components": "贝 (cowrie; wealth), 分 (divide; scatter)",
+  "compounds": [
+   {
+    "zh": "贫病交迫",
+    "py": "pín bìng jiāo pò",
+    "en": "suffering from both poverty and sickness"
+   },
+   {
+    "zh": "贫乏",
+    "py": "pín fá",
+    "en": "poor; short; lacking"
+   },
+   {
+    "zh": "贫寒",
+    "py": "pín hán",
+    "en": "poor; poverty-stricken"
+   },
+   {
+    "zh": "贫困",
+    "py": "pín kùn",
+    "en": "poor; impoverished; in straitened circumstances"
+   },
+   {
+    "zh": "贫民",
+    "py": "pín mín",
+    "en": "poor people; pauper"
+   },
+   {
+    "zh": "贫穷",
+    "py": "pín qióng",
+    "en": "poor; needy; impoverished"
+   },
+   {
+    "zh": "贫血",
+    "py": "pí xuè [sic, printed thus; should be pín xuè]",
+    "en": "anaemia"
+   },
+   {
+    "zh": "**Example:** 在他贫病交迫的时候，大家都帮忙他。",
+    "py": "Zài tā pín bìng jiāo pò de shí hou, dà jiā dōu bāng máng tā.",
+    "en": "Everybody helped him out when he was sick and in poverty."
+   }
+  ],
+  "example": {
+   "zh": "在他贫病交迫的时候，大家都帮忙他。",
+   "py": "Zài tā pín bìng jiāo pò de shí hou, dà jiā dōu bāng máng tā.",
+   "en": "Everybody helped him out when he was sick and in poverty."
+  }
+ },
+ {
+  "id": "b3_p135",
+  "book": 3,
+  "pdfPage": 135,
+  "printedPage": "130",
+  "char": "圆",
+  "trad": "圓",
+  "pinyin": "yuán",
+  "meaning_en": "round; dollar",
+  "strokes": 10,
+  "strokes_note": "10",
+  "etymology_en": "Originally a plain circle (○); then 员, meaning round (○) like a cowrie (贝), replaced it; later it was enclosed by 囗 for clarity, giving 圆.",
+  "components": "○ (circle), 员 (round), 贝 (cowrie), 囗 (enclosure)",
+  "compounds": [
+   {
+    "zh": "圆规",
+    "py": "yuán guī",
+    "en": "compasses"
+   },
+   {
+    "zh": "圆滑",
+    "py": "yuán huá",
+    "en": "smooth and evasive; slick and sly"
+   },
+   {
+    "zh": "圆满",
+    "py": "yuán mǎn",
+    "en": "satisfactory"
+   },
+   {
+    "zh": "圆圈",
+    "py": "yuán quān",
+    "en": "circle; ring"
+   },
+   {
+    "zh": "圆舞曲",
+    "py": "yuán wǔ qǔ",
+    "en": "waltz"
+   },
+   {
+    "zh": "圆形",
+    "py": "yuán xíng",
+    "en": "circular; round"
+   },
+   {
+    "zh": "圆周",
+    "py": "yuán zhōu",
+    "en": "circumference"
+   },
+   {
+    "zh": "圆珠笔",
+    "py": "yuán zhū bǐ",
+    "en": "ball-point pen; ball-pen"
+   },
+   {
+    "zh": "**Example:** 问题圆满地解决了。",
+    "py": "Wèn tí yuán mǎn de jiě jué le.",
+    "en": "The problem has been solved satisfactorily."
+   }
+  ],
+  "example": {
+   "zh": "问题圆满地解决了。",
+   "py": "Wèn tí yuán mǎn de jiě jué le.",
+   "en": "The problem has been solved satisfactorily."
+  }
+ },
+ {
+  "id": "b3_p136",
+  "book": 3,
+  "pdfPage": 136,
+  "printedPage": "131",
+  "char": "儿",
+  "trad": "兒",
+  "pinyin": "ér",
+  "meaning_en": "infant; child",
+  "strokes": 2,
+  "strokes_note": "2",
+  "etymology_en": "A pictograph of a growing child, from the crawling infant with open fontanels on its head to the toddler with wobbly legs; now simplified to just the legs, 儿.",
+  "components": "兒 (child with open fontanels), 儿 (legs)",
+  "compounds": [
+   {
+    "zh": "儿歌",
+    "py": "ér gē",
+    "en": "children's song; nursery rhymes"
+   },
+   {
+    "zh": "儿科",
+    "py": "ér kē",
+    "en": "(department of) paediatrics"
+   },
+   {
+    "zh": "儿女",
+    "py": "ér nǚ",
+    "en": "sons and daughters; children"
+   },
+   {
+    "zh": "儿孙",
+    "py": "ér sūn",
+    "en": "children and grandchildren; descendants"
+   },
+   {
+    "zh": "儿童",
+    "py": "ér tóng",
+    "en": "children"
+   },
+   {
+    "zh": "**Example:** 他有一儿一女。",
+    "py": "Tā yǒu yī ér yī nǚ.",
+    "en": "He has a son and a daughter."
+   }
+  ],
+  "example": {
+   "zh": "他有一儿一女。",
+   "py": "Tā yǒu yī ér yī nǚ.",
+   "en": "He has a son and a daughter."
+  }
+ },
+ {
+  "id": "b3_p137",
+  "book": 3,
+  "pdfPage": 137,
+  "printedPage": "132",
+  "char": "士",
+  "trad": "",
+  "pinyin": "shì",
+  "meaning_en": "scholar; gentleman",
+  "strokes": 3,
+  "strokes_note": "3",
+  "etymology_en": "A scholar is a rarity, one (一) out of ten (十), and is also acquainted with everything from one to ten.",
+  "components": "一 (one), 十 (ten)",
+  "compounds": [
+   {
+    "zh": "士兵",
+    "py": "shì bīng",
+    "en": "rank-and-file soldiers; privates"
+   },
+   {
+    "zh": "士女",
+    "py": "shì nǚ",
+    "en": "young men and women"
+   },
+   {
+    "zh": "士气",
+    "py": "shì qì",
+    "en": "morale"
+   },
+   {
+    "zh": "士绅",
+    "py": "shì shēn",
+    "en": "gentry"
+   },
+   {
+    "zh": "士卒",
+    "py": "shì zú",
+    "en": "soldiers; privates"
+   },
+   {
+    "zh": "**Example:** 我军士气高昂。",
+    "py": "Wǒ jūn shì qì gāo áng.",
+    "en": "Our army's morale is high."
+   }
+  ],
+  "example": {
+   "zh": "我军士气高昂。",
+   "py": "Wǒ jūn shì qì gāo áng.",
+   "en": "Our army's morale is high."
+  }
+ },
+ {
+  "id": "b3_p138",
+  "book": 3,
+  "pdfPage": 138,
+  "printedPage": "133",
+  "char": "做",
+  "trad": "",
+  "pinyin": "zuò",
+  "meaning_en": "make; produce",
+  "strokes": 11,
+  "strokes_note": "11",
+  "etymology_en": "A man (亻) with a cause (故) produces an effect, hence to make; it also suggests a man toiling (攵) until he grows old (古).",
+  "components": "亻 (man), 故 (cause), 攵 (toil; action), 古 (old)",
+  "compounds": [
+   {
+    "zh": "做东",
+    "py": "zuò dōng",
+    "en": "play the host"
+   },
+   {
+    "zh": "做法",
+    "py": "zuò fǎ",
+    "en": "way of doing or making a thing"
+   },
+   {
+    "zh": "做工",
+    "py": "zuò gōng",
+    "en": "do manual work; work"
+   },
+   {
+    "zh": "做鬼",
+    "py": "zuò guǐ",
+    "en": "play tricks; play an underhand game"
+   },
+   {
+    "zh": "做客",
+    "py": "zuò kè",
+    "en": "be a guest"
+   },
+   {
+    "zh": "做礼拜",
+    "py": "zuò lǐ bài",
+    "en": "go to church; be at church"
+   },
+   {
+    "zh": "做梦",
+    "py": "zuò mèng",
+    "en": "have a dream; dream"
+   },
+   {
+    "zh": "做贼心虚",
+    "py": "zuò zéi xīn xū",
+    "en": "have a guilty conscience"
+   },
+   {
+    "zh": "**Example:** 我昨天到一个老朋友家里去做客。",
+    "py": "Wǒ zuó tiān dào yī ge lǎo péng you jiā li qù zuò kè.",
+    "en": "I was a guest at an old friend's yesterday."
+   }
+  ],
+  "example": {
+   "zh": "我昨天到一个老朋友家里去做客。",
+   "py": "Wǒ zuó tiān dào yī ge lǎo péng you jiā li qù zuò kè.",
+   "en": "I was a guest at an old friend's yesterday."
+  }
+ },
+ {
+  "id": "b3_p139",
+  "book": 3,
+  "pdfPage": 139,
+  "printedPage": "134",
+  "char": "众",
+  "trad": "眾",
+  "pinyin": "zhòng",
+  "meaning_en": "crowd; many",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "The seal form shows three or many persons (㐺) under the watch of an eye (目/罒); later altered to simply three persons, representing a crowd.",
+  "components": "㐺 (three persons), 目/罒 (eye), 人 (person)",
+  "compounds": [
+   {
+    "zh": "众多",
+    "py": "zhòng duō",
+    "en": "multitudinous; numerous"
+   },
+   {
+    "zh": "众口难调",
+    "py": "zhòng kǒu nán tiáo",
+    "en": "it is difficult to cater for all tastes"
+   },
+   {
+    "zh": "众口一词",
+    "py": "zhòng kǒu yī cí",
+    "en": "with one voice; unanimously"
+   },
+   {
+    "zh": "众目睽睽",
+    "py": "zhòng mù kuí kuí",
+    "en": "the eyes of the masses are fixed on somebody or something"
+   },
+   {
+    "zh": "众人",
+    "py": "zhòng rén",
+    "en": "everybody"
+   },
+   {
+    "zh": "众望",
+    "py": "zhòng wàng",
+    "en": "people's expectations"
+   },
+   {
+    "zh": "**Example:** 他不负众望，得到冠军。",
+    "py": "Tā bù fù zhòng wàng, dé dào guàn jūn.",
+    "en": "He had come up to the people's expectations when he won the championship."
+   }
+  ],
+  "example": {
+   "zh": "他不负众望，得到冠军。",
+   "py": "Tā bù fù zhòng wàng, dé dào guàn jūn.",
+   "en": "He had come up to the people's expectations when he won the championship."
+  }
+ },
+ {
+  "id": "b3_p140",
+  "book": 3,
+  "pdfPage": 140,
+  "printedPage": "135",
+  "char": "价",
+  "trad": "價",
+  "pinyin": "jià",
+  "meaning_en": "price; value",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "The traditional 價 sets the buyer, a man (亻), against 賈, the seller, who marks up his goods, covering (西/襾) them with value in cowries (贝).",
+  "components": "亻 (man; buyer), 賈 (seller), 西/襾 (cover), 贝 (cowries)",
+  "compounds": [
+   {
+    "zh": "估价",
+    "py": "gū jià",
+    "en": "estimate the value of; evaluate"
+   },
+   {
+    "zh": "讲价",
+    "py": "jiǎng jià",
+    "en": "bargain"
+   },
+   {
+    "zh": "价格",
+    "py": "jià gé",
+    "en": "price"
+   },
+   {
+    "zh": "价目",
+    "py": "jià mù",
+    "en": "marked price"
+   },
+   {
+    "zh": "价值",
+    "py": "jià zhí",
+    "en": "value; worth"
+   },
+   {
+    "zh": "价值连城",
+    "py": "jià zhí lián chéng",
+    "en": "worth several cities — invaluable; priceless"
+   },
+   {
+    "zh": "**Example:** 这些资料对我们很有价值。",
+    "py": "Zhè xiē zī liào duì wǒ men hěn yǒu jià zhí.",
+    "en": "This data is of great value to us"
+   }
+  ],
+  "example": {
+   "zh": "这些资料对我们很有价值。",
+   "py": "Zhè xiē zī liào duì wǒ men hěn yǒu jià zhí.",
+   "en": "This data is of great value to us"
+  }
+ },
+ {
+  "id": "b3_p141",
+  "book": 3,
+  "pdfPage": 141,
+  "printedPage": "136",
+  "char": "话",
+  "trad": "話",
+  "pinyin": "huà",
+  "meaning_en": "speech; words",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "Words or speech are the words (言) of the tongue (舌). The page also notes 講 (speak, explain) as words set in order (冓, the framework of a building), simplified to 讲.",
+  "components": "言 (words), 舌 (tongue), 講/讲 (speak), 冓 (framework)",
+  "compounds": [
+   {
+    "zh": "话别",
+    "py": "huà bié",
+    "en": "say a few parting words; say good-bye"
+   },
+   {
+    "zh": "话柄",
+    "py": "huà bǐng",
+    "en": "subject for ridicule"
+   },
+   {
+    "zh": "话旧",
+    "py": "huà jiù",
+    "en": "talk over old times; reminisce"
+   },
+   {
+    "zh": "话剧",
+    "py": "huà jù",
+    "en": "modern drama; stage play"
+   },
+   {
+    "zh": "话里有话",
+    "py": "huà lǐ yǒu huà",
+    "en": "the words mean more than they say"
+   },
+   {
+    "zh": "话题",
+    "py": "huà tí",
+    "en": "subject of a talk; topic of conversation"
+   },
+   {
+    "zh": "话筒",
+    "py": "huà tǒng",
+    "en": "microphone; telephone transmitter; megaphone"
+   },
+   {
+    "zh": "话头",
+    "py": "huà tóu",
+    "en": "thread of discourse"
+   },
+   {
+    "zh": "**Example:** 她喜欢看我演的话剧。",
+    "py": "Tā xǐ huan kàn wǒ yǎn de huà jù.",
+    "en": "She likes the plays that I perform in."
+   }
+  ],
+  "example": {
+   "zh": "她喜欢看我演的话剧。",
+   "py": "Tā xǐ huan kàn wǒ yǎn de huà jù.",
+   "en": "She likes the plays that I perform in."
+  }
+ },
+ {
+  "id": "b3_p142",
+  "book": 3,
+  "pdfPage": 142,
+  "printedPage": "137",
+  "char": "语",
+  "trad": "語",
+  "pinyin": "yǔ",
+  "meaning_en": "language",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "吾, five (五) mouths (口), means \"we/I/our/my\"; our words (言) are language.",
+  "components": "吾 (we; I), 五 (five), 口 (mouth), 言 (words)",
+  "compounds": [
+   {
+    "zh": "甜言蜜语",
+    "py": "tián yán mì yǔ",
+    "en": "honeyed words"
+   },
+   {
+    "zh": "语词",
+    "py": "yǔ cí",
+    "en": "words and phrases"
+   },
+   {
+    "zh": "语调",
+    "py": "yǔ diào",
+    "en": "intonation"
+   },
+   {
+    "zh": "语法",
+    "py": "yǔ fǎ",
+    "en": "grammar"
+   },
+   {
+    "zh": "语汇",
+    "py": "yǔ huì",
+    "en": "vocabulary"
+   },
+   {
+    "zh": "语句",
+    "py": "yǔ jù",
+    "en": "sentence"
+   },
+   {
+    "zh": "语录",
+    "py": "yǔ lù",
+    "en": "recorded utterance; quotation"
+   },
+   {
+    "zh": "语气",
+    "py": "yǔ qì",
+    "en": "tone; manner of speaking"
+   },
+   {
+    "zh": "语无伦次",
+    "py": "yǔ wú lún cì",
+    "en": "speak incoherently"
+   },
+   {
+    "zh": "语言",
+    "py": "yǔ yán",
+    "en": "language"
+   },
+   {
+    "zh": "语音",
+    "py": "yǔ yīn",
+    "en": "speech sounds; pronunciation"
+   },
+   {
+    "zh": "**Example:** 她的语音好。",
+    "py": "Tā de yǔ yīn hǎo.",
+    "en": "She has good pronunciation."
+   }
+  ],
+  "example": {
+   "zh": "她的语音好。",
+   "py": "Tā de yǔ yīn hǎo.",
+   "en": "She has good pronunciation."
+  }
+ },
+ {
+  "id": "b3_p143",
+  "book": 3,
+  "pdfPage": 143,
+  "printedPage": "138",
+  "char": "去",
+  "trad": "",
+  "pinyin": "qù",
+  "meaning_en": "go; leave",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "A pictograph of an empty vessel (厶) with its cover (土); \"go\" comes from the removal of the cover and the contents. The page contrasts 来 (come), a pictograph of growing wheat or barley, seen as having come from heaven.",
+  "components": "厶 (vessel), 土 (cover), 来 (come; wheat)",
+  "compounds": [
+   {
+    "zh": "去处",
+    "py": "qù chù",
+    "en": "place to go; whereabouts"
+   },
+   {
+    "zh": "去粗取精",
+    "py": "qù cū qǔ jīng",
+    "en": "discard the dross and select the essential"
+   },
+   {
+    "zh": "去垢剂",
+    "py": "qù gòu jì",
+    "en": "detergent"
+   },
+   {
+    "zh": "去路",
+    "py": "qù lù",
+    "en": "the way along which one is going; outlet"
+   },
+   {
+    "zh": "去年",
+    "py": "qù nián",
+    "en": "last year"
+   },
+   {
+    "zh": "去世",
+    "py": "qù shì",
+    "en": "(of grown-up people) die; pass away"
+   },
+   {
+    "zh": "去污粉",
+    "py": "qù wū fěn",
+    "en": "household cleanser; cleanser"
+   },
+   {
+    "zh": "去向",
+    "py": "qù xiàng",
+    "en": "the direction in which somebody or something has gone"
+   },
+   {
+    "zh": "**Example:** 有谁知道他的去处？",
+    "py": "Yǒu shuí zhī dao tā de qù chù?",
+    "en": "Who knows his where abouts?"
+   }
+  ],
+  "example": {
+   "zh": "有谁知道他的去处？",
+   "py": "Yǒu shuí zhī dao tā de qù chù?",
+   "en": "Who knows his where abouts?"
+  }
+ },
+ {
+  "id": "b3_p144",
+  "book": 3,
+  "pdfPage": 144,
+  "printedPage": "139",
+  "char": "回",
+  "trad": "",
+  "pinyin": "huí",
+  "meaning_en": "return",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "Represents an eddy, like curling smoke or a whirlpool, or an object that rolls or turns on an axis, giving the idea of revolving or returning.",
+  "components": "(none named; spiral/eddy pictograph)",
+  "compounds": [
+   {
+    "zh": "回避",
+    "py": "huí bì",
+    "en": "evade; dodge"
+   },
+   {
+    "zh": "回驳",
+    "py": "huí bó",
+    "en": "refute"
+   },
+   {
+    "zh": "回肠荡气",
+    "py": "huí cháng dàng qì",
+    "en": "(of music, poems, etc.) soulstirring; heartrending"
+   },
+   {
+    "zh": "回程",
+    "py": "huí chéng",
+    "en": "return trip"
+   },
+   {
+    "zh": "回答",
+    "py": "huí dá",
+    "en": "answer; reply; response"
+   },
+   {
+    "zh": "回顾",
+    "py": "huí gù",
+    "en": "look back; review"
+   },
+   {
+    "zh": "回击",
+    "py": "huí jī",
+    "en": "return fire; counterattack"
+   },
+   {
+    "zh": "回教",
+    "py": "Huí jiào",
+    "en": "Islam"
+   },
+   {
+    "zh": "回绝",
+    "py": "huí jué",
+    "en": "decline, refuse"
+   },
+   {
+    "zh": "回来",
+    "py": "huí lai",
+    "en": "return; be back"
+   },
+   {
+    "zh": "回头",
+    "py": "huí tóu",
+    "en": "turn round; repent; later"
+   },
+   {
+    "zh": "回想",
+    "py": "huí xiǎng",
+    "en": "think back; recollect"
+   },
+   {
+    "zh": "**Example:** 他马上就回来。",
+    "py": "Tā mǎ shàng jiù huí lai.",
+    "en": "He'll be back in a minute."
+   }
+  ],
+  "example": {
+   "zh": "他马上就回来。",
+   "py": "Tā mǎ shàng jiù huí lai.",
+   "en": "He'll be back in a minute."
+  }
+ },
+ {
+  "id": "b3_p145",
+  "book": 3,
+  "pdfPage": 145,
+  "printedPage": "140",
+  "char": "凸",
+  "trad": "",
+  "pinyin": "tū (凹: āo)",
+  "meaning_en": "convex; protruding (凹: a hollow or dent)",
+  "strokes": 5,
+  "strokes_note": "5 (凸); 5 (凹) — two separate stroke-order rows are shown",
+  "etymology_en": "Both are primitive characters whose shapes directly depict their meaning: 凸 protrudes, 凹 is hollowed.",
+  "components": "凸 (protrude), 凹 (hollow)",
+  "compounds": [
+   {
+    "zh": "凸版印刷",
+    "py": "tū bǎn yìn shuā",
+    "en": "letterpress; relief or typographic printing"
+   },
+   {
+    "zh": "凸窗",
+    "py": "tū chuāng",
+    "en": "bay window"
+   },
+   {
+    "zh": "凸轮",
+    "py": "tū lún",
+    "en": "cam"
+   },
+   {
+    "zh": "凸面镜",
+    "py": "tū miàn jìng",
+    "en": "convex mirror"
+   },
+   {
+    "zh": "凸透镜",
+    "py": "tū tòu jìng",
+    "en": "convex lens"
+   },
+   {
+    "zh": "凹版印刷",
+    "py": "āo bǎn yìn shuā",
+    "en": "intaglio or gravure printing"
+   },
+   {
+    "zh": "凹面镜",
+    "py": "āo miàn jìng",
+    "en": "concave mirror"
+   },
+   {
+    "zh": "凹透镜",
+    "py": "āo tòu jìng",
+    "en": "concave lens"
+   },
+   {
+    "zh": "凹凸印刷",
+    "py": "āo tū yìn shuā",
+    "en": "embossing; die stamping"
+   },
+   {
+    "zh": "凹陷",
+    "py": "āo xiàn",
+    "en": "hollow; depressed"
+   },
+   {
+    "zh": "**Example:** 这条路凹凸不平。",
+    "py": "Zhè tiáo lù āo tū bù píng.",
+    "en": "This road is full of bumps and holes."
+   }
+  ],
+  "example": {
+   "zh": "这条路凹凸不平。",
+   "py": "Zhè tiáo lù āo tū bù píng.",
+   "en": "This road is full of bumps and holes."
+  },
+  "also_char": "凹"
+ }
+]

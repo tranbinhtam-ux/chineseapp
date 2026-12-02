@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M66 118 L134 118 L150 226 L50 226 Z" fill="#4aa3df"/>
+<rect x="58" y="164" width="84" height="12" fill="#a86b3c"/>
+<path d="M68 124 L36 186 L54 194 L80 140 Z" fill="#4aa3df"/>
+<circle cx="44" cy="194" r="10" fill="#f6c9a0"/>
+<path d="M130 124 L170 76 L156 64 L118 112 Z" fill="#4aa3df"/>
+<rect x="190" y="12" width="12" height="100" rx="5" fill="#a86b3c" transform="rotate(30 196 62)"/>
+<path d="M156 62 Q156 46 170 46 L182 46 Q194 48 192 62 L188 74 Q180 82 166 78 Z" fill="#f6c9a0"/>
+<circle cx="100" cy="88" r="28" fill="#f6c9a0"/>
+<path d="M72 84 Q72 56 100 56 Q128 56 128 84 Q112 70 100 70 Q88 70 72 84 Z" fill="#3a2a1e"/>
+<path d="M86 104 Q100 96 114 104 Q100 100 86 104 Z" fill="#3a2a1e"/>
+<path d="M84 82 L94 86 M116 82 L106 86" fill="none"/>
+<circle cx="91" cy="90" r="3" fill="#3a2a1e"/><circle cx="109" cy="90" r="3" fill="#3a2a1e"/>
+<path d="M210 40 L222 32 M214 56 L228 56 M206 24 L210 12" fill="none" stroke="#e8554a" stroke-width="4"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M257 138 Q275 108 293 138"/><path d="M282 132 L293 138 L296 126"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M360 36 L376 62"/>
+<path class="st" d="M412 36 L394 62"/>
+<path class="st" d="M340 76 L430 124"/>
+<path class="st" d="M432 76 L338 128"/>
+<path class="st" d="M378 134 Q430 146 396 176"/>
+<path class="st" d="M374 154 L392 166"/>
+<path class="st" d="M396 166 Q454 182 404 222"/>
+<path class="st" d="M388 194 L408 206"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M477 138 Q495 108 513 138"/><path d="M502 132 L513 138 L516 126"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">爹</text></g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<rect x="20" y="222" width="220" height="14" rx="6" fill="#5bb35b"/>
+<path d="M128 16 L128 36" fill="none" stroke-width="5"/>
+<circle cx="128" cy="16" r="5" fill="#f2b632"/>
+<path d="M62 70 Q100 56 128 34 Q156 56 194 70 Z" fill="#e8554a"/>
+<rect x="88" y="70" width="80" height="44" fill="#f2d9a6"/>
+<rect x="110" y="80" width="36" height="24" fill="#7cc6f2"/>
+<path d="M128 80 L128 104" fill="none"/>
+<path d="M60 124 L196 124 L188 114 L68 114 Z" fill="#e8554a"/>
+<rect x="56" y="124" width="144" height="98" fill="#c98b52"/>
+<path d="M56 146 L200 146" fill="none"/>
+<rect x="104" y="160" width="48" height="62" rx="20" fill="#5a3a22"/>
+<rect x="70" y="160" width="20" height="22" fill="#f2b632"/>
+<rect x="166" y="160" width="20" height="22" fill="#f2b632"/>
+<path d="M210 50 Q222 40 234 50 Q224 58 210 50 Z" fill="#fff" stroke="#c9b8a6"/>
+<path d="M22 90 Q34 80 46 90 Q36 98 22 90 Z" fill="#fff" stroke="#c9b8a6"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 134"/><path d="M281 132 L292 134 L293 123"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M386 30 L386 50"/>
+<path class="st" d="M330 78 L386 50 L442 78"/>
+<path class="st" d="M362 88 L362 118 L410 118 L410 88 Z"/>
+<path class="st" d="M330 206 L330 136 L442 136 L442 206"/>
+<path class="st" d="M364 160 L364 198"/>
+<path class="st" d="M364 160 L408 160 L408 198"/>
+<path class="st" d="M364 198 L408 198"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 134"/><path d="M501 132 L512 134 L513 123"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">高</text></g>
+</svg>

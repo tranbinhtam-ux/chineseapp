@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M126 152 Q148 96 158 62 L196 68 Q190 122 168 180 Q150 198 126 188 Z" fill="#f6c9a0"/>
+<rect x="148" y="28" width="54" height="46" rx="16" fill="#f6c9a0"/>
+<path d="M158 44 L194 44 M158 57 L194 57" fill="none" stroke-width="2.5"/>
+<path d="M66 134 Q108 86 152 128 L162 150 Q162 194 120 196 L66 196 Z" fill="#f6c9a0"/>
+<path d="M92 120 Q112 106 134 122" fill="none" stroke="#e0a878" stroke-width="4"/>
+<path d="M20 162 Q20 128 52 126 L72 126 L72 198 L52 198 Q20 196 20 162 Z" fill="#e8554a"/>
+<path d="M30 140 L62 140 M30 184 L62 184" fill="none" stroke="#f2b632" stroke-width="4"/>
+<path d="M92 76 L84 58 M114 68 L114 48 M136 76 L144 58" fill="none" stroke="#f2b632" stroke-width="5"/>
+<path d="M214 96 L232 90 M212 120 L232 122" fill="none" stroke="#f2b632" stroke-width="5"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M258 134 Q275 110 292 134"/><path d="M283 127 L292 134 L281 136"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M330 86 L432 86 Q436 170 404 208"/>
+<path class="st" d="M392 40 Q388 150 332 212"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M478 134 Q495 110 512 134"/><path d="M503 127 L512 134 L501 136"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">力</text></g>
+</svg>

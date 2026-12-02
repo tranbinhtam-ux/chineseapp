@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<rect x="18" y="148" width="224" height="88" rx="10" fill="#b07a4a"/>
+<rect x="18" y="142" width="224" height="12" rx="5" fill="#5bb35b"/>
+<path d="M130 150 Q128 185 108 218 M130 150 Q140 190 160 222 M130 160 Q100 172 76 196 M130 160 Q165 170 188 192" fill="none" stroke-width="10"/>
+<path d="M130 150 Q128 185 108 218 M130 150 Q140 190 160 222 M130 160 Q100 172 76 196 M130 160 Q165 170 188 192" fill="none" stroke="#d9a066" stroke-width="5"/>
+<path d="M118 148 L122 92 L138 92 L142 148 Z" fill="#a86b3c"/>
+<circle cx="98" cy="84" r="25" fill="#5bb35b"/>
+<circle cx="162" cy="84" r="25" fill="#5bb35b"/>
+<circle cx="130" cy="62" r="36" fill="#6cc46a"/>
+<ellipse cx="132" cy="190" rx="78" ry="40" fill="none" stroke="#e8554a" stroke-width="4" stroke-dasharray="9 7"/>
+<path d="M226 190 L212 190" fill="none" stroke="#e8554a" stroke-width="4"/>
+</g>
+<g class="arrow a1"><path d="M258 132 Q275 108 292 132" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round"/><path d="M281 128 L292 132 L292 120" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M345 62 Q368 95 385 100"/>
+<path class="st" d="M425 62 Q402 95 385 100"/>
+<path class="st" d="M385 40 V215"/>
+<path class="st" d="M345 200 Q368 165 385 158"/>
+<path class="st" d="M425 200 Q402 165 385 158"/>
+<path class="st" d="M352 188 H418"/>
+</g>
+<g class="arrow a2"><path d="M478 132 Q495 108 512 132" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round"/><path d="M501 128 L512 132 L512 120" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">本</text></g>
+</svg>

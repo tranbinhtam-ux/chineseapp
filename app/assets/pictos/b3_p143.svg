@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="120" cy="228" rx="90" ry="9" fill="#e9dccb" stroke="none"/>
+<path d="M80 118 Q50 130 50 172 Q54 218 120 222 Q186 218 190 172 Q190 130 160 118 Z" fill="#c98b52"/>
+<ellipse cx="120" cy="118" rx="42" ry="12" fill="#3d2a1c"/>
+<path d="M60 160 Q120 176 180 160" fill="none" stroke="#e8554a" stroke-width="6"/>
+<path d="M84 196 l8 -8 l8 8 M136 196 l8 -8 l8 8" fill="none" stroke="#f2d9a6"/>
+<g transform="rotate(-18 150 60)">
+<rect x="104" y="58" width="92" height="16" rx="6" fill="#e8554a"/>
+<rect x="138" y="40" width="24" height="18" rx="5" fill="#f2b632"/>
+</g>
+<path d="M60 80 Q80 50 110 48 M50 100 Q62 86 76 84" fill="none" stroke="#c9b8a6"/>
+<path d="M210 140 L230 140 M206 160 L236 160" fill="none" stroke="#c9b8a6"/>
+<path d="M200 112 L232 112 L222 104 M232 112 L222 120" fill="none" stroke="#5bb35b" stroke-width="4"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 134"/><path d="M281 132 L292 134 L293 123"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M346 70 L426 70"/>
+<path class="st" d="M386 36 L386 112"/>
+<path class="st" d="M324 112 L448 112"/>
+<path class="st" d="M378 128 Q356 170 338 192 Q392 192 430 180"/>
+<path class="st" d="M410 160 L438 198"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 134"/><path d="M501 132 L512 134 L513 123"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">去</text></g>
+</svg>

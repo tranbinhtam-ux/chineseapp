@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="127" cy="226" rx="110" ry="8" fill="#e9dcc9" stroke="none"/>
+<path d="M44 226 L48 190 M68 226 L64 190" fill="none" stroke="#3a2a1e" stroke-width="10"/>
+<path d="M36 112 L76 112 L82 194 L30 194Z" fill="#5bb35b"/>
+<circle cx="56" cy="88" r="20" fill="#f6c9a0"/>
+<path d="M22 80 L56 52 L90 80Z" fill="#f2b632"/>
+<circle cx="62" cy="90" r="2.5" fill="#3a2a1e" stroke="none"/>
+<path d="M58 100 Q64 104 68 99" fill="none" stroke-width="2.5"/>
+<path d="M76 130 L104 138" fill="none" stroke="#3a2a1e" stroke-width="12"/>
+<path d="M76 130 L104 138" fill="none" stroke="#f6c9a0" stroke-width="6"/>
+<path d="M98 132 Q94 110 112 106 L126 106 Q142 112 138 132 Q142 168 118 172 Q94 168 98 132Z" fill="#d9b26a"/>
+<path d="M104 112 Q118 118 134 112" fill="none" stroke="#a86b3c" stroke-width="4"/>
+<path d="M112 106 L106 82 M118 106 L120 80 M124 106 L132 84" fill="none" stroke="#b8962a" stroke-width="3"/>
+<g fill="#f2b632" stroke-width="2"><ellipse cx="106" cy="78" rx="5" ry="7"/><ellipse cx="120" cy="76" rx="5" ry="7"/><ellipse cx="133" cy="80" rx="5" ry="7"/></g>
+<path d="M188 226 L190 192 M208 226 L206 192" fill="none" stroke="#3a2a1e" stroke-width="10"/>
+<path d="M176 108 L220 108 L230 196 L166 196Z" fill="#c8372d"/>
+<path d="M198 108 L198 196" fill="none" stroke="#f2b632" stroke-width="3"/>
+<circle cx="198" cy="84" r="20" fill="#f6c9a0"/>
+<rect x="180" y="56" width="36" height="16" rx="3" fill="#2b2b30"/>
+<path d="M170 64 L226 64" fill="none" stroke="#2b2b30" stroke-width="4"/>
+<circle cx="191" cy="88" r="2.5" fill="#3a2a1e" stroke="none"/>
+<path d="M174 126 L150 140" fill="none" stroke="#3a2a1e" stroke-width="12"/>
+<path d="M174 126 L150 140" fill="none" stroke="#f6c9a0" stroke-width="6"/>
+<rect x="140" y="132" width="16" height="28" rx="3" fill="#fff4d6"/>
+<path d="M144 140 L152 140 M144 147 L152 147 M144 154 L150 154" fill="none" stroke="#c8372d" stroke-width="2"/>
+<path d="M100 40 Q127 22 154 40 M146 34 L154 40 L146 46 M154 58 Q127 76 100 58 M108 52 L100 58 L108 64" fill="none" stroke="#c9b8a6" stroke-width="3.5"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 135 Q275 105 292 128"/><path d="M281 124 L292 128 L292 117"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M338 72 Q348 52 365 58"/>
+<path class="st" d="M338 72 L338 212"/>
+<path class="st" d="M338 122 Q322 136 310 150"/>
+<path class="st" d="M338 122 Q352 136 366 150"/>
+<path class="st" d="M402 48 L412 70"/>
+<path class="st" d="M452 48 L440 70"/>
+<path class="st" d="M398 84 L452 84 L452 124 L398 124 Z"/>
+<path class="st" d="M412 134 Q410 184 384 210"/>
+<path class="st" d="M440 134 L440 198 Q440 210 462 206"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 135 Q495 105 512 128"/><path d="M501 124 L512 128 L512 117"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">税</text></g>
+</svg>

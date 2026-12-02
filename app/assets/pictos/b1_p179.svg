@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="130" cy="222" rx="95" ry="14" fill="#8fcf6a"/>
+<path d="M118 222 L122 140 L138 140 L142 222 Z" fill="#a86b3c"/>
+<path d="M130 175 L105 155 M130 165 L155 148" fill="none" stroke="#a86b3c" stroke-width="6"/>
+<circle cx="130" cy="95" r="72" fill="#5bb35b"/>
+<path d="M85 60 Q100 45 120 42" fill="none" stroke="#8fd68a" stroke-width="5"/>
+<g fill="#e8554a">
+<circle cx="98" cy="78" r="13"/><circle cx="152" cy="66" r="13"/><circle cx="126" cy="114" r="13"/>
+<circle cx="172" cy="110" r="13"/><circle cx="84" cy="122" r="13"/><circle cx="128" cy="50" r="12"/>
+</g>
+<path d="M98 65 L101 59 M152 53 L155 47 M126 101 L129 95 M172 97 L175 91 M84 109 L87 103" fill="none" stroke-width="2.5"/>
+<circle cx="94" cy="74" r="3" fill="#fff" stroke="none"/><circle cx="148" cy="62" r="3" fill="#fff" stroke="none"/><circle cx="122" cy="110" r="3" fill="#fff" stroke="none"/>
+</g>
+<g class="arrow a1"><path d="M258 132 Q275 108 292 132" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round"/><path d="M281 128 L292 132 L292 120" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M324 70 a16 16 0 1 0 32 0 a16 16 0 1 0 -32 0"/>
+<path class="st" d="M369 58 a16 16 0 1 0 32 0 a16 16 0 1 0 -32 0"/>
+<path class="st" d="M414 70 a16 16 0 1 0 32 0 a16 16 0 1 0 -32 0"/>
+<path class="st" d="M385 76 V215"/>
+<path class="st" d="M385 125 L345 88"/>
+<path class="st" d="M385 125 L425 88"/>
+<path class="st" d="M350 205 Q370 175 385 170"/>
+<path class="st" d="M420 205 Q400 175 385 170"/>
+</g>
+<g class="arrow a2"><path d="M478 132 Q495 108 512 132" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round"/><path d="M501 128 L512 132 L512 120" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">果</text><circle cx="700" cy="52" r="8" fill="#e8554a"/><path d="M700 44 L704 37" stroke="#5bb35b" stroke-width="3" stroke-linecap="round"/></g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M96 140 Q84 118 104 104 Q94 84 116 74 Q120 56 140 66 Q160 60 160 82 Q178 94 162 112 Q172 132 150 140 Z" fill="#cfcfd6" stroke="#3a2a1e" stroke-width="3.5"/>
+<rect x="74" y="40" width="108" height="34" rx="6" fill="#7a6ad8" stroke="#3a2a1e" stroke-width="3.5"/>
+<g transform="translate(70 64) rotate(100)"><rect x="-11" y="16" width="22" height="26" fill="#e8554a" stroke="#3a2a1e" stroke-width="3.5"/><path d="M-9 4 L-11 -10 M-3 2 L-3 -15 M3 2 L4 -14 M9 4 L12 -8" stroke="#3a2a1e" stroke-width="9" fill="none"/><path d="M-9 4 L-11 -10 M-3 2 L-3 -15 M3 2 L4 -14 M9 4 L12 -8" stroke="#f6c9a0" stroke-width="4" fill="none"/><ellipse cx="0" cy="10" rx="13" ry="10" fill="#f6c9a0" stroke="#3a2a1e" stroke-width="3.5"/></g><g transform="translate(186 64) rotate(-100)"><rect x="-11" y="16" width="22" height="26" fill="#4aa3df" stroke="#3a2a1e" stroke-width="3.5"/><path d="M-9 4 L-11 -10 M-3 2 L-3 -15 M3 2 L4 -14 M9 4 L12 -8" stroke="#3a2a1e" stroke-width="9" fill="none"/><path d="M-9 4 L-11 -10 M-3 2 L-3 -15 M3 2 L4 -14 M9 4 L12 -8" stroke="#f6c9a0" stroke-width="4" fill="none"/><ellipse cx="0" cy="10" rx="13" ry="10" fill="#f6c9a0" stroke="#3a2a1e" stroke-width="3.5"/></g>
+<path d="M78 214 L178 186 M78 186 L178 214" fill="none" stroke="#3a2a1e" stroke-width="16"/>
+<path d="M78 214 L178 186 M78 186 L178 214" fill="none" stroke="#a86b3c" stroke-width="10"/>
+<path d="M128 198 Q92 186 102 158 Q110 170 118 162 Q112 146 128 134 Q144 150 138 162 Q148 170 154 158 Q166 186 128 198 Z" fill="#e8554a" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M128 194 Q112 186 116 170 Q124 176 128 166 Q138 178 140 172 Q144 188 128 194 Z" fill="#f2b632"/>
+<rect x="196" y="160" width="40" height="24" rx="3" fill="#f2b632" transform="rotate(-12 216 172)" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M206 166 L224 162" fill="none" stroke="#3a2a1e" stroke-width="2.5" stroke-dasharray="3 3"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M258 140 Q275 112 292 138"/><path d="M282 134 L292 138 L294 127"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path class="st" d="M342 40 Q324 70 346 98"/><path class="st" d="M428 40 Q446 70 424 98"/><path class="st" d="M385 40 Q368 70 385 96 Q402 120 385 140"/><path class="st" d="M385 152 L385 206"/><path class="st" d="M352 166 L364 192"/><path class="st" d="M418 166 L406 192"/><path class="st" d="M385 206 L350 216"/><path class="st" d="M385 206 L420 216"/></g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M478 140 Q495 112 512 138"/><path d="M502 134 L512 138 L514 127"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">票</text></g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1">
+<rect x="15" y="226" width="225" height="10" rx="5" fill="#5bb35b"/>
+<rect x="30" y="40" width="11" height="190" rx="4" fill="#a86b3c" stroke="#3a2a1e" stroke-width="3"/>
+<rect x="209" y="40" width="11" height="190" rx="4" fill="#a86b3c" stroke="#3a2a1e" stroke-width="3"/>
+<rect x="41" y="50" width="168" height="132" fill="#fdf1d8" stroke="#3a2a1e" stroke-width="3"/>
+<path d="M90 124 L66 110 L70 136 Z" fill="#4aa3df" stroke="#3a2a1e" stroke-width="3"/>
+<ellipse cx="122" cy="128" rx="36" ry="23" fill="#7cc6f2" stroke="#3a2a1e" stroke-width="3"/>
+<circle cx="155" cy="106" r="16" fill="#7cc6f2" stroke="#3a2a1e" stroke-width="3"/>
+<path d="M102 124 Q122 102 140 126 Z" fill="#4aa3df" stroke="#3a2a1e" stroke-width="3"/>
+<circle cx="160" cy="102" r="3" fill="#3a2a1e"/>
+<path d="M169 104 L186 110 L168 114 Z" fill="#f2b632" stroke="#3a2a1e" stroke-width="2"/>
+<path d="M75 50 V182 M109 50 V182 M143 50 V182 M177 50 V182 M41 76 H209 M41 102 H209 M41 128 H209 M41 154 H209" stroke="#b08a5a" stroke-width="2" fill="none"/>
+</g>
+<g class="arrow a1" stroke="#c9b8a6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 134"/><path d="M281 131 L292 134 L292 122"/></g>
+<g class="s2" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path class="st" d="M322 110 L322 50 L448 50 L448 110"/>
+<path class="st" d="M364 56 L364 104"/>
+<path class="st" d="M406 56 L406 104"/>
+<path class="st" d="M345 150 Q362 128 382 140 L432 150"/>
+<path class="st" d="M345 150 Q360 200 420 186 L442 206"/>
+<path class="st" d="M380 190 L374 216"/>
+<path class="st" d="M402 190 L402 216"/>
+</g>
+<g class="arrow a2" stroke="#c9b8a6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 134"/><path d="M501 131 L512 134 L512 122"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">罗</text></g>
+</svg>

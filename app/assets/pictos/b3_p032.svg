@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1">
+<rect x="85" y="60" width="80" height="98" rx="6" fill="#e8554a" stroke="#3a2a1e" stroke-width="3"/>
+<path d="M72 64 L125 28 L178 64 Z" fill="#f2b632" stroke="#3a2a1e" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="125" cy="26" r="6" fill="#e8554a" stroke="#3a2a1e" stroke-width="2"/>
+<rect x="102" y="78" width="46" height="40" rx="4" fill="#fbe3c2" stroke="#3a2a1e" stroke-width="3"/>
+<path d="M102 82 Q114 100 108 118 M148 82 Q136 100 142 118" stroke="#f2b632" stroke-width="4" fill="none"/>
+<path d="M92 140 H158" stroke="#f2b632" stroke-width="4"/>
+<path d="M12 136 L238 136" stroke="#a86b3c" stroke-width="8" stroke-linecap="round"/>
+<circle cx="36" cy="118" r="13" fill="#f6c9a0" stroke="#3a2a1e" stroke-width="3"/>
+<path d="M22 116 Q36 98 50 116 Z" fill="#f2b632" stroke="#3a2a1e" stroke-width="2"/>
+<path d="M24 136 L48 136 L52 190 L20 190 Z" fill="#5bb35b" stroke="#3a2a1e" stroke-width="3"/>
+<path d="M28 190 L22 226 M44 190 L52 226" stroke="#3a2a1e" stroke-width="6" stroke-linecap="round"/>
+<circle cx="214" cy="118" r="13" fill="#f6c9a0" stroke="#3a2a1e" stroke-width="3"/>
+<path d="M200 116 Q214 98 228 116 Z" fill="#f2b632" stroke="#3a2a1e" stroke-width="2"/>
+<path d="M202 136 L226 136 L230 190 L198 190 Z" fill="#5bb35b" stroke="#3a2a1e" stroke-width="3"/>
+<path d="M206 190 L200 226 M222 190 L230 226" stroke="#3a2a1e" stroke-width="6" stroke-linecap="round"/>
+<path d="M60 230 H190" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round"/>
+</g>
+<g class="arrow a1" stroke="#c9b8a6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 134"/><path d="M281 131 L292 134 L292 122"/></g>
+<g class="s2" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path class="st" d="M318 55 L372 55"/>
+<path class="st" d="M325 82 L365 82 L365 140 L325 140 Z"/>
+<path class="st" d="M325 111 L365 111"/>
+<path class="st" d="M318 166 L372 166"/>
+<path class="st" d="M345 38 L345 215"/>
+<path class="st" d="M442 34 L396 50"/>
+<path class="st" d="M388 74 L454 74"/>
+<path class="st" d="M420 50 Q416 104 384 126"/>
+<path class="st" d="M420 90 L456 120"/>
+<path class="st" d="M402 136 Q402 186 388 212"/>
+<path class="st" d="M438 136 L438 214"/>
+</g>
+<g class="arrow a2" stroke="#c9b8a6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 134"/><path d="M501 131 L512 134 L512 122"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">轿</text></g>
+</svg>

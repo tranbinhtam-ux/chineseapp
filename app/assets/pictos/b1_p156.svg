@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M15 214 Q127 204 240 214 L240 234 L15 234Z" fill="#c9a26a"/>
+<g transform="translate(176 216) scale(0.9)" stroke-width="3.8">
+<path d="M0 0 L0 -105 Q0 -130 22 -132" fill="none" stroke="#b8962a" stroke-width="6"/>
+<path d="M0 -40 Q-32 -50 -46 -78 Q-14 -70 0 -52Z" fill="#5bb35b"/><path d="M0 -62 Q30 -72 42 -98 Q12 -90 0 -74Z" fill="#4a9f4a"/>
+<g fill="#f2b632" stroke-width="2.5"><ellipse cx="24" cy="-128" rx="7" ry="5.5"/><ellipse cx="32" cy="-117" rx="7" ry="5.5"/><ellipse cx="37" cy="-104" rx="7" ry="5.5"/><ellipse cx="39" cy="-91" rx="7" ry="5.5"/><ellipse cx="39" cy="-78" rx="6" ry="5"/></g>
+</g>
+<g transform="translate(96 216) scale(1.4)" stroke-width="2.6">
+<path d="M0 0 L0 -105 Q0 -130 22 -132" fill="none" stroke="#b8962a" stroke-width="5"/>
+<path d="M0 -40 Q-32 -50 -46 -78 Q-14 -70 0 -52Z" fill="#5bb35b"/><path d="M0 -62 Q30 -72 42 -98 Q12 -90 0 -74Z" fill="#4a9f4a"/>
+<path d="M0 -18 Q-20 -22 -30 -38 Q-10 -34 0 -26Z" fill="#79c96a"/>
+<g fill="#f2b632" stroke-width="1.8"><ellipse cx="24" cy="-128" rx="7" ry="5.5"/><ellipse cx="32" cy="-117" rx="7" ry="5.5"/><ellipse cx="37" cy="-104" rx="7" ry="5.5"/><ellipse cx="39" cy="-91" rx="7" ry="5.5"/><ellipse cx="39" cy="-78" rx="6" ry="5"/><ellipse cx="38" cy="-66" rx="5" ry="4.5"/></g>
+<path d="M30 -122 L40 -126 M42 -108 L50 -110 M46 -94 L54 -95" fill="none" stroke="#c9a227" stroke-width="1.5"/>
+</g>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 135 Q275 105 292 128"/><path d="M281 124 L292 128 L292 117"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M385 72 Q400 48 428 60"/>
+<path class="st" d="M385 72 L385 212"/>
+<path class="st" d="M385 128 Q360 140 334 160"/>
+<path class="st" d="M385 128 Q410 140 436 160"/>
+<path class="st" d="M385 192 Q364 204 348 216"/>
+<path class="st" d="M385 192 Q406 204 422 216"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 135 Q495 105 512 128"/><path d="M501 124 L512 128 L512 117"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">禾</text></g>
+</svg>

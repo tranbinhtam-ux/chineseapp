@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M36 44 Q76 12 116 44 Q76 76 36 44 Z" fill="#fff"/>
+<circle cx="76" cy="44" r="14" fill="#7a7f88"/><circle cx="76" cy="44" r="6" fill="#3a2a1e"/>
+<path d="M40 24 L70 16 M112 24 L84 16" fill="none" stroke-width="4"/>
+<path d="M126 44 L150 60" fill="none" stroke="#c9b8a6" stroke-width="3" stroke-dasharray="5 5"/>
+<path d="M34 156 Q38 120 70 130 Q130 104 190 130 Q222 120 226 156 Q130 206 34 156 Z" fill="#cfd6dc"/>
+<ellipse cx="130" cy="128" rx="38" ry="24" fill="#e6ebef"/>
+<path d="M108 120 Q116 110 128 110 M60 150 Q80 160 100 162" fill="none" stroke="#fff" stroke-width="5"/>
+<ellipse cx="196" cy="214" rx="26" ry="9" fill="#cfd6dc"/>
+<ellipse cx="196" cy="202" rx="26" ry="9" fill="#e6ebef"/>
+<ellipse cx="196" cy="190" rx="26" ry="9" fill="#cfd6dc"/>
+<ellipse cx="64" cy="210" rx="22" ry="9" fill="#e6ebef"/>
+<path d="M166 44 L170 54 L180 58 L170 62 L166 72 L162 62 L152 58 L162 54 Z" fill="#fff"/>
+</g>
+<g class="arrow a1"><path d="M258 132 Q275 108 292 132" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round"/><path d="M281 128 L292 132 L292 120" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M335 42 L306 82"/>
+<path class="st" d="M335 42 L362 82"/>
+<path class="st" d="M318 100 H352"/>
+<path class="st" d="M335 100 V182"/>
+<path class="st" d="M316 136 L322 152 M354 136 L348 152"/>
+<path class="st" d="M310 186 H360"/>
+<path class="st" d="M388 48 H444 V122 H388 Z"/>
+<path class="st" d="M388 85 H444"/>
+<path class="st" d="M388 122 V205 L420 186"/>
+<path class="st" d="M420 132 L456 206"/>
+</g>
+<g class="arrow a2"><path d="M478 132 Q495 108 512 132" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round"/><path d="M501 128 L512 132 L512 120" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">银</text></g>
+</svg>

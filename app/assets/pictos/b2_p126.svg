@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M84 140 Q128 122 172 140 L184 222 L72 222 Z" fill="#7a6ad8" stroke="#3a2a1e" stroke-width="3.5"/>
+<circle cx="128" cy="92" r="36" fill="#f6c9a0" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M92 88 Q92 52 128 52 Q164 52 164 88 Q148 70 128 72 Q108 70 92 88 Z" fill="#3a2a1e"/>
+<path d="M168 150 Q196 120 168 100" fill="none" stroke="#3a2a1e" stroke-width="19"/><path d="M168 150 Q196 120 168 100" fill="none" stroke="#7a6ad8" stroke-width="12"/>
+<path d="M104 78 Q140 60 170 82 Q180 110 160 126 Q132 140 108 120 Q96 100 104 78 Z" fill="#f2b632" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M118 92 Q124 86 130 92 M146 90 Q152 84 158 90" fill="none" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M126 112 Q140 124 156 110" fill="none" stroke="#3a2a1e" stroke-width="3.5"/>
+<circle cx="120" cy="108" r="5" fill="#e8554a"/><circle cx="162" cy="104" r="5" fill="#e8554a"/>
+<circle cx="170" cy="96" r="9" fill="#f6c9a0" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M92 94 Q84 112 96 128" fill="none" stroke="#3a2a1e" stroke-width="3"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M258 140 Q275 112 292 138"/><path d="M282 134 L292 138 L294 127"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path class="st" d="M340 40 L310 110"/><path class="st" d="M325 86 L325 212"/><path class="st" d="M370 44 L432 44"/><path class="st" d="M370 70 L432 70"/><path class="st" d="M360 100 L440 100 L430 120"/><path class="st" d="M386 90 Q386 170 350 210"/><path class="st" d="M386 140 L442 140 Q420 190 374 210"/><path class="st" d="M396 160 Q420 196 452 208"/></g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M478 140 Q495 112 512 138"/><path d="M502 134 L512 138 L514 127"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">假</text></g>
+</svg>

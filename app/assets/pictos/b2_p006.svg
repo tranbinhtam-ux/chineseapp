@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M110 62 C118 24 196 24 196 100 C196 150 158 160 152 196 C148 224 110 226 106 200 C104 186 118 182 118 170 C118 150 96 140 104 100 Z" fill="#f6c9a0"/>
+<path d="M128 72 C142 50 176 62 172 100 C168 128 146 128 144 150 C142 166 130 166 132 152" fill="none" stroke="#c98b6a" stroke-width="5"/>
+<path d="M140 94 Q150 86 156 98 Q158 110 146 112" fill="none" stroke="#c98b6a" stroke-width="4"/>
+<path d="M76 92 Q62 122 76 152 M56 78 Q34 122 56 166 M36 64 Q6 122 36 180" fill="none" stroke="#4aa3df" stroke-width="5"/>
+<path d="M212 30 L217 42 L229 46 L217 50 L212 62 L207 50 L195 46 L207 42 Z" fill="#f2b632"/>
+<path d="M226 78 L229 85 L236 88 L229 91 L226 98 L223 91 L216 88 L223 85 Z" fill="#f2b632"/>
+<circle cx="214" cy="146" r="10" fill="#f2b632"/>
+<path d="M214 128 V122 M230 146 H236 M198 146 H192 M226 134 L230 130 M202 134 L198 130" fill="none" stroke="#f2b632" stroke-width="3"/>
+</g>
+<g class="arrow a1"><path d="M258 132 Q275 108 292 132" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round"/><path d="M281 128 L292 132 L292 120" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M330 48 C322 110 318 160 336 200"/>
+<path class="st" d="M330 50 Q378 46 378 100 Q378 148 340 150"/>
+<path class="st" d="M346 96 Q358 92 360 106"/>
+<path class="st" d="M405 42 L420 60"/>
+<path class="st" d="M450 42 L436 60"/>
+<path class="st" d="M402 76 H452 V130 H402 Z"/>
+<path class="st" d="M398 168 L404 186"/>
+<path class="st" d="M414 162 Q418 204 440 204 Q456 204 458 190"/>
+<path class="st" d="M432 156 L438 172"/>
+</g>
+<g class="arrow a2"><path d="M478 132 Q495 108 512 132" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round"/><path d="M501 128 L512 132 L512 120" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">聪</text></g>
+</svg>

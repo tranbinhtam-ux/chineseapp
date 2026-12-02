@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M18 226 Q130 40 242 226 Z" fill="#c98b4f"/>
+<path d="M66 132 Q130 64 194 132 Q130 112 66 132 Z" fill="#5bb35b"/>
+<path d="M52 180 Q90 170 120 186 M140 200 Q180 186 214 200" fill="none" stroke="#a86b3c" stroke-width="3"/>
+<g fill="#f2b632">
+<path d="M88 150 L104 142 L116 154 L108 168 L90 166 Z"/>
+<path d="M150 148 L168 144 L176 160 L162 172 L148 164 Z"/>
+<path d="M70 196 L86 188 L98 200 L88 212 L72 210 Z"/>
+<path d="M160 196 L178 192 L188 206 L174 216 L158 210 Z"/>
+</g>
+<path d="M94 152 L100 150 M156 152 L162 150 M76 198 L82 196 M166 200 L172 198" fill="none" stroke="#fff" stroke-width="3"/>
+<path d="M130 26 L134 36 L144 40 L134 44 L130 54 L126 44 L116 40 L126 36 Z M200 64 L203 71 L210 74 L203 77 L200 84 L197 77 L190 74 L197 71 Z" fill="#f2b632"/>
+</g>
+<g class="arrow a1"><path d="M258 132 Q275 108 292 132" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round"/><path d="M281 128 L292 132 L292 120" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M385 38 L320 96"/>
+<path class="st" d="M385 38 L450 96"/>
+<path class="st" d="M350 116 H420"/>
+<path class="st" d="M385 116 V204"/>
+<path class="st" d="M352 146 L360 168"/>
+<path class="st" d="M418 146 L410 168"/>
+<path class="st" d="M330 206 H440"/>
+</g>
+<g class="arrow a2"><path d="M478 132 Q495 108 512 132" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round"/><path d="M501 128 L512 132 L512 120" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">金</text><path d="M700 40 L704 50 L714 54 L704 58 L700 68 L696 58 L686 54 L696 50 Z" fill="#f2b632"/></g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M14 168 Q74 118 144 168 Z" fill="#a86b3c"/>
+<path d="M50 150 L50 46 M96 152 L96 56" fill="none" stroke="#5bb35b" stroke-width="5"/>
+<ellipse cx="38" cy="120" rx="12" ry="6" fill="#5bb35b"/><ellipse cx="62" cy="100" rx="12" ry="6" fill="#5bb35b"/><ellipse cx="38" cy="80" rx="12" ry="6" fill="#5bb35b"/>
+<ellipse cx="84" cy="124" rx="12" ry="6" fill="#5bb35b"/><ellipse cx="108" cy="104" rx="12" ry="6" fill="#5bb35b"/><ellipse cx="84" cy="86" rx="12" ry="6" fill="#5bb35b"/>
+<ellipse cx="50" cy="44" rx="8" ry="14" fill="#f2b632"/><ellipse cx="96" cy="54" rx="8" ry="14" fill="#f2b632"/>
+<path d="M126 74 L196 74 L196 54 L208 54 L208 30 L220 30 L220 54 L232 54 L232 74" fill="none"/>
+<rect x="132" y="74" width="96" height="40" fill="#d9c3a0"/>
+<path d="M170 114 L170 96 Q180 86 190 96 L190 114" fill="#a86b3c"/>
+<rect x="140" y="186" width="96" height="30" rx="15" fill="#f7a8c0"/>
+<rect x="148" y="156" width="80" height="30" rx="15" fill="#f2b632"/>
+<rect x="156" y="128" width="64" height="28" rx="14" fill="#7cc6f2"/>
+<path d="M14 168 L144 168" fill="none"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M257 138 Q275 108 293 138"/><path d="M282 132 L293 138 L296 126"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M346 34 L346 124"/>
+<path class="st" d="M322 54 L370 54 M322 78 L370 78 M326 102 L366 102"/>
+<path class="st" d="M402 36 L402 126"/>
+<path class="st" d="M402 40 Q440 46 416 76 Q446 92 404 112"/>
+<path class="st" d="M338 216 L338 154 L432 154 L432 208"/>
+<path class="st" d="M385 138 L385 224"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M477 138 Q495 108 513 138"/><path d="M502 132 L513 138 L516 126"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">帮</text></g>
+</svg>

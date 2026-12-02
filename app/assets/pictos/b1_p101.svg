@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M112 192 Q100 212 86 222 M144 192 Q156 212 170 222" fill="none" stroke-width="4"/>
+<ellipse cx="128" cy="118" rx="58" ry="78" fill="#f4d9a8"/>
+<ellipse cx="108" cy="90" rx="14" ry="26" fill="#fff3dc" stroke="none"/>
+<circle cx="96" cy="140" r="7" fill="#c98a4b" stroke="none"/>
+<circle cx="160" cy="92" r="8" fill="#c98a4b" stroke="none"/>
+<circle cx="152" cy="150" r="6" fill="#c98a4b" stroke="none"/>
+<circle cx="100" cy="70" r="5" fill="#c98a4b" stroke="none"/>
+<circle cx="162" cy="125" r="4" fill="#c98a4b" stroke="none"/>
+<path d="M128 50 Q114 118 128 186" fill="none" stroke-width="4"/>
+<path d="M114 75 L121 77 M112 98 L119 99 M112 120 L119 120 M113 142 L120 141 M116 164 L122 162 M126 76 L134 74 M125 99 L133 98 M125 121 L133 121 M126 143 L134 144 M127 165 L134 167" fill="none" stroke-width="2.5"/>
+<path d="M205 40 L209 52 L221 56 L209 60 L205 72 L201 60 L189 56 L201 52 Z" fill="#f2b632" stroke-width="2"/>
+<path d="M44 186 L47 194 L55 197 L47 200 L44 208 L41 200 L33 197 L41 194 Z" fill="#f2b632" stroke-width="2"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 138"/><path d="M281 134 L292 138 L293 126"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M385 52 Q322 66 330 140 Q338 188 385 192"/>
+<path class="st" d="M385 52 Q448 66 440 140 Q432 188 385 192"/>
+<path class="st" d="M385 82 L385 165"/>
+<path class="st" d="M362 194 L340 222"/>
+<path class="st" d="M408 194 L430 222"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 138"/><path d="M501 134 L512 138 L513 126"/></g>
+<g class="s3">
+<text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">贝</text>
+</g>
+</svg>

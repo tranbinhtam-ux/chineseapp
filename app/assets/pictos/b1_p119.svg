@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M146 136 Q196 168 222 232 Q192 204 156 160 Z" fill="#7a6ad8"/>
+<path d="M150 128 Q214 146 238 204 Q204 180 162 150 Z" fill="#4aa3df"/>
+<path d="M20 176 Q120 164 236 178 L236 188 Q120 176 20 186 Z" fill="#a86b3c"/>
+<path d="M104 152 L100 178 M120 154 L120 178" fill="none" stroke-width="4"/>
+<ellipse cx="114" cy="126" rx="46" ry="32" fill="#e8554a" transform="rotate(-12 114 126)"/>
+<path d="M96 122 Q128 102 162 126 Q130 142 96 122 Z" fill="#f2b632"/>
+<path d="M68 60 Q60 38 76 42 Q78 52 86 58" fill="#f2b632"/>
+<circle cx="76" cy="84" r="25" fill="#e8554a"/>
+<path d="M53 80 L34 88 L54 94 Z" fill="#f2b632"/>
+<circle cx="70" cy="80" r="7" fill="#ffffff"/>
+<circle cx="69" cy="80" r="3.5" fill="#3a2a1e" stroke="none"/>
+<path d="M62 102 Q76 112 92 104" fill="none" stroke="#f2b632" stroke-width="4"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 138"/><path d="M281 134 L292 138 L293 126"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M322 78 L340 70 Q356 48 376 62 Q410 84 432 112"/>
+<path class="st" d="M348 82 Q338 130 378 150 Q410 158 432 122"/>
+<path class="st" d="M356 72 L358 76"/>
+<path class="st" d="M432 116 L462 172"/>
+<path class="st" d="M424 132 L440 192"/>
+<path class="st" d="M372 152 L366 206"/>
+<path class="st" d="M394 154 L400 206"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 138"/><path d="M501 134 L512 138 L513 126"/></g>
+<g class="s3">
+<text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">鸟</text>
+</g>
+</svg>

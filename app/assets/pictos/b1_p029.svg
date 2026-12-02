@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="125" cy="214" rx="90" ry="9" fill="#e9dcc8" stroke="none"/>
+<path d="M125 140 L92 205 M125 140 L158 205" fill="none" stroke="#3a2a1e" stroke-width="20"/>
+<path d="M125 140 L92 205 M125 140 L158 205" fill="none" stroke="#4a6fa5" stroke-width="13"/>
+<ellipse cx="86" cy="208" rx="13" ry="6" fill="#3a2a1e"/>
+<ellipse cx="164" cy="208" rx="13" ry="6" fill="#3a2a1e"/>
+<path d="M42 92 L208 92" fill="none" stroke="#3a2a1e" stroke-width="20"/>
+<path d="M42 92 L208 92" fill="none" stroke="#e8554a" stroke-width="13"/>
+<circle cx="36" cy="92" r="9" fill="#f6c9a0"/>
+<circle cx="214" cy="92" r="9" fill="#f6c9a0"/>
+<rect x="100" y="78" width="50" height="68" rx="12" fill="#e8554a"/>
+<rect x="100" y="128" width="50" height="9" fill="#f2b632"/>
+<circle cx="125" cy="52" r="24" fill="#f6c9a0"/>
+<path d="M101 48 Q104 26 125 27 Q146 26 149 48 Q136 38 125 40 Q112 38 101 48 Z" fill="#3a2a1e"/>
+<circle cx="117" cy="52" r="2.5" fill="#3a2a1e" stroke="none"/>
+<circle cx="133" cy="52" r="2.5" fill="#3a2a1e" stroke="none"/>
+<path d="M115 62 Q125 72 135 62" fill="none" stroke-width="2.5"/>
+<path d="M22 78 L14 68 M22 106 L14 116 M228 78 L236 68 M228 106 L236 116" fill="none" stroke="#f2b632" stroke-width="4"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M258 134 Q275 110 292 134"/><path d="M283 127 L292 134 L281 136"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M328 96 L442 96"/>
+<path class="st" d="M385 40 L385 120 Q370 170 335 212"/>
+<path class="st" d="M385 120 Q402 170 435 212"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M478 134 Q495 110 512 134"/><path d="M503 127 L512 134 L501 136"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">大</text></g>
+</svg>

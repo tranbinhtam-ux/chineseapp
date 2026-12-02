@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M130 24 L232 92 H28 Z" fill="#e8554a"/>
+<path d="M130 44 L196 86 H64 Z" fill="#f08a7a" stroke="none"/>
+<rect x="34" y="196" width="192" height="30" rx="10" fill="#7a6ad8"/>
+<circle cx="70" cy="150" r="28" fill="#f6c9a0"/>
+<circle cx="190" cy="150" r="28" fill="#f6c9a0"/>
+<circle cx="130" cy="160" r="30" fill="#f6c9a0"/>
+<path d="M44 142 Q48 118 70 118 Q92 118 96 142 Q84 130 70 132 Q56 130 44 142 Z M164 142 Q168 118 190 118 Q212 118 216 142 Q204 130 190 132 Q176 130 164 142 Z M102 152 Q106 126 130 126 Q154 126 158 152 Q144 140 130 142 Q116 140 102 152 Z" fill="#3a2a1e"/>
+<path d="M60 148 Q64 144 68 148 M74 148 Q78 144 82 148 M180 148 Q184 144 188 148 M194 148 Q198 144 202 148 M119 158 Q123 154 127 158 M133 158 Q137 154 141 158" fill="none" stroke-width="2.5"/>
+<ellipse cx="71" cy="164" rx="6" ry="7" fill="#c8372d"/><ellipse cx="191" cy="164" rx="6" ry="7" fill="#c8372d"/><ellipse cx="130" cy="175" rx="6" ry="7" fill="#c8372d"/>
+<path d="M22 112 V96 L34 92 V108 M210 110 V94" fill="none" stroke-width="3"/>
+<circle cx="19" cy="112" r="4" fill="#3a2a1e"/><circle cx="31" cy="108" r="4" fill="#3a2a1e"/><circle cx="207" cy="110" r="4" fill="#3a2a1e"/>
+</g>
+<g class="arrow a1"><path d="M258 132 Q275 108 292 132" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round"/><path d="M281 128 L292 132 L292 120" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M385 42 L318 104"/>
+<path class="st" d="M385 42 L452 104"/>
+<path class="st" d="M352 102 H418"/>
+<path class="st" d="M340 132 V206 H430 V132 Z"/>
+</g>
+<g class="arrow a2"><path d="M478 132 Q495 108 512 132" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round"/><path d="M501 128 L512 132 L512 120" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">合</text></g>
+</svg>

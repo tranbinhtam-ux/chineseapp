@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M128 126 L128 206 Q128 224 112 222 Q100 220 102 206" fill="none" stroke-width="7"/>
+<path d="M30 126 Q128 18 226 126 Q210 112 194 126 Q178 112 161 126 Q145 112 128 126 Q111 112 95 126 Q78 112 62 126 Q46 112 30 126 Z" fill="#e8554a"/>
+<path d="M128 52 Q80 70 62 126 Q78 112 95 126 Q105 80 128 52 Z" fill="#f2b632"/>
+<path d="M128 52 Q176 70 194 126 Q178 112 161 126 Q151 80 128 52 Z" fill="#f2b632"/>
+<path d="M128 52 L128 126" fill="none" stroke-width="2.5"/>
+<circle cx="128" cy="46" r="6" fill="#a86b3c"/>
+<path d="M30 40 Q38 51 30 56 Q22 51 30 40 Z" fill="#4aa3df" stroke-width="2.5"/>
+<path d="M222 34 Q230 45 222 50 Q214 45 222 34 Z" fill="#4aa3df" stroke-width="2.5"/>
+<path d="M64 20 Q72 31 64 36 Q56 31 64 20 Z" fill="#4aa3df" stroke-width="2.5"/>
+<path d="M190 14 Q198 25 190 30 Q182 25 190 14 Z" fill="#4aa3df" stroke-width="2.5"/>
+<path d="M40 172 Q48 183 40 188 Q32 183 40 172 Z" fill="#7cc6f2" stroke-width="2.5"/>
+<path d="M214 168 Q222 179 214 184 Q206 179 214 168 Z" fill="#7cc6f2" stroke-width="2.5"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 138"/><path d="M281 134 L292 138 L293 126"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M316 112 L385 48 L454 112"/>
+<path class="st" d="M358 104 L368 132"/>
+<path class="st" d="M412 104 L402 132"/>
+<path class="st" d="M338 162 L432 162"/>
+<path class="st" d="M385 74 L385 212"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 138"/><path d="M501 134 L512 138 L513 126"/></g>
+<g class="s3">
+<text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">伞</text>
+</g>
+</svg>

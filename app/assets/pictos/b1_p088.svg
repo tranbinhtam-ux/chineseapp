@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="127" cy="130" r="110" fill="#fff4e4" stroke="none"/>
+<path d="M30 132 Q127 44 224 132 Q127 222 30 132 Z" fill="#e8554a"/>
+<path d="M48 132 Q127 68 206 132 Q127 198 48 132 Z" fill="#7a1f1a"/>
+<ellipse cx="127" cy="166" rx="42" ry="18" fill="#f49a8a" stroke-width="2.5"/>
+<rect x="66" y="104" width="20" height="24" rx="5" fill="#ffffff" stroke-width="2.5"/>
+<rect x="88" y="96" width="18" height="28" rx="5" fill="#ffffff" stroke-width="2.5"/>
+<rect x="108" y="92" width="18" height="30" rx="5" fill="#ffffff" stroke-width="2.5"/>
+<rect x="128" y="92" width="18" height="30" rx="5" fill="#ffffff" stroke-width="2.5"/>
+<rect x="148" y="96" width="18" height="28" rx="5" fill="#ffffff" stroke-width="2.5"/>
+<rect x="168" y="104" width="20" height="24" rx="5" fill="#ffffff" stroke-width="2.5"/>
+<rect x="76" y="138" width="20" height="20" rx="5" fill="#ffffff" stroke-width="2.5"/>
+<rect x="98" y="140" width="18" height="22" rx="5" fill="#ffffff" stroke-width="2.5"/>
+<rect x="118" y="140" width="18" height="22" rx="5" fill="#ffffff" stroke-width="2.5"/>
+<rect x="138" y="140" width="18" height="22" rx="5" fill="#ffffff" stroke-width="2.5"/>
+<rect x="158" y="138" width="20" height="20" rx="5" fill="#ffffff" stroke-width="2.5"/>
+<path d="M204 54 L208 66 L220 70 L208 74 L204 86 L200 74 L188 70 L200 66 Z" fill="#f2b632" stroke-width="2.5"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 138"/><path d="M282 133 L292 138 L295 127"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M388 36 L388 94"/>
+<path class="st" d="M388 62 L428 62"/>
+<path class="st" d="M350 58 L350 94"/>
+<path class="st" d="M322 96 L452 96"/>
+<path class="st" d="M340 118 L340 214"/>
+<path class="st" d="M340 118 L432 118 L432 214"/>
+<path class="st" d="M342 212 L430 212"/>
+<path class="st" d="M386 136 Q382 172 360 192"/>
+<path class="st" d="M388 162 L410 192"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 138"/><path d="M502 133 L512 138 L515 127"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">齿</text></g>
+</svg>

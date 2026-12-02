@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 210 Q60 150 130 170 Q190 186 236 140 Q236 210 150 228 Q70 238 20 210 Z" fill="#8fd06a" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M60 200 Q120 190 200 170" fill="none" stroke="#5bb35b" stroke-width="3"/>
+<circle cx="56" cy="168" r="18" fill="#9bd45a" stroke="#3a2a1e" stroke-width="3.5"/><circle cx="84" cy="160" r="19" fill="#7cc04a" stroke="#3a2a1e" stroke-width="3.5"/>
+<circle cx="114" cy="148" r="20" fill="#9bd45a" stroke="#3a2a1e" stroke-width="3.5"/><circle cx="140" cy="128" r="21" fill="#7cc04a" stroke="#3a2a1e" stroke-width="3.5"/>
+<circle cx="154" cy="100" r="21" fill="#9bd45a" stroke="#3a2a1e" stroke-width="3.5"/>
+<circle cx="160" cy="70" r="26" fill="#f2b632" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M150 46 Q142 28 130 26 M170 46 Q180 28 194 28" fill="none" stroke="#3a2a1e" stroke-width="3.5"/>
+<circle cx="151" cy="68" r="4.5" fill="#3a2a1e"/><circle cx="171" cy="68" r="4.5" fill="#3a2a1e"/>
+<path d="M152 82 Q161 90 170 82" fill="none" stroke="#3a2a1e" stroke-width="3.5"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M258 140 Q275 112 292 138"/><path d="M282 134 L292 138 L294 127"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path class="st" d="M385 40 C418 40 424 88 385 94 C346 88 352 40 385 40 Z"/><path class="st" d="M385 94 L385 176 Q385 210 428 202"/><path class="st" d="M352 148 L418 148"/><path class="st" d="M410 170 L426 190"/></g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M478 140 Q495 112 512 138"/><path d="M502 134 L512 138 L514 127"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">虫</text></g>
+</svg>

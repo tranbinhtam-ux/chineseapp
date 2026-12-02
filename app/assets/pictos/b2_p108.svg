@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="128" cy="228" rx="110" ry="7" fill="#cfe6b8" stroke="none"/>
+<rect x="34" y="96" width="188" height="130" fill="#fff3d6"/>
+<path d="M18 100 L128 30 L238 100 Z" fill="#e8554a"/>
+<rect x="168" y="114" width="36" height="32" fill="#7cc6f2"/>
+<path d="M186 114 L186 146 M168 130 L204 130" fill="none" stroke-width="2"/>
+<circle cx="194" cy="122" r="5" fill="#f2b632" stroke="none"/>
+<rect x="50" y="186" width="150" height="16" rx="3" fill="#a86b3c"/>
+<path d="M54 202 L54 222 M196 202 L196 222" fill="none" stroke="#a86b3c" stroke-width="6"/>
+<rect x="56" y="168" width="140" height="20" rx="8" fill="#ffffff"/>
+<ellipse cx="72" cy="170" rx="16" ry="10" fill="#ffffff"/>
+<circle cx="80" cy="160" r="14" fill="#f6c9a0"/>
+<path d="M68 152 Q78 140 92 150 L84 154 Z" fill="#3a2a1e"/>
+<path d="M74 162 Q78 165 82 162" fill="none" stroke-width="2"/>
+<path d="M94 166 Q140 146 194 166 L194 186 L94 186 Z" fill="#7a6ad8"/>
+<path d="M104 120 L116 120 L104 134 L116 134 M122 100 L130 100 L122 110 L130 110" fill="none" stroke="#4aa3df" stroke-width="3"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 135 Q275 108 292 135"/><path d="M281 130 L292 135 L291 123"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M326 48 L436 48 L436 86 L330 86"/>
+<path class="st" d="M328 48 Q330 160 304 212"/>
+<path class="st" d="M352 108 L434 108"/>
+<path class="st" d="M388 110 L366 140 L424 136"/>
+<path class="st" d="M410 122 L428 144"/>
+<path class="st" d="M358 170 L426 170"/>
+<path class="st" d="M392 146 L392 204"/>
+<path class="st" d="M344 206 L444 206"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 135 Q495 108 512 135"/><path d="M501 130 L512 135 L511 123"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">屋</text></g>
+</svg>

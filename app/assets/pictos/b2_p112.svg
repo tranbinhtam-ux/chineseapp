@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 205 Q120 188 240 208" fill="none" stroke="#3a2a1e" stroke-width="16"/><path d="M20 205 Q120 188 240 208" fill="none" stroke="#a86b3c" stroke-width="9"/>
+<path d="M64 164 Q28 172 28 142 Q28 116 50 118 Q66 122 60 138 Q54 148 44 140" fill="none" stroke="#3a2a1e" stroke-width="17"/><path d="M64 164 Q28 172 28 142 Q28 116 50 118 Q66 122 60 138 Q54 148 44 140" fill="none" stroke="#5bb35b" stroke-width="10"/>
+<path d="M92 168 L84 200" fill="none" stroke="#3a2a1e" stroke-width="15"/><path d="M92 168 L84 200" fill="none" stroke="#5bb35b" stroke-width="8"/><path d="M150 170 L160 198" fill="none" stroke="#3a2a1e" stroke-width="15"/><path d="M150 170 L160 198" fill="none" stroke="#5bb35b" stroke-width="8"/>
+<path d="M58 168 Q52 118 108 108 Q168 102 186 134 Q196 164 160 176 Z" fill="#5bb35b" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M96 112 Q90 140 96 172" fill="none" stroke="#f2b632" stroke-width="9"/>
+<path d="M128 108 Q123 140 128 176" fill="none" stroke="#e8554a" stroke-width="9"/>
+<path d="M158 112 Q153 140 158 174" fill="none" stroke="#7cc6f2" stroke-width="9"/>
+<path d="M58 168 Q52 118 108 108 Q168 102 186 134 Q196 164 160 176 Z" fill="none" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M178 128 Q206 104 232 140 Q216 162 184 160 Z" fill="#8fd06a" stroke="#3a2a1e" stroke-width="3.5"/>
+<circle cx="206" cy="134" r="11" fill="#f2b632" stroke="#3a2a1e" stroke-width="3.5"/>
+<circle cx="209" cy="133" r="4" fill="#3a2a1e"/>
+<path d="M232 140 Q240 150 236 160" fill="none" stroke="#e8554a" stroke-width="3"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M258 140 Q275 112 292 138"/><path d="M282 134 L292 138 L294 127"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path class="st" d="M385 38 C416 38 416 96 385 96 C354 96 354 38 385 38 Z"/><path class="st" d="M366 67 L404 67"/><path class="st" d="M355 112 L428 112 Q436 160 398 206"/><path class="st" d="M385 120 Q375 155 342 180"/><path class="st" d="M410 124 Q400 168 365 206"/></g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M478 140 Q495 112 512 138"/><path d="M502 134 L512 138 L514 127"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">易</text></g>
+</svg>

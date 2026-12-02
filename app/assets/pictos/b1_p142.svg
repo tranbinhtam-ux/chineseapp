@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<g fill="#9a9a9a" stroke="none"><circle cx="127" cy="34" r="10"/><circle cx="140" cy="22" r="8"/><circle cx="114" cy="24" r="6"/></g>
+<path d="M28 222 L28 124 Q127 22 226 124 L226 222Z" fill="#c96a3c"/>
+<g fill="none" stroke="#8a4b2a" stroke-width="2.5">
+<path d="M36 150 L60 150 M44 176 L66 176 M36 202 L60 202 M194 150 L218 150 M188 176 L212 176 M194 202 L218 202 M70 92 L92 82 M162 82 L184 92"/>
+</g>
+<path d="M68 222 L68 142 Q127 82 186 142 L186 222Z" fill="#4a2e22"/>
+<rect x="86" y="160" width="82" height="9" rx="3" fill="#a86b3c"/>
+<rect x="93" y="169" width="9" height="24" fill="#a86b3c"/>
+<rect x="152" y="169" width="9" height="24" fill="#a86b3c"/>
+<path d="M96 160 Q90 140 101 130 L119 130 Q130 140 124 160Z" fill="#e0a46a"/>
+<path d="M130 160 Q124 140 135 130 L153 130 Q164 140 158 160Z" fill="#d48a50"/>
+<path d="M113 130 Q107 110 118 100 L136 100 Q147 110 141 130Z" fill="#e9b984"/>
+<g transform="translate(106 220) scale(0.22)" stroke-width="15">
+<path fill="#e8554a" d="M0 -150 C23 -113 55 -93 51 -48 C48 -10 25 5 0 5 C-27 5 -51 -10 -51 -46 C-51 -76 -31 -90 -27 -118 C-15 -100 -9 -94 0 -150Z"/>
+<path fill="#f9d64a" stroke="none" d="M0 -98 C15 -73 31 -58 28 -33 C25 -10 13 0 0 0 C-15 0 -27 -10 -27 -32 C-27 -53 -11 -63 0 -98Z"/>
+</g>
+<g transform="translate(148 220) scale(0.24)" stroke-width="14">
+<path fill="#e8554a" d="M0 -150 C23 -113 55 -93 51 -48 C48 -10 25 5 0 5 C-27 5 -51 -10 -51 -46 C-51 -76 -31 -90 -27 -118 C-15 -100 -9 -94 0 -150Z"/>
+<path fill="#f9d64a" stroke="none" d="M0 -98 C15 -73 31 -58 28 -33 C25 -10 13 0 0 0 C-15 0 -27 -10 -27 -32 C-27 -53 -11 -63 0 -98Z"/>
+</g>
+<rect x="18" y="218" width="218" height="10" rx="4" fill="#8a5530"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 135 Q275 105 292 128"/><path d="M281 124 L292 128 L292 117"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M328 80 Q321 135 328 192"/>
+<path class="st" d="M308 120 Q304 150 315 176"/>
+<path class="st" d="M349 120 Q353 150 342 176"/>
+<path class="st" d="M415 42 L415 72"/>
+<path class="st" d="M399 74 L431 74"/>
+<path class="st" d="M386 88 L386 116"/>
+<path class="st" d="M371 118 L401 118"/>
+<path class="st" d="M444 88 L444 116"/>
+<path class="st" d="M429 118 L459 118"/>
+<path class="st" d="M366 146 L464 146"/>
+<path class="st" d="M398 150 Q395 186 372 206"/>
+<path class="st" d="M432 150 L432 196 Q432 206 456 204"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 135 Q495 105 512 128"/><path d="M501 124 L512 128 L512 117"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">烧</text></g>
+</svg>

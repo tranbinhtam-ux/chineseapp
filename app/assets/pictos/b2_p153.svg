@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1">
+<rect x="55" y="120" width="140" height="108" fill="#fbe3c2" stroke="#3a2a1e" stroke-width="3"/>
+<path d="M30 122 L125 70 L220 122 Z" fill="#e8554a" stroke="#3a2a1e" stroke-width="3"/>
+<circle cx="125" cy="160" r="18" fill="#f6c9a0" stroke="#3a2a1e" stroke-width="3"/>
+<path d="M107 156 Q110 138 125 140 Q140 138 143 156 Q130 146 107 156 Z" fill="#3a2a1e"/>
+<rect x="105" y="178" width="40" height="44" rx="9" fill="#7cc6f2" stroke="#3a2a1e" stroke-width="3"/>
+<rect x="108" y="194" width="34" height="16" fill="#f2b632" stroke="#3a2a1e" stroke-width="2"/>
+<path d="M95 22 L155 58 M95 58 L155 22" stroke="#a86b3c" stroke-width="6" stroke-linecap="round"/>
+<ellipse cx="62" cy="42" rx="22" ry="14" fill="#f6c9a0" stroke="#3a2a1e" stroke-width="3"/>
+<ellipse cx="188" cy="42" rx="22" ry="14" fill="#f6c9a0" stroke="#3a2a1e" stroke-width="3"/>
+<path d="M125 84 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 l8 -3 Z" fill="#f2b632"/>
+</g>
+<g class="arrow a1" stroke="#c9b8a6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 134"/><path d="M281 131 L292 134 L292 122"/></g>
+<g class="s2" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path class="st" d="M325 40 L325 90 L345 96"/>
+<path class="st" d="M445 40 L445 90 L425 96"/>
+<path class="st" d="M365 40 L405 80"/>
+<path class="st" d="M405 40 L365 80"/>
+<path class="st" d="M320 132 L320 115 L450 115 L450 132"/>
+<path class="st" d="M362 145 L408 145 L385 165"/>
+<path class="st" d="M385 160 L385 212 Q380 222 368 214"/>
+<path class="st" d="M345 186 L425 186"/>
+</g>
+<g class="arrow a2" stroke="#c9b8a6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 134"/><path d="M501 131 L512 134 L512 122"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">学</text></g>
+</svg>

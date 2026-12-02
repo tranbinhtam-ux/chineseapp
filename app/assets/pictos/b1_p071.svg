@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="127" cy="130" r="110" fill="#fff4e4" stroke="none"/>
+<path d="M44 176 Q127 128 210 176 Q127 236 44 176 Z" fill="#e8554a"/>
+<path d="M64 176 Q127 150 190 176 Q127 212 64 176 Z" fill="#7a1f1a"/>
+<path d="M108 180 L108 88 L84 46 L102 40 L127 76 L152 40 L170 46 L146 88 L146 180 Z" fill="#f49a8a"/>
+<path d="M127 92 L127 168" stroke="#d9707a" stroke-width="3" fill="none"/>
+<path d="M190 96 Q197 108 190 113 Q183 108 190 96 Z" fill="#7cc6f2" stroke-width="2.5"/>
+<path d="M66 110 Q73 122 66 127 Q59 122 66 110 Z" fill="#7cc6f2" stroke-width="2.5"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 138"/><path d="M282 133 L292 138 L295 127"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M350 42 L385 86 L420 42"/>
+<path class="st" d="M385 86 L385 150"/>
+<path class="st" d="M330 114 L440 114"/>
+<path class="st" d="M350 152 L350 212"/>
+<path class="st" d="M350 152 L420 152 L420 212"/>
+<path class="st" d="M352 210 L418 210"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 138"/><path d="M502 133 L512 138 L515 127"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">舌</text></g>
+</svg>

@@ -1,0 +1,2562 @@
+[
+ {
+  "id": "b2_p030",
+  "book": 2,
+  "pdfPage": 30,
+  "printedPage": "25",
+  "char": "门",
+  "trad": "門",
+  "pinyin": "mén",
+  "meaning_en": "door; gate",
+  "strokes": 3,
+  "strokes_note": "3",
+  "etymology_en": "Where 户 is a one-leafed door, 門 pictures a door with two leaves. Doors give exits and entrances, though not always convenient ones (the door of charity is hard to open and hard to shut). The regular 門 has been stripped down to an open doorway, 门.",
+  "components": "户 (one-leafed door), 門 (two-leafed door)",
+  "compounds": [
+   {
+    "zh": "门齿",
+    "py": "mén chǐ",
+    "en": "front tooth; incisor"
+   },
+   {
+    "zh": "门第",
+    "py": "mén dì",
+    "en": "family status"
+   },
+   {
+    "zh": "门户",
+    "py": "mén hù",
+    "en": "door"
+   },
+   {
+    "zh": "门槛",
+    "py": "mén kǎn",
+    "en": "threshold"
+   },
+   {
+    "zh": "门口",
+    "py": "mén kǒu",
+    "en": "doorway"
+   },
+   {
+    "zh": "门牌",
+    "py": "mén pái",
+    "en": "house number"
+   },
+   {
+    "zh": "门徒",
+    "py": "mén tú",
+    "en": "disciple"
+   },
+   {
+    "zh": "门诊",
+    "py": "mén zhěn",
+    "en": "outpatient service"
+   },
+   {
+    "zh": "门市部",
+    "py": "mén shì bù",
+    "en": "sales department"
+   },
+   {
+    "zh": "门外汉",
+    "py": "mén wài hàn",
+    "en": "layman"
+   },
+   {
+    "zh": "**Example:** 请把门关起来。",
+    "py": "Qǐng bǎ mén guān qǐ lai.",
+    "en": "Please shut the door."
+   }
+  ],
+  "example": {
+   "zh": "请把门关起来。",
+   "py": "Qǐng bǎ mén guān qǐ lai.",
+   "en": "Please shut the door."
+  }
+ },
+ {
+  "id": "b2_p031",
+  "book": 2,
+  "pdfPage": 31,
+  "printedPage": "26",
+  "char": "们",
+  "trad": "們",
+  "pinyin": "mén",
+  "meaning_en": "plural sign",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "Radical 人 (person) plus phonetic 門 (door, a two-leaved door unlike the one-leaved 户). Clarified by the person radical, it serves as the plural marker for nouns and pronouns referring to people.",
+  "components": "人 (person), 門 (door), 户 (one-leafed door)",
+  "compounds": [
+   {
+    "zh": "你们",
+    "py": "nǐ men",
+    "en": "you (second person plural)"
+   },
+   {
+    "zh": "人们",
+    "py": "rén men",
+    "en": "people; the public"
+   },
+   {
+    "zh": "他们",
+    "py": "tā men",
+    "en": "they; them"
+   },
+   {
+    "zh": "我们",
+    "py": "wǒ men",
+    "en": "we; us"
+   },
+   {
+    "zh": "**Example:** 我们要去看戏。",
+    "py": "Wǒ men yào qù kàn xì.",
+    "en": "We are going to see a show."
+   }
+  ],
+  "example": {
+   "zh": "我们要去看戏。",
+   "py": "Wǒ men yào qù kàn xì.",
+   "en": "We are going to see a show."
+  }
+ },
+ {
+  "id": "b2_p032",
+  "book": 2,
+  "pdfPage": 32,
+  "printedPage": "27",
+  "char": "问",
+  "trad": "問",
+  "pinyin": "wèn",
+  "meaning_en": "ask; enquire; question",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "Enquiries are usually made at the door, the entrance to a house, so a mouth (口) at the door (門) makes a fitting ideograph for ask or enquire. It also means question or interrogate — though doing so officiously is like \"asking the blind man the way\" (问道于盲).",
+  "components": "口 (mouth), 門 (door)",
+  "compounds": [
+   {
+    "zh": "问答",
+    "py": "wèn dá",
+    "en": "questions and answers"
+   },
+   {
+    "zh": "问好",
+    "py": "wèn hǎo",
+    "en": "send one's regards to another person"
+   },
+   {
+    "zh": "问号",
+    "py": "wèn hào",
+    "en": "question mark"
+   },
+   {
+    "zh": "问候",
+    "py": "wèn hòu",
+    "en": "extend greetings to someone"
+   },
+   {
+    "zh": "问世",
+    "py": "wèn shì",
+    "en": "be published; come out"
+   },
+   {
+    "zh": "问题",
+    "py": "wèn tí",
+    "en": "question; problem"
+   },
+   {
+    "zh": "问讯",
+    "py": "wèn xùn",
+    "en": "inquire; ask"
+   },
+   {
+    "zh": "问罪",
+    "py": "wèn zuì",
+    "en": "denounce; condemn"
+   },
+   {
+    "zh": "盘问",
+    "py": "pán wèn",
+    "en": "interrogate; cross-examination"
+   },
+   {
+    "zh": "审问",
+    "py": "shěn wèn",
+    "en": "interrogate"
+   },
+   {
+    "zh": "**Example:** 他问我今年几岁。",
+    "py": "Tā wèn wǒ jīn nián jǐ suì.",
+    "en": "He asked for my age."
+   }
+  ],
+  "example": {
+   "zh": "他问我今年几岁。",
+   "py": "Tā wèn wǒ jīn nián jǐ suì.",
+   "en": "He asked for my age."
+  }
+ },
+ {
+  "id": "b2_p033",
+  "book": 2,
+  "pdfPage": 33,
+  "printedPage": "28",
+  "char": "闻",
+  "trad": "聞",
+  "pinyin": "wén",
+  "meaning_en": "hear; news",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "An ear (耳) placed at the door (門) means \"hear\". By extension it also means \"news\", the ear being the door to knowledge — though not everything heard is reliable, since what the ear hears is not equal to what the eye sees.",
+  "components": "耳 (ear), 門 (door)",
+  "compounds": [
+   {
+    "zh": "闻名",
+    "py": "wén míng",
+    "en": "famous"
+   },
+   {
+    "zh": "闻人",
+    "py": "wén rén",
+    "en": "celebrity"
+   },
+   {
+    "zh": "丑闻",
+    "py": "chǒu wén",
+    "en": "scandal"
+   },
+   {
+    "zh": "新闻",
+    "py": "xīn wén",
+    "en": "news"
+   },
+   {
+    "zh": "要闻",
+    "py": "yào wén",
+    "en": "important news"
+   },
+   {
+    "zh": "听而不闻",
+    "py": "tīng' ér bù wén",
+    "en": "turn deaf ear to"
+   },
+   {
+    "zh": "闻风丧胆",
+    "py": "wén fēng sàng dǎn",
+    "en": "become terror-stricken at the news"
+   },
+   {
+    "zh": "闻所未闻",
+    "py": "wén suǒ wèi wén",
+    "en": "unheard of"
+   },
+   {
+    "zh": "**Example:** 今天的新闻真多！",
+    "py": "Jīn tiān de xīn wén zhēn duō!",
+    "en": "There is so much news today!"
+   }
+  ],
+  "example": {
+   "zh": "今天的新闻真多！",
+   "py": "Jīn tiān de xīn wén zhēn duō!",
+   "en": "There is so much news today!"
+  }
+ },
+ {
+  "id": "b2_p034",
+  "book": 2,
+  "pdfPage": 34,
+  "printedPage": "29",
+  "char": "开",
+  "trad": "開",
+  "pinyin": "kāi",
+  "meaning_en": "open",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "A bar or bolt (一) across the door (門) means \"shut\" (閂); two hands (廾) removing the bar means \"open\" (開). Opening is the easy part — as the proverb says, opening a shop is easy, keeping it open is hard.",
+  "components": "一 (bar, bolt), 門 (door), 閂 (shut), 廾 (two hands)",
+  "compounds": [
+   {
+    "zh": "开办",
+    "py": "kāi bàn",
+    "en": "set up; establish"
+   },
+   {
+    "zh": "开采",
+    "py": "kāi cǎi",
+    "en": "mine; extract"
+   },
+   {
+    "zh": "开除",
+    "py": "kāi chú",
+    "en": "expel"
+   },
+   {
+    "zh": "开刀",
+    "py": "kāi dāo",
+    "en": "perform a surgical operation"
+   },
+   {
+    "zh": "开动",
+    "py": "kāi dòng",
+    "en": "start"
+   },
+   {
+    "zh": "开端",
+    "py": "kāi duān",
+    "en": "beginning"
+   },
+   {
+    "zh": "开幕",
+    "py": "kāi mù",
+    "en": "inaugurate; open"
+   },
+   {
+    "zh": "开始",
+    "py": "kāi shǐ",
+    "en": "start"
+   },
+   {
+    "zh": "开通",
+    "py": "kāi tōng",
+    "en": "liberal; open-minded"
+   },
+   {
+    "zh": "公开",
+    "py": "gōng kāi",
+    "en": "open (adj)"
+   },
+   {
+    "zh": "**Example:** 请你把门打开。",
+    "py": "Qǐng nǐ bǎ mén dǎ kāi.",
+    "en": "Please open the door."
+   }
+  ],
+  "example": {
+   "zh": "请你把门打开。",
+   "py": "Qǐng nǐ bǎ mén dǎ kāi.",
+   "en": "Please open the door."
+  }
+ },
+ {
+  "id": "b2_p035",
+  "book": 2,
+  "pdfPage": 35,
+  "printedPage": "30",
+  "char": "富",
+  "trad": "",
+  "pinyin": "fù",
+  "meaning_en": "rich; abundant",
+  "strokes": 12,
+  "strokes_note": "12",
+  "etymology_en": "A symbol of material prosperity built from 宀 (roof), 高 (high) and 田 (field): under the shelter of his roof a man piles the produce of his field high and amasses wealth. The saying reminds us that riches adorn the house but virtue adorns the person.",
+  "components": "宀 (roof), 高 / 畐 (high), 田 (field)",
+  "compounds": [
+   {
+    "zh": "富丽",
+    "py": "fù lì",
+    "en": "grand; magnificent"
+   },
+   {
+    "zh": "富强",
+    "py": "fù qiáng",
+    "en": "prosperous and strong"
+   },
+   {
+    "zh": "富饶",
+    "py": "fù ráo",
+    "en": "bountiful; fertile"
+   },
+   {
+    "zh": "富庶",
+    "py": "fù shù",
+    "en": "rich and abundant"
+   },
+   {
+    "zh": "富翁",
+    "py": "fù wēng",
+    "en": "wealthy man"
+   },
+   {
+    "zh": "富裕",
+    "py": "fù yù",
+    "en": "wealthy"
+   },
+   {
+    "zh": "富国强民",
+    "py": "fù guó qiáng mín",
+    "en": "to enrich the country and strengthen its people"
+   },
+   {
+    "zh": "富丽堂皇",
+    "py": "fù lì táng huáng",
+    "en": "gorgeous; splendid"
+   },
+   {
+    "zh": "**Example:** 他的家庭很富裕。",
+    "py": "Tā de jiā tíng hěn fù yù.",
+    "en": "His family is very wealthy."
+   }
+  ],
+  "example": {
+   "zh": "他的家庭很富裕。",
+   "py": "Tā de jiā tíng hěn fù yù.",
+   "en": "His family is very wealthy."
+  }
+ },
+ {
+  "id": "b2_p036",
+  "book": 2,
+  "pdfPage": 36,
+  "printedPage": "31",
+  "char": "宝",
+  "trad": "寶",
+  "pinyin": "bǎo",
+  "meaning_en": "precious",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "To the ancients the precious things kept under the roof (宀) were jade (玉/王), earthenware (缶) and cowrie money (贝), giving 寶. Modern man treasures only gems or jade (玉) under his roof, so the form was simplified to 宝 — though in a shop, customers are the real treasures.",
+  "components": "宀 (roof), 玉 / 王 (jade), 缶 (earthenware), 贝 (money cowrie)",
+  "compounds": [
+   {
+    "zh": "宝贝",
+    "py": "bǎo bèi",
+    "en": "treasured object; baby"
+   },
+   {
+    "zh": "宝贵",
+    "py": "bǎo guì",
+    "en": "valuable; precious"
+   },
+   {
+    "zh": "宝剑",
+    "py": "bǎo jiàn",
+    "en": "a double-edged sword"
+   },
+   {
+    "zh": "宝库",
+    "py": "bǎo kù",
+    "en": "treasure-house"
+   },
+   {
+    "zh": "宝石",
+    "py": "bǎo shí",
+    "en": "precious stone; gem"
+   },
+   {
+    "zh": "宝物",
+    "py": "bǎo wù",
+    "en": "treasure"
+   },
+   {
+    "zh": "宝藏",
+    "py": "bǎo zàng",
+    "en": "precious (mineral) deposits"
+   },
+   {
+    "zh": "宝座",
+    "py": "bǎo zuò",
+    "en": "throne"
+   },
+   {
+    "zh": "**Example:** 这颗宝石值一万元。",
+    "py": "Zhè kē bǎo shí zhí yī wàn yuán.",
+    "en": "This gem is worth ten thousand dollars."
+   }
+  ],
+  "example": {
+   "zh": "这颗宝石值一万元。",
+   "py": "Zhè kē bǎo shí zhí yī wàn yuán.",
+   "en": "This gem is worth ten thousand dollars."
+  }
+ },
+ {
+  "id": "b2_p037",
+  "book": 2,
+  "pdfPage": 37,
+  "printedPage": "32",
+  "char": "害",
+  "trad": "",
+  "pinyin": "hài",
+  "meaning_en": "harm; injure",
+  "strokes": 10,
+  "strokes_note": "10",
+  "etymology_en": "丰 is a stick (丨) marred by notches (三); the mouth (口) suggests harm done by slander; the roof (宀) shows injury done under cover, i.e. secretly. Together they make \"harm\", with the reminder that he who harms others harms himself (害人反害己).",
+  "components": "丰 (notched stick), 丨 (stick), 三 (notches), 口 (mouth), 宀 (roof)",
+  "compounds": [
+   {
+    "zh": "害虫",
+    "py": "hài chóng",
+    "en": "harmful insect"
+   },
+   {
+    "zh": "害处",
+    "py": "hài chù",
+    "en": "harm"
+   },
+   {
+    "zh": "害怕",
+    "py": "hài pà",
+    "en": "afraid"
+   },
+   {
+    "zh": "害臊",
+    "py": "hài sào",
+    "en": "feel ashamed"
+   },
+   {
+    "zh": "害羞",
+    "py": "hài xiū",
+    "en": "bashful; shy"
+   },
+   {
+    "zh": "除害",
+    "py": "chú hài",
+    "en": "eliminate evil"
+   },
+   {
+    "zh": "利害",
+    "py": "lì hài",
+    "en": "terrible; formidable"
+   },
+   {
+    "zh": "灾害",
+    "py": "zāi hài",
+    "en": "calamity; disaster"
+   },
+   {
+    "zh": "害人虫",
+    "py": "hài rén chóng",
+    "en": "an evil creature; pest; vermin"
+   },
+   {
+    "zh": "害群之马",
+    "py": "hài qún zhī mǎ",
+    "en": "one who brings disgrace to his group – black sheep"
+   },
+   {
+    "zh": "**Example:** 老鼠害人不浅。",
+    "py": "Lǎo shǔ hài rén bù qiǎn.",
+    "en": "Mice do people great harm."
+   }
+  ],
+  "example": {
+   "zh": "老鼠害人不浅。",
+   "py": "Lǎo shǔ hài rén bù qiǎn.",
+   "en": "Mice do people great harm."
+  }
+ },
+ {
+  "id": "b2_p038",
+  "book": 2,
+  "pdfPage": 38,
+  "printedPage": "33",
+  "char": "定",
+  "trad": "",
+  "pinyin": "dìng",
+  "meaning_en": "fix; decide; certain",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "Roof (宀) over order (正 / 疋): peace and order under the roof, giving the sense of fixed, certain or decided. Order at home precedes order under heaven — though, as the proverb says, man plans and Heaven decides.",
+  "components": "宀 (roof), 正 / 疋 (order)",
+  "compounds": [
+   {
+    "zh": "定单",
+    "py": "dìng dān",
+    "en": "order form"
+   },
+   {
+    "zh": "定购",
+    "py": "dìng gòu",
+    "en": "order"
+   },
+   {
+    "zh": "定婚",
+    "py": "dìng hūn",
+    "en": "be engaged"
+   },
+   {
+    "zh": "定价",
+    "py": "dìng jià",
+    "en": "fixed price"
+   },
+   {
+    "zh": "定居",
+    "py": "dìng jū",
+    "en": "settle down"
+   },
+   {
+    "zh": "定理",
+    "py": "dìng lǐ",
+    "en": "theorem"
+   },
+   {
+    "zh": "否定",
+    "py": "fǒu dìng",
+    "en": "deny; negative"
+   },
+   {
+    "zh": "决定",
+    "py": "jué dìng",
+    "en": "decide"
+   },
+   {
+    "zh": "肯定",
+    "py": "kěn dìng",
+    "en": "positive; confirm"
+   },
+   {
+    "zh": "一定",
+    "py": "yī dìng",
+    "en": "surely"
+   },
+   {
+    "zh": "**Example:** 我定购了一辆新车。",
+    "py": "Wǒ dìng gòu le yī liàng xīn chē.",
+    "en": "I have ordered a new car."
+   }
+  ],
+  "example": {
+   "zh": "我定购了一辆新车。",
+   "py": "Wǒ dìng gòu le yī liàng xīn chē.",
+   "en": "I have ordered a new car."
+  }
+ },
+ {
+  "id": "b2_p039",
+  "book": 2,
+  "pdfPage": 39,
+  "printedPage": "34",
+  "char": "完",
+  "trad": "",
+  "pinyin": "wán",
+  "meaning_en": "finish; complete",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "Roof (宀) placed over head (元). 元 is what sits upon (上 or 二) a person (人 or 儿), i.e. the head, origin or principle. Putting the roof on over the head finishes the building, hence \"the end\".",
+  "components": "宀 (roof), 元 (head, origin), 上 / 二 (upon), 人 / 儿 (person)",
+  "compounds": [
+   {
+    "zh": "完备",
+    "py": "wán bèi",
+    "en": "complete"
+   },
+   {
+    "zh": "完毕",
+    "py": "wán bì",
+    "en": "finish; complete"
+   },
+   {
+    "zh": "完成",
+    "py": "wán chéng",
+    "en": "accomplish; complete"
+   },
+   {
+    "zh": "完稿",
+    "py": "wán gǎo",
+    "en": "complete the manuscript"
+   },
+   {
+    "zh": "完结",
+    "py": "wán jié",
+    "en": "end; be over; finish"
+   },
+   {
+    "zh": "完满",
+    "py": "wán mǎn",
+    "en": "satisfactory; successful"
+   },
+   {
+    "zh": "完美",
+    "py": "wán měi",
+    "en": "perfect, flawless"
+   },
+   {
+    "zh": "完全",
+    "py": "wán quán",
+    "en": "whole; complete"
+   },
+   {
+    "zh": "完善",
+    "py": "wán shàn",
+    "en": "perfect"
+   },
+   {
+    "zh": "完整",
+    "py": "wán zhěng",
+    "en": "complete; intact"
+   },
+   {
+    "zh": "**Example:** 我的信笺用完了。",
+    "py": "Wǒ de xìng jiān yòng wán le.",
+    "en": "My letter-heads have been used up."
+   }
+  ],
+  "example": {
+   "zh": "我的信笺用完了。",
+   "py": "Wǒ de xìng jiān yòng wán le.",
+   "en": "My letter-heads have been used up."
+  }
+ },
+ {
+  "id": "b2_p040",
+  "book": 2,
+  "pdfPage": 40,
+  "printedPage": "35",
+  "char": "刀",
+  "trad": "",
+  "pinyin": "dāo",
+  "meaning_en": "knife",
+  "strokes": 2,
+  "strokes_note": "2",
+  "etymology_en": "The radical is a pictograph of a knife or sword. Used for justice it protects the innocent, but used irresponsibly it is double-edged; a sharp blade is likened to someone with too much power, since a knife that is too sharp easily cuts the fingers.",
+  "components": "刀 (knife/sword pictograph)",
+  "compounds": [
+   {
+    "zh": "刀背",
+    "py": "dāo bèi",
+    "en": "the back of a knife blade"
+   },
+   {
+    "zh": "刀叉",
+    "py": "dāo chā",
+    "en": "knife and fork"
+   },
+   {
+    "zh": "刀锋",
+    "py": "dāo fēng",
+    "en": "the point or edge of a knife"
+   },
+   {
+    "zh": "刀架",
+    "py": "dāo jià",
+    "en": "tool carrier"
+   },
+   {
+    "zh": "刀具",
+    "py": "dāo jù",
+    "en": "cutting tool; tool"
+   },
+   {
+    "zh": "刀片",
+    "py": "dāo piàn",
+    "en": "razor blade"
+   },
+   {
+    "zh": "刀枪",
+    "py": "dāo qiāng",
+    "en": "sword and spear; weapons"
+   },
+   {
+    "zh": "刀鞘",
+    "py": "dāo qiào",
+    "en": "sheath; scabbard"
+   },
+   {
+    "zh": "刀子",
+    "py": "dāo zi",
+    "en": "small knife; pocketknife"
+   },
+   {
+    "zh": "刀俎",
+    "py": "dāo zǔ",
+    "en": "butcher's knife and chopping block"
+   },
+   {
+    "zh": "**Example:** 我们用刀叉来吃牛扒。",
+    "py": "Wǒ men yòng dāo chā lái chī niú pá.",
+    "en": "We ate the steak with knife and fork."
+   }
+  ],
+  "example": {
+   "zh": "我们用刀叉来吃牛扒。",
+   "py": "Wǒ men yòng dāo chā lái chī niú pá.",
+   "en": "We ate the steak with knife and fork."
+  }
+ },
+ {
+  "id": "b2_p041",
+  "book": 2,
+  "pdfPage": 41,
+  "printedPage": "36",
+  "char": "分",
+  "trad": "",
+  "pinyin": "fēn",
+  "meaning_en": "divide; separate",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "八 (divide) is clarified by the radical 刀 (knife) to reinforce the idea of dividing — like cutting something apart with a knife. 分 also names any small division or part, such as a minute, a mark or a cent.",
+  "components": "八 (divide), 刀 (knife)",
+  "compounds": [
+   {
+    "zh": "分别",
+    "py": "fēn bié",
+    "en": "differentiate"
+   },
+   {
+    "zh": "分布",
+    "py": "fēn bù",
+    "en": "be distributed"
+   },
+   {
+    "zh": "分担",
+    "py": "fēn dān",
+    "en": "share responsibility"
+   },
+   {
+    "zh": "分界",
+    "py": "fēn jiè",
+    "en": "boundary"
+   },
+   {
+    "zh": "分居",
+    "py": "fēn jū",
+    "en": "live apart"
+   },
+   {
+    "zh": "分开",
+    "py": "fēn kāi",
+    "en": "separate; part"
+   },
+   {
+    "zh": "分类",
+    "py": "fēn lèi",
+    "en": "classify"
+   },
+   {
+    "zh": "分裂",
+    "py": "fēn liè",
+    "en": "split; break up"
+   },
+   {
+    "zh": "分配",
+    "py": "fēn pèi",
+    "en": "distribute; allot"
+   },
+   {
+    "zh": "分期",
+    "py": "fēn qī",
+    "en": "by stages"
+   },
+   {
+    "zh": "分析",
+    "py": "fēn xī",
+    "en": "analyse"
+   },
+   {
+    "zh": "分类广告",
+    "py": "fēn lèi guǎng gào",
+    "en": "classified advertisements"
+   },
+   {
+    "zh": "**Example:** 我要登一则分类广告。",
+    "py": "Wǒ yào dēng yì zé fēn lèi guǎng gào.",
+    "en": "I want to place a classified advertisement."
+   }
+  ],
+  "example": {
+   "zh": "我要登一则分类广告。",
+   "py": "Wǒ yào dēng yì zé fēn lèi guǎng gào.",
+   "en": "I want to place a classified advertisement."
+  }
+ },
+ {
+  "id": "b2_p042",
+  "book": 2,
+  "pdfPage": 42,
+  "printedPage": "37",
+  "char": "利",
+  "trad": "",
+  "pinyin": "lì",
+  "meaning_en": "benefit; gain",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "Applying the sickle (刂, a variant of 刀) to grain (禾) suggests reaping the harvest, i.e. profit, benefit or interest. Often when two parties quarrel a third reaps the harvest — when the oyster and heron fight, the fisherman benefits (鹬蚌相争，渔人得利).",
+  "components": "刂 / 刀 (knife, sickle), 禾 (grain)",
+  "compounds": [
+   {
+    "zh": "利弊",
+    "py": "lì bì",
+    "en": "pros and cons"
+   },
+   {
+    "zh": "利害",
+    "py": "lì hài",
+    "en": "terrible; formidable"
+   },
+   {
+    "zh": "利率",
+    "py": "lì lǜ",
+    "en": "rate of interest"
+   },
+   {
+    "zh": "利润",
+    "py": "lì rùn",
+    "en": "profit"
+   },
+   {
+    "zh": "利息",
+    "py": "lì xī",
+    "en": "interest"
+   },
+   {
+    "zh": "利益",
+    "py": "lì yì",
+    "en": "interest; benefits"
+   },
+   {
+    "zh": "利用",
+    "py": "lì yòng",
+    "en": "utilise; make use of"
+   },
+   {
+    "zh": "利爪",
+    "py": "lì zhǎo",
+    "en": "sharp claws"
+   },
+   {
+    "zh": "**Example:** 这家银行的利率很高。",
+    "py": "Zhè jiā yín háng de lì lǜ hěn gāo.",
+    "en": "The interest rate of this bank is very high."
+   }
+  ],
+  "example": {
+   "zh": "这家银行的利率很高。",
+   "py": "Zhè jiā yín háng de lì lǜ hěn gāo.",
+   "en": "The interest rate of this bank is very high."
+  }
+ },
+ {
+  "id": "b2_p043",
+  "book": 2,
+  "pdfPage": 43,
+  "printedPage": "38",
+  "char": "别",
+  "trad": "",
+  "pinyin": "bié",
+  "meaning_en": "separate; depart",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "The primitive form joined a pictograph of a bone (冎, later conventionalised to 另) with a knife (刂). The knife separating flesh from bone gives the senses separate, depart or differ.",
+  "components": "冎 (bone pictograph), 另 (bone, conventionalised), 刂 (knife)",
+  "compounds": [
+   {
+    "zh": "别号",
+    "py": "bié hào",
+    "en": "alias"
+   },
+   {
+    "zh": "别离",
+    "py": "bié lí",
+    "en": "leave"
+   },
+   {
+    "zh": "别名",
+    "py": "bié míng",
+    "en": "another name"
+   },
+   {
+    "zh": "别人",
+    "py": "bié rén",
+    "en": "other people"
+   },
+   {
+    "zh": "别墅",
+    "py": "bié shù",
+    "en": "villa"
+   },
+   {
+    "zh": "别针",
+    "py": "bié zhēn",
+    "en": "safety pin; pin; brooch"
+   },
+   {
+    "zh": "别致",
+    "py": "bié zhì",
+    "en": "unique"
+   },
+   {
+    "zh": "别字",
+    "py": "bié zì",
+    "en": "wrongly written words"
+   },
+   {
+    "zh": "别出心裁",
+    "py": "bié chū xīn cái",
+    "en": "try to be different"
+   },
+   {
+    "zh": "别具一格",
+    "py": "bié jù yī gé",
+    "en": "having a unique style"
+   },
+   {
+    "zh": "**Example:** 他常常写别字。",
+    "py": "Tā cháng cháng xiě bié zì.",
+    "en": "He always writes the wrong words."
+   }
+  ],
+  "example": {
+   "zh": "他常常写别字。",
+   "py": "Tā cháng cháng xiě bié zì.",
+   "en": "He always writes the wrong words."
+  }
+ },
+ {
+  "id": "b2_p044",
+  "book": 2,
+  "pdfPage": 44,
+  "printedPage": "39",
+  "char": "弓",
+  "trad": "",
+  "pinyin": "gōng",
+  "meaning_en": "bow",
+  "strokes": 3,
+  "strokes_note": "3",
+  "etymology_en": "A radical picturing a Chinese bow; the ancient form showed it bent or vibrating. Drawing the string (丨) of the bow (弓) gives 引, to pull, guide or introduce. Though a lethal weapon for offence and defence, the proverb advises drawing the bow but not shooting.",
+  "components": "弓 (bow pictograph), 丨 (string), 引 (pull, guide)",
+  "compounds": [
+   {
+    "zh": "弓箭",
+    "py": "gōng jiàn",
+    "en": "bow and arrow"
+   },
+   {
+    "zh": "弓弦",
+    "py": "gōng xián",
+    "en": "bowstring"
+   },
+   {
+    "zh": "弓形",
+    "py": "gōng xíng",
+    "en": "arch-shaped"
+   },
+   {
+    "zh": "**Example:** 这把弓被他折断了。",
+    "py": "Zhè bǎ gōng bèi tā zhé duàn le.",
+    "en": "This bow was broken by him."
+   }
+  ],
+  "example": {
+   "zh": "这把弓被他折断了。",
+   "py": "Zhè bǎ gōng bèi tā zhé duàn le.",
+   "en": "This bow was broken by him."
+  }
+ },
+ {
+  "id": "b2_p045",
+  "book": 2,
+  "pdfPage": 45,
+  "printedPage": "40",
+  "char": "弗",
+  "trad": "",
+  "pinyin": "fú",
+  "meaning_en": "not; no",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "Both pictographic and ideographic: two divergent rods tied together with a coil of rope (弓) so that their forces cancel out, suggesting opposition or negation — hence \"not\".",
+  "components": "丿丨 (two divergent rods), 弓 (coil of rope)",
+  "compounds": [
+   {
+    "zh": "自愧弗如",
+    "py": "zì kuèi fú rú",
+    "en": "feel ashamed of one's inferiority"
+   },
+   {
+    "zh": "**Example:** 他只读到小学三年级，因此常常自愧弗如。",
+    "py": "Tā zhǐ dú dào xiǎo xué sān nián jí, yīn cǐ cháng cháng zì kuèi fú rú.",
+    "en": "He had only three years of primary education, so he often has a sense of inferiority."
+   }
+  ],
+  "example": {
+   "zh": "他只读到小学三年级，因此常常自愧弗如。",
+   "py": "Tā zhǐ dú dào xiǎo xué sān nián jí, yīn cǐ cháng cháng zì kuèi fú rú.",
+   "en": "He had only three years of primary education, so he often has a sense of inferiority."
+  }
+ },
+ {
+  "id": "b2_p046",
+  "book": 2,
+  "pdfPage": 46,
+  "printedPage": "41",
+  "char": "费",
+  "trad": "費",
+  "pinyin": "fèi",
+  "meaning_en": "expenses; squander",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "The phonetic 弗 (two rods bent in opposite directions and bound together) means \"not\"; 贝 is a cowrie shell once used as money. 弗 over 贝 therefore means under-valuing money, by inference to waste or squander.",
+  "components": "弗 (not), 贝 (cowrie shell, money)",
+  "compounds": [
+   {
+    "zh": "费解",
+    "py": "fèi jiě",
+    "en": "obscure; hard to understand"
+   },
+   {
+    "zh": "费力",
+    "py": "fèi lì",
+    "en": "strenuous"
+   },
+   {
+    "zh": "费时",
+    "py": "fèi shí",
+    "en": "time-consuming"
+   },
+   {
+    "zh": "费用",
+    "py": "fèi yòng",
+    "en": "expenses"
+   },
+   {
+    "zh": "会费",
+    "py": "huì fèi",
+    "en": "membership dues"
+   },
+   {
+    "zh": "浪费",
+    "py": "làng fèi",
+    "en": "waste; squander"
+   },
+   {
+    "zh": "免费",
+    "py": "miǎn fèi",
+    "en": "free of charge"
+   },
+   {
+    "zh": "学费",
+    "py": "xué fèi",
+    "en": "school fees"
+   },
+   {
+    "zh": "生活费",
+    "py": "shēng huó fèi",
+    "en": "living expenses"
+   },
+   {
+    "zh": "水电费",
+    "py": "shuǐ diàn fèi",
+    "en": "charges for water and electricity"
+   },
+   {
+    "zh": "**Example:** 今天我们要交学费。",
+    "py": "Jīn tiān wǒ men yào jiāo xué fèi.",
+    "en": "We must pay school fees today."
+   }
+  ],
+  "example": {
+   "zh": "今天我们要交学费。",
+   "py": "Jīn tiān wǒ men yào jiāo xué fèi.",
+   "en": "We must pay school fees today."
+  }
+ },
+ {
+  "id": "b2_p047",
+  "book": 2,
+  "pdfPage": 47,
+  "printedPage": "42",
+  "char": "剃",
+  "trad": "",
+  "pinyin": "tì",
+  "meaning_en": "shave",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "Combines 弟 (younger brother) with 刂 (knife or razor). The phonetic 弟 pictures a thread wound round a spindle and by extension a succession of younger brothers; the thread unwinding from the spindle suggests growing hair, and adding the razor gives \"shave\" — younger brother plus razor can mean a close shave.",
+  "components": "弟 (younger brother; thread round a spindle), 刂 (knife, razor)",
+  "compounds": [
+   {
+    "zh": "剃刀",
+    "py": "tì dāo",
+    "en": "razor"
+   },
+   {
+    "zh": "剃度",
+    "py": "tì dù",
+    "en": "tonsure"
+   },
+   {
+    "zh": "剃头",
+    "py": "tì tóu",
+    "en": "haircutting"
+   },
+   {
+    "zh": "**Example:** 他用剃刀剃头。",
+    "py": "Tā yòng tì dāo tì tóu.",
+    "en": "He uses the razor to shave his head."
+   }
+  ],
+  "example": {
+   "zh": "他用剃刀剃头。",
+   "py": "Tā yòng tì dāo tì tóu.",
+   "en": "He uses the razor to shave his head."
+  }
+ },
+ {
+  "id": "b2_p048",
+  "book": 2,
+  "pdfPage": 48,
+  "printedPage": "43",
+  "char": "矢",
+  "trad": "",
+  "pinyin": "shǐ",
+  "meaning_en": "arrow",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "The arrow radical in its original form closely resembled an arrow with full tip and feathers; it was later modified and finally stylised into 矢. The saying about insidious enemies notes that a spear in the open is easy to dodge but an arrow shot from hiding is hard to avoid (明枪易挡，暗箭难防).",
+  "components": "矢 (arrow pictograph)",
+  "compounds": [
+   {
+    "zh": "矢量",
+    "py": "shǐ liàng",
+    "en": "vector"
+   },
+   {
+    "zh": "飞矢",
+    "py": "fēi shǐ",
+    "en": "flying arrow"
+   },
+   {
+    "zh": "风矢",
+    "py": "fēng shǐ",
+    "en": "wind vector"
+   },
+   {
+    "zh": "矢口否认",
+    "py": "shǐ kǒu fǒu rèn",
+    "en": "flatly deny"
+   },
+   {
+    "zh": "无的放矢",
+    "py": "wú dì fàng shǐ",
+    "en": "shoot at random – not to the point"
+   },
+   {
+    "zh": "**Example:** 他的批评有如无的放矢。",
+    "py": "Tā de pī píng yǒu rú wú dì fàng shǐ.",
+    "en": "His criticism is like random shooting."
+   }
+  ],
+  "example": {
+   "zh": "他的批评有如无的放矢。",
+   "py": "Tā de pī píng yǒu rú wú dì fàng shǐ.",
+   "en": "His criticism is like random shooting."
+  }
+ },
+ {
+  "id": "b2_p049",
+  "book": 2,
+  "pdfPage": 49,
+  "printedPage": "44",
+  "char": "知",
+  "trad": "",
+  "pinyin": "zhī",
+  "meaning_en": "know",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "The arrow radical 矢 stands for swiftness; combined with 口 (mouth) it means knowledge — possessed by one who can give his word or opinion with an arrow's precision and speed. The proverb adds that those who know much talk little and those who know little talk much (知者不言，言者不知).",
+  "components": "矢 (arrow, swiftness), 口 (mouth)",
+  "compounds": [
+   {
+    "zh": "知道",
+    "py": "zhī dào",
+    "en": "know"
+   },
+   {
+    "zh": "知底",
+    "py": "zhī dǐ",
+    "en": "know the inside story"
+   },
+   {
+    "zh": "知己",
+    "py": "zhī jǐ",
+    "en": "bosom friend"
+   },
+   {
+    "zh": "知交",
+    "py": "zhī jiāo",
+    "en": "bosom friend"
+   },
+   {
+    "zh": "知觉",
+    "py": "zhī jué",
+    "en": "consciousness"
+   },
+   {
+    "zh": "知名",
+    "py": "zhī míng",
+    "en": "well-known"
+   },
+   {
+    "zh": "知识",
+    "py": "zhī shi",
+    "en": "knowledge"
+   },
+   {
+    "zh": "知难而退",
+    "py": "zhī nán ér tuì",
+    "en": "shrink back from difficulties"
+   },
+   {
+    "zh": "知情达理 (或 通情达理)",
+    "py": "zhī qíng dá lǐ (or tōng qíng dá lǐ)",
+    "en": "sensible"
+   },
+   {
+    "zh": "知识分子",
+    "py": "zhī shi fèn zǐ",
+    "en": "an intellectual"
+   },
+   {
+    "zh": "**Example:** 我不知道她已经结婚了。",
+    "py": "Wǒ bù zhī dào tā yǐ jīng jié hūn le.",
+    "en": "I didn't know that she is married."
+   }
+  ],
+  "example": {
+   "zh": "我不知道她已经结婚了。",
+   "py": "Wǒ bù zhī dào tā yǐ jīng jié hūn le.",
+   "en": "I didn't know that she is married."
+  }
+ },
+ {
+  "id": "b2_p050",
+  "book": 2,
+  "pdfPage": 50,
+  "printedPage": "45",
+  "char": "酒",
+  "trad": "",
+  "pinyin": "jiǔ",
+  "meaning_en": "liquor; wine; spirit",
+  "strokes": 10,
+  "strokes_note": "10",
+  "etymology_en": "酉 is a pictograph of an amphora used for distilling; adding the liquid radical (氵) shows the jar filled with liquor. Wine is as exhilarating and stimulating as knowledge, but intoxicating — so the proverb says to take wine in small doses and knowledge in large.",
+  "components": "酉 (amphora, distilling jar), 氵 (liquid radical)",
+  "compounds": [
+   {
+    "zh": "酒吧",
+    "py": "jiǔ bā",
+    "en": "bar"
+   },
+   {
+    "zh": "酒菜",
+    "py": "jiǔ cài",
+    "en": "food and liquor"
+   },
+   {
+    "zh": "酒店",
+    "py": "jiǔ diàn",
+    "en": "hotel; wineshop"
+   },
+   {
+    "zh": "酒会",
+    "py": "jiǔ huì",
+    "en": "banquet"
+   },
+   {
+    "zh": "酒家",
+    "py": "jiǔ jiā",
+    "en": "restaurant"
+   },
+   {
+    "zh": "酒窖",
+    "py": "jiǔ jiào",
+    "en": "wine cellar"
+   },
+   {
+    "zh": "酒精",
+    "py": "jiǔ jīng",
+    "en": "alcohol; ethyl alcohol"
+   },
+   {
+    "zh": "酒量",
+    "py": "jiǔ liàng",
+    "en": "capacity for liquor"
+   },
+   {
+    "zh": "酒徒",
+    "py": "jiǔ tú",
+    "en": "wine bibber"
+   },
+   {
+    "zh": "酒窝",
+    "py": "jiǔ wō",
+    "en": "dimple"
+   },
+   {
+    "zh": "酒意",
+    "py": "jiǔ yì",
+    "en": "tipsy"
+   },
+   {
+    "zh": "酒肉朋友",
+    "py": "jiǔ ròu péng yǒu",
+    "en": "fair-weather friends"
+   },
+   {
+    "zh": "**Example:** 他常常去酒吧。",
+    "py": "Tā cháng cháng qù jiǔ bā.",
+    "en": "He goes to the bars very often."
+   }
+  ],
+  "example": {
+   "zh": "他常常去酒吧。",
+   "py": "Tā cháng cháng qù jiǔ bā.",
+   "en": "He goes to the bars very often."
+  }
+ },
+ {
+  "id": "b2_p051",
+  "book": 2,
+  "pdfPage": 51,
+  "printedPage": "46",
+  "char": "醉",
+  "trad": "",
+  "pinyin": "zuì",
+  "meaning_en": "drunk",
+  "strokes": 15,
+  "strokes_note": "15",
+  "etymology_en": "Combines the liquor container 酉 with the phonetic 卒, a soldier. Since soldiers do not last long, 卒 also means \"to come to an end\"; drinking liquor (酉) to the limit (卒) is to be drunk. The proverb suggests that to stop drinking, look at a drunken man while sober.",
+  "components": "酉 (liquor container), 卒 (soldier; come to an end)",
+  "compounds": [
+   {
+    "zh": "醉鬼",
+    "py": "zuì guǐ",
+    "en": "drunkard"
+   },
+   {
+    "zh": "醉汉",
+    "py": "zuì hàn",
+    "en": "drunkard"
+   },
+   {
+    "zh": "醉态",
+    "py": "zuì tài",
+    "en": "the state of being drunk; drunkenness"
+   },
+   {
+    "zh": "醉心",
+    "py": "zuì xīn",
+    "en": "be bent on; engrossed in"
+   },
+   {
+    "zh": "醉眼",
+    "py": "zuì yǎn",
+    "en": "eyes showing the effects of drink"
+   },
+   {
+    "zh": "醉意",
+    "py": "zuì yì",
+    "en": "signs or feeling of becoming drunk"
+   },
+   {
+    "zh": "醉醺醺",
+    "py": "zuì xūn xūn",
+    "en": "drunk; tipsy"
+   },
+   {
+    "zh": "醉生梦死",
+    "py": "zuì shēng mèng sǐ",
+    "en": "lead a befuddled life"
+   },
+   {
+    "zh": "**Example:** 他喝醉了。",
+    "py": "Tā hē zuì le.",
+    "en": "He is drunk."
+   }
+  ],
+  "example": {
+   "zh": "他喝醉了。",
+   "py": "Tā hē zuì le.",
+   "en": "He is drunk."
+  }
+ },
+ {
+  "id": "b2_p052",
+  "book": 2,
+  "pdfPage": 52,
+  "printedPage": "47",
+  "char": "医",
+  "trad": "醫",
+  "pinyin": "yī",
+  "meaning_en": "cure; heal",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "Ancient man blamed sickness on evil influences, so healing (醫) was pictured as drawing arrows from the quiver (医) to shoot (殳) at the demon of disease, with wine (酉) as an indispensable elixir. The modern form keeps only the quiver, 医; still, a wise doctor never treats himself.",
+  "components": "医 (quiver with arrow), 殳 (shoot, strike), 酉 (wine)",
+  "compounds": [
+   {
+    "zh": "医科",
+    "py": "yī kē",
+    "en": "medicine (a subject)"
+   },
+   {
+    "zh": "医疗",
+    "py": "yī liáo",
+    "en": "medical treatment"
+   },
+   {
+    "zh": "医生; 医师",
+    "py": "yī shēng; yī shī",
+    "en": "doctor"
+   },
+   {
+    "zh": "医术",
+    "py": "yī shù",
+    "en": "medical skill"
+   },
+   {
+    "zh": "医药",
+    "py": "yī yào",
+    "en": "medicine"
+   },
+   {
+    "zh": "医院",
+    "py": "yī yuàn",
+    "en": "hospital"
+   },
+   {
+    "zh": "医治",
+    "py": "yī zhì",
+    "en": "cure; treat"
+   },
+   {
+    "zh": "军医",
+    "py": "jūn yī",
+    "en": "medical officer (in the army)"
+   },
+   {
+    "zh": "牙医",
+    "py": "yá yī",
+    "en": "dental surgeon"
+   },
+   {
+    "zh": "外科医生",
+    "py": "wài kē yī shēng",
+    "en": "surgeon"
+   },
+   {
+    "zh": "专科医生",
+    "py": "zhuān kē yī shēng",
+    "en": "specialist doctor"
+   },
+   {
+    "zh": "新加坡中央医院",
+    "py": "Xīn Jiā Pō Zhōng Yāng Yī Yuàn",
+    "en": "Singapore General Hospital"
+   },
+   {
+    "zh": "**Example:** 这位医生很出名。",
+    "py": "Zhè wèi yī shēng hěn chū míng.",
+    "en": "This doctor is very famous."
+   }
+  ],
+  "example": {
+   "zh": "这位医生很出名。",
+   "py": "Zhè wèi yī shēng hěn chū míng.",
+   "en": "This doctor is very famous."
+  }
+ },
+ {
+  "id": "b2_p053",
+  "book": 2,
+  "pdfPage": 53,
+  "printedPage": "48",
+  "char": "丑",
+  "trad": "醜",
+  "pinyin": "chǒu",
+  "meaning_en": "shameful; ugly",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "Two kinds of \"spirits\" were merged to form the character for shame and ugliness: liquor (酉) from a wine jar and an evil spirit (鬼) from the invisible realm. The result, 醜, is a hideous drunken devil representing ugliness — now hidden under the simplified form 丑, a clown.",
+  "components": "酉 (spirit, liquor, wine jar), 鬼 (evil spirit, devil), 丑 (clown)",
+  "compounds": [
+   {
+    "zh": "丑恶",
+    "py": "chǒu' è",
+    "en": "ugly; repulsive"
+   },
+   {
+    "zh": "丑化",
+    "py": "chǒu huà",
+    "en": "smear; defame"
+   },
+   {
+    "zh": "丑角",
+    "py": "chǒu jué",
+    "en": "clown"
+   },
+   {
+    "zh": "丑陋",
+    "py": "chǒu lòu",
+    "en": "ugly"
+   },
+   {
+    "zh": "丑事; 丑闻",
+    "py": "chǒu shì; chǒu wén",
+    "en": "scandal"
+   },
+   {
+    "zh": "丑态",
+    "py": "chǒu tài",
+    "en": "ugly performance"
+   },
+   {
+    "zh": "出丑",
+    "py": "chū chǒu",
+    "en": "make a fool of oneself"
+   },
+   {
+    "zh": "小丑",
+    "py": "xiǎo chǒu",
+    "en": "clown"
+   },
+   {
+    "zh": "丑八怪",
+    "py": "chǒu bā guài",
+    "en": "a very ugly person"
+   },
+   {
+    "zh": "**Example:** 家丑不可外扬。",
+    "py": "Jiā chǒu bù kě wài yáng.",
+    "en": "Don't wash your dirty linen in public."
+   }
+  ],
+  "example": {
+   "zh": "家丑不可外扬。",
+   "py": "Jiā chǒu bù kě wài yáng.",
+   "en": "Don't wash your dirty linen in public."
+  }
+ },
+ {
+  "id": "b2_p054",
+  "book": 2,
+  "pdfPage": 54,
+  "printedPage": "49",
+  "char": "狗",
+  "trad": "",
+  "pinyin": "gǒu",
+  "meaning_en": "dog",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "The dog radical 犭(犬) is combined with the phonetic 句, which means a sentence of words and so hints at barking, the dog's distinguishing trait. The proverb advises finding out who the owner is before beating a dog.",
+  "components": "犭/犬 (dog), 句 (sentence; phonetic)",
+  "compounds": [
+   {
+    "zh": "狗熊",
+    "py": "gǒu xióng",
+    "en": "black bear"
+   },
+   {
+    "zh": "海狗",
+    "py": "hǎi gǒu",
+    "en": "fur seal; ursine seal"
+   },
+   {
+    "zh": "狗腿子",
+    "py": "gǒu tuǐ·zi",
+    "en": "hired thug; lackey; henchman"
+   },
+   {
+    "zh": "狗胆包天",
+    "py": "gǒu dǎn bāo tiān",
+    "en": "monstrous audacity"
+   },
+   {
+    "zh": "狗眼看人低",
+    "py": "gǒu yǎn kàn rén dī",
+    "en": "snobbish"
+   },
+   {
+    "zh": "狗咬吕洞宾",
+    "py": "gǒu yǎo Lǚ Dòng Bīn",
+    "en": "mistake a good man for a bad one"
+   },
+   {
+    "zh": "**Example:** 我家有一条小狗。",
+    "py": "Wǒ jiā yǒu yī tiáo xiǎo gǒu.",
+    "en": "I have a puppy at home."
+   }
+  ],
+  "example": {
+   "zh": "我家有一条小狗。",
+   "py": "Wǒ jiā yǒu yī tiáo xiǎo gǒu.",
+   "en": "I have a puppy at home."
+  }
+ },
+ {
+  "id": "b2_p055",
+  "book": 2,
+  "pdfPage": 55,
+  "printedPage": "50",
+  "char": "猴",
+  "trad": "",
+  "pinyin": "hóu",
+  "meaning_en": "monkey",
+  "strokes": 12,
+  "strokes_note": "12",
+  "etymology_en": "In ancient times archery skill selected officials; a man (亻) shooting an arrow (矢) precisely at a target (厂 or 彐) stood for uprightness, giving 侯 \"nobleman/prince\". Adding the animal radical 犭 yields \"prince among animals\", the monkey. The cartoon features the Monkey King of \"Journey to the West\".",
+  "components": "亻(man), 矢 (arrow), 厂/彐 (target), 侯 (nobleman), 犭(animal radical)",
+  "compounds": [
+   {
+    "zh": "猴戏",
+    "py": "hóu xì",
+    "en": "monkey show"
+   },
+   {
+    "zh": "猴子",
+    "py": "hóu·zi",
+    "en": "monkey"
+   },
+   {
+    "zh": "**Example:** 今年是猴年。",
+    "py": "Jīn nián shì hóu nián.",
+    "en": "This is the year of the monkey."
+   }
+  ],
+  "example": {
+   "zh": "今年是猴年。",
+   "py": "Jīn nián shì hóu nián.",
+   "en": "This is the year of the monkey."
+  }
+ },
+ {
+  "id": "b2_p056",
+  "book": 2,
+  "pdfPage": 56,
+  "printedPage": "51",
+  "char": "吠",
+  "trad": "",
+  "pinyin": "fèi",
+  "meaning_en": "bark",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "Mouth 口 plus dog 犬 shows what a dog does when it barks. The proverb notes that one dog barks at something and a hundred bark at the sound.",
+  "components": "口 (mouth), 犬 (dog)",
+  "compounds": [
+   {
+    "zh": "狗吠",
+    "py": "gǒu fèi",
+    "en": "bark of dogs"
+   },
+   {
+    "zh": "吠形吠声",
+    "py": "fèi xíng fèi shēng",
+    "en": "to slavishly echo others — when one dog barks at a shadow, all the others join in"
+   },
+   {
+    "zh": "**Example:** 这只狗的吠声很大。",
+    "py": "Zhè zhī gǒu·de fèi shēng hěn dà.",
+    "en": "This dog barks very loudly."
+   }
+  ],
+  "example": {
+   "zh": "这只狗的吠声很大。",
+   "py": "Zhè zhī gǒu·de fèi shēng hěn dà.",
+   "en": "This dog barks very loudly."
+  }
+ },
+ {
+  "id": "b2_p057",
+  "book": 2,
+  "pdfPage": 57,
+  "printedPage": "52",
+  "char": "狱",
+  "trad": "獄",
+  "pinyin": "yù",
+  "meaning_en": "prison; jail",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "Speech 言 is placed between two forms of dog (犭 and 犬), picturing a lawsuit in which two parties bark at each other like dogs; the character also came to mean prison, the loser's fate. The saying: win your lawsuit and lose your money.",
+  "components": "言 (speech), 犭(dog), 犬 (dog)",
+  "compounds": [
+   {
+    "zh": "狱吏",
+    "py": "yù lì",
+    "en": "prison officer; jailer"
+   },
+   {
+    "zh": "狱卒",
+    "py": "yù zú",
+    "en": "prison guard"
+   },
+   {
+    "zh": "地狱",
+    "py": "dì yù",
+    "en": "hell"
+   },
+   {
+    "zh": "监狱",
+    "py": "jiān yù",
+    "en": "prison"
+   },
+   {
+    "zh": "入狱",
+    "py": "rù yù",
+    "en": "be imprisoned"
+   },
+   {
+    "zh": "越狱",
+    "py": "yè yù",
+    "en": "escape from prison"
+   },
+   {
+    "zh": "**Example:** 他因被判有罪而入狱。",
+    "py": "Tā yīn bèi pàn yǒu zuì ér rù yù.",
+    "en": "He was found guilty and sentenced to jail."
+   }
+  ],
+  "example": {
+   "zh": "他因被判有罪而入狱。",
+   "py": "Tā yīn bèi pàn yǒu zuì ér rù yù.",
+   "en": "He was found guilty and sentenced to jail."
+  }
+ },
+ {
+  "id": "b2_p058",
+  "book": 2,
+  "pdfPage": 58,
+  "printedPage": "53",
+  "char": "臭",
+  "trad": "",
+  "pinyin": "chòu",
+  "meaning_en": "stink",
+  "strokes": 10,
+  "strokes_note": "10",
+  "etymology_en": "A dog's nose 自 is very sensitive to smell; a dog 犬 that sticks its nose into personal business suggests stench. Likewise a person who pokes his nose into other people's affairs \"stinks\".",
+  "components": "自 (nose), 犬 (dog)",
+  "compounds": [
+   {
+    "zh": "臭虫",
+    "py": "chòu chóng",
+    "en": "bedbug"
+   },
+   {
+    "zh": "臭骂",
+    "py": "chòu mà",
+    "en": "scold angrily and abusively"
+   },
+   {
+    "zh": "臭气",
+    "py": "chòu qì",
+    "en": "bad smell"
+   },
+   {
+    "zh": "臭味",
+    "py": "chòu wèi",
+    "en": "stink"
+   },
+   {
+    "zh": "臭鸡蛋",
+    "py": "chòu jī dàn",
+    "en": "rotten egg"
+   },
+   {
+    "zh": "臭名远扬",
+    "py": "chòu míng yuǎn yáng",
+    "en": "notorious"
+   },
+   {
+    "zh": "臭名昭著",
+    "py": "chòu míng zhāo zhù",
+    "en": "of ill repute; notorious"
+   },
+   {
+    "zh": "乳臭未干",
+    "py": "rǔ chòu wèi gān",
+    "en": "be young and inexperienced"
+   },
+   {
+    "zh": "**Example:** 那条水沟臭得很。",
+    "py": "Nèi tiáo shuǐ gōu chòu dé hěn.",
+    "en": "That drain stinks."
+   }
+  ],
+  "example": {
+   "zh": "那条水沟臭得很。",
+   "py": "Nèi tiáo shuǐ gōu chòu dé hěn.",
+   "en": "That drain stinks."
+  }
+ },
+ {
+  "id": "b2_p059",
+  "book": 2,
+  "pdfPage": 59,
+  "printedPage": "54",
+  "char": "哭",
+  "trad": "",
+  "pinyin": "kū",
+  "meaning_en": "cry; wail; weep",
+  "strokes": 10,
+  "strokes_note": "10",
+  "etymology_en": "Two mouths 吅 express intense mouth action like the wailing of dogs, so dog 犬 beneath two mouths means to wail or cry. The proverb says two buckets of tears will not heal a bruise.",
+  "components": "吅 (two mouths), 犬 (dog)",
+  "compounds": [
+   {
+    "zh": "哭泣",
+    "py": "kū qì",
+    "en": "cry; weep"
+   },
+   {
+    "zh": "哭诉",
+    "py": "kū sù",
+    "en": "complain tearfully"
+   },
+   {
+    "zh": "哭哭啼啼",
+    "py": "kū kū tí tí",
+    "en": "weep endlessly"
+   },
+   {
+    "zh": "哭丧着脸",
+    "py": "kū sàng zhe liǎn",
+    "en": "put on a long face"
+   },
+   {
+    "zh": "哭天抹泪",
+    "py": "kū tiān mǒ lèi",
+    "en": "wail and whine"
+   },
+   {
+    "zh": "哭笑不得",
+    "py": "kū xiào bù dé",
+    "en": "not knowing whether to laugh or to cry"
+   },
+   {
+    "zh": "**Example:** 当她知道考试不及格时，便哭了起来。",
+    "py": "Dāng tā zhī dào kǎo shì bù jí gé shí, biàn kū·le qǐ lái.",
+    "en": "When she knew she had failed the examinations, she burst into tears."
+   }
+  ],
+  "example": {
+   "zh": "当她知道考试不及格时，便哭了起来。",
+   "py": "Dāng tā zhī dào kǎo shì bù jí gé shí, biàn kū·le qǐ lái.",
+   "en": "When she knew she had failed the examinations, she burst into tears."
+  }
+ },
+ {
+  "id": "b2_p060",
+  "book": 2,
+  "pdfPage": 60,
+  "printedPage": "55",
+  "char": "伏",
+  "trad": "",
+  "pinyin": "fú",
+  "meaning_en": "prostrate",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "Man 亻 is reduced to the level of a lowly dog 犬: a man behaving like a dog, prostrating himself or humiliating another. The saying \"flog the cur that has fallen into the water\" means be merciless to bad people.",
+  "components": "亻(man), 犬 (dog)",
+  "compounds": [
+   {
+    "zh": "伏安",
+    "py": "fú'ān",
+    "en": "volt-ampere"
+   },
+   {
+    "zh": "伏兵",
+    "py": "fú bīng",
+    "en": "(troops in) ambush"
+   },
+   {
+    "zh": "伏法",
+    "py": "fú fǎ",
+    "en": "be executed"
+   },
+   {
+    "zh": "伏击",
+    "py": "fú jī",
+    "en": "ambush"
+   },
+   {
+    "zh": "伏流",
+    "py": "fú liú",
+    "en": "subterranean drainage; underground stream"
+   },
+   {
+    "zh": "伏贴",
+    "py": "fú tiē",
+    "en": "fit perfectly"
+   },
+   {
+    "zh": "伏尔加河",
+    "py": "Fú'Ěr Jiā Hé",
+    "en": "the Volga (river)"
+   },
+   {
+    "zh": "伏特加酒",
+    "py": "fú tè jiā jiǔ",
+    "en": "vodka"
+   },
+   {
+    "zh": "**Example:** 他伏在地上不动。",
+    "py": "Tā fú zài dì shàng bù dòng.",
+    "en": "He lies face down on the ground, motionless."
+   }
+  ],
+  "example": {
+   "zh": "他伏在地上不动。",
+   "py": "Tā fú zài dì shàng bù dòng.",
+   "en": "He lies face down on the ground, motionless."
+  }
+ },
+ {
+  "id": "b2_p061",
+  "book": 2,
+  "pdfPage": 61,
+  "printedPage": "56",
+  "char": "突",
+  "trad": "",
+  "pinyin": "tū",
+  "meaning_en": "suddenly",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "穴 is a hole made by dividing (八) rock or earth under a roof (宀), i.e. a den. 突 shows a dog 犬 rushing out of its den to attack an intruder, hence \"sudden, without warning\". The saying: a biting dog does not show its teeth.",
+  "components": "穴 (hole/den), 八 (divide), 宀 (roof), 犬 (dog)",
+  "compounds": [
+   {
+    "zh": "突变",
+    "py": "tū biàn",
+    "en": "sudden change"
+   },
+   {
+    "zh": "突出",
+    "py": "tū chū",
+    "en": "protruding; outstanding"
+   },
+   {
+    "zh": "突击",
+    "py": "tū jī",
+    "en": "a sudden and violent attack"
+   },
+   {
+    "zh": "突破",
+    "py": "tū pò",
+    "en": "break through"
+   },
+   {
+    "zh": "突起",
+    "py": "tū qǐ",
+    "en": "break out; rise high"
+   },
+   {
+    "zh": "突然",
+    "py": "tū rán",
+    "en": "suddenly"
+   },
+   {
+    "zh": "突兀",
+    "py": "tū wù",
+    "en": "lofty (landscape); sudden"
+   },
+   {
+    "zh": "突袭",
+    "py": "tū xí",
+    "en": "surprise attack"
+   },
+   {
+    "zh": "突飞猛进",
+    "py": "tū fēi měng jìn",
+    "en": "advance by leaps and bounds"
+   },
+   {
+    "zh": "突如其来",
+    "py": "tū rú qí lái",
+    "en": "arise suddenly"
+   },
+   {
+    "zh": "**Example:** 他说到一半，突然停了。",
+    "py": "Tā shuō dào yī bàn, tū rán tíng·le.",
+    "en": "He was talking halfway when he stopped suddenly."
+   }
+  ],
+  "example": {
+   "zh": "他说到一半，突然停了。",
+   "py": "Tā shuō dào yī bàn, tū rán tíng·le.",
+   "en": "He was talking halfway when he stopped suddenly."
+  }
+ },
+ {
+  "id": "b2_p062",
+  "book": 2,
+  "pdfPage": 62,
+  "printedPage": "57",
+  "char": "兽",
+  "trad": "獸",
+  "pinyin": "shòu",
+  "meaning_en": "animal; brute; beast",
+  "strokes": 11,
+  "strokes_note": "11",
+  "etymology_en": "The ancient form pictured a typical domestic animal with ears, head, legs and tail; the dog radical 犬 was added to clarify the meaning \"animals in general\". The modern simplified form drops the dog radical. Proverb: better a dog in peacetime than a man in wartime.",
+  "components": "犬 (dog radical)",
+  "compounds": [
+   {
+    "zh": "兽环",
+    "py": "shòu huán",
+    "en": "door-knocker"
+   },
+   {
+    "zh": "兽类",
+    "py": "shòu lèi",
+    "en": "animals"
+   },
+   {
+    "zh": "兽王",
+    "py": "shòu wáng",
+    "en": "the king of beasts - the lion"
+   },
+   {
+    "zh": "兽行",
+    "py": "shòu xíng",
+    "en": "brutality"
+   },
+   {
+    "zh": "兽性",
+    "py": "shòu xìng",
+    "en": "barbarity"
+   },
+   {
+    "zh": "兽医",
+    "py": "shòu yī",
+    "en": "a vet"
+   },
+   {
+    "zh": "兽欲",
+    "py": "shòu yù",
+    "en": "animal desire"
+   },
+   {
+    "zh": "野兽",
+    "py": "yě shòu",
+    "en": "wild animal"
+   },
+   {
+    "zh": "兽力车",
+    "py": "shòu lì chē",
+    "en": "animal-drawn vehicle"
+   },
+   {
+    "zh": "人面兽心",
+    "py": "rén miàn shòu xīn",
+    "en": "a beast in human form"
+   },
+   {
+    "zh": "**Example:** 在非洲森林里，有许多野兽。",
+    "py": "Zài Fēi Zhōu sēn lín lǐ, yǒu xǔ duō yě shòu.",
+    "en": "There are many wild animals in the forests of Africa."
+   }
+  ],
+  "example": {
+   "zh": "在非洲森林里，有许多野兽。",
+   "py": "Zài Fēi Zhōu sēn lín lǐ, yǒu xǔ duō yě shòu.",
+   "en": "There are many wild animals in the forests of Africa."
+  }
+ },
+ {
+  "id": "b2_p063",
+  "book": 2,
+  "pdfPage": 63,
+  "printedPage": "58",
+  "char": "犹",
+  "trad": "猶",
+  "pinyin": "yóu",
+  "meaning_en": "like; undecided",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "In the traditional form the phonetic 酋 stands for liquor (酉) after fermentation with the dregs separated (八); it looks like water and could fool a dog (犭), but its odour causes hesitation, giving the meanings \"like\" and \"undecided\". The simplified form uses the phonetic 尤 (extraordinary). Saying: a lean dog shames its master.",
+  "components": "酋 (fermented liquor; phonetic), 酉 (liquor), 八 (separate), 犭(dog), 尤 (extraordinary; phonetic)",
+  "compounds": [
+   {
+    "zh": "犹如",
+    "py": "yóu rú",
+    "en": "just as"
+   },
+   {
+    "zh": "犹疑",
+    "py": "yóu yí",
+    "en": "hesitate"
+   },
+   {
+    "zh": "犹豫",
+    "py": "yóu yù",
+    "en": "hesitate"
+   },
+   {
+    "zh": "犹太人",
+    "py": "Yóu Tài rén",
+    "en": "Jew"
+   },
+   {
+    "zh": "**Example:** 他做事常常犹豫不决。",
+    "py": "Tā zuò shì cháng cháng yóu yù bù jué.",
+    "en": "He often hesitates in whatever he does."
+   }
+  ],
+  "example": {
+   "zh": "他做事常常犹豫不决。",
+   "py": "Tā zuò shì cháng cháng yóu yù bù jué.",
+   "en": "He often hesitates in whatever he does."
+  }
+ },
+ {
+  "id": "b2_p064",
+  "book": 2,
+  "pdfPage": 64,
+  "printedPage": "59",
+  "char": "狂",
+  "trad": "",
+  "pinyin": "kuáng",
+  "meaning_en": "mad; wild; eccentric",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "The phonetic 王 is a contraction of 㞷, luxuriant vegetation sprouting (㞢) from the earth (土) and growing wild, suggesting a rambling nature. With the dog radical 犭 it is like a mad dog roaming about aimlessly, hence \"mad or wild\". Proverb: if the fence is secure, no dog will enter.",
+  "components": "王 (phonetic, contraction of 㞷), 㞢 (sprout), 土 (earth), 犭(dog)",
+  "compounds": [
+   {
+    "zh": "狂暴",
+    "py": "kuáng bào",
+    "en": "violent"
+   },
+   {
+    "zh": "狂放",
+    "py": "kuáng fàng",
+    "en": "unruly or unrestrained"
+   },
+   {
+    "zh": "狂吠",
+    "py": "kuáng fèi",
+    "en": "bark furiously"
+   },
+   {
+    "zh": "狂风",
+    "py": "kuáng fēng",
+    "en": "fierce wind"
+   },
+   {
+    "zh": "狂热",
+    "py": "kuáng rè",
+    "en": "fanaticism"
+   },
+   {
+    "zh": "狂人",
+    "py": "kuáng rén",
+    "en": "maniac"
+   },
+   {
+    "zh": "狂喜",
+    "py": "kuáng xǐ",
+    "en": "wild with joy"
+   },
+   {
+    "zh": "狂笑",
+    "py": "kuáng xiào",
+    "en": "laugh wildly"
+   },
+   {
+    "zh": "发狂",
+    "py": "fā kuáng",
+    "en": "mad"
+   },
+   {
+    "zh": "狂想曲",
+    "py": "kuáng xiǎng qǔ",
+    "en": "rhapsody (music)"
+   },
+   {
+    "zh": "**Example:** 昨晚的一场狂风暴雨，把许多树吹倒了。",
+    "py": "Zuó wǎn·de yī chǎng kuáng fēng bào yǔ, bǎ xǔ duō shù chuī dǎo·le.",
+    "en": "Many trees were crushed by yesterday's gale."
+   }
+  ],
+  "example": {
+   "zh": "昨晚的一场狂风暴雨，把许多树吹倒了。",
+   "py": "Zuó wǎn·de yī chǎng kuáng fēng bào yǔ, bǎ xǔ duō shù chuī dǎo·le.",
+   "en": "Many trees were crushed by yesterday's gale."
+  }
+ },
+ {
+  "id": "b2_p065",
+  "book": 2,
+  "pdfPage": 65,
+  "printedPage": "60",
+  "char": "犯",
+  "trad": "",
+  "pinyin": "fàn",
+  "meaning_en": "transgress; violate; offend",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "The phonetic 㔾 means to blossom, sprout, expand or erupt. A dog 犭 among blossoms, like a dog loose in a flower garden, suggests heedlessness and transgression. The proverb laments that the black dog eats the meat while the white dog is punished.",
+  "components": "㔾 (blossom/erupt; phonetic), 犭(dog)",
+  "compounds": [
+   {
+    "zh": "犯法",
+    "py": "fàn fǎ",
+    "en": "violate the law"
+   },
+   {
+    "zh": "犯规",
+    "py": "fàn guī",
+    "en": "break the rules"
+   },
+   {
+    "zh": "犯忌",
+    "py": "fàn jì",
+    "en": "violate a taboo"
+   },
+   {
+    "zh": "犯人",
+    "py": "fàn rén",
+    "en": "convict"
+   },
+   {
+    "zh": "犯上",
+    "py": "fàn shàng",
+    "en": "go against one's superiors"
+   },
+   {
+    "zh": "犯疑",
+    "py": "fàn yí",
+    "en": "suspect; be suspicious"
+   },
+   {
+    "zh": "犯罪",
+    "py": "fàn zuì",
+    "en": "commit a crime"
+   },
+   {
+    "zh": "战犯",
+    "py": "zhàn fàn",
+    "en": "war criminal"
+   },
+   {
+    "zh": "犯不着",
+    "py": "fàn bù zháo",
+    "en": "not worthwhile"
+   },
+   {
+    "zh": "杀人犯",
+    "py": "shā rén fàn",
+    "en": "murderer"
+   },
+   {
+    "zh": "**Example:** 他在工作上犯了错误。",
+    "py": "Tā zài gōng zuò shàng fàn·le cuò wù.",
+    "en": "He made a mistake in his work."
+   }
+  ],
+  "example": {
+   "zh": "他在工作上犯了错误。",
+   "py": "Tā zài gōng zuò shàng fàn·le cuò wù.",
+   "en": "He made a mistake in his work."
+  }
+ },
+ {
+  "id": "b2_p066",
+  "book": 2,
+  "pdfPage": 66,
+  "printedPage": "61",
+  "char": "狠",
+  "trad": "",
+  "pinyin": "hěn",
+  "meaning_en": "fierce; vicious; cruel",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "The phonetic 艮 is a classical abbreviation of 眼, made of eye 目 and turn 匕, meaning to turn and look a man defiantly in the face. With the dog radical 犭 indicating beastliness it means fierce, vicious, cruel or quarrelsome. Proverb: a good dog does not fight with chickens, nor a good man with his wife.",
+  "components": "艮 (phonetic, abbreviation of 眼), 目 (eye), 匕 (turn), 犭(dog)",
+  "compounds": [
+   {
+    "zh": "狠毒",
+    "py": "hěn dú",
+    "en": "vicious"
+   },
+   {
+    "zh": "狠心",
+    "py": "hěn xīn",
+    "en": "heartless"
+   },
+   {
+    "zh": "凶狠",
+    "py": "xiōng hěn",
+    "en": "ferocious and ruthless"
+   },
+   {
+    "zh": "**Example:** 这只狮子很凶狠。",
+    "py": "Zhè zhī shī·zi hěn xiōng hěn.",
+    "en": "This lion is ferocious."
+   }
+  ],
+  "example": {
+   "zh": "这只狮子很凶狠。",
+   "py": "Zhè zhī shī·zi hěn xiōng hěn.",
+   "en": "This lion is ferocious."
+  }
+ },
+ {
+  "id": "b2_p067",
+  "book": 2,
+  "pdfPage": 67,
+  "printedPage": "62",
+  "char": "狼",
+  "trad": "",
+  "pinyin": "láng",
+  "meaning_en": "wolf",
+  "strokes": 10,
+  "strokes_note": "10",
+  "etymology_en": "Dog 犭 is the radical; the phonetic 良 was originally 㫃-like form meaning a gift (⊖) of godly nature coming down from above (𠂉), later modified to show heaven and earth coming together with the gift eventually lost. So the wolf is a dog that has lost its virtuous nature and become vicious. Proverb: outside a sheep's skin, inside a wolf's heart.",
+  "components": "犭(dog), 良 (phonetic; gift from above / godly nature)",
+  "compounds": [
+   {
+    "zh": "狼狈",
+    "py": "láng bèi",
+    "en": "in an extremely awkward position"
+   },
+   {
+    "zh": "狼狗",
+    "py": "láng gǒu",
+    "en": "wolfhound"
+   },
+   {
+    "zh": "狼獾",
+    "py": "láng huān",
+    "en": "glutton"
+   },
+   {
+    "zh": "狼藉",
+    "py": "láng jí",
+    "en": "scattered about in a mess"
+   },
+   {
+    "zh": "豺狼",
+    "py": "chái láng",
+    "en": "jackal"
+   },
+   {
+    "zh": "狼狈为奸",
+    "py": "láng bèi wéi jiān",
+    "en": "act in collusion with each other"
+   },
+   {
+    "zh": "狼吞虎咽",
+    "py": "láng tūn hǔ yàn",
+    "en": "devour ravenously"
+   },
+   {
+    "zh": "狼心狗肺",
+    "py": "láng xīn gǒu fèi",
+    "en": "ungrateful; cruel and unscrupulous"
+   },
+   {
+    "zh": "狼子野心",
+    "py": "láng zǐ yě xīn",
+    "en": "wolfish nature; wild ambition"
+   },
+   {
+    "zh": "**Example:** 我方兵士把敌人打得十分狼狈。",
+    "py": "Wǒ fāng bīng shì bǎ dí rén dǎ dé shí fēn láng bèi.",
+    "en": "Our soldiers battered the enemy badly."
+   }
+  ],
+  "example": {
+   "zh": "我方兵士把敌人打得十分狼狈。",
+   "py": "Wǒ fāng bīng shì bǎ dí rén dǎ dé shí fēn láng bèi.",
+   "en": "Our soldiers battered the enemy badly."
+  }
+ },
+ {
+  "id": "b2_p068",
+  "book": 2,
+  "pdfPage": 68,
+  "printedPage": "63",
+  "char": "狮",
+  "trad": "獅",
+  "pinyin": "shī",
+  "meaning_en": "lion",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "The radical is dog/beast 犭. The phonetic 師 shows the first (一) banner (巾) over the fort (𠂤), i.e. the commander-in-chief's banner, meaning leader or master. With the dog radical, the master of beasts is the lion.",
+  "components": "犭(dog/beast), 師 (leader/master; phonetic), 一 (first), 巾 (banner), 𠂤 (fort)",
+  "compounds": [
+   {
+    "zh": "狮子",
+    "py": "shī·zi",
+    "en": "lion"
+   },
+   {
+    "zh": "狮子狗",
+    "py": "shī zǐ gǒu",
+    "en": "pug-dog"
+   },
+   {
+    "zh": "狮子舞",
+    "py": "shī zǐ wǔ",
+    "en": "lion dance"
+   },
+   {
+    "zh": "狮子座",
+    "py": "shī zǐ zuò",
+    "en": "Leo (of the horoscope)"
+   },
+   {
+    "zh": "**Example:** 新加坡动物园里有许多狮子。",
+    "py": "Xīn Jiā Pō Dòng Wù Yuán lǐ yǒu xǔ duō shī·zi.",
+    "en": "There are many lions in the Singapore Zoological Gardens."
+   }
+  ],
+  "example": {
+   "zh": "新加坡动物园里有许多狮子。",
+   "py": "Xīn Jiā Pō Dòng Wù Yuán lǐ yǒu xǔ duō shī·zi.",
+   "en": "There are many lions in the Singapore Zoological Gardens."
+  }
+ },
+ {
+  "id": "b2_p069",
+  "book": 2,
+  "pdfPage": 69,
+  "printedPage": "64",
+  "char": "猫",
+  "trad": "貓",
+  "pinyin": "māo",
+  "meaning_en": "cat",
+  "strokes": 11,
+  "strokes_note": "11",
+  "etymology_en": "The older radical 豸 is a pictograph of a feline with head, whiskers, paws and backbone; the older form 貓 pairs cat 豸 with sprout 苗 (grain sprouts 艹 in the field 田), because cats eat the mice that destroy grain. The modern form 猫 uses the dog radical 犭 instead.",
+  "components": "豸 (feline), 苗 (sprout), 艹 (sprouts), 田 (field), 犭(dog)",
+  "compounds": [
+   {
+    "zh": "小猫",
+    "py": "xiǎo māo",
+    "en": "kitten"
+   },
+   {
+    "zh": "雄猫",
+    "py": "xióng māo",
+    "en": "tom cat"
+   },
+   {
+    "zh": "熊猫",
+    "py": "xióng māo",
+    "en": "panda"
+   },
+   {
+    "zh": "猫头鹰",
+    "py": "māo tóu yīng",
+    "en": "owl"
+   },
+   {
+    "zh": "猫眼石",
+    "py": "māo yǎn shí",
+    "en": "cat's eye (mineral stone)"
+   },
+   {
+    "zh": "**Example:** 这只小猫真可爱。",
+    "py": "Zhè zhī xiǎo māo zhēn kě ài.",
+    "en": "This kitten is very lovable."
+   }
+  ],
+  "example": {
+   "zh": "这只小猫真可爱。",
+   "py": "Zhè zhī xiǎo māo zhēn kě ài.",
+   "en": "This kitten is very lovable."
+  }
+ }
+]

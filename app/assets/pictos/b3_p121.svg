@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<rect x="16" y="214" width="228" height="16" rx="8" fill="#5bb35b"/>
+<path d="M92 108 L168 44 L244 108 Z" fill="#e8554a"/>
+<rect x="106" y="106" width="124" height="110" fill="#f2d9a6"/>
+<rect x="150" y="146" width="38" height="70" rx="4" fill="#a86b3c"/>
+<circle cx="180" cy="184" r="3" fill="#f2b632"/>
+<rect x="198" y="128" width="22" height="22" fill="#7cc6f2"/>
+<path d="M156 92 L180 92" fill="none"/>
+<circle cx="62" cy="114" r="20" fill="#f6c9a0"/>
+<path d="M40 108 Q44 86 66 90 Q84 92 82 106 Q66 98 40 108 Z" fill="#3a2a1e"/>
+<circle cx="72" cy="114" r="2.8" fill="#3a2a1e"/>
+<path d="M66 124 Q72 128 78 124" fill="none"/>
+<path d="M44 136 L80 136 L84 184 L40 184 Z" fill="#4aa3df"/>
+<path d="M50 184 L38 214 M74 184 L92 212" fill="none" stroke="#3a2a1e" stroke-width="8"/>
+<path d="M78 146 L104 160" fill="none" stroke="#f6c9a0" stroke-width="9"/>
+<path d="M46 146 Q30 140 26 128" fill="none" stroke="#f6c9a0" stroke-width="9"/>
+<path d="M14 100 Q26 90 38 100 L36 128 L16 128 Z" fill="#f2b632"/>
+<path d="M26 96 L26 88" fill="none"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 134"/><path d="M281 132 L292 134 L293 123"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M385 40 L385 56"/>
+<path class="st" d="M320 96 L326 66 L444 66 L450 96"/>
+<path class="st" d="M396 88 Q376 120 350 130"/>
+<path class="st" d="M380 98 L420 98 Q410 124 360 152"/>
+<path class="st" d="M378 112 Q410 136 440 146"/>
+<path class="st" d="M356 162 L356 200"/>
+<path class="st" d="M356 162 L414 162 L414 200"/>
+<path class="st" d="M356 200 L414 200"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 134"/><path d="M501 132 L512 134 L513 123"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">客</text></g>
+</svg>

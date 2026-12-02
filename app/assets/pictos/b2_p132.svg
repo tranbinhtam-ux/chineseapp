@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M124 118 Q80 40 36 60 Q14 100 60 132 Q90 140 124 128 Z" fill="#f2b632" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M132 118 Q176 40 220 60 Q242 100 196 132 Q166 140 132 128 Z" fill="#f2b632" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M124 134 Q76 140 60 186 Q80 220 112 190 Q124 170 124 134 Z" fill="#5bb35b" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M132 134 Q180 140 196 186 Q176 220 144 190 Q132 170 132 134 Z" fill="#5bb35b" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M122 122 L52 88 M80 102 L76 80 M92 108 L70 122 M122 140 L80 190 M104 160 L88 160 M134 122 L204 88 M176 102 L180 80 M164 108 L186 122 M134 140 L176 190 M152 160 L168 160" fill="none" stroke="#a86b3c" stroke-width="3"/>
+<circle cx="60" cy="74" r="7" fill="#e8554a"/><circle cx="196" cy="74" r="7" fill="#e8554a"/>
+<ellipse cx="128" cy="140" rx="9" ry="44" fill="#3a2a1e"/>
+<circle cx="128" cy="92" r="10" fill="#3a2a1e"/>
+<path d="M124 86 Q110 54 96 46 M132 86 Q146 54 160 46" fill="none" stroke="#3a2a1e" stroke-width="3.5"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M258 140 Q275 112 292 138"/><path d="M282 134 L292 138 L294 127"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path class="st" d="M335 55 C361 55 363 98 335 102 C307 98 309 55 335 55 Z"/><path class="st" d="M335 102 L335 205"/><path class="st" d="M311 150 L359 150"/><path class="st" d="M349 172 L359 190"/><path class="st" d="M388 64 Q398 38 408 64 Q398 74 388 64 Z"/><path class="st" d="M422 56 Q432 30 442 56 Q432 66 422 56 Z"/><path class="st" d="M370 130 L460 130"/><path class="st" d="M415 82 L415 216"/><path class="st" d="M412 136 L374 190"/><path class="st" d="M418 136 L456 190"/></g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M478 140 Q495 112 512 138"/><path d="M502 134 L512 138 L514 127"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">蝶</text></g>
+</svg>

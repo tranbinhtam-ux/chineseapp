@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><g transform="translate(128,132) rotate(-30) scale(1.05)"><rect x="-80" y="-4" width="150" height="8" rx="3" fill="#a86b3c"/><path d="M66 -13 L100 0 L66 13 Z" fill="#dfe6ea"/><path d="M-82 -4 L-60 -4 L-74 -20 L-96 -20 Z" fill="#e8554a"/><path d="M-82 4 L-60 4 L-74 20 L-96 20 Z" fill="#e8554a"/></g><path d="M30 200 L60 184 M44 222 L74 206 M20 170 L44 158" fill="none" stroke="#c9b8a6" stroke-width="4"/></g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 114 292 134"/><path d="M282 133 L292 134 L291 124"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path class="st" d="M362 78 L385 42 L408 78"/><path class="st" d="M385 42 L385 215"/><path class="st" d="M352 130 L418 130"/><path class="st" d="M385 178 L355 212"/><path class="st" d="M385 178 L415 212"/></g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 114 512 134"/><path d="M502 133 L512 134 L511 124"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">矢</text></g>
+</svg>

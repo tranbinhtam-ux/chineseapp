@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<rect x="82" y="70" width="86" height="70" fill="#f2b632"/>
+<path d="M74 72 Q125 20 176 72 Z" fill="#e8554a"/>
+<path d="M112 32 L108 14 M125 28 L125 8 M138 32 L142 14" fill="none" stroke="#c98a2a" stroke-width="4"/>
+<ellipse cx="107" cy="12" rx="4" ry="7" fill="#f2b632"/><ellipse cx="125" cy="6" rx="4" ry="7" fill="#f2b632"/><ellipse cx="143" cy="12" rx="4" ry="7" fill="#f2b632"/>
+<rect x="112" y="90" width="26" height="30" fill="#a86b3c"/>
+<rect x="16" y="120" width="218" height="106" fill="#d9a066"/>
+<path d="M16 146 L234 146 M16 172 L234 172 M16 198 L234 198" fill="none"/>
+<path d="M70 120 L70 146 M140 120 L140 146 M200 120 L200 146 M40 146 L40 172 M106 146 L106 172 M176 146 L176 172 M70 172 L70 198 M140 172 L140 198 M200 172 L200 198 M40 198 L40 226 M106 198 L106 226 M176 198 L176 226" fill="none" stroke-width="3"/>
+<rect x="10" y="112" width="230" height="12" rx="4" fill="#a86b3c"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M257 138 Q275 108 293 138"/><path d="M282 132 L293 138 L296 126"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M334 36 L334 218"/>
+<path class="st" d="M312 88 L334 100"/>
+<path class="st" d="M312 150 L334 136"/>
+<path class="st" d="M406 30 L406 84"/>
+<path class="st" d="M374 56 L438 56 M384 82 L428 82"/>
+<path class="st" d="M366 102 L446 102 L446 214 L366 214 Z"/>
+<path class="st" d="M390 136 L422 136 L422 180 L390 180 Z"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M477 138 Q495 108 513 138"/><path d="M502 132 L513 138 L516 126"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">墙</text></g>
+</svg>

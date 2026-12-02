@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1">
+<rect x="52" y="82" width="172" height="146" fill="#f3d9a8"/>
+<path d="M52 228 H226" stroke="#a86b3c" stroke-width="4"/>
+<rect x="30" y="82" width="22" height="146" fill="#a86b3c" stroke="#3a2a1e" stroke-width="3"/>
+<rect x="214" y="82" width="10" height="146" fill="#a86b3c" stroke="#3a2a1e" stroke-width="3"/>
+<path d="M18 72 L140 34 L236 72 L236 86 L18 86 Z" fill="#e8554a" stroke="#3a2a1e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M60 172 L40 160" stroke="#a86b3c" stroke-width="6" stroke-linecap="round"/>
+<rect x="62" y="150" width="90" height="42" rx="5" fill="#f2b632" stroke="#3a2a1e" stroke-width="3"/>
+<circle cx="84" cy="204" r="18" fill="#a86b3c" stroke="#3a2a1e" stroke-width="3"/><circle cx="84" cy="204" r="5" fill="#f2b632"/>
+<circle cx="132" cy="204" r="18" fill="#a86b3c" stroke="#3a2a1e" stroke-width="3"/><circle cx="132" cy="204" r="5" fill="#f2b632"/>
+<path d="M164 226 Q160 196 180 190 Q200 196 196 226 Z" fill="#e8d6a8" stroke="#3a2a1e" stroke-width="3"/>
+<path d="M172 190 Q180 182 188 190" stroke="#3a2a1e" stroke-width="2" fill="none"/>
+<path d="M176 176 Q172 150 190 146 Q208 150 206 176 Z" fill="#e8d6a8" stroke="#3a2a1e" stroke-width="3"/>
+</g>
+<g class="arrow a1" stroke="#c9b8a6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 134"/><path d="M281 131 L292 134 L292 122"/></g>
+<g class="s2" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path class="st" d="M393 28 L397 44"/>
+<path class="st" d="M335 60 L455 60"/>
+<path class="st" d="M345 60 Q343 160 315 215"/>
+<path class="st" d="M362 96 L445 96"/>
+<path class="st" d="M396 78 L372 150 L445 150"/>
+<path class="st" d="M410 112 L410 215"/>
+<path class="st" d="M360 184 L455 184"/>
+</g>
+<g class="arrow a2" stroke="#c9b8a6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 134"/><path d="M501 131 L512 134 L512 122"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">库</text></g>
+</svg>

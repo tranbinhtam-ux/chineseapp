@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M58 124 Q30 124 32 100 Q34 74 62 78 Q70 42 108 46 Q132 20 162 44 Q200 38 202 74 Q230 78 224 104 Q220 124 196 124 Z" fill="#aebccc"/>
+<path d="M76 92 Q96 80 116 92" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M60 140 Q69 152 60 158 Q51 152 60 140 Z" fill="#4aa3df"/>
+<path d="M100 150 Q109 162 100 168 Q91 162 100 150 Z" fill="#4aa3df"/>
+<path d="M140 140 Q149 152 140 158 Q131 152 140 140 Z" fill="#4aa3df"/>
+<path d="M180 150 Q189 162 180 168 Q171 162 180 150 Z" fill="#4aa3df"/>
+<path d="M76 182 Q85 194 76 200 Q67 194 76 182 Z" fill="#4aa3df"/>
+<path d="M120 190 Q129 202 120 208 Q111 202 120 190 Z" fill="#4aa3df"/>
+<path d="M162 182 Q171 194 162 200 Q153 194 162 182 Z" fill="#4aa3df"/>
+<path d="M204 190 Q213 202 204 208 Q195 202 204 190 Z" fill="#4aa3df"/>
+<ellipse cx="128" cy="226" rx="70" ry="8" fill="#7cc6f2"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 138"/><path d="M281 134 L292 138 L293 126"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M320 52 L450 52"/>
+<path class="st" d="M335 206 L335 86 L435 86 L435 206"/>
+<path class="st" d="M385 56 L385 150"/>
+<path class="st" d="M360 114 L360 128"/>
+<path class="st" d="M360 160 L360 174"/>
+<path class="st" d="M410 114 L410 128"/>
+<path class="st" d="M410 160 L410 174"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 138"/><path d="M501 134 L512 138 L513 126"/></g>
+<g class="s3">
+<text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">雨</text>
+<path d="M706 42 Q715 54 706 60 Q697 54 706 42 Z" fill="#4aa3df"/>
+</g>
+</svg>

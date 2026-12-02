@@ -1,0 +1,2772 @@
+[
+ {
+  "id": "b2_p110",
+  "book": 2,
+  "pdfPage": 110,
+  "printedPage": "105",
+  "char": "龟",
+  "trad": "龜",
+  "pinyin": "guī",
+  "meaning_en": "tortoise",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "A pictograph of the tortoise, an animal said to carry its flesh inside and bones outside; the book notes it symbolises longevity (over 150 years) and that the character evolved as slowly and steadily as the creature.",
+  "components": "none (pictograph)",
+  "compounds": [
+   {
+    "zh": "龟板",
+    "py": "guī bǎn",
+    "en": "tortoise plastron"
+   },
+   {
+    "zh": "龟背",
+    "py": "guī bèi",
+    "en": "curvature of the spinal column"
+   },
+   {
+    "zh": "龟甲",
+    "py": "guī jiǎ",
+    "en": "tortoise-shell"
+   },
+   {
+    "zh": "龟缩",
+    "py": "guī suō",
+    "en": "withdraw into passive defence"
+   },
+   {
+    "zh": "乌龟",
+    "py": "wū guī",
+    "en": "tortoise"
+   },
+   {
+    "zh": "**Example:** 乌龟的寿命很长。",
+    "py": "Wū guī de shòu mìng hěn cháng.",
+    "en": "The tortoise has a long life-span."
+   }
+  ],
+  "example": {
+   "zh": "乌龟的寿命很长。",
+   "py": "Wū guī de shòu mìng hěn cháng.",
+   "en": "The tortoise has a long life-span."
+  }
+ },
+ {
+  "id": "b2_p111",
+  "book": 2,
+  "pdfPage": 111,
+  "printedPage": "106",
+  "char": "万",
+  "trad": "萬",
+  "pinyin": "wàn",
+  "meaning_en": "myriad; 10,000",
+  "strokes": 3,
+  "strokes_note": "3",
+  "etymology_en": "萬 was originally a pictograph of a scorpion, borrowed by sound for \"ten thousand\". The simplified 万 was adapted from the Indian swastika 卐, which also meant 10,000. The book notes 万岁 became the emperor's title and quotes a saying that an emperor's money cannot buy myriads of years.",
+  "components": "卐 (swastika, meaning 10,000)",
+  "compounds": [
+   {
+    "zh": "万般",
+    "py": "wàn bān",
+    "en": "all the different kinds"
+   },
+   {
+    "zh": "万端",
+    "py": "wàn duān",
+    "en": "multifarious"
+   },
+   {
+    "zh": "万分",
+    "py": "wàn fēn",
+    "en": "very much; extremely"
+   },
+   {
+    "zh": "万古",
+    "py": "wàn gǔ",
+    "en": "eternally; forever"
+   },
+   {
+    "zh": "万能",
+    "py": "wàn néng",
+    "en": "omnipotent"
+   },
+   {
+    "zh": "万事",
+    "py": "wàn shì",
+    "en": "all things"
+   },
+   {
+    "zh": "万一",
+    "py": "wàn yī",
+    "en": "just in case"
+   },
+   {
+    "zh": "万丈",
+    "py": "wàn zhàng",
+    "en": "lofty or bottomless"
+   },
+   {
+    "zh": "万花筒",
+    "py": "wàn huā tǒng",
+    "en": "kaleidoscope"
+   },
+   {
+    "zh": "万家灯火",
+    "py": "wàn jiā dēng huǒ",
+    "en": "a myriad of twinkling lights"
+   },
+   {
+    "zh": "**Example:** 万一有人找我，请他留个条子。",
+    "py": "Wàn yī yǒu rén zhǎo wǒ, qǐng tā liú gè tiáo zi.",
+    "en": "If by any chance somebody comes to see me, ask him to leave a message."
+   }
+  ],
+  "example": {
+   "zh": "万一有人找我，请他留个条子。",
+   "py": "Wàn yī yǒu rén zhǎo wǒ, qǐng tā liú gè tiáo zi.",
+   "en": "If by any chance somebody comes to see me, ask him to leave a message."
+  }
+ },
+ {
+  "id": "b2_p112",
+  "book": 2,
+  "pdfPage": 112,
+  "printedPage": "107",
+  "char": "易",
+  "trad": "",
+  "pinyin": "yì",
+  "meaning_en": "change; easy",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "The character depicts a chameleon, a lizard that readily changes colour to match its surroundings; because this change is \"as easy as turning over one's palm\", the meanings \"change\" and \"easy\" follow.",
+  "components": "none (pictograph of a chameleon)",
+  "compounds": [
+   {
+    "zh": "易经",
+    "py": "Yì Jīng",
+    "en": "The Book of Changes"
+   },
+   {
+    "zh": "轻易",
+    "py": "qīng yì",
+    "en": "easily"
+   },
+   {
+    "zh": "容易",
+    "py": "róng yì",
+    "en": "easy"
+   },
+   {
+    "zh": "易燃物",
+    "py": "yì rán wù",
+    "en": "combustibles; inflammables"
+   },
+   {
+    "zh": "易如反掌",
+    "py": "yì rú fǎn zhǎng",
+    "en": "as easy as turning one's hand over — (fig.) very easy"
+   },
+   {
+    "zh": "**Example:** 这是件很容易的事，让我来做吧！",
+    "py": "Zhè shì jiàn hěn róng yì de shì, ràng wǒ lái zuò ba!",
+    "en": "This is an easy matter, let me do it!"
+   }
+  ],
+  "example": {
+   "zh": "这是件很容易的事，让我来做吧！",
+   "py": "Zhè shì jiàn hěn róng yì de shì, ràng wǒ lái zuò ba!",
+   "en": "This is an easy matter, let me do it!"
+  }
+ },
+ {
+  "id": "b2_p113",
+  "book": 2,
+  "pdfPage": 113,
+  "printedPage": "108",
+  "char": "龙",
+  "trad": "龍",
+  "pinyin": "lóng",
+  "meaning_en": "dragon",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "The primitive form was a pictograph of a dragon. The regular form 龍, though still dragon-like, is built from a contraction of 飞 (wings), 月 (body) and a contraction of the phonetic 童 (slave boy). 龍 also means imperial or glorious; the book quotes \"with money you are a dragon, without it a worm\".",
+  "components": "飞 (wings, contracted), 月 (body), 童 (phonetic, contracted), 立",
+  "compounds": [
+   {
+    "zh": "龙船",
+    "py": "lóng chuán",
+    "en": "dragon boat"
+   },
+   {
+    "zh": "龙卷",
+    "py": "lóng juǎn",
+    "en": "spout"
+   },
+   {
+    "zh": "龙虾",
+    "py": "lóng xiā",
+    "en": "lobster"
+   },
+   {
+    "zh": "龙眼",
+    "py": "lóng yǎn",
+    "en": "longan"
+   },
+   {
+    "zh": "龙钟",
+    "py": "lóng zhōng",
+    "en": "senile"
+   },
+   {
+    "zh": "龙卷风",
+    "py": "lóng juǎn fēng",
+    "en": "tornado"
+   },
+   {
+    "zh": "龙飞凤舞",
+    "py": "lóng fēi fèng wǔ",
+    "en": "like dragons flying and phoenixes dancing — (fig.) lively and vigorous"
+   },
+   {
+    "zh": "龙潭虎穴",
+    "py": "lóng tán hǔ xué",
+    "en": "dragon's pool and tiger's den — (fig.) a danger spot"
+   },
+   {
+    "zh": "龙争虎斗",
+    "py": "lóng zhēng hǔ dòu",
+    "en": "a fierce struggle between two evenly-matched opponents"
+   },
+   {
+    "zh": "**Example:** 龙是古代中国皇族的象征。",
+    "py": "Lóng shì gǔ dài Zhōng Guó huáng zú de xiàng zhēng.",
+    "en": "The dragon is a symbol of nobility in ancient China."
+   }
+  ],
+  "example": {
+   "zh": "龙是古代中国皇族的象征。",
+   "py": "Lóng shì gǔ dài Zhōng Guó huáng zú de xiàng zhēng.",
+   "en": "The dragon is a symbol of nobility in ancient China."
+  }
+ },
+ {
+  "id": "b2_p114",
+  "book": 2,
+  "pdfPage": 114,
+  "printedPage": "109",
+  "char": "角",
+  "trad": "",
+  "pinyin": "jiǎo",
+  "meaning_en": "horn; corner; 10-cent piece",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "The radical 角 looks like a streaked horn and is probably a combination of 力 (strong) and 月 (flesh). Since a horn tapers to an angled point, it also means angle or corner; as a 10-cent piece it is a \"corner\" (tenth) of a dollar.",
+  "components": "力 (strong), 月 (flesh)",
+  "compounds": [
+   {
+    "zh": "角尺",
+    "py": "jiǎo chǐ",
+    "en": "angle square"
+   },
+   {
+    "zh": "角度",
+    "py": "jiǎo dù",
+    "en": "angle"
+   },
+   {
+    "zh": "角落",
+    "py": "jiǎo luò",
+    "en": "corner; nook"
+   },
+   {
+    "zh": "角膜",
+    "py": "jiǎo mó",
+    "en": "cornea"
+   },
+   {
+    "zh": "角质",
+    "py": "jiǎo zhì",
+    "en": "cutin"
+   },
+   {
+    "zh": "号角",
+    "py": "hào jiǎo",
+    "en": "bugle"
+   },
+   {
+    "zh": "鹿角",
+    "py": "lù jiǎo",
+    "en": "antler"
+   },
+   {
+    "zh": "牛角",
+    "py": "niú jiǎo",
+    "en": "ox horn"
+   },
+   {
+    "zh": "角锥体",
+    "py": "jiǎo zhuī tǐ",
+    "en": "pyramid"
+   },
+   {
+    "zh": "角柱体",
+    "py": "jiǎo zhù tǐ",
+    "en": "prism"
+   },
+   {
+    "zh": "**Example:** 在院子的一个角落里有一棵树。",
+    "py": "Zài yuàn zi de yī gè jiǎo luò li yǒu yī kē shù.",
+    "en": "There is a tree in the corner of the courtyard."
+   }
+  ],
+  "example": {
+   "zh": "在院子的一个角落里有一棵树。",
+   "py": "Zài yuàn zi de yī gè jiǎo luò li yǒu yī kē shù.",
+   "en": "There is a tree in the corner of the courtyard."
+  }
+ },
+ {
+  "id": "b2_p115",
+  "book": 2,
+  "pdfPage": 115,
+  "printedPage": "110",
+  "char": "解",
+  "trad": "",
+  "pinyin": "jiě",
+  "meaning_en": "divide; untie; explain",
+  "strokes": 13,
+  "strokes_note": "13",
+  "etymology_en": "Combines horn 角 with knife 刀 and ox 牛: splitting an ox's horn needs a knife, hence \"divide\". Ox horn was also made into bodkins for undoing knots, so the character extends to untie, unravel and, figuratively, explain (as in the ancient lexicon 说文解字).",
+  "components": "角 (horn), 刀 (knife), 牛 (ox)",
+  "compounds": [
+   {
+    "zh": "解除",
+    "py": "jiě chú",
+    "en": "remove"
+   },
+   {
+    "zh": "解答",
+    "py": "jiě dá",
+    "en": "answer; explain"
+   },
+   {
+    "zh": "解雇",
+    "py": "jiě gù",
+    "en": "discharge; dismiss"
+   },
+   {
+    "zh": "解决",
+    "py": "jiě jué",
+    "en": "solve; dispose of"
+   },
+   {
+    "zh": "解开",
+    "py": "jiě kāi",
+    "en": "untie"
+   },
+   {
+    "zh": "解闷",
+    "py": "jiě mèn",
+    "en": "divert oneself from boredom"
+   },
+   {
+    "zh": "解剖",
+    "py": "jiě pōu",
+    "en": "dissect"
+   },
+   {
+    "zh": "解脱",
+    "py": "jiě tuō",
+    "en": "free oneself"
+   },
+   {
+    "zh": "溶解",
+    "py": "róng jiě",
+    "en": "dissolve"
+   },
+   {
+    "zh": "注解",
+    "py": "zhù jiě",
+    "en": "explanatory notes"
+   },
+   {
+    "zh": "**Example:** 我们终于解决了这个难题。",
+    "py": "Wǒ men zhōng yú jiě jué le zhè gè nán tí.",
+    "en": "We solved the problem finally."
+   }
+  ],
+  "example": {
+   "zh": "我们终于解决了这个难题。",
+   "py": "Wǒ men zhōng yú jiě jué le zhè gè nán tí.",
+   "en": "We solved the problem finally."
+  }
+ },
+ {
+  "id": "b2_p116",
+  "book": 2,
+  "pdfPage": 116,
+  "printedPage": "111",
+  "char": "毛",
+  "trad": "",
+  "pinyin": "máo",
+  "meaning_en": "hair; fur; 10-cent piece",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "A pictograph of the hair of a person or animal. Because hair is a trivial, low-value part of the body, 毛 also came to mean small, unpolished, or the humble 10-cent coin. The book quotes a proverb that pulling one hair can affect the whole body.",
+  "components": "none (pictograph)",
+  "compounds": [
+   {
+    "zh": "毛笔",
+    "py": "máo bǐ",
+    "en": "writing brush"
+   },
+   {
+    "zh": "毛纺",
+    "py": "máo fǎng",
+    "en": "wool spinning"
+   },
+   {
+    "zh": "毛巾",
+    "py": "máo jīn",
+    "en": "towel"
+   },
+   {
+    "zh": "毛孔",
+    "py": "máo kǒng",
+    "en": "pore"
+   },
+   {
+    "zh": "毛毯",
+    "py": "máo tǎn",
+    "en": "woollen blanket"
+   },
+   {
+    "zh": "毛线",
+    "py": "máo xiàn",
+    "en": "knitting wool"
+   },
+   {
+    "zh": "毛衣",
+    "py": "máo yī",
+    "en": "woollen sweater"
+   },
+   {
+    "zh": "羽毛",
+    "py": "yǔ máo",
+    "en": "feather"
+   },
+   {
+    "zh": "毛毛雨",
+    "py": "máo mao yǔ",
+    "en": "drizzle"
+   },
+   {
+    "zh": "毛骨悚然",
+    "py": "máo gǔ sǒng rán",
+    "en": "with one's hair standing on end — (fig.) absolutely terrified"
+   },
+   {
+    "zh": "**Example:** 他的毛病是性急。",
+    "py": "Tā de máo bìng shì xìng jí.",
+    "en": "He is impetuous."
+   }
+  ],
+  "example": {
+   "zh": "他的毛病是性急。",
+   "py": "Tā de máo bìng shì xìng jí.",
+   "en": "He is impetuous."
+  }
+ },
+ {
+  "id": "b2_p117",
+  "book": 2,
+  "pdfPage": 117,
+  "printedPage": "112",
+  "char": "尾",
+  "trad": "",
+  "pinyin": "wěi",
+  "meaning_en": "tail; end",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "The radical 尸 (a recumbent body) combines with the phonetic 毛 (hair); in the seal form the hair is inverted, showing hair growing downward from the body, i.e. a tail. The book adds the political proverb 尾大不掉, \"the tail is too large to wag\".",
+  "components": "尸 (recumbent body), 毛 (hair)",
+  "compounds": [
+   {
+    "zh": "尾巴",
+    "py": "wěi bā",
+    "en": "tail"
+   },
+   {
+    "zh": "尾灯",
+    "py": "wěi dēng",
+    "en": "tail light; tail lamp"
+   },
+   {
+    "zh": "尾欠",
+    "py": "wěi qiàn",
+    "en": "balance due"
+   },
+   {
+    "zh": "尾声",
+    "py": "wěi shēng",
+    "en": "epilogue; end"
+   },
+   {
+    "zh": "尾随",
+    "py": "wěi suí",
+    "en": "tag along; follow at somebody's heel"
+   },
+   {
+    "zh": "尾追",
+    "py": "wěi zhuī",
+    "en": "in hot pursuit"
+   },
+   {
+    "zh": "**Example:** 这个研讨会已接近尾声了。",
+    "py": "Zhè gè yán tǎo huì yǐ jiē jìn wěi shēng le.",
+    "en": "This seminar is drawing to an end."
+   }
+  ],
+  "example": {
+   "zh": "这个研讨会已接近尾声了。",
+   "py": "Zhè gè yán tǎo huì yǐ jiē jìn wěi shēng le.",
+   "en": "This seminar is drawing to an end."
+  }
+ },
+ {
+  "id": "b2_p118",
+  "book": 2,
+  "pdfPage": 118,
+  "printedPage": "113",
+  "char": "老",
+  "trad": "",
+  "pinyin": "lǎo",
+  "meaning_en": "old; aged",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "The seal form grew out of hair, person 人 and change 匕: when a person's hair changes colour to grey or white it marks old age; the form was later arbitrarily shrunk to 老. The book cites the warning \"laugh at the old, and age will laugh at you\".",
+  "components": "毛 (hair, seal form), 人 (person), 匕 (change)",
+  "compounds": [
+   {
+    "zh": "老板",
+    "py": "lǎo bǎn",
+    "en": "boss; employer"
+   },
+   {
+    "zh": "老成",
+    "py": "lǎo chéng",
+    "en": "experienced; steady"
+   },
+   {
+    "zh": "老将",
+    "py": "lǎo jiàng",
+    "en": "veteran; old-timer"
+   },
+   {
+    "zh": "老练",
+    "py": "lǎo liàn",
+    "en": "seasoned; experienced"
+   },
+   {
+    "zh": "老年",
+    "py": "lǎo nián",
+    "en": "old age"
+   },
+   {
+    "zh": "老实",
+    "py": "lǎo shí",
+    "en": "honest; frank"
+   },
+   {
+    "zh": "老气横秋",
+    "py": "lǎo qì héng qiū",
+    "en": "lacking in youthful vigour"
+   },
+   {
+    "zh": "老生常谈",
+    "py": "lǎo shēng cháng tán",
+    "en": "common place; platitude"
+   },
+   {
+    "zh": "老羞成怒",
+    "py": "lǎo xiū chéng nù",
+    "en": "fly into a rage out of shame"
+   },
+   {
+    "zh": "老着脸皮",
+    "py": "lǎo zhe liǎn pí",
+    "en": "unabashedly; unblushingly"
+   },
+   {
+    "zh": "**Example:** 她办事很老练。",
+    "py": "Tā bàn shì hěn lǎo liàn.",
+    "en": "She works with an experienced hand."
+   }
+  ],
+  "example": {
+   "zh": "她办事很老练。",
+   "py": "Tā bàn shì hěn lǎo liàn.",
+   "en": "She works with an experienced hand."
+  }
+ },
+ {
+  "id": "b2_p119",
+  "book": 2,
+  "pdfPage": 119,
+  "printedPage": "114",
+  "char": "票",
+  "trad": "",
+  "pinyin": "piào",
+  "meaning_en": "bill; ticket; ballot",
+  "strokes": 11,
+  "strokes_note": "11",
+  "etymology_en": "An early seal form shows an ancient signalling method: fire 火 with rising smoke handled by four hands, suggesting a sign, hence ticket or ballot. Another seal form depicts a mischievous phantom-fire spirit, standing for dreaded things such as bills or warrants. The modern form can be remembered as a western 西 token 示, i.e. a bank bill.",
+  "components": "火 (fire), 西 (western), 示 (token)",
+  "compounds": [
+   {
+    "zh": "票额",
+    "py": "piào é",
+    "en": "the sum stated on a cheque or bill; denomination"
+   },
+   {
+    "zh": "票房",
+    "py": "piào fáng",
+    "en": "booking office"
+   },
+   {
+    "zh": "票根",
+    "py": "piào gēn",
+    "en": "counterfoil; stub"
+   },
+   {
+    "zh": "票价",
+    "py": "piào jià",
+    "en": "the price of a ticket"
+   },
+   {
+    "zh": "票面",
+    "py": "piào miàn",
+    "en": "nominal value"
+   },
+   {
+    "zh": "票箱",
+    "py": "piào xiāng",
+    "en": "ballot box"
+   },
+   {
+    "zh": "票子",
+    "py": "piào zi",
+    "en": "bank note; paper money; bill"
+   },
+   {
+    "zh": "绑票",
+    "py": "bǎng piào",
+    "en": "kidnap"
+   },
+   {
+    "zh": "车票",
+    "py": "chē piào",
+    "en": "ticket (bus)"
+   },
+   {
+    "zh": "投票",
+    "py": "tóu piào",
+    "en": "vote"
+   },
+   {
+    "zh": "**Example:** 这场戏是要凭票入场的。",
+    "py": "Zhè chǎng xì shì yào píng piào rù chǎng de.",
+    "en": "Admission to this show is by ticket only."
+   }
+  ],
+  "example": {
+   "zh": "这场戏是要凭票入场的。",
+   "py": "Zhè chǎng xì shì yào píng piào rù chǎng de.",
+   "en": "Admission to this show is by ticket only."
+  }
+ },
+ {
+  "id": "b2_p120",
+  "book": 2,
+  "pdfPage": 120,
+  "printedPage": "115",
+  "char": "爬",
+  "trad": "",
+  "pinyin": "pá",
+  "meaning_en": "crawl; creep; climb",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "Combines two pictographs: 爪, a right hand palm-down resting on the fingertips (claw), and 巴, a snake (boa) raised on its tail; together they convey crawling, creeping or climbing like a snake. The book quotes that following virtue is like climbing a hill while following vice is like sailing downstream.",
+  "components": "爪 (claw), 巴 (boa)",
+  "compounds": [
+   {
+    "zh": "爬虫",
+    "py": "pá chóng",
+    "en": "reptile; insect"
+   },
+   {
+    "zh": "爬竿",
+    "py": "pá gān",
+    "en": "climbing pole; pole-climbing"
+   },
+   {
+    "zh": "爬犁",
+    "py": "pá lí",
+    "en": "sledge"
+   },
+   {
+    "zh": "爬山",
+    "py": "pá shān",
+    "en": "mountain-climbing"
+   },
+   {
+    "zh": "爬行",
+    "py": "pá xíng",
+    "en": "crawl; creep"
+   },
+   {
+    "zh": "**Example:** 蛇正往洞里爬。",
+    "py": "Shé zhèng wǎng dòng li pá.",
+    "en": "The snake is crawling into the hole."
+   }
+  ],
+  "example": {
+   "zh": "蛇正往洞里爬。",
+   "py": "Shé zhèng wǎng dòng li pá.",
+   "en": "The snake is crawling into the hole."
+  }
+ },
+ {
+  "id": "b2_p121",
+  "book": 2,
+  "pdfPage": 121,
+  "printedPage": "116",
+  "char": "为",
+  "trad": "爲",
+  "pinyin": "wèi / wéi",
+  "meaning_en": "wèi: because; wéi: to be; to do",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "Originally a pictograph of a female monkey with a human body, borrowed for \"because\" and contracted to two claws (the female monkey being prone to clawing). To cover the sense \"to do, to be\" it later took a more human form showing a hand carding textile fibres to remove waste, which led to the simplified 为.",
+  "components": "none named explicitly (monkey pictograph; claws; hand carding fibres)",
+  "compounds": [
+   {
+    "zh": "为何",
+    "py": "wéi hé",
+    "en": "why"
+   },
+   {
+    "zh": "为难",
+    "py": "wéi nán",
+    "en": "feel awkward; make things difficult"
+   },
+   {
+    "zh": "为期",
+    "py": "wéi qī",
+    "en": "by a definite date; duration"
+   },
+   {
+    "zh": "为人",
+    "py": "wéi rén",
+    "en": "behave; conduct oneself"
+   },
+   {
+    "zh": "为止",
+    "py": "wéi zhǐ",
+    "en": "up to"
+   },
+   {
+    "zh": "为重",
+    "py": "wéi zhòng",
+    "en": "attach most importance to"
+   },
+   {
+    "zh": "为主",
+    "py": "wéi zhǔ",
+    "en": "give priority to"
+   },
+   {
+    "zh": "为非作歹",
+    "py": "wéi fēi zuò dǎi",
+    "en": "do evil"
+   },
+   {
+    "zh": "为富不仁",
+    "py": "wéi fù bù rén",
+    "en": "be rich and cruel; be one of the heartless rich"
+   },
+   {
+    "zh": "为所欲为",
+    "py": "wéi suǒ yù wéi",
+    "en": "have one's own way"
+   },
+   {
+    "zh": "**Example:** 他是新来的同事，大家千万不可为难他。",
+    "py": "Tā shì xīn lái de tóng shì, dà jiā qiān wàn bù kě wéi nán tā.",
+    "en": "He's a new colleague, we should not make things difficult for him."
+   }
+  ],
+  "example": {
+   "zh": "他是新来的同事，大家千万不可为难他。",
+   "py": "Tā shì xīn lái de tóng shì, dà jiā qiān wàn bù kě wéi nán tā.",
+   "en": "He's a new colleague, we should not make things difficult for him."
+  }
+ },
+ {
+  "id": "b2_p122",
+  "book": 2,
+  "pdfPage": 122,
+  "printedPage": "117",
+  "char": "争",
+  "trad": "爭",
+  "pinyin": "zhēng",
+  "meaning_en": "contend; fight; quarrel",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "An ideograph of two hands tugging at the same object; older forms show the struggle between two pairs of hands. Even when one hand wins, nothing is gained, hence sayings such as \"eggs must not quarrel with stones\".",
+  "components": "none named (two hands and an object)",
+  "compounds": [
+   {
+    "zh": "争辩",
+    "py": "zhēng biàn",
+    "en": "argue"
+   },
+   {
+    "zh": "争吵",
+    "py": "zhēng chǎo",
+    "en": "quarrel"
+   },
+   {
+    "zh": "争持",
+    "py": "zhēng chí",
+    "en": "refuse to give in"
+   },
+   {
+    "zh": "争斗",
+    "py": "zhēng dòu",
+    "en": "fight; struggle; strife"
+   },
+   {
+    "zh": "争端",
+    "py": "zhēng duān",
+    "en": "controversial issue; dispute; conflict"
+   },
+   {
+    "zh": "争夺",
+    "py": "zhēng duó",
+    "en": "fight"
+   },
+   {
+    "zh": "争论",
+    "py": "zhēng lùn",
+    "en": "controversy; dispute"
+   },
+   {
+    "zh": "争执",
+    "py": "zhēng zhí",
+    "en": "disagree; dispute; argue"
+   },
+   {
+    "zh": "争权夺利",
+    "py": "zhēng quán duó lì",
+    "en": "scramble for power and profit"
+   },
+   {
+    "zh": "争先恐后",
+    "py": "zhēng xiān kǒng hòu",
+    "en": "strive to be the first and fear to lag behind"
+   },
+   {
+    "zh": "**Example:** 你们在争论什么？",
+    "py": "Nǐ men zài zhēng lùn shén me?",
+    "en": "What are all of you arguing about?"
+   }
+  ],
+  "example": {
+   "zh": "你们在争论什么？",
+   "py": "Nǐ men zài zhēng lùn shén me?",
+   "en": "What are all of you arguing about?"
+  }
+ },
+ {
+  "id": "b2_p123",
+  "book": 2,
+  "pdfPage": 123,
+  "printedPage": "118",
+  "char": "受",
+  "trad": "",
+  "pinyin": "shòu",
+  "meaning_en": "receive; accept",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "Depicts loading goods: a hand 爫 on the bank hands them over while another hand 又 in a boat 舟 takes and stows them. The boat in the seal forms was gradually contracted to the middle stroke 冖. By extension the ideograph means receive, accept, endure.",
+  "components": "爫 (hand), 又 (hand), 舟 (boat), 冖 (contracted boat)",
+  "compounds": [
+   {
+    "zh": "受苦",
+    "py": "shòu kǔ",
+    "en": "suffer"
+   },
+   {
+    "zh": "受难",
+    "py": "shòu nàn",
+    "en": "suffer calamities"
+   },
+   {
+    "zh": "受罚",
+    "py": "shòu fá",
+    "en": "be punished"
+   },
+   {
+    "zh": "受害",
+    "py": "shòu hài",
+    "en": "victimised"
+   },
+   {
+    "zh": "受惊",
+    "py": "shòu jīng",
+    "en": "be frightened; be startled"
+   },
+   {
+    "zh": "受气",
+    "py": "shòu qì",
+    "en": "be bullied"
+   },
+   {
+    "zh": "受伤",
+    "py": "shòu shāng",
+    "en": "be wounded"
+   },
+   {
+    "zh": "受益",
+    "py": "shòu yì",
+    "en": "benefit from"
+   },
+   {
+    "zh": "享受",
+    "py": "xiǎng shòu",
+    "en": "enjoy"
+   },
+   {
+    "zh": "受不了",
+    "py": "shòu bù liǎo",
+    "en": "cannot bear; unable to endure"
+   },
+   {
+    "zh": "**Example:** 他受不了老板的态度。",
+    "py": "Tā shòu bù liǎo lǎo bǎn de tài dù.",
+    "en": "He cannot tolerate the boss's attitude."
+   }
+  ],
+  "example": {
+   "zh": "他受不了老板的态度。",
+   "py": "Tā shòu bù liǎo lǎo bǎn de tài dù.",
+   "en": "He cannot tolerate the boss's attitude."
+  }
+ },
+ {
+  "id": "b2_p124",
+  "book": 2,
+  "pdfPage": 124,
+  "printedPage": "119",
+  "char": "骨",
+  "trad": "",
+  "pinyin": "gǔ",
+  "meaning_en": "bone",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "Bones form the body's framework and go together with flesh, so the character combines a pictograph of a bone (the upper part) with flesh 肉. The book adds the joke that courtesy requires asking for a bone when you want flesh, despite \"you can't get fat from a dry bone\".",
+  "components": "冎 (bone, upper part), 肉 (flesh)",
+  "compounds": [
+   {
+    "zh": "骨骼",
+    "py": "gǔ gé",
+    "en": "skeleton"
+   },
+   {
+    "zh": "骨灰",
+    "py": "gǔ huī",
+    "en": "ashes of the dead"
+   },
+   {
+    "zh": "骨架",
+    "py": "gǔ jià",
+    "en": "framework"
+   },
+   {
+    "zh": "骨节",
+    "py": "gǔ jié",
+    "en": "joint"
+   },
+   {
+    "zh": "骨牌",
+    "py": "gǔ pái",
+    "en": "dominoes"
+   },
+   {
+    "zh": "骨气",
+    "py": "gǔ qì",
+    "en": "moral integrity"
+   },
+   {
+    "zh": "骨肉",
+    "py": "gǔ ròu",
+    "en": "flesh and blood"
+   },
+   {
+    "zh": "骨折",
+    "py": "gǔ zhé",
+    "en": "fracture"
+   },
+   {
+    "zh": "骨子里",
+    "py": "gǔ zi lǐ",
+    "en": "in one's heart of hearts"
+   },
+   {
+    "zh": "骨瘦如柴",
+    "py": "gǔ shòu rú chái",
+    "en": "a bag of bones"
+   },
+   {
+    "zh": "**Example:** 他是一个有骨气的人。",
+    "py": "Tā shì yī gè yǒu gǔ qì de rén.",
+    "en": "He is a man of integrity."
+   }
+  ],
+  "example": {
+   "zh": "他是一个有骨气的人。",
+   "py": "Tā shì yī gè yǒu gǔ qì de rén.",
+   "en": "He is a man of integrity."
+  }
+ },
+ {
+  "id": "b2_p125",
+  "book": 2,
+  "pdfPage": 125,
+  "printedPage": "120",
+  "char": "皮",
+  "trad": "",
+  "pinyin": "pí",
+  "meaning_en": "skin; leather",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "Three parts make up the character: 又, the hand that flays; 丿, the animal skin; and 刀, the knife. The durable hide is compared to a man's reputation in the saying that a man dies leaving a name while a tiger dies leaving a skin.",
+  "components": "又 (hand), 丿 (animal skin), 刀 (knife)",
+  "compounds": [
+   {
+    "zh": "皮袄",
+    "py": "pí ǎo",
+    "en": "fur-lined jacket"
+   },
+   {
+    "zh": "皮包",
+    "py": "pí bāo",
+    "en": "leather handbag"
+   },
+   {
+    "zh": "皮带",
+    "py": "pí dài",
+    "en": "leather belt"
+   },
+   {
+    "zh": "皮蛋",
+    "py": "pí dàn",
+    "en": "preserved egg"
+   },
+   {
+    "zh": "皮肤",
+    "py": "pí fū",
+    "en": "skin"
+   },
+   {
+    "zh": "皮箱",
+    "py": "pí xiāng",
+    "en": "leather suitcase"
+   },
+   {
+    "zh": "皮鞋",
+    "py": "pí xié",
+    "en": "leather shoes"
+   },
+   {
+    "zh": "皮鞭子",
+    "py": "pí biān zi",
+    "en": "leather-thonged whip"
+   },
+   {
+    "zh": "**Example:** 他踏到香蕉皮，摔了一跤。",
+    "py": "Tā tà dào xiāng jiāo pí, shuāi le yī jiāo.",
+    "en": "He stepped on a banana skin and slipped."
+   }
+  ],
+  "example": {
+   "zh": "他踏到香蕉皮，摔了一跤。",
+   "py": "Tā tà dào xiāng jiāo pí, shuāi le yī jiāo.",
+   "en": "He stepped on a banana skin and slipped."
+  }
+ },
+ {
+  "id": "b2_p126",
+  "book": 2,
+  "pdfPage": 126,
+  "printedPage": "121",
+  "char": "假",
+  "trad": "",
+  "pinyin": "jiǎ",
+  "meaning_en": "false",
+  "strokes": 11,
+  "strokes_note": "11",
+  "etymology_en": "In the seal form, two 二 added to skin 皮 gives \"two skins\" — a borrowed skin worn over one's own, i.e. a disguise or falsehood. The man radical 亻 narrows it to humans, the beings most guilty of falsehood. The book notes that one man's lie repeated by a hundred becomes \"truth\".",
+  "components": "二 (two), 皮 (skin), 亻 (man)",
+  "compounds": [
+   {
+    "zh": "假扮",
+    "py": "jiǎ bàn",
+    "en": "disguise oneself"
+   },
+   {
+    "zh": "假充",
+    "py": "jiǎ chōng",
+    "en": "pretend to be"
+   },
+   {
+    "zh": "假定",
+    "py": "jiǎ dìng",
+    "en": "suppose"
+   },
+   {
+    "zh": "假想",
+    "py": "jiǎ xiǎng",
+    "en": "imagination"
+   },
+   {
+    "zh": "假如",
+    "py": "jiǎ rú",
+    "en": "if"
+   },
+   {
+    "zh": "假设",
+    "py": "jiǎ shè",
+    "en": "suppose"
+   },
+   {
+    "zh": "假面具",
+    "py": "jiǎ miàn jù",
+    "en": "mask; false front"
+   },
+   {
+    "zh": "假惺惺",
+    "py": "jiǎ xīng xing",
+    "en": "hypocritically; unctuously"
+   },
+   {
+    "zh": "假公济私",
+    "py": "jiǎ gōng jì sī",
+    "en": "use public office for private gain"
+   },
+   {
+    "zh": "假仁假义",
+    "py": "jiǎ rén jiǎ yì",
+    "en": "hypocrisy"
+   },
+   {
+    "zh": "**Example:** 假如我忘了，请提醒我一下。",
+    "py": "Jiǎ rú wǒ wàng le, qǐng tí xǐng wǒ yī xià.",
+    "en": "Please remind me if I forget."
+   }
+  ],
+  "example": {
+   "zh": "假如我忘了，请提醒我一下。",
+   "py": "Jiǎ rú wǒ wàng le, qǐng tí xǐng wǒ yī xià.",
+   "en": "Please remind me if I forget."
+  }
+ },
+ {
+  "id": "b2_p127",
+  "book": 2,
+  "pdfPage": 127,
+  "printedPage": "122",
+  "char": "须",
+  "trad": "須",
+  "pinyin": "xū",
+  "meaning_en": "must; wait; beard",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "A pictograph of a man's head 页 on his body 儿 with hair 彡 on the face, i.e. a beard. Since in ancient times a man had to wait until he was master of a family before growing a beard, the character took on the senses must, necessary, wait.",
+  "components": "页 (head), 儿 (body), 彡 (hair)",
+  "compounds": [
+   {
+    "zh": "须要",
+    "py": "xū yào",
+    "en": "have to"
+   },
+   {
+    "zh": "须知",
+    "py": "xū zhī",
+    "en": "one should know that"
+   },
+   {
+    "zh": "须发",
+    "py": "xū fà",
+    "en": "beard and hair"
+   },
+   {
+    "zh": "须根",
+    "py": "xū gēn",
+    "en": "fibrous root"
+   },
+   {
+    "zh": "须臾",
+    "py": "xū yú",
+    "en": "moment; instant"
+   },
+   {
+    "zh": "必须",
+    "py": "bì xū",
+    "en": "must"
+   },
+   {
+    "zh": "留须",
+    "py": "liú xū",
+    "en": "grow a beard"
+   },
+   {
+    "zh": "**Example:** 做这项工作须要细心。",
+    "py": "Zuò zhè xiàng gōng zuò xū yào xì xīn.",
+    "en": "This work needs to be done with care."
+   }
+  ],
+  "example": {
+   "zh": "做这项工作须要细心。",
+   "py": "Zuò zhè xiàng gōng zuò xū yào xì xīn.",
+   "en": "This work needs to be done with care."
+  }
+ },
+ {
+  "id": "b2_p128",
+  "book": 2,
+  "pdfPage": 128,
+  "printedPage": "123",
+  "char": "头",
+  "trad": "頭",
+  "pinyin": "tóu",
+  "meaning_en": "head",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "頭 has 頁 (a head on a body) as radical and 豆 as phonetic; 豆 is a sacrificial vessel for meat, suggesting the skull that holds the brain. The simplified 头 has \"lost its head\", but the saying remains that you can cut off the head but cannot stop the tongue.",
+  "components": "頁 (head), 豆 (sacrificial vessel; phonetic), 首 (head), 儿 (body)",
+  "compounds": [
+   {
+    "zh": "头版",
+    "py": "tóu bǎn",
+    "en": "front page (of a newspaper)"
+   },
+   {
+    "zh": "头等",
+    "py": "tóu děng",
+    "en": "first-class"
+   },
+   {
+    "zh": "头发",
+    "py": "tóu fà",
+    "en": "hair"
+   },
+   {
+    "zh": "头昏",
+    "py": "tóu hūn",
+    "en": "dizzy; giddy"
+   },
+   {
+    "zh": "头巾",
+    "py": "tóu jīn",
+    "en": "scarf"
+   },
+   {
+    "zh": "头脑",
+    "py": "tóu nǎo",
+    "en": "brains; mind"
+   },
+   {
+    "zh": "头疼",
+    "py": "tóu téng",
+    "en": "headache"
+   },
+   {
+    "zh": "头头是道",
+    "py": "tóu tóu shì dào",
+    "en": "closely reasoned and well argued"
+   },
+   {
+    "zh": "茫无头绪",
+    "py": "máng wú tóu xù",
+    "en": "be in a hopeless tangle"
+   },
+   {
+    "zh": "**Example:** 她很有头脑。",
+    "py": "Tā hěn yǒu tóu nǎo.",
+    "en": "She has a good brain."
+   }
+  ],
+  "example": {
+   "zh": "她很有头脑。",
+   "py": "Tā hěn yǒu tóu nǎo.",
+   "en": "She has a good brain."
+  }
+ },
+ {
+  "id": "b2_p129",
+  "book": 2,
+  "pdfPage": 129,
+  "printedPage": "124",
+  "char": "虫",
+  "trad": "蟲",
+  "pinyin": "chóng",
+  "meaning_en": "insect; worm",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "The seal form of the radical 虫 is a snake or worm; the tripled form 蟲 covers all small crawling, creeping or swarming creatures (bugs, insects, worms, reptiles), now simplified back to 虫. The book cites the saying about the mantis stalking the cicada while the sparrow waits behind.",
+  "components": "虫 (snake/worm radical, tripled in 蟲)",
+  "compounds": [
+   {
+    "zh": "虫灾",
+    "py": "chóng zāi",
+    "en": "plague of insects"
+   },
+   {
+    "zh": "虫子",
+    "py": "chóng zi",
+    "en": "insect; worm"
+   },
+   {
+    "zh": "害虫",
+    "py": "hài chóng",
+    "en": "destructive insect (pest)"
+   },
+   {
+    "zh": "蛔虫",
+    "py": "huí chóng",
+    "en": "roundworm"
+   },
+   {
+    "zh": "益虫",
+    "py": "yì chóng",
+    "en": "(beneficial) insect"
+   },
+   {
+    "zh": "幼虫",
+    "py": "yòu chóng",
+    "en": "larva"
+   },
+   {
+    "zh": "寄生虫",
+    "py": "jì shēng chóng",
+    "en": "parasite"
+   },
+   {
+    "zh": "微生虫",
+    "py": "wēi shēng chóng",
+    "en": "bacteria"
+   },
+   {
+    "zh": "**Example:** 蛔虫是肚子里的寄生虫。",
+    "py": "Huí chóng shì dù zi lǐ de jì shēng chóng.",
+    "en": "Roundworms are parasites in the stomach."
+   }
+  ],
+  "example": {
+   "zh": "蛔虫是肚子里的寄生虫。",
+   "py": "Huí chóng shì dù zi lǐ de jì shēng chóng.",
+   "en": "Roundworms are parasites in the stomach."
+  }
+ },
+ {
+  "id": "b2_p130",
+  "book": 2,
+  "pdfPage": 130,
+  "printedPage": "125",
+  "char": "蚁",
+  "trad": "蟻",
+  "pinyin": "yǐ",
+  "meaning_en": "ant",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "The insect radical 虫 plus the phonetic 义 (righteous): ants live in organised colonies with government, armies and communication, even keeping \"slaves\" and \"cows\", so they seem civilised or \"righteous\" — though, like humans, they also swarm to rotten carcasses.",
+  "components": "虫 (insect), 义 (righteous)",
+  "compounds": [
+   {
+    "zh": "蚁蚕",
+    "py": "yǐ cán",
+    "en": "newly-hatched silkworm"
+   },
+   {
+    "zh": "蚁巢",
+    "py": "yǐ cháo",
+    "en": "ant nest"
+   },
+   {
+    "zh": "蚁丘",
+    "py": "yǐ qiū",
+    "en": "ant hill"
+   },
+   {
+    "zh": "蚂蚁",
+    "py": "mǎ yǐ",
+    "en": "ant"
+   },
+   {
+    "zh": "**Example:** 蚂蚁可以扛起比自己大几倍的东西。",
+    "py": "Mǎ yǐ kě yǐ gāng qǐ bǐ zì jǐ dà jǐ bèi de dōng xi.",
+    "en": "An ant can carry a load several times its size."
+   }
+  ],
+  "example": {
+   "zh": "蚂蚁可以扛起比自己大几倍的东西。",
+   "py": "Mǎ yǐ kě yǐ gāng qǐ bǐ zì jǐ dà jǐ bèi de dōng xi.",
+   "en": "An ant can carry a load several times its size."
+  }
+ },
+ {
+  "id": "b2_p131",
+  "book": 2,
+  "pdfPage": 131,
+  "printedPage": "126",
+  "char": "蜂",
+  "trad": "",
+  "pinyin": "fēng",
+  "meaning_en": "bee; wasp",
+  "strokes": 13,
+  "strokes_note": "13",
+  "etymology_en": "The insect radical 虫 with the phonetic 夆, which means walking slowly 夂 or pushing through brushwood 丰, hence \"to meet opposition\". The bee is armed to fight opposition: provoked, it stings and dies, but it does not prey on the weak.",
+  "components": "虫 (insect), 夆 (phonetic), 夂 (walking slowly), 丰 (brushwood)",
+  "compounds": [
+   {
+    "zh": "蜂巢",
+    "py": "fēng cháo",
+    "en": "honeycomb"
+   },
+   {
+    "zh": "蜂刺",
+    "py": "fēng cì",
+    "en": "the sting of a bee or wasp"
+   },
+   {
+    "zh": "蜂毒",
+    "py": "fēng dú",
+    "en": "bee venom"
+   },
+   {
+    "zh": "蜂蜡",
+    "py": "fēng là",
+    "en": "beeswax"
+   },
+   {
+    "zh": "蜂蜜",
+    "py": "fēng mì",
+    "en": "honey"
+   },
+   {
+    "zh": "蜂鸟",
+    "py": "fēng niǎo",
+    "en": "hummingbird"
+   },
+   {
+    "zh": "蜂乳",
+    "py": "fēng rǔ",
+    "en": "royal jelly"
+   },
+   {
+    "zh": "蜂王",
+    "py": "fēng wáng",
+    "en": "queen bee; queen wasp"
+   },
+   {
+    "zh": "蜂拥",
+    "py": "fēng yōng",
+    "en": "swarm; flock"
+   },
+   {
+    "zh": "蜜蜂",
+    "py": "mì fēng",
+    "en": "honeybee"
+   },
+   {
+    "zh": "**Example:** 蜂蜜营养丰富。",
+    "py": "Fēng mì yíng yǎng fēng fù.",
+    "en": "Honey is nutritious."
+   }
+  ],
+  "example": {
+   "zh": "蜂蜜营养丰富。",
+   "py": "Fēng mì yíng yǎng fēng fù.",
+   "en": "Honey is nutritious."
+  }
+ },
+ {
+  "id": "b2_p132",
+  "book": 2,
+  "pdfPage": 132,
+  "printedPage": "127",
+  "char": "蝶",
+  "trad": "",
+  "pinyin": "dié",
+  "meaning_en": "butterfly",
+  "strokes": 15,
+  "strokes_note": "15",
+  "etymology_en": "Built on the insect radical 虫; the butterfly's beauty comes from its leaf-like wings (some species mimic leaves), so its phonetic 枼 fittingly depicts the leaves that reappear each year — the successive generations 世 of a tree 木.",
+  "components": "虫 (insect), 枼 (phonetic: leaves), 世 (generations), 木 (tree)",
+  "compounds": [
+   {
+    "zh": "蝶骨",
+    "py": "dié gǔ",
+    "en": "sphenoid bone"
+   },
+   {
+    "zh": "蝶泳",
+    "py": "dié yǒng",
+    "en": "butterfly stroke (swimming)"
+   },
+   {
+    "zh": "蝴蝶",
+    "py": "hú dié",
+    "en": "butterfly"
+   },
+   {
+    "zh": "**Example:** 蝴蝶在花间嬉戏。",
+    "py": "Hú dié zài huā jiān xī xì.",
+    "en": "Butterflies are playing among the flowers."
+   }
+  ],
+  "example": {
+   "zh": "蝴蝶在花间嬉戏。",
+   "py": "Hú dié zài huā jiān xī xì.",
+   "en": "Butterflies are playing among the flowers."
+  }
+ },
+ {
+  "id": "b2_p133",
+  "book": 2,
+  "pdfPage": 133,
+  "printedPage": "128",
+  "char": "虾",
+  "trad": "蝦",
+  "pinyin": "xiā",
+  "meaning_en": "prawn; shrimp",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "The shrimp sheds one skin while growing another, so 蝦 is the creature with a false 叚 skin, literally two 二 skins 皮. The simplified 虾 is the creature 虫 that stays below or low-down 下. Shrimp plus dragon gives lobster 龙虾; the book quotes that a dragon in shallow water becomes the butt of shrimps.",
+  "components": "虫 (creature), 叚 (false), 二 (two), 皮 (skin), 下 (below; low-down)",
+  "compounds": [
+   {
+    "zh": "虾饼",
+    "py": "xiā bǐng",
+    "en": "prawn-crackers"
+   },
+   {
+    "zh": "虾干",
+    "py": "xiā gān",
+    "en": "dried shrimps"
+   },
+   {
+    "zh": "虾蛄",
+    "py": "xiā gū",
+    "en": "mantis shrimp"
+   },
+   {
+    "zh": "虾酱",
+    "py": "xiā jiàng",
+    "en": "shrimp paste"
+   },
+   {
+    "zh": "虾米",
+    "py": "xiā mǐ",
+    "en": "dried, shelled shrimps"
+   },
+   {
+    "zh": "虾皮",
+    "py": "xiā pí",
+    "en": "dried small shrimps"
+   },
+   {
+    "zh": "虾群",
+    "py": "xiā qún",
+    "en": "a shoal of shrimps"
+   },
+   {
+    "zh": "虾仁",
+    "py": "xiā rén",
+    "en": "shelled fresh shrimps; shrimp meat"
+   },
+   {
+    "zh": "龙虾",
+    "py": "lóng xiā",
+    "en": "lobster"
+   },
+   {
+    "zh": "虾兵蟹将",
+    "py": "xiā bīng xiè jiàng",
+    "en": "shrimp soldiers and crab generals — ineffective troops"
+   },
+   {
+    "zh": "**Example:** 我弟弟喜欢吃虾饼。",
+    "py": "Wǒ dì di xǐ huān chī xiā bǐng.",
+    "en": "My brother likes prawn-crackers."
+   }
+  ],
+  "example": {
+   "zh": "我弟弟喜欢吃虾饼。",
+   "py": "Wǒ dì di xǐ huān chī xiā bǐng.",
+   "en": "My brother likes prawn-crackers."
+  }
+ },
+ {
+  "id": "b2_p134",
+  "book": 2,
+  "pdfPage": 134,
+  "printedPage": "129",
+  "char": "蛇",
+  "trad": "",
+  "pinyin": "shé",
+  "meaning_en": "snake; serpent",
+  "strokes": 11,
+  "strokes_note": "11",
+  "etymology_en": "The reptile radical 虫 with the phonetic 它 (snake); 它 is probably a cobra poised on its tail 乚, with a distended neck 宀 and a darting tongue 丿. Snakes swallow prey whole, hence the saying likening a discontented man to a snake trying to swallow an elephant.",
+  "components": "虫 (reptile), 它 (snake), 乚 (tail), 宀 (distended neck), 丿 (darting tongue)",
+  "compounds": [
+   {
+    "zh": "蟒蛇",
+    "py": "mǎng shé",
+    "en": "python"
+   },
+   {
+    "zh": "水蛇",
+    "py": "shuǐ shé",
+    "en": "water snake"
+   },
+   {
+    "zh": "四脚蛇",
+    "py": "sì jiǎo shé",
+    "en": "lizard"
+   },
+   {
+    "zh": "响尾蛇",
+    "py": "xiǎng wěi shé",
+    "en": "rattlesnake"
+   },
+   {
+    "zh": "眼镜蛇",
+    "py": "yǎn jìng shé",
+    "en": "cobra"
+   },
+   {
+    "zh": "杯弓蛇影",
+    "py": "bēi gōng shé yǐng",
+    "en": "mistaking the reflection of a bow in the cup for a snake — extremely suspicious"
+   },
+   {
+    "zh": "**Example:** 蟒蛇是无毒的。",
+    "py": "Mǎng shé shì wú dú de.",
+    "en": "Pythons have no venom."
+   }
+  ],
+  "example": {
+   "zh": "蟒蛇是无毒的。",
+   "py": "Mǎng shé shì wú dú de.",
+   "en": "Pythons have no venom."
+  }
+ },
+ {
+  "id": "b2_p135",
+  "book": 2,
+  "pdfPage": 135,
+  "printedPage": "130",
+  "char": "蛋",
+  "trad": "",
+  "pinyin": "dàn",
+  "meaning_en": "egg",
+  "strokes": 11,
+  "strokes_note": "11",
+  "etymology_en": "蛋 refers to the ball rolled 疋 by the dung-beetle 虫 for food or breeding, and by extension an egg; the seal form of 疋 shows a foot 止 turning or rolling. Paired beetles mould, roll and bury the dung-ball holding the egg. The book contrasts poultry, where the cock crows but the hen lays the egg.",
+  "components": "疋 (rolled), 虫 (dung-beetle), 止 (foot)",
+  "compounds": [
+   {
+    "zh": "蛋白",
+    "py": "dàn bái",
+    "en": "egg-white"
+   },
+   {
+    "zh": "蛋粉",
+    "py": "dàn fěn",
+    "en": "powdered eggs"
+   },
+   {
+    "zh": "蛋糕",
+    "py": "dàn gāo",
+    "en": "cake"
+   },
+   {
+    "zh": "蛋黄",
+    "py": "dàn huáng",
+    "en": "yolk"
+   },
+   {
+    "zh": "蛋壳",
+    "py": "dàn ké",
+    "en": "egg-shell"
+   },
+   {
+    "zh": "蛋品",
+    "py": "dàn pǐn",
+    "en": "egg products"
+   },
+   {
+    "zh": "蛋清",
+    "py": "dàn qīng",
+    "en": "egg-white"
+   },
+   {
+    "zh": "蛋白质",
+    "py": "dàn bái zhì",
+    "en": "protein"
+   },
+   {
+    "zh": "蛋用鸡",
+    "py": "dàn yòng jī",
+    "en": "layer"
+   },
+   {
+    "zh": "鸡飞蛋打",
+    "py": "jī fēi dàn dǎ",
+    "en": "the hen has flown away and the eggs in the coop are broken — all is lost"
+   },
+   {
+    "zh": "**Example:** 多吃含有蛋白质的东西对身体有益。",
+    "py": "Duō chī hán yǒu dàn bái zhì de dōng xi duì shēn tǐ yǒu yì.",
+    "en": "More protein is good for the body."
+   }
+  ],
+  "example": {
+   "zh": "多吃含有蛋白质的东西对身体有益。",
+   "py": "Duō chī hán yǒu dàn bái zhì de dōng xi duì shēn tǐ yǒu yì.",
+   "en": "More protein is good for the body."
+  }
+ },
+ {
+  "id": "b2_p136",
+  "book": 2,
+  "pdfPage": 136,
+  "printedPage": "131",
+  "char": "风",
+  "trad": "風",
+  "pinyin": "fēng",
+  "meaning_en": "wind",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "The seal form 風 reflects the old belief that insects 虫 are born under the influence of wind or vapour 凡. An older form combined sun 日, motion 丿 and extension 凡, suggesting that wind is produced by the sun's action. The simplified 风 drops the sun and insects, keeping only motion and extension; the book quotes \"man's words are like grass — they sway with the wind\".",
+  "components": "虫 (insects), 凡 (extension; vapour), 日 (sun), 丿 (motion)",
+  "compounds": [
+   {
+    "zh": "风采",
+    "py": "fēng cǎi",
+    "en": "elegant demeanour"
+   },
+   {
+    "zh": "风干",
+    "py": "fēng gān",
+    "en": "air-dry"
+   },
+   {
+    "zh": "风格",
+    "py": "fēng gé",
+    "en": "style"
+   },
+   {
+    "zh": "风光",
+    "py": "fēng guāng",
+    "en": "scene; view"
+   },
+   {
+    "zh": "风浪",
+    "py": "fēng làng",
+    "en": "stormy waves; storm"
+   },
+   {
+    "zh": "风靡",
+    "py": "fēng mǐ",
+    "en": "fashionable"
+   },
+   {
+    "zh": "风气",
+    "py": "fēng qì",
+    "en": "general mood; atmosphere"
+   },
+   {
+    "zh": "风趣",
+    "py": "fēng qù",
+    "en": "humour; wit"
+   },
+   {
+    "zh": "风俗",
+    "py": "fēng sú",
+    "en": "custom"
+   },
+   {
+    "zh": "风云人物",
+    "py": "fēng yún rén wù",
+    "en": "man of the hour"
+   },
+   {
+    "zh": "**Example:** 迷你裙曾经风靡一时。",
+    "py": "Mí nǐ qún céng jīn fēng mǐ yī shí.",
+    "en": "The mini-skirt was all the rage at one time."
+   }
+  ],
+  "example": {
+   "zh": "迷你裙曾经风靡一时。",
+   "py": "Mí nǐ qún céng jīn fēng mǐ yī shí.",
+   "en": "The mini-skirt was all the rage at one time."
+  }
+ },
+ {
+  "id": "b2_p137",
+  "book": 2,
+  "pdfPage": 137,
+  "printedPage": "132",
+  "char": "公",
+  "trad": "",
+  "pinyin": "gōng",
+  "meaning_en": "public; impartial",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "Made of 八 (division, opposition) over 厶 (private, selfish — a pictograph of a silkworm coiled in its cocoon). It implies dividing private property for the public good, hence public or impartial, i.e. opposed to the private and selfish.",
+  "components": "八 (division; opposition), 厶 (private; selfish; silkworm in cocoon)",
+  "compounds": [
+   {
+    "zh": "公道",
+    "py": "gōng dào",
+    "en": "reasonable"
+   },
+   {
+    "zh": "公共",
+    "py": "gōng gòng",
+    "en": "public"
+   },
+   {
+    "zh": "公分",
+    "py": "gōng fēn",
+    "en": "centimetre (cm)"
+   },
+   {
+    "zh": "公愤",
+    "py": "gōng fèn",
+    "en": "public indignation; popular anger"
+   },
+   {
+    "zh": "公民",
+    "py": "gōng mín",
+    "en": "citizen"
+   },
+   {
+    "zh": "公式",
+    "py": "gōng shì",
+    "en": "formula"
+   },
+   {
+    "zh": "公司",
+    "py": "gōng sī",
+    "en": "company; corporation"
+   },
+   {
+    "zh": "公用",
+    "py": "gōng yòng",
+    "en": "for public use"
+   },
+   {
+    "zh": "公寓",
+    "py": "gōng yù",
+    "en": "apartment"
+   },
+   {
+    "zh": "公园",
+    "py": "gōng yuán",
+    "en": "park"
+   },
+   {
+    "zh": "公制",
+    "py": "gōng zhì",
+    "en": "the metric system"
+   },
+   {
+    "zh": "公众",
+    "py": "gōng zhòng",
+    "en": "the public"
+   },
+   {
+    "zh": "**Example:** 这个电话是公用的。",
+    "py": "Zhè ge diàn huà shì gōng yòng de.",
+    "en": "This telephone is for public use."
+   }
+  ],
+  "example": {
+   "zh": "这个电话是公用的。",
+   "py": "Zhè ge diàn huà shì gōng yòng de.",
+   "en": "This telephone is for public use."
+  }
+ },
+ {
+  "id": "b2_p138",
+  "book": 2,
+  "pdfPage": 138,
+  "printedPage": "133",
+  "char": "私",
+  "trad": "",
+  "pinyin": "sī",
+  "meaning_en": "personal; private; selfish",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "The radical 禾 is grain, man's staple and a prized possession; the phonetic 厶, a silkworm hidden in its cocoon, stands for private or selfish. Grain paid the taxes in ancient times and what remained was one's own, so 私 is \"my share of grain\" — personal, private, selfish.",
+  "components": "禾 (grain), 厶 (private; selfish; silkworm in cocoon)",
+  "compounds": [
+   {
+    "zh": "私奔",
+    "py": "sī bēn",
+    "en": "elopement"
+   },
+   {
+    "zh": "私立",
+    "py": "sī lì",
+    "en": "privately run"
+   },
+   {
+    "zh": "私人",
+    "py": "sī rén",
+    "en": "private"
+   },
+   {
+    "zh": "私事",
+    "py": "sī shì",
+    "en": "private (or personal) affairs"
+   },
+   {
+    "zh": "私语",
+    "py": "sī yǔ",
+    "en": "whisper"
+   },
+   {
+    "zh": "无私",
+    "py": "wú sī",
+    "en": "selfless"
+   },
+   {
+    "zh": "自私",
+    "py": "zì sī",
+    "en": "selfish"
+   },
+   {
+    "zh": "私生活",
+    "py": "sī shēng huó",
+    "en": "private life"
+   },
+   {
+    "zh": "私生子",
+    "py": "sī shēng zǐ",
+    "en": "illegitimate child"
+   },
+   {
+    "zh": "大公无私",
+    "py": "dà gōng wú sī",
+    "en": "selfless; unselfish"
+   },
+   {
+    "zh": "**Example:** 自私的行为是要不得的。",
+    "py": "Zì sī de xíng wéi shì yào bù dé de.",
+    "en": "Selfish acts are undesirable."
+   }
+  ],
+  "example": {
+   "zh": "自私的行为是要不得的。",
+   "py": "Zì sī de xíng wéi shì yào bù dé de.",
+   "en": "Selfish acts are undesirable."
+  }
+ },
+ {
+  "id": "b2_p139",
+  "book": 2,
+  "pdfPage": 139,
+  "printedPage": "134",
+  "char": "丝",
+  "trad": "絲",
+  "pinyin": "sī",
+  "meaning_en": "silk",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "The silk radical 糸 in seal form shows two cocoons above and, below, several strands being twisted into a thread. It is doubled in 絲 to show that many threads are needed to make silk; the modern 丝 weaves the two identical parts together in simplified form.",
+  "components": "糸 (silk radical; cocoons and twisted strands)",
+  "compounds": [
+   {
+    "zh": "丝绸",
+    "py": "sī chóu",
+    "en": "silk cloth"
+   },
+   {
+    "zh": "丝带",
+    "py": "sī dài",
+    "en": "silk ribbon; silk braid; silk sash"
+   },
+   {
+    "zh": "丝毫",
+    "py": "sī háo",
+    "en": "a bit"
+   },
+   {
+    "zh": "丝绒",
+    "py": "sī róng",
+    "en": "velvet"
+   },
+   {
+    "zh": "丝状",
+    "py": "sī zhuàng",
+    "en": "filiform"
+   },
+   {
+    "zh": "肉丝",
+    "py": "ròu sī",
+    "en": "meat floss"
+   },
+   {
+    "zh": "丝织品",
+    "py": "sī zhī pǐn",
+    "en": "silk fabrics"
+   },
+   {
+    "zh": "丝丝入扣",
+    "py": "sī sī rù kòu",
+    "en": "(done) with meticulous care and flawless artistry"
+   },
+   {
+    "zh": "一丝不挂",
+    "py": "yī sī bù guà",
+    "en": "not have a stitch on; be stark-naked"
+   },
+   {
+    "zh": "一丝一毫",
+    "py": "yī sī yī háo",
+    "en": "a tiny bit; an iota; a trace"
+   },
+   {
+    "zh": "**Example:** 她脸上没有一丝笑容。",
+    "py": "Tā liǎn shàng méi yǒu yī sī xiào róng.",
+    "en": "There isn't a trace of a smile on her face."
+   }
+  ],
+  "example": {
+   "zh": "她脸上没有一丝笑容。",
+   "py": "Tā liǎn shàng méi yǒu yī sī xiào róng.",
+   "en": "There isn't a trace of a smile on her face."
+  }
+ },
+ {
+  "id": "b2_p140",
+  "book": 2,
+  "pdfPage": 140,
+  "printedPage": "135",
+  "char": "线",
+  "trad": "綫",
+  "pinyin": "xiàn",
+  "meaning_en": "thread",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "The radical is silk 糸; the phonetic 戔 means small, fine or split into bits (the work of many spears 戈), so a thread is made of minute strands of silk. An alternative form 線 uses 泉 (spring) as phonetic, likening thread to a continuous flow of water. The book quotes that thread cannot pass without a needle nor a boat cross without water.",
+  "components": "糸 (silk), 戔 (small; fine; split), 戈 (spear), 泉 (spring)",
+  "compounds": [
+   {
+    "zh": "线虫",
+    "py": "xiàn chóng",
+    "en": "nematode"
+   },
+   {
+    "zh": "线段",
+    "py": "xiàn duàn",
+    "en": "line segment"
+   },
+   {
+    "zh": "线描",
+    "py": "xiàn miáo",
+    "en": "line drawing"
+   },
+   {
+    "zh": "线绳",
+    "py": "xiàn shéng",
+    "en": "cotton rope"
+   },
+   {
+    "zh": "线索",
+    "py": "xiàn suǒ",
+    "en": "clue"
+   },
+   {
+    "zh": "线装",
+    "py": "xiàn zhuāng",
+    "en": "traditional thread binding (of Chinese books)"
+   },
+   {
+    "zh": "光线",
+    "py": "guāng xiàn",
+    "en": "light ray"
+   },
+   {
+    "zh": "铜线",
+    "py": "tóng xiàn",
+    "en": "copper wire"
+   },
+   {
+    "zh": "直线",
+    "py": "zhí xiàn",
+    "en": "straight line"
+   },
+   {
+    "zh": "线轴儿",
+    "py": "xiàn zhóur",
+    "en": "bobbin"
+   },
+   {
+    "zh": "**Example:** 那些难民在饥饿线上挣扎。",
+    "py": "Nà xiē nàn mín zài jī è xiàn shàng zhēng zhá.",
+    "en": "The refugees are struggling against starvation."
+   }
+  ],
+  "example": {
+   "zh": "那些难民在饥饿线上挣扎。",
+   "py": "Nà xiē nàn mín zài jī è xiàn shàng zhēng zhá.",
+   "en": "The refugees are struggling against starvation."
+  }
+ },
+ {
+  "id": "b2_p141",
+  "book": 2,
+  "pdfPage": 141,
+  "printedPage": "136",
+  "char": "红",
+  "trad": "紅",
+  "pinyin": "hóng",
+  "meaning_en": "red",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "Red is the happy, auspicious colour dearest to the Chinese, but since it is not silk's natural colour, extra work 工 is needed to dye silk 糸 red. The book notes red is not always lucky, citing 红颜薄命 (beautiful women are often unfortunate).",
+  "components": "糸 (silk), 工 (work)",
+  "compounds": [
+   {
+    "zh": "红豆",
+    "py": "hóng dòu",
+    "en": "red beans; red seeds"
+   },
+   {
+    "zh": "红海",
+    "py": "Hóng Hǎi",
+    "en": "Red Sea"
+   },
+   {
+    "zh": "红利",
+    "py": "hóng lì",
+    "en": "bonus"
+   },
+   {
+    "zh": "红润",
+    "py": "hóng rùn",
+    "en": "rosy"
+   },
+   {
+    "zh": "红晕",
+    "py": "hóng yùn",
+    "en": "blush; flush"
+   },
+   {
+    "zh": "红运",
+    "py": "hóng yùn",
+    "en": "good luck"
+   },
+   {
+    "zh": "红肿",
+    "py": "hóng zhǒng",
+    "en": "red and swollen"
+   },
+   {
+    "zh": "口红",
+    "py": "kǒu hóng",
+    "en": "lipstick"
+   },
+   {
+    "zh": "红白事",
+    "py": "hóng bái shì",
+    "en": "weddings and funerals"
+   },
+   {
+    "zh": "红绿灯",
+    "py": "hóng lǜ dēng",
+    "en": "traffic lights; traffic signals"
+   },
+   {
+    "zh": "**Example:** 他的脸上泛出红晕。",
+    "py": "Tā de liǎn shàng fàn chū hóng yùn.",
+    "en": "His face was red."
+   }
+  ],
+  "example": {
+   "zh": "他的脸上泛出红晕。",
+   "py": "Tā de liǎn shàng fàn chū hóng yùn.",
+   "en": "His face was red."
+  }
+ },
+ {
+  "id": "b2_p142",
+  "book": 2,
+  "pdfPage": 142,
+  "printedPage": "137",
+  "char": "给",
+  "trad": "給",
+  "pinyin": "gěi",
+  "meaning_en": "give; provide; supply",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "Gifts promote unity and harmony 合 among friends and relatives, and silk 糸 is the ideal present valued by all; hence 给 means to give and by extension to provide or supply. The book adds that there is more happiness in giving than in receiving.",
+  "components": "合 (unity; harmony), 糸 (silk)",
+  "compounds": [
+   {
+    "zh": "给以",
+    "py": "gěi yǐ",
+    "en": "give; grant"
+   },
+   {
+    "zh": "**Example:** 这本书是给你的。",
+    "py": "Zhè běn shū shì gěi nǐ de.",
+    "en": "This book is for you."
+   }
+  ],
+  "example": {
+   "zh": "这本书是给你的。",
+   "py": "Zhè běn shū shì gěi nǐ de.",
+   "en": "This book is for you."
+  }
+ },
+ {
+  "id": "b2_p143",
+  "book": 2,
+  "pdfPage": 143,
+  "printedPage": "138",
+  "char": "结",
+  "trad": "結",
+  "pinyin": "jié",
+  "meaning_en": "knot; produce; settle",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "The phonetic 吉 means fortunate — from 士 (affair, as the book glosses it) and 口 (mouth), an affair worth announcing. The silk radical 糸 adds the sense of tying or securing something fortunate, e.g. concluding a contract, producing fruit, or tying a knot; the cartoon shows the tying of the matrimonial knot.",
+  "components": "吉 (fortunate), 士 (affair), 口 (mouth), 糸 (silk)",
+  "compounds": [
+   {
+    "zh": "结拜",
+    "py": "jié bài",
+    "en": "become sworn brothers or sisters"
+   },
+   {
+    "zh": "结冰",
+    "py": "jié bīng",
+    "en": "freeze"
+   },
+   {
+    "zh": "结彩",
+    "py": "jié cǎi",
+    "en": "adorn or decorate"
+   },
+   {
+    "zh": "结果",
+    "py": "jié guǒ",
+    "en": "result; outcome"
+   },
+   {
+    "zh": "结合",
+    "py": "jié hé",
+    "en": "combine"
+   },
+   {
+    "zh": "结婚",
+    "py": "jié hūn",
+    "en": "get married"
+   },
+   {
+    "zh": "结论",
+    "py": "jié lùn",
+    "en": "conclusion"
+   },
+   {
+    "zh": "结盟",
+    "py": "jié méng",
+    "en": "form an alliance"
+   },
+   {
+    "zh": "结清",
+    "py": "jié qīng",
+    "en": "settle"
+   },
+   {
+    "zh": "结束",
+    "py": "jié shù",
+    "en": "end"
+   },
+   {
+    "zh": "**Example:** 油漆上面结了一层皮。",
+    "py": "Yóu qī shàng miàn jié le yī céng pí.",
+    "en": "A layer of skin formed on the paint."
+   }
+  ],
+  "example": {
+   "zh": "油漆上面结了一层皮。",
+   "py": "Yóu qī shàng miàn jié le yī céng pí.",
+   "en": "A layer of skin formed on the paint."
+  }
+ },
+ {
+  "id": "b2_p144",
+  "book": 2,
+  "pdfPage": 144,
+  "printedPage": "139",
+  "char": "纸",
+  "trad": "紙",
+  "pinyin": "zhǐ",
+  "meaning_en": "paper",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "The phonetic 氏 (clan) originally depicted a floating water-plant spread flat over the surface and rooted to the bottom; silk 糸, the radical, is likewise spread out flat when used for writing. So paper is a writing material that lies flat and looks harmless like the water-plant — though \"paper and brush may kill a man\".",
+  "components": "氏 (clan; floating plant), 糸 (silk)",
+  "compounds": [
+   {
+    "zh": "纸板",
+    "py": "zhǐ bǎn",
+    "en": "paperboard; cardboard"
+   },
+   {
+    "zh": "纸币",
+    "py": "zhǐ bì",
+    "en": "paper money; currency note"
+   },
+   {
+    "zh": "纸盒",
+    "py": "zhǐ hé",
+    "en": "box; carton"
+   },
+   {
+    "zh": "纸花",
+    "py": "zhǐ huā",
+    "en": "paper flower"
+   },
+   {
+    "zh": "纸牌",
+    "py": "zhǐ pái",
+    "en": "playing cards"
+   },
+   {
+    "zh": "纸型",
+    "py": "zhǐ xíng",
+    "en": "paper mould"
+   },
+   {
+    "zh": "纸鸢",
+    "py": "zhǐ yuān",
+    "en": "kite"
+   },
+   {
+    "zh": "纸张",
+    "py": "zhǐ zhāng",
+    "en": "paper"
+   },
+   {
+    "zh": "报纸",
+    "py": "bào zhǐ",
+    "en": "newspaper"
+   },
+   {
+    "zh": "纸上谈兵",
+    "py": "zhǐ shàng tán bīng",
+    "en": "be an armchair strategist"
+   },
+   {
+    "zh": "**Example:** 这朵纸花很美。",
+    "py": "Zhè duǒ zhǐ huā hěn měi.",
+    "en": "This paper flower is very pretty."
+   }
+  ],
+  "example": {
+   "zh": "这朵纸花很美。",
+   "py": "Zhè duǒ zhǐ huā hěn měi.",
+   "en": "This paper flower is very pretty."
+  }
+ },
+ {
+  "id": "b2_p145",
+  "book": 2,
+  "pdfPage": 145,
+  "printedPage": "140",
+  "char": "网",
+  "trad": "網",
+  "pinyin": "wǎng",
+  "meaning_en": "net",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "The character began as a pictograph of a net, was later replaced by the regular form 網 made of silk 糸 and trap 罔, and finally the original net pictograph was revived as the simplified 网. The book quotes that there is a day to cast nets and a day to dry them.",
+  "components": "糸 (silk), 罔 (trap)",
+  "compounds": [
+   {
+    "zh": "网罗",
+    "py": "wǎng luó",
+    "en": "trap"
+   },
+   {
+    "zh": "网球",
+    "py": "wǎng qiú",
+    "en": "tennis"
+   },
+   {
+    "zh": "电网",
+    "py": "diàn wǎng",
+    "en": "electrified barbed wire"
+   },
+   {
+    "zh": "发网",
+    "py": "fà wǎng",
+    "en": "hair net"
+   },
+   {
+    "zh": "漏网",
+    "py": "lòu wǎng",
+    "en": "slip through the net; escape unpunished"
+   },
+   {
+    "zh": "鱼网",
+    "py": "yú wǎng",
+    "en": "fish net"
+   },
+   {
+    "zh": "广播网",
+    "py": "guǎng bō wǎng",
+    "en": "broadcasting network"
+   },
+   {
+    "zh": "蜘蛛网",
+    "py": "zhī zhū wǎng",
+    "en": "cobweb"
+   },
+   {
+    "zh": "天罗地网",
+    "py": "tiān luó dì wǎng",
+    "en": "nets above and snares below — tight encirclement"
+   },
+   {
+    "zh": "网开一面",
+    "py": "wǎng kāi yī miàn",
+    "en": "leave one side of the net open — give the wrongdoer a way out"
+   },
+   {
+    "zh": "**Example:** 这个鱼网破了。",
+    "py": "Zhè ge yú wǎng pò le.",
+    "en": "This fish net is torn."
+   }
+  ],
+  "example": {
+   "zh": "这个鱼网破了。",
+   "py": "Zhè ge yú wǎng pò le.",
+   "en": "This fish net is torn."
+  }
+ },
+ {
+  "id": "b2_p146",
+  "book": 2,
+  "pdfPage": 146,
+  "printedPage": "141",
+  "char": "细",
+  "trad": "細",
+  "pinyin": "xì",
+  "meaning_en": "fine; tender; careful",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "The phonetic 田 was originally written as a top view of a child's skull showing the soft fontanelles; with silk 糸 it suggests something tender, fine and soft like the silky hair around the fontanelles. The book adds that small beginnings should not be despised: \"a small stream flows without interruption\".",
+  "components": "田 (phonetic; originally child's skull/fontanelles), 糸 (silk)",
+  "compounds": [
+   {
+    "zh": "细胞",
+    "py": "xì bāo",
+    "en": "cell"
+   },
+   {
+    "zh": "细长",
+    "py": "xì cháng",
+    "en": "tall and slender"
+   },
+   {
+    "zh": "细工",
+    "py": "xì gōng",
+    "en": "fine workmanship"
+   },
+   {
+    "zh": "细节",
+    "py": "xì jié",
+    "en": "minute detail"
+   },
+   {
+    "zh": "细菌",
+    "py": "xì jūn",
+    "en": "germ"
+   },
+   {
+    "zh": "细密",
+    "py": "xì mì",
+    "en": "fine and closely woven"
+   },
+   {
+    "zh": "细腻",
+    "py": "xì nì",
+    "en": "exquisite"
+   },
+   {
+    "zh": "细心",
+    "py": "xì xīn",
+    "en": "careful; attentive"
+   },
+   {
+    "zh": "细小",
+    "py": "xì xiǎo",
+    "en": "very small; tiny"
+   },
+   {
+    "zh": "仔细",
+    "py": "zǐ xì",
+    "en": "careful; attentive"
+   },
+   {
+    "zh": "**Example:** 她做事很细心。",
+    "py": "Tā zuò shì hěn xì xīn.",
+    "en": "She is very careful in everything she does."
+   }
+  ],
+  "example": {
+   "zh": "她做事很细心。",
+   "py": "Tā zuò shì hěn xì xīn.",
+   "en": "She is very careful in everything she does."
+  }
+ },
+ {
+  "id": "b2_p147",
+  "book": 2,
+  "pdfPage": 147,
+  "printedPage": "142",
+  "char": "经",
+  "trad": "經",
+  "pinyin": "jīng",
+  "meaning_en": "classic; already; pass through",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "The phonetic 巠 originally alluded to underground water currents 巛 beneath the ground 一 that a geomancer examines 壬 — something deep, not superficial; in the regular form it resembles warp threads on a loom. As silk threads 糸 are woven into fine fabric, wisdom is woven into enduring classics that have passed through many hands.",
+  "components": "巠 (phonetic), 巛 (water currents), 一 (ground), 壬 (examine), 糸 (silk)",
+  "compounds": [
+   {
+    "zh": "经常",
+    "py": "jīng cháng",
+    "en": "frequently"
+   },
+   {
+    "zh": "经典",
+    "py": "jīng diǎn",
+    "en": "classics"
+   },
+   {
+    "zh": "经度",
+    "py": "jīng dù",
+    "en": "longitude"
+   },
+   {
+    "zh": "经费",
+    "py": "jīng fèi",
+    "en": "funds"
+   },
+   {
+    "zh": "经管",
+    "py": "jīng guǎn",
+    "en": "be in charge of"
+   },
+   {
+    "zh": "经过",
+    "py": "jīng guò",
+    "en": "pass through; pass by"
+   },
+   {
+    "zh": "经济",
+    "py": "jīng jì",
+    "en": "economy"
+   },
+   {
+    "zh": "经纪",
+    "py": "jīng jì",
+    "en": "broker; manage (a business)"
+   },
+   {
+    "zh": "经理",
+    "py": "jīng lǐ",
+    "en": "manager; manage"
+   },
+   {
+    "zh": "经传",
+    "py": "jīng zhuàn",
+    "en": "classics"
+   },
+   {
+    "zh": "**Example:** 这车经过动物园吗？",
+    "py": "Zhè chē jīng guò dòng wù yuán ma?",
+    "en": "Does this car pass by the zoo?"
+   }
+  ],
+  "example": {
+   "zh": "这车经过动物园吗？",
+   "py": "Zhè chē jīng guò dòng wù yuán ma?",
+   "en": "Does this car pass by the zoo?"
+  }
+ },
+ {
+  "id": "b2_p148",
+  "book": 2,
+  "pdfPage": 148,
+  "printedPage": "143",
+  "char": "终",
+  "trad": "終",
+  "pinyin": "zhōng",
+  "meaning_en": "end; final",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "The phonetic is 冬 (winter), whose seal form was a bundle of silk tied off at the end with a band, suggesting \"end\"; ice 冫 was added to mark winter, the end of the year. The silk radical 糸 extends the idea to \"the winter of the silk thread\", i.e. its final part.",
+  "components": "冬 (winter), 冫 (ice), 糸 (silk)",
+  "compounds": [
+   {
+    "zh": "终场",
+    "py": "zhōng chǎng",
+    "en": "end of a performance or show"
+   },
+   {
+    "zh": "终点",
+    "py": "zhōng diǎn",
+    "en": "destination; finishing line"
+   },
+   {
+    "zh": "终古",
+    "py": "zhōng gǔ",
+    "en": "forever"
+   },
+   {
+    "zh": "终归",
+    "py": "zhōng guī",
+    "en": "eventually; after all"
+   },
+   {
+    "zh": "终究",
+    "py": "zhōng jiū",
+    "en": "eventually; in the end"
+   },
+   {
+    "zh": "终年",
+    "py": "zhōng nián",
+    "en": "throughout the year"
+   },
+   {
+    "zh": "终身",
+    "py": "zhōng shēn",
+    "en": "lifelong"
+   },
+   {
+    "zh": "终于",
+    "py": "zhōng yú",
+    "en": "finally"
+   },
+   {
+    "zh": "终止",
+    "py": "zhōng zhǐ",
+    "en": "stop; terminate"
+   },
+   {
+    "zh": "临终",
+    "py": "lín zhōng",
+    "en": "on one's death-bed"
+   },
+   {
+    "zh": "**Example:** 一个人的力量终究有限。",
+    "py": "Yí ge rén de lì liàng zhōng jiū yǒu xiàn.",
+    "en": "The strength of an individual is limited after all."
+   }
+  ],
+  "example": {
+   "zh": "一个人的力量终究有限。",
+   "py": "Yí ge rén de lì liàng zhōng jiū yǒu xiàn.",
+   "en": "The strength of an individual is limited after all."
+  }
+ },
+ {
+  "id": "b2_p149",
+  "book": 2,
+  "pdfPage": 149,
+  "printedPage": "144",
+  "char": "维",
+  "trad": "維",
+  "pinyin": "wéi",
+  "meaning_en": "tie; fasten; safeguard",
+  "strokes": 11,
+  "strokes_note": "11",
+  "etymology_en": "An ideograph of two pictographs, silk 糸 and bird 隹, showing a silk thread tied to a bird — hence to tie, fasten or secure, and by extension to safeguard or maintain. The book notes 維 is often used in transliterations such as vitamin, Venus, Victoria and Virginia.",
+  "components": "糸 (silk), 隹 (bird)",
+  "compounds": [
+   {
+    "zh": "维持",
+    "py": "wéi chí",
+    "en": "maintain; keep"
+   },
+   {
+    "zh": "维护",
+    "py": "wéi hù",
+    "en": "safeguard"
+   },
+   {
+    "zh": "维系",
+    "py": "wéi xì",
+    "en": "hold together; maintain"
+   },
+   {
+    "zh": "维新",
+    "py": "wéi xīn",
+    "en": "reform"
+   },
+   {
+    "zh": "维修",
+    "py": "wéi xiū",
+    "en": "service; maintain"
+   },
+   {
+    "zh": "思维",
+    "py": "sī wéi",
+    "en": "thought; thinking"
+   },
+   {
+    "zh": "维他命",
+    "py": "wéi tā mìng",
+    "en": "vitamin"
+   },
+   {
+    "zh": "维妙维肖",
+    "py": "wéi miào wéi xiào",
+    "en": "remarkably true to life; absolutely lifelike"
+   },
+   {
+    "zh": "**Example:** 大家需要互相了解，才能维持友好关系。",
+    "py": "Dà jiā xū yào hù xiāng liáo jiě, cái néng wéi chí yǒu hǎo guān xì.",
+    "en": "To maintain our friendly relations, we need to understand one another."
+   }
+  ],
+  "example": {
+   "zh": "大家需要互相了解，才能维持友好关系。",
+   "py": "Dà jiā xū yào hù xiāng liáo jiě, cái néng wéi chí yǒu hǎo guān xì.",
+   "en": "To maintain our friendly relations, we need to understand one another."
+  }
+ }
+]

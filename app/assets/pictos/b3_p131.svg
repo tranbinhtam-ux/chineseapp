@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<rect x="18" y="222" width="224" height="14" rx="6" fill="#5bb35b"/>
+<path d="M128 18 L128 30" fill="none" stroke-width="5"/>
+<path d="M120 18 L120 6 L140 12 L120 16" fill="#e8554a" stroke-width="2.5"/>
+<path d="M54 62 Q96 50 128 28 Q160 50 202 62 Z" fill="#e8554a"/>
+<rect x="76" y="62" width="104" height="44" fill="#f2d9a6"/>
+<rect x="92" y="72" width="22" height="24" fill="#7cc6f2"/>
+<rect x="142" y="72" width="22" height="24" fill="#7cc6f2"/>
+<rect x="60" y="106" width="136" height="16" rx="3" fill="#b0a497"/>
+<rect x="118" y="122" width="20" height="100" fill="#c98b52"/>
+<path d="M118 150 L78 214 M138 150 L178 214" fill="none" stroke="#c98b52" stroke-width="10"/>
+<path d="M118 150 L78 214 M138 150 L178 214" fill="none" stroke-width="2"/>
+<path d="M24 222 L24 192 L44 178 L64 192 L64 222 Z" fill="#f2b632"/>
+<path d="M196 222 L196 192 L216 178 L236 192 L236 222 Z" fill="#f2b632"/>
+<rect x="38" y="202" width="12" height="20" fill="#a86b3c"/>
+<rect x="210" y="202" width="12" height="20" fill="#a86b3c"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 134"/><path d="M281 132 L292 134 L293 123"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M386 30 L386 48"/>
+<path class="st" d="M326 74 L386 48 L446 74"/>
+<path class="st" d="M354 86 L354 118"/>
+<path class="st" d="M354 86 L418 86 L418 118"/>
+<path class="st" d="M354 118 L418 118"/>
+<path class="st" d="M386 118 L386 206"/>
+<path class="st" d="M362 148 L336 190"/>
+<path class="st" d="M410 148 L436 190"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 134"/><path d="M501 132 L512 134 L513 123"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">京</text></g>
+</svg>

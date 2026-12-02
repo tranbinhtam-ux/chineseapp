@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1">
+<path d="M80 70 Q70 58 80 46 M120 64 Q110 52 120 40" stroke="#c9b8a6" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M45 132 Q125 64 205 132 Z" fill="#fffaf0" stroke="#3a2a1e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M80 116 l8 -3 M104 104 l8 -2 M132 102 l8 2 M156 110 l8 3 M118 120 l8 0" stroke="#d8cbb8" stroke-width="3" stroke-linecap="round"/>
+<path d="M38 132 Q125 236 212 132 Z" fill="#7cc6f2" stroke="#3a2a1e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M58 152 Q125 178 192 152" stroke="#4aa3df" stroke-width="5" fill="none"/>
+<circle cx="95" cy="168" r="5" fill="#e8554a"/><circle cx="125" cy="174" r="5" fill="#e8554a"/><circle cx="155" cy="168" r="5" fill="#e8554a"/>
+<rect x="98" y="196" width="54" height="16" rx="4" fill="#7cc6f2" stroke="#3a2a1e" stroke-width="3"/>
+<path d="M224 40 L142 112 M234 56 L150 120" stroke="#a86b3c" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="214" cy="56" rx="20" ry="14" transform="rotate(-35 214 56)" fill="#f6c9a0" stroke="#3a2a1e" stroke-width="3"/>
+</g>
+<g class="arrow a1" stroke="#c9b8a6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 134"/><path d="M281 131 L292 134 L292 122"/></g>
+<g class="s2" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path class="st" d="M315 85 L345 40 L370 75"/>
+<path class="st" d="M325 100 L365 100 L365 165 L325 165 Z"/>
+<path class="st" d="M325 132 L365 132"/>
+<path class="st" d="M345 165 L345 210 Q350 216 368 206"/>
+<path class="st" d="M395 50 L450 50"/>
+<path class="st" d="M398 50 Q398 150 385 205"/>
+<path class="st" d="M410 95 L450 95 Q440 160 405 205"/>
+<path class="st" d="M415 120 Q435 170 455 205"/>
+</g>
+<g class="arrow a2" stroke="#c9b8a6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 134"/><path d="M501 131 L512 134 L512 122"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">饭</text></g>
+</svg>

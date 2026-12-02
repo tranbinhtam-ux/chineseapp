@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<rect x="18" y="196" width="214" height="22" rx="5" fill="#a86b3c"/>
+<rect x="34" y="218" width="12" height="10" fill="#a86b3c"/><rect x="204" y="218" width="12" height="10" fill="#a86b3c"/>
+<rect x="60" y="176" width="150" height="20" fill="#e0a868"/>
+<path d="M80 186 L190 186" fill="none" stroke="#a86b3c" stroke-width="3"/>
+<rect x="128" y="26" width="16" height="82" fill="#f2b632"/>
+<rect x="128" y="26" width="96" height="16" fill="#f2b632"/>
+<path d="M150 26 L150 34 M166 26 L166 34 M182 26 L182 34 M198 26 L198 34 M214 26 L214 34 M128 60 L136 60 M128 76 L136 76 M128 92 L136 92" fill="none" stroke-width="2.5"/>
+<path d="M44 116 Q66 78 104 100 L112 152 L44 156 Z" fill="#f6c9a0"/>
+<path d="M60 108 Q76 94 94 104" fill="none"/>
+<path d="M92 152 L84 76 L118 72 L124 150 Z" fill="#f6c9a0"/>
+<ellipse cx="114" cy="66" rx="24" ry="20" fill="#f6c9a0"/>
+<path d="M96 60 L120 58 M96 72 L120 70" fill="none"/>
+<rect x="14" y="108" width="32" height="52" rx="4" fill="#e8554a"/>
+<path d="M40 52 L52 66 M24 80 L42 84 M62 34 L66 52" fill="none" stroke="#f2b632" stroke-width="5"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M257 138 Q275 108 293 138"/><path d="M282 132 L293 138 L296 126"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M322 74 L384 74"/>
+<path class="st" d="M353 74 L353 188"/>
+<path class="st" d="M318 190 L388 190"/>
+<path class="st" d="M402 94 L458 94 Q460 156 430 210 Q422 220 408 206"/>
+<path class="st" d="M434 44 Q440 144 398 210"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M477 138 Q495 108 513 138"/><path d="M502 132 L513 138 L516 126"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">功</text></g>
+</svg>

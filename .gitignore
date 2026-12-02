@@ -1,0 +1,7 @@
+# dependencies & build output (rebuild with: cd app && npm install && npm run dist)
+node_modules/
+app/dist/
+__pycache__/
+*.pyc
+.claude/settings.local.json
+Thumbs.db

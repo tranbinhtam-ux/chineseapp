@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="18" y="26" width="220" height="206" rx="18" fill="#9fd48a"/>
+<path d="M20 82 L20 44 Q20 28 36 28 L220 28 Q236 28 236 44 L236 82 Z" fill="#cfeefc"/>
+<path d="M20 82 Q60 56 100 76 Q140 56 180 72 Q210 60 236 76 L236 84 L20 84 Z" fill="#7cb86a"/>
+<path d="M124 80 Q98 112 134 140 Q176 166 58 230 L152 230 Q208 172 176 140 Q132 110 138 80 Z" fill="#4aa3df"/>
+<path d="M124 100 Q132 106 140 100 M146 140 Q156 146 166 140 M98 196 Q110 204 124 196 M120 216 Q134 224 148 216" fill="none" stroke="#ffffff" stroke-width="3"/>
+<ellipse cx="196" cy="48" rx="22" ry="11" fill="#ffffff"/>
+<path d="M60 52 Q72 30 96 42" fill="none" stroke="#4aa3df" stroke-width="3"/>
+<path d="M88 34 L97 42 L86 46" fill="none" stroke="#4aa3df" stroke-width="3"/>
+<path d="M190 64 L186 74 M200 64 L196 74" fill="none" stroke="#4aa3df" stroke-width="3"/>
+<circle cx="44" cy="150" r="12" fill="#5bb35b"/>
+<rect x="41" y="160" width="6" height="14" fill="#a86b3c"/>
+<circle cx="214" cy="200" r="12" fill="#5bb35b"/>
+<rect x="211" y="210" width="6" height="14" fill="#a86b3c"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 138"/><path d="M281 134 L292 138 L293 126"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M378 40 L392 58"/>
+<path class="st" d="M368 78 Q398 122 382 210 Q378 218 366 210"/>
+<path class="st" d="M330 102 L364 110 Q350 148 326 168"/>
+<path class="st" d="M394 122 Q422 104 442 84"/>
+<path class="st" d="M398 138 Q422 172 448 202"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 138"/><path d="M501 134 L512 138 L513 126"/></g>
+<g class="s3">
+<text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">永</text>
+</g>
+</svg>

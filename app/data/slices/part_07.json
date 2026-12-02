@@ -1,0 +1,2512 @@
+[
+ {
+  "id": "b2_p070",
+  "book": 2,
+  "pdfPage": 70,
+  "printedPage": "65",
+  "char": "马",
+  "trad": "馬",
+  "pinyin": "mǎ",
+  "meaning_en": "horse",
+  "strokes": 3,
+  "strokes_note": "3",
+  "etymology_en": "馬 was a picturesque drawing of a brawny rearing horse; over time it lost its eyes and mane, and the simplified form reduces it to three strokes, a \"skeleton horse\" old but experienced. Proverb: the old horse knows the way.",
+  "components": "(none beyond the pictograph itself)",
+  "compounds": [
+   {
+    "zh": "马鞍",
+    "py": "mǎ'ān",
+    "en": "saddle"
+   },
+   {
+    "zh": "马鞭",
+    "py": "mǎ biān",
+    "en": "horsewhip"
+   },
+   {
+    "zh": "马车",
+    "py": "mǎ chē",
+    "en": "horse-drawn carriage"
+   },
+   {
+    "zh": "马虎",
+    "py": "mǎ hū",
+    "en": "careless; casual"
+   },
+   {
+    "zh": "马上",
+    "py": "mǎ shàng",
+    "en": "at once; immediately"
+   },
+   {
+    "zh": "马戏",
+    "py": "mǎ xì",
+    "en": "circus"
+   },
+   {
+    "zh": "马戏团",
+    "py": "mǎ xì tuán",
+    "en": "circus troupe"
+   },
+   {
+    "zh": "马拉松",
+    "py": "mǎ lā sōng",
+    "en": "marathon"
+   },
+   {
+    "zh": "马铃薯",
+    "py": "mǎ líng shǔ",
+    "en": "potato"
+   },
+   {
+    "zh": "马不停蹄",
+    "py": "mǎ bù tíng tí",
+    "en": "nonstop"
+   },
+   {
+    "zh": "马到成功",
+    "py": "mǎ dào chéng gōng",
+    "en": "gain an immediate victory"
+   },
+   {
+    "zh": "马马虎虎",
+    "py": "mǎ mǎ hū hū",
+    "en": "careless; just passable"
+   },
+   {
+    "zh": "**Example:** 马儿跑得快。",
+    "py": "Mǎ'ér pǎo dé kuài.",
+    "en": "A horse runs very fast."
+   }
+  ],
+  "example": {
+   "zh": "马儿跑得快。",
+   "py": "Mǎ'ér pǎo dé kuài.",
+   "en": "A horse runs very fast."
+  }
+ },
+ {
+  "id": "b2_p071",
+  "book": 2,
+  "pdfPage": 71,
+  "printedPage": "66",
+  "char": "骑",
+  "trad": "騎",
+  "pinyin": "qí",
+  "meaning_en": "ride; sit astride",
+  "strokes": 11,
+  "strokes_note": "11",
+  "etymology_en": "The phonetic 奇 means strange and wonderful; with wood 木 it forms 椅 (chair), a strange contraption to floor-sitters. Replacing wood with horse 馬 gives riding: sitting on a horse is a wonderful experience. Proverb: the best riders are sure to fall.",
+  "components": "奇 (strange/wonderful; phonetic), 木 (wood), 椅 (chair), 馬 (horse)",
+  "compounds": [
+   {
+    "zh": "骑兵",
+    "py": "qí bīng",
+    "en": "cavalryman"
+   },
+   {
+    "zh": "骑马",
+    "py": "qí mǎ",
+    "en": "ride a horse"
+   },
+   {
+    "zh": "骑士",
+    "py": "qí shì",
+    "en": "knight"
+   },
+   {
+    "zh": "骑术",
+    "py": "qí shù",
+    "en": "horsemanship"
+   },
+   {
+    "zh": "**Example:** 那将军骑在一匹白马上。",
+    "py": "Nà jiāng jūn qí zài yì pǐ bái mǎ shàng.",
+    "en": "That general was riding on a white horse."
+   }
+  ],
+  "example": {
+   "zh": "那将军骑在一匹白马上。",
+   "py": "Nà jiāng jūn qí zài yì pǐ bái mǎ shàng.",
+   "en": "That general was riding on a white horse."
+  }
+ },
+ {
+  "id": "b2_p072",
+  "book": 2,
+  "pdfPage": 72,
+  "printedPage": "67",
+  "char": "驯",
+  "trad": "馴",
+  "pinyin": "xún",
+  "meaning_en": "tame; docile",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "Horse 馬 combined with river 川: just as a river's flow is controlled and guided by the land, taming is subduing a horse and guiding it like a river. Proverb: a good man is imposed upon just as a tame horse is ridden.",
+  "components": "馬 (horse), 川 (river)",
+  "compounds": [
+   {
+    "zh": "驯服",
+    "py": "xún fú",
+    "en": "docile; tame"
+   },
+   {
+    "zh": "驯化",
+    "py": "xún huà",
+    "en": "domestication"
+   },
+   {
+    "zh": "驯良",
+    "py": "xún liáng",
+    "en": "tame and gentle"
+   },
+   {
+    "zh": "驯鹿",
+    "py": "xún lù",
+    "en": "reindeer"
+   },
+   {
+    "zh": "驯顺",
+    "py": "xún shùn",
+    "en": "tame and docile"
+   },
+   {
+    "zh": "驯养",
+    "py": "xún yǎng",
+    "en": "domesticate"
+   },
+   {
+    "zh": "**Example:** 他善于驯虎。",
+    "py": "Tā shàn yú xún hǔ.",
+    "en": "He is good at taming tigers."
+   }
+  ],
+  "example": {
+   "zh": "他善于驯虎。",
+   "py": "Tā shàn yú xún hǔ.",
+   "en": "He is good at taming tigers."
+  }
+ },
+ {
+  "id": "b2_p073",
+  "book": 2,
+  "pdfPage": 73,
+  "printedPage": "68",
+  "char": "骡",
+  "trad": "騾",
+  "pinyin": "luó",
+  "meaning_en": "mule",
+  "strokes": 14,
+  "strokes_note": "14",
+  "etymology_en": "The phonetic 累 originally showed three articles (品) tied together (糸), meaning involved, accumulated, troublesome, burdened or tired; these traits characterise the stubborn beast of burden, the mule, a member of the horse 馬 family. Saying: a person riding a mule does not realise the slowness of walking.",
+  "components": "累 (phonetic; burdened), 品 (three articles), 糸 (tie), 馬 (horse)",
+  "compounds": [
+   {
+    "zh": "骡夫",
+    "py": "luó fū",
+    "en": "a muleteer"
+   },
+   {
+    "zh": "骡马",
+    "py": "luó mǎ",
+    "en": "mules and horses"
+   },
+   {
+    "zh": "骡子",
+    "py": "luó·zi",
+    "en": "mule (the off-spring of an ass and a mare)"
+   },
+   {
+    "zh": "骡马店",
+    "py": "luó mǎ diàn",
+    "en": "an inn with sheds for carts and animals"
+   },
+   {
+    "zh": "**Example:** 骡子可以拉车子。",
+    "py": "Luó·zi kě yǐ lā chē·zi.",
+    "en": "Mules can draw carriages."
+   }
+  ],
+  "example": {
+   "zh": "骡子可以拉车子。",
+   "py": "Luó·zi kě yǐ lā chē·zi.",
+   "en": "Mules can draw carriages."
+  }
+ },
+ {
+  "id": "b2_p074",
+  "book": 2,
+  "pdfPage": 74,
+  "printedPage": "69",
+  "char": "骆",
+  "trad": "駱",
+  "pinyin": "luò",
+  "meaning_en": "camel",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "The radical 馬 stands for a horse or beast of burden; the phonetic 各 means to go one's own way unconcernedly, without heeding others, a dominant trait of the self-sufficient camel, which can go without food and water for weeks.",
+  "components": "馬 (horse/beast of burden), 各 (go one's own way; phonetic)",
+  "compounds": [
+   {
+    "zh": "骆驼",
+    "py": "luò tuó",
+    "en": "camel"
+   },
+   {
+    "zh": "骆驼队",
+    "py": "luò tuó duì",
+    "en": "camel train; caravan"
+   },
+   {
+    "zh": "骆驼绒",
+    "py": "luò tuó róng",
+    "en": "camel's hair material"
+   },
+   {
+    "zh": "**Example:** 这是一只单峰骆驼。",
+    "py": "Zhè shì yī zhī dān fēng luò tuó.",
+    "en": "This is a one-humped camel."
+   }
+  ],
+  "example": {
+   "zh": "这是一只单峰骆驼。",
+   "py": "Zhè shì yī zhī dān fēng luò tuó.",
+   "en": "This is a one-humped camel."
+  }
+ },
+ {
+  "id": "b2_p075",
+  "book": 2,
+  "pdfPage": 75,
+  "printedPage": "70",
+  "char": "闯",
+  "trad": "闖",
+  "pinyin": "chuǎng",
+  "meaning_en": "rush; clash; charge",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "A swift horse 馬 dashing through a door 門 graphically expresses rushing suddenly or rudely; the character suggests rashness or impetuosity. Proverb: once a word has left the lips, the swiftest horse cannot overtake it.",
+  "components": "馬 (horse), 門 (door)",
+  "compounds": [
+   {
+    "zh": "闯祸",
+    "py": "chuǎng huò",
+    "en": "get into trouble"
+   },
+   {
+    "zh": "闯将",
+    "py": "chuǎng jiàng",
+    "en": "daring general; path breaker"
+   },
+   {
+    "zh": "闯劲",
+    "py": "chuǎng jìn",
+    "en": "pioneering spirit"
+   },
+   {
+    "zh": "闯练",
+    "py": "chuǎng liàn",
+    "en": "leave home to temper oneself; be tempered in the world"
+   },
+   {
+    "zh": "闯江湖",
+    "py": "chuǎng jiāng hú",
+    "en": "make a living wandering from place to place (as a fortune-teller, acrobat, etc.)"
+   },
+   {
+    "zh": "横冲直闯",
+    "py": "héng chōng zhí chuǎng",
+    "en": "run amuck"
+   },
+   {
+    "zh": "**Example:** 你开车要小心，千万别闯祸。",
+    "py": "Nǐ kāi chē yào xiǎo xīn, qiān wàn bié chuǎng huò.",
+    "en": "Be careful with your driving and don't get into trouble."
+   }
+  ],
+  "example": {
+   "zh": "你开车要小心，千万别闯祸。",
+   "py": "Nǐ kāi chē yào xiǎo xīn, qiān wàn bié chuǎng huò.",
+   "en": "Be careful with your driving and don't get into trouble."
+  }
+ },
+ {
+  "id": "b2_p076",
+  "book": 2,
+  "pdfPage": 76,
+  "printedPage": "71",
+  "char": "鹿",
+  "trad": "",
+  "pinyin": "lù",
+  "meaning_en": "deer",
+  "strokes": 11,
+  "strokes_note": "11",
+  "etymology_en": "An ornate pictograph of the swift, graceful deer with its prominent antlers. The deer was so prized for its skin and flesh that it is said the deer-hunter does not look at the hare.",
+  "components": "(none; pictograph)",
+  "compounds": [
+   {
+    "zh": "鹿角",
+    "py": "lù jiǎo",
+    "en": "deerhorn; antler"
+   },
+   {
+    "zh": "鹿圈",
+    "py": "lù juàn",
+    "en": "deer enclosure; deer pen"
+   },
+   {
+    "zh": "鹿皮",
+    "py": "lù pí",
+    "en": "deerskin"
+   },
+   {
+    "zh": "鹿茸",
+    "py": "lù róng",
+    "en": "pilose antler"
+   },
+   {
+    "zh": "鹿肉",
+    "py": "lù ròu",
+    "en": "venison"
+   },
+   {
+    "zh": "鹿苑",
+    "py": "lù yuàn",
+    "en": "deer park"
+   },
+   {
+    "zh": "公鹿",
+    "py": "gōng lù",
+    "en": "buck"
+   },
+   {
+    "zh": "母鹿",
+    "py": "mǔ lù",
+    "en": "doe"
+   },
+   {
+    "zh": "小鹿",
+    "py": "xiǎo lù",
+    "en": "fawn"
+   },
+   {
+    "zh": "梅花鹿",
+    "py": "méi huā lù",
+    "en": "sika (deer)"
+   },
+   {
+    "zh": "**Example:** 母鹿是没有角的。",
+    "py": "Mǔ lù shì méi yǒu jiǎo·de.",
+    "en": "A doe has no antlers."
+   }
+  ],
+  "example": {
+   "zh": "母鹿是没有角的。",
+   "py": "Mǔ lù shì méi yǒu jiǎo·de.",
+   "en": "A doe has no antlers."
+  }
+ },
+ {
+  "id": "b2_p077",
+  "book": 2,
+  "pdfPage": 77,
+  "printedPage": "72",
+  "char": "尘",
+  "trad": "塵",
+  "pinyin": "chén",
+  "meaning_en": "dust; dirt",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "The original form showed three deer 鹿 running over the earth 土 and raising a trail of dust; the regular form 塵 reduced the deer to one, and the simplified form reduces it further to tiny 小 particles of earth 土.",
+  "components": "鹿 (deer), 土 (earth), 小 (tiny)",
+  "compounds": [
+   {
+    "zh": "尘埃",
+    "py": "chén'āi",
+    "en": "dust"
+   },
+   {
+    "zh": "尘暴",
+    "py": "chén bào",
+    "en": "dust storm"
+   },
+   {
+    "zh": "尘肺",
+    "py": "chén fèi",
+    "en": "pneumoconiosis"
+   },
+   {
+    "zh": "尘封",
+    "py": "chén fēng",
+    "en": "covered with dust; dust-laden"
+   },
+   {
+    "zh": "尘垢",
+    "py": "chén gòu",
+    "en": "dust and dirt"
+   },
+   {
+    "zh": "尘世",
+    "py": "chén shì",
+    "en": "this world; this mortal life"
+   },
+   {
+    "zh": "尘土",
+    "py": "chén tǔ",
+    "en": "dust"
+   },
+   {
+    "zh": "尘污",
+    "py": "chén wū",
+    "en": "soiled with dust"
+   },
+   {
+    "zh": "尘嚣",
+    "py": "chén xiāo",
+    "en": "hubbub; uproar"
+   },
+   {
+    "zh": "灰尘",
+    "py": "huī chén",
+    "en": "dust; dirt"
+   },
+   {
+    "zh": "**Example:** 她把家里打扫得一尘不染。",
+    "py": "Tā bǎ jiā lǐ dǎ sǎo·de yī chén bù rǎn.",
+    "en": "She kept the house spick and span."
+   }
+  ],
+  "example": {
+   "zh": "她把家里打扫得一尘不染。",
+   "py": "Tā bǎ jiā lǐ dǎ sǎo·de yī chén bù rǎn.",
+   "en": "She kept the house spick and span."
+  }
+ },
+ {
+  "id": "b2_p078",
+  "book": 2,
+  "pdfPage": 78,
+  "printedPage": "73",
+  "char": "庆",
+  "trad": "慶",
+  "pinyin": "qìng",
+  "meaning_en": "celebrate; congratulate",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "Traditionally on a festive day one would go (夂) and offer a deer's (鹿) skin with hearty (心) wishes, hence 慶 means celebrate, congratulate or bless. The simplified form shows something big 大 under a roof 广, a big occasion indoors.",
+  "components": "夂 (go), 鹿 (deer), 心 (heart), 大 (big), 广 (roof/cover)",
+  "compounds": [
+   {
+    "zh": "庆典",
+    "py": "qìng diǎn",
+    "en": "celebration"
+   },
+   {
+    "zh": "庆贺",
+    "py": "qìng hè",
+    "en": "celebrate"
+   },
+   {
+    "zh": "庆幸",
+    "py": "qìng xìng",
+    "en": "rejoice"
+   },
+   {
+    "zh": "庆祝",
+    "py": "qìng zhù",
+    "en": "celebrate"
+   },
+   {
+    "zh": "庆功会",
+    "py": "qìng gōng huì",
+    "en": "victory meeting"
+   },
+   {
+    "zh": "国庆日",
+    "py": "guó qìng rì",
+    "en": "National Day"
+   },
+   {
+    "zh": "**Example:** 八月九日是我国的国庆日。",
+    "py": "Bā yuè jiǔ rì shì wǒ guó·de guó qìng rì.",
+    "en": "Our National Day falls on August 9."
+   }
+  ],
+  "example": {
+   "zh": "八月九日是我国的国庆日。",
+   "py": "Bā yuè jiǔ rì shì wǒ guó·de guó qìng rì.",
+   "en": "Our National Day falls on August 9."
+  }
+ },
+ {
+  "id": "b2_p079",
+  "book": 2,
+  "pdfPage": 79,
+  "printedPage": "74",
+  "char": "丽",
+  "trad": "麗",
+  "pinyin": "lì",
+  "meaning_en": "beautiful; handsome; elegant",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "A picture of the graceful deer 鹿 decorated with a pair of pendants (丽); the simplified form keeps only the pair of pendants linked together. The saying warns that beautiful women generally suffer an evil fate and intelligent young men are seldom handsome.",
+  "components": "鹿 (deer), 丽 (pair of pendants)",
+  "compounds": [
+   {
+    "zh": "丽人",
+    "py": "lì rén",
+    "en": "a beauty"
+   },
+   {
+    "zh": "美丽",
+    "py": "měi lì",
+    "en": "beautiful"
+   },
+   {
+    "zh": "风和日丽",
+    "py": "fēng hé rì lì",
+    "en": "lovely weather"
+   },
+   {
+    "zh": "**Example:** 雪山的风景真美丽！",
+    "py": "Xuě shān·de fēng jǐng zhēn měi lì!",
+    "en": "The scenery of snow-clad mountains is lovely."
+   }
+  ],
+  "example": {
+   "zh": "雪山的风景真美丽！",
+   "py": "Xuě shān·de fēng jǐng zhēn měi lì!",
+   "en": "The scenery of snow-clad mountains is lovely."
+  }
+ },
+ {
+  "id": "b2_p080",
+  "book": 2,
+  "pdfPage": 80,
+  "printedPage": "75",
+  "char": "虎",
+  "trad": "",
+  "pinyin": "hǔ",
+  "meaning_en": "tiger",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "A pictograph built on the radical 虍 (tiger skin) clarified by 儿 (hind legs). The tiger's ferocity strikes fear even when dead; saying: he who rides the tiger finds it difficult to dismount (骑虎难下).",
+  "components": "虍 (tiger skin), 儿 (hind legs)",
+  "compounds": [
+   {
+    "zh": "虎伏",
+    "py": "hǔ fú",
+    "en": "gyro wheel"
+   },
+   {
+    "zh": "虎将",
+    "py": "hǔ jiàng",
+    "en": "brave general"
+   },
+   {
+    "zh": "虎劲",
+    "py": "hǔ jìn",
+    "en": "dauntless drive; dash"
+   },
+   {
+    "zh": "虎口",
+    "py": "hǔ kǒu",
+    "en": "tiger's mouth — jaws of death"
+   },
+   {
+    "zh": "虎钳",
+    "py": "hǔ qián",
+    "en": "vice"
+   },
+   {
+    "zh": "虎穴",
+    "py": "hǔ xué",
+    "en": "tiger's den"
+   },
+   {
+    "zh": "老虎",
+    "py": "lǎo hǔ",
+    "en": "tiger"
+   },
+   {
+    "zh": "虎视眈眈",
+    "py": "hǔ shì dān dān",
+    "en": "eye covetously"
+   },
+   {
+    "zh": "虎头蛇尾",
+    "py": "hǔ tóu shé wěi",
+    "en": "fine start and poor finish"
+   },
+   {
+    "zh": "马马虎虎",
+    "py": "mǎ mǎ hū hū",
+    "en": "careless; fair"
+   },
+   {
+    "zh": "**Example:** 老虎是肉食动物。",
+    "py": "Lǎo hǔ shì ròu shí dòng wù.",
+    "en": "The tiger is a carnivore."
+   }
+  ],
+  "example": {
+   "zh": "老虎是肉食动物。",
+   "py": "Lǎo hǔ shì ròu shí dòng wù.",
+   "en": "The tiger is a carnivore."
+  }
+ },
+ {
+  "id": "b2_p081",
+  "book": 2,
+  "pdfPage": 81,
+  "printedPage": "76",
+  "char": "号",
+  "trad": "號",
+  "pinyin": "háo; hào",
+  "meaning_en": "háo: shout; hào: mark; number",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "号 comes from a mouth 口 uttering an exclamation 丂 (breath 亐 rising against an obstacle 一), so it means to cry out; adding the tiger 虎 gave the impetus to shout in 號. The simplified form drops the tiger. It also means mark or number, usually announced by the mouth with a call.",
+  "components": "口 (mouth), 丂 (exclamation; breath against an obstacle), 一 (obstacle), 虎 (tiger)",
+  "compounds": [
+   {
+    "zh": "号哭",
+    "py": "háo kū",
+    "en": "wail"
+   },
+   {
+    "zh": "号叫",
+    "py": "háo jiào",
+    "en": "howl; yell"
+   },
+   {
+    "zh": "号称",
+    "py": "hào chēng",
+    "en": "known as; claim to be"
+   },
+   {
+    "zh": "号令",
+    "py": "hào lìng",
+    "en": "order"
+   },
+   {
+    "zh": "号码",
+    "py": "hào mǎ",
+    "en": "number"
+   },
+   {
+    "zh": "号召",
+    "py": "hào zhào",
+    "en": "call; appeal"
+   },
+   {
+    "zh": "编号",
+    "py": "biān hào",
+    "en": "serial number"
+   },
+   {
+    "zh": "绰号",
+    "py": "chuò hào",
+    "en": "nickname"
+   },
+   {
+    "zh": "问号",
+    "py": "wèn hào",
+    "en": "question mark"
+   },
+   {
+    "zh": "号啕大哭",
+    "py": "háo táo dà kū",
+    "en": "cry one's eyes out"
+   },
+   {
+    "zh": "**Example:** 请问你的电话几号？",
+    "py": "Qǐng wèn nǐ·de diàn huà jǐ hào?",
+    "en": "What is your telephone number?"
+   }
+  ],
+  "example": {
+   "zh": "请问你的电话几号？",
+   "py": "Qǐng wèn nǐ·de diàn huà jǐ hào?",
+   "en": "What is your telephone number?"
+  }
+ },
+ {
+  "id": "b2_p082",
+  "book": 2,
+  "pdfPage": 82,
+  "printedPage": "77",
+  "char": "象",
+  "trad": "",
+  "pinyin": "xiàng",
+  "meaning_en": "elephant",
+  "strokes": 12,
+  "strokes_note": "12",
+  "etymology_en": "A striking pictograph of the elephant emphasising its trunk and precious tusks. Proverb: the elephant is killed because of its tusks — valuable possessions can endanger life.",
+  "components": "(none; pictograph)",
+  "compounds": [
+   {
+    "zh": "象鼻",
+    "py": "xiàng bí",
+    "en": "trunk (of an elephant)"
+   },
+   {
+    "zh": "象棋",
+    "py": "xiàng qí",
+    "en": "Chinese chess"
+   },
+   {
+    "zh": "象散",
+    "py": "xiàng sàn",
+    "en": "astigmatism"
+   },
+   {
+    "zh": "象声",
+    "py": "xiàng shēng",
+    "en": "onomatopoeia"
+   },
+   {
+    "zh": "象限",
+    "py": "xiàng xiàn",
+    "en": "quadrant"
+   },
+   {
+    "zh": "象牙",
+    "py": "xiàng yá",
+    "en": "elephant's tusk; ivory"
+   },
+   {
+    "zh": "象样",
+    "py": "xiàng yàng",
+    "en": "presentable"
+   },
+   {
+    "zh": "象征",
+    "py": "xiàng zhēng",
+    "en": "symbolise; signify"
+   },
+   {
+    "zh": "好象",
+    "py": "hǎo xiàng",
+    "en": "seem; like"
+   },
+   {
+    "zh": "象牙雕刻",
+    "py": "xiàng yá diāo kè",
+    "en": "ivory carving"
+   },
+   {
+    "zh": "**Example:** 这个象牙雕刻很精致。",
+    "py": "Zhè gè xiàng yá diāo kè hěn jīng zhì.",
+    "en": "This is an exquisite ivory carving."
+   }
+  ],
+  "example": {
+   "zh": "这个象牙雕刻很精致。",
+   "py": "Zhè gè xiàng yá diāo kè hěn jīng zhì.",
+   "en": "This is an exquisite ivory carving."
+  }
+ },
+ {
+  "id": "b2_p083",
+  "book": 2,
+  "pdfPage": 83,
+  "printedPage": "78",
+  "char": "像",
+  "trad": "",
+  "pinyin": "xiàng",
+  "meaning_en": "portrait; image",
+  "strokes": 14,
+  "strokes_note": "14",
+  "etymology_en": "The phonetic 象 means elephant and also image; the man radical 亻 applies it to people, giving image, portrait or resemblance. Proverb: no image-maker worships the gods, since he knows what they are made of.",
+  "components": "象 (elephant/image; phonetic), 亻(man)",
+  "compounds": [
+   {
+    "zh": "像样",
+    "py": "xiàng yàng",
+    "en": "up to the mark; presentable; decent"
+   },
+   {
+    "zh": "像话",
+    "py": "xiàng huà",
+    "en": "reasonable; proper; right"
+   },
+   {
+    "zh": "人像",
+    "py": "rén xiàng",
+    "en": "portrait; image"
+   },
+   {
+    "zh": "**Example:** 这位画家画的人像很逼真。",
+    "py": "Zhè wèi huà jiā huà·de rén xiàng hěn bī zhēn.",
+    "en": "This artist's portraits are very realistic."
+   }
+  ],
+  "example": {
+   "zh": "这位画家画的人像很逼真。",
+   "py": "Zhè wèi huà jiā huà·de rén xiàng hěn bī zhēn.",
+   "en": "This artist's portraits are very realistic."
+  }
+ },
+ {
+  "id": "b2_p084",
+  "book": 2,
+  "pdfPage": 84,
+  "printedPage": "79",
+  "char": "熊",
+  "trad": "",
+  "pinyin": "xióng",
+  "meaning_en": "bear",
+  "strokes": 14,
+  "strokes_note": "14",
+  "etymology_en": "能 pictured the bear with its head 厶, hairy body 月 and paws 匕; as the bear symbolises bravery and strength, 能 came to mean \"able\". Four dots 灬 for feet were added to distinguish the bear 熊 from ability 能.",
+  "components": "能 (bear/able), 厶 (head), 月 (body), 匕 (paws), 灬 (feet)",
+  "compounds": [
+   {
+    "zh": "熊蜂",
+    "py": "xióng fēng",
+    "en": "bumble bee"
+   },
+   {
+    "zh": "熊猴",
+    "py": "xióng hóu",
+    "en": "Assamese macaque"
+   },
+   {
+    "zh": "熊猫",
+    "py": "xióng māo",
+    "en": "panda"
+   },
+   {
+    "zh": "熊掌",
+    "py": "xióng zhǎng",
+    "en": "bear's claw (as a rare delicacy)"
+   },
+   {
+    "zh": "狗熊",
+    "py": "gǒu xióng",
+    "en": "Asiatic black bear"
+   },
+   {
+    "zh": "熊熊大火",
+    "py": "xióng xióng dà huǒ",
+    "en": "raging fire"
+   },
+   {
+    "zh": "**Example:** 熊猫是惹人喜爱的动物。",
+    "py": "Xióng māo shì rě rén xǐ ài·de dòng wù.",
+    "en": "Pandas are lovable animals."
+   }
+  ],
+  "example": {
+   "zh": "熊猫是惹人喜爱的动物。",
+   "py": "Xióng māo shì rě rén xǐ ài·de dòng wù.",
+   "en": "Pandas are lovable animals."
+  }
+ },
+ {
+  "id": "b2_p085",
+  "book": 2,
+  "pdfPage": 85,
+  "printedPage": "80",
+  "char": "兔",
+  "trad": "",
+  "pinyin": "tù",
+  "meaning_en": "hare; rabbit",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "A pictograph of a squatting hare or rabbit with its tail perked up. Known for shrewdness, the proverbial hare has three holes to its burrow and does not eat the grass around it.",
+  "components": "(none; pictograph)",
+  "compounds": [
+   {
+    "zh": "兔狲",
+    "py": "tù sūn",
+    "en": "steppe cat"
+   },
+   {
+    "zh": "兔脱",
+    "py": "tù tuō",
+    "en": "run away like a hare; escape; flee"
+   },
+   {
+    "zh": "兔子",
+    "py": "tù·zi",
+    "en": "rabbit; hare"
+   },
+   {
+    "zh": "白兔",
+    "py": "bái tù",
+    "en": "white rabbit"
+   },
+   {
+    "zh": "兔死狗烹",
+    "py": "tù sǐ gǒu pēng",
+    "en": "trusted aides are eliminated when they have outlived their usefulness"
+   },
+   {
+    "zh": "**Example:** 兔子爱吃萝卜。",
+    "py": "Tù·zi ài chī luó·bo.",
+    "en": "Rabbits love carrots."
+   }
+  ],
+  "example": {
+   "zh": "兔子爱吃萝卜。",
+   "py": "Tù·zi ài chī luó·bo.",
+   "en": "Rabbits love carrots."
+  }
+ },
+ {
+  "id": "b2_p086",
+  "book": 2,
+  "pdfPage": 86,
+  "printedPage": "81",
+  "char": "冤",
+  "trad": "",
+  "pinyin": "yuān",
+  "meaning_en": "oppression; injustice",
+  "strokes": 10,
+  "strokes_note": "10",
+  "etymology_en": "An inoffensive hare 兔 confined under a cover 冖 suggests oppression; by extension injustice and false accusation. Proverb: a house established by oppression cannot long enjoy prosperity.",
+  "components": "兔 (hare), 冖 (cover)",
+  "compounds": [
+   {
+    "zh": "冤仇",
+    "py": "yuān chóu",
+    "en": "enmity"
+   },
+   {
+    "zh": "冤家",
+    "py": "yuān jiā",
+    "en": "foe; enemy"
+   },
+   {
+    "zh": "冤屈",
+    "py": "yuān qū",
+    "en": "wrongful treatment"
+   },
+   {
+    "zh": "冤头",
+    "py": "yuān·tou",
+    "en": "enemy; foe"
+   },
+   {
+    "zh": "冤枉",
+    "py": "yuān·wang",
+    "en": "treat unjustly"
+   },
+   {
+    "zh": "冤狱",
+    "py": "yuān yù",
+    "en": "an unjust charge or verdict; a miscarriage of justice; frame-up"
+   },
+   {
+    "zh": "冤家路窄",
+    "py": "yuān jiā lù zhǎi",
+    "en": "one can't avoid one's enemy"
+   },
+   {
+    "zh": "冤有头，债有主",
+    "py": "yuān yǒu tóu, zhài yǒu zhǔ",
+    "en": "every injustice has its perpetrator, every debt has its debtor"
+   },
+   {
+    "zh": "**Example:** 他们俩是冤家，常因小事反脸。",
+    "py": "Tā·men liǎng shì yuān jiā, cháng yīn xiǎo shì fǎn liǎn.",
+    "en": "The two of them are enemies and always quarrel at the slightest thing."
+   }
+  ],
+  "example": {
+   "zh": "他们俩是冤家，常因小事反脸。",
+   "py": "Tā·men liǎng shì yuān jiā, cháng yīn xiǎo shì fǎn liǎn.",
+   "en": "The two of them are enemies and always quarrel at the slightest thing."
+  }
+ },
+ {
+  "id": "b2_p087",
+  "book": 2,
+  "pdfPage": 87,
+  "printedPage": "82",
+  "char": "逸",
+  "trad": "",
+  "pinyin": "yì",
+  "meaning_en": "escape; leisure",
+  "strokes": 11,
+  "strokes_note": "11",
+  "etymology_en": "The radical 辶 means to go fast and stop suddenly; with rabbit 兔 it suggests a rabbit on the run, hence to flee, escape or retire from the world. Since the hare was seen as a profligate, it also means leading an idle, licentious life.",
+  "components": "辶 (go fast and stop), 兔 (rabbit)",
+  "compounds": [
+   {
+    "zh": "逸乐",
+    "py": "yì lè",
+    "en": "comfort and pleasure"
+   },
+   {
+    "zh": "逸民",
+    "py": "yì mín",
+    "en": "hermit (in ancient times); recluse"
+   },
+   {
+    "zh": "逸事",
+    "py": "yì shì",
+    "en": "anecdote (especially about famous people)"
+   },
+   {
+    "zh": "逸闻",
+    "py": "yì wén",
+    "en": "anecdote"
+   },
+   {
+    "zh": "逃逸",
+    "py": "táo yì",
+    "en": "escape"
+   },
+   {
+    "zh": "好逸恶劳",
+    "py": "hào yì wù láo",
+    "en": "love ease and hate work"
+   },
+   {
+    "zh": "**Example:** 年青人千万不可好逸恶劳。",
+    "py": "Nián qīng rén qiān wàn bù kě hào yì wù láo.",
+    "en": "Young people must not love ease and hate work."
+   }
+  ],
+  "example": {
+   "zh": "年青人千万不可好逸恶劳。",
+   "py": "Nián qīng rén qiān wàn bù kě hào yì wù láo.",
+   "en": "Young people must not love ease and hate work."
+  }
+ },
+ {
+  "id": "b2_p088",
+  "book": 2,
+  "pdfPage": 88,
+  "printedPage": "83",
+  "char": "鼠",
+  "trad": "",
+  "pinyin": "shǔ",
+  "meaning_en": "rat; mouse",
+  "strokes": 13,
+  "strokes_note": "13",
+  "etymology_en": "A pictograph of the rat showing its head, whiskers and tail; it refers to rodents in general, from the timid mouse to the aggressive rat. Proverb: a rat that gnaws at a cat's tail invites destruction.",
+  "components": "(none; pictograph)",
+  "compounds": [
+   {
+    "zh": "鼠辈",
+    "py": "shǔ bèi",
+    "en": "scoundrels"
+   },
+   {
+    "zh": "鼠疫",
+    "py": "shǔ yì",
+    "en": "plague"
+   },
+   {
+    "zh": "老鼠",
+    "py": "lǎo shǔ",
+    "en": "mouse; rat"
+   },
+   {
+    "zh": "老鼠过街，人人喊打",
+    "py": "lǎo shǔ guò jiē, rén rén hǎn dǎ",
+    "en": "when a rat runs across the street, everybody cries, \"Kill it!\" (said of a person or thing hated by everyone)"
+   },
+   {
+    "zh": "**Example:** 老鼠是惹人讨厌的动物。",
+    "py": "Lǎo shǔ shì rě rén tǎo yàn·de dòng wù.",
+    "en": "Mice are hateful creatures."
+   }
+  ],
+  "example": {
+   "zh": "老鼠是惹人讨厌的动物。",
+   "py": "Lǎo shǔ shì rě rén tǎo yàn·de dòng wù.",
+   "en": "Mice are hateful creatures."
+  }
+ },
+ {
+  "id": "b2_p089",
+  "book": 2,
+  "pdfPage": 89,
+  "printedPage": "84",
+  "char": "窜",
+  "trad": "竄",
+  "pinyin": "cuàn",
+  "meaning_en": "hide; flee",
+  "strokes": 12,
+  "strokes_note": "12",
+  "etymology_en": "穴 is a hole made by separating (八) rock or earth; a mouse 鼠 in its hole gives 竄, to hide, flee or escape. The simplified form replaces 鼠 with 串, an ideograph of two objects strung together meaning to string, pierce or bore, so 窜 is escaping by boring a hole.",
+  "components": "穴 (hole), 八 (separate), 鼠 (mouse), 串 (string together / bore)",
+  "compounds": [
+   {
+    "zh": "窜犯",
+    "py": "cuàn fàn",
+    "en": "raid; make an inroad into"
+   },
+   {
+    "zh": "窜改",
+    "py": "cuàn gǎi",
+    "en": "tamper with; alter"
+   },
+   {
+    "zh": "窜扰",
+    "py": "cuàn rǎo",
+    "en": "harass"
+   },
+   {
+    "zh": "窜逃",
+    "py": "cuàn táo",
+    "en": "flee in disorder"
+   },
+   {
+    "zh": "鼠窜",
+    "py": "shǔ cuàn",
+    "en": "scurry like rats"
+   },
+   {
+    "zh": "东逃西窜",
+    "py": "dōng táo xī cuàn",
+    "en": "flee in all directions"
+   },
+   {
+    "zh": "**Example:** 学生们看到校长都东逃西窜。",
+    "py": "Xué shēng·men kàn dào xiào zhǎng dōu dōng táo xī cuàn.",
+    "en": "The students fled in all directions at the sight of their principal."
+   }
+  ],
+  "example": {
+   "zh": "学生们看到校长都东逃西窜。",
+   "py": "Xué shēng·men kàn dào xiào zhǎng dōu dōng táo xī cuàn.",
+   "en": "The students fled in all directions at the sight of their principal."
+  }
+ },
+ {
+  "id": "b2_p090",
+  "book": 2,
+  "pdfPage": 90,
+  "printedPage": "85",
+  "char": "雀",
+  "trad": "",
+  "pinyin": "què",
+  "meaning_en": "sparrow",
+  "strokes": 11,
+  "strokes_note": "11",
+  "etymology_en": "The radical 隹 is a short-tailed bird (as against 鸟, a long-tailed bird). The sparrow is literally a small 小 bird 隹, a fitting symbol for anything insignificant. Proverb about the irrational trouble-shooter: he uses a cannon to shoot a sparrow.",
+  "components": "隹 (short-tailed bird), 鸟 (long-tailed bird), 小 (small)",
+  "compounds": [
+   {
+    "zh": "雀斑",
+    "py": "què bān",
+    "en": "freckle"
+   },
+   {
+    "zh": "雀鲷",
+    "py": "què diāo",
+    "en": "damselfish"
+   },
+   {
+    "zh": "雀鹰",
+    "py": "què yīng",
+    "en": "sparrow hawk"
+   },
+   {
+    "zh": "雀跃",
+    "py": "què yuè",
+    "en": "jump for joy"
+   },
+   {
+    "zh": "麻雀",
+    "py": "má què",
+    "en": "sparrow"
+   },
+   {
+    "zh": "**Example:** 他的脸上有很多雀斑。",
+    "py": "Tā·de liǎn shàng yǒu hěn duō què bān.",
+    "en": "He has a freckled face."
+   }
+  ],
+  "example": {
+   "zh": "他的脸上有很多雀斑。",
+   "py": "Tā·de liǎn shàng yǒu hěn duō què bān.",
+   "en": "He has a freckled face."
+  }
+ },
+ {
+  "id": "b2_p091",
+  "book": 2,
+  "pdfPage": 91,
+  "printedPage": "86",
+  "char": "集",
+  "trad": "",
+  "pinyin": "jí",
+  "meaning_en": "assemble; gather together",
+  "strokes": 12,
+  "strokes_note": "12",
+  "etymology_en": "The ancient character showed three birds (雥) flocking together atop a tree 木, later contracted to one bird 隹 on a tree. Saying: a gathering of mosquitoes can create a noise like thunder.",
+  "components": "雥 (three birds), 隹 (bird), 木 (tree)",
+  "compounds": [
+   {
+    "zh": "集合",
+    "py": "jí hé",
+    "en": "gather"
+   },
+   {
+    "zh": "集会",
+    "py": "jí huì",
+    "en": "assembly"
+   },
+   {
+    "zh": "集锦",
+    "py": "jí jǐn",
+    "en": "a collection of choice specimens"
+   },
+   {
+    "zh": "集市",
+    "py": "jí shì",
+    "en": "country fair; market"
+   },
+   {
+    "zh": "集体",
+    "py": "jí tǐ",
+    "en": "collective"
+   },
+   {
+    "zh": "集团",
+    "py": "jí tuán",
+    "en": "group; bloc"
+   },
+   {
+    "zh": "集训",
+    "py": "jí xùn",
+    "en": "centralised training"
+   },
+   {
+    "zh": "集邮",
+    "py": "jí yóu",
+    "en": "stamp-collecting"
+   },
+   {
+    "zh": "集中",
+    "py": "jí zhōng",
+    "en": "concentrate"
+   },
+   {
+    "zh": "聚集",
+    "py": "jù jí",
+    "en": "gather"
+   },
+   {
+    "zh": "**Example:** 大门口聚集了一大堆人。",
+    "py": "Dà mén kǒu jù jí·le yī dà duī rén.",
+    "en": "A big crowd gathered at the gate."
+   }
+  ],
+  "example": {
+   "zh": "大门口聚集了一大堆人。",
+   "py": "Dà mén kǒu jù jí·le yī dà duī rén.",
+   "en": "A big crowd gathered at the gate."
+  }
+ },
+ {
+  "id": "b2_p092",
+  "book": 2,
+  "pdfPage": 92,
+  "printedPage": "87",
+  "char": "只",
+  "trad": "隻",
+  "pinyin": "zhī",
+  "meaning_en": "one; single",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "A bird 隹 in hand 又 means one or single; 隻 serves as a classifier for birds, animals, ships and single items of things that come in pairs or sets. The simplified form 只 replaces it and incidentally also means \"only\".",
+  "components": "隹 (bird), 又 (hand)",
+  "compounds": [
+   {
+    "zh": "只身",
+    "py": "zhī shēn",
+    "en": "alone; by oneself"
+   },
+   {
+    "zh": "一只",
+    "py": "yī zhī",
+    "en": "used as a numerative or classifier"
+   },
+   {
+    "zh": "只言片语",
+    "py": "zhī yán piàn yǔ",
+    "en": "a word or two"
+   },
+   {
+    "zh": "**Example:** 他只身前往外国。",
+    "py": "Tā zhī shēn qián wǎng wài guó.",
+    "en": "He goes abroad alone."
+   }
+  ],
+  "example": {
+   "zh": "他只身前往外国。",
+   "py": "Tā zhī shēn qián wǎng wài guó.",
+   "en": "He goes abroad alone."
+  }
+ },
+ {
+  "id": "b2_p093",
+  "book": 2,
+  "pdfPage": 93,
+  "printedPage": "88",
+  "char": "双",
+  "trad": "雙",
+  "pinyin": "shuāng",
+  "meaning_en": "a pair",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "As one bird 隹 in hand 又 means single (隻), two birds 雔 in hand 又 stand for a pair (雙). The simplified form shows just two hands, which always come in pairs. Saying: blessings never come in pairs, nor misfortunes singly.",
+  "components": "隹 (bird), 雔 (two birds), 又 (hand)",
+  "compounds": [
+   {
+    "zh": "双边",
+    "py": "shuāng biān",
+    "en": "bilateral"
+   },
+   {
+    "zh": "双层",
+    "py": "shuāng céng",
+    "en": "double-deck; two layers"
+   },
+   {
+    "zh": "双重",
+    "py": "shuāng chóng",
+    "en": "double"
+   },
+   {
+    "zh": "双方",
+    "py": "shuāng fāng",
+    "en": "both sides"
+   },
+   {
+    "zh": "双亲",
+    "py": "shuāng qīn",
+    "en": "(both) parents"
+   },
+   {
+    "zh": "双生",
+    "py": "shuāng shēng",
+    "en": "twin"
+   },
+   {
+    "zh": "双喜",
+    "py": "shuāng xǐ",
+    "en": "double happiness"
+   },
+   {
+    "zh": "双月刊",
+    "py": "shuāng yuè kān",
+    "en": "bi-monthly"
+   },
+   {
+    "zh": "双周刊",
+    "py": "shuāng zhōu kān",
+    "en": "bi-weekly"
+   },
+   {
+    "zh": "双管齐下",
+    "py": "shuāng guǎn qí xià",
+    "en": "work along both lines"
+   },
+   {
+    "zh": "**Example:** 他买了一双新鞋。",
+    "py": "Tā mǎi·le yī shuāng xīn xié.",
+    "en": "He bought a new pair of shoes."
+   }
+  ],
+  "example": {
+   "zh": "他买了一双新鞋。",
+   "py": "Tā mǎi·le yī shuāng xīn xié.",
+   "en": "He bought a new pair of shoes."
+  }
+ },
+ {
+  "id": "b2_p094",
+  "book": 2,
+  "pdfPage": 94,
+  "printedPage": "89",
+  "char": "进",
+  "trad": "進",
+  "pinyin": "jìn",
+  "meaning_en": "advance; enter",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "Made of \"move\" 辶 (contraction of 辵) and bird 隹: birds always fly forward, never backward, so 進 means to advance. The simplified form replaces the bird with 井 (order), suggesting orderly advancement and, by extension, entry. Proverb: he who does not advance loses ground (不进则退).",
+  "components": "辶/辵 (move), 隹 (bird), 井 (order)",
+  "compounds": [
+   {
+    "zh": "进步",
+    "py": "jìn bù",
+    "en": "progress; advance"
+   },
+   {
+    "zh": "进度",
+    "py": "jìn dù",
+    "en": "rate of progress"
+   },
+   {
+    "zh": "进攻",
+    "py": "jìn gōng",
+    "en": "attack"
+   },
+   {
+    "zh": "进化",
+    "py": "jìn huà",
+    "en": "evolution"
+   },
+   {
+    "zh": "进取(心)",
+    "py": "jìn qǔ (xīn)",
+    "en": "enterprising (spirit)"
+   },
+   {
+    "zh": "进食",
+    "py": "jìn shí",
+    "en": "have one's meal"
+   },
+   {
+    "zh": "进行",
+    "py": "jìn xíng",
+    "en": "be in progress"
+   },
+   {
+    "zh": "进展",
+    "py": "jìn zhǎn",
+    "en": "make progress"
+   },
+   {
+    "zh": "进出口",
+    "py": "jìn chū kǒu",
+    "en": "import and export"
+   },
+   {
+    "zh": "进一步",
+    "py": "jìn yī bù",
+    "en": "go a step further"
+   },
+   {
+    "zh": "**Example:** 你的华语大有进步了。",
+    "py": "Nǐ·de Huá yǔ dà yǒu jìn bù·le.",
+    "en": "Your Chinese has improved."
+   }
+  ],
+  "example": {
+   "zh": "你的华语大有进步了。",
+   "py": "Nǐ·de Huá yǔ dà yǒu jìn bù·le.",
+   "en": "Your Chinese has improved."
+  }
+ },
+ {
+  "id": "b2_p095",
+  "book": 2,
+  "pdfPage": 95,
+  "printedPage": "90",
+  "char": "售",
+  "trad": "",
+  "pinyin": "shòu",
+  "meaning_en": "sell",
+  "strokes": 11,
+  "strokes_note": "11",
+  "etymology_en": "The original ideograph showed two birds 雔, buyer and seller, haggling with the mouth 口; the modern character keeps one bird 隹, the seller, marketing his wares with his mouth. Proverb: fuel is not sold in the forest, nor fish on the shore of the lake.",
+  "components": "雔 (two birds), 隹 (bird), 口 (mouth)",
+  "compounds": [
+   {
+    "zh": "售货",
+    "py": "shòu huò",
+    "en": "sell goods"
+   },
+   {
+    "zh": "售价",
+    "py": "shòu jià",
+    "en": "selling price"
+   },
+   {
+    "zh": "售卖",
+    "py": "shòu mài",
+    "en": "sell"
+   },
+   {
+    "zh": "出售",
+    "py": "chū shòu",
+    "en": "offer for sale"
+   },
+   {
+    "zh": "售票处",
+    "py": "shòu piào chù",
+    "en": "ticket office"
+   },
+   {
+    "zh": "售票口",
+    "py": "shòu piào kǒu",
+    "en": "wicket"
+   },
+   {
+    "zh": "售票员",
+    "py": "shòu piào yuán",
+    "en": "ticket seller; conductor"
+   },
+   {
+    "zh": "女售货员",
+    "py": "nǚ shòu huò yuán",
+    "en": "salesgirl"
+   },
+   {
+    "zh": "**Example:** 这餐具的售价是一千五百元。",
+    "py": "Zhè cān jù·de shòu jià shì yī qiān wǔ bǎi yuán.",
+    "en": "The selling price of this dinner set is $1,500."
+   }
+  ],
+  "example": {
+   "zh": "这餐具的售价是一千五百元。",
+   "py": "Zhè cān jù·de shòu jià shì yī qiān wǔ bǎi yuán.",
+   "en": "The selling price of this dinner set is $1,500."
+  }
+ },
+ {
+  "id": "b2_p096",
+  "book": 2,
+  "pdfPage": 96,
+  "printedPage": "91",
+  "char": "焦",
+  "trad": "",
+  "pinyin": "jiāo",
+  "meaning_en": "burnt; scorched",
+  "strokes": 12,
+  "strokes_note": "12",
+  "etymology_en": "A bird 隹 over fire 灬 means burnt or scorched, and by extension worried or anxious, since man has always felt like a bird over fire. Saying: one does not live a hundred years, yet worries enough for a thousand.",
+  "components": "隹 (bird), 灬 (fire)",
+  "compounds": [
+   {
+    "zh": "焦点",
+    "py": "jiāo diǎn",
+    "en": "focal point"
+   },
+   {
+    "zh": "焦化",
+    "py": "jiāo huà",
+    "en": "coking"
+   },
+   {
+    "zh": "焦黄",
+    "py": "jiāo huáng",
+    "en": "sallow; brown"
+   },
+   {
+    "zh": "焦急",
+    "py": "jiāo jí",
+    "en": "anxious"
+   },
+   {
+    "zh": "焦距",
+    "py": "jiāo jù",
+    "en": "focal distance; focal length"
+   },
+   {
+    "zh": "焦渴",
+    "py": "jiāo kě",
+    "en": "terribly thirsty; parched"
+   },
+   {
+    "zh": "焦虑",
+    "py": "jiāo lǜ",
+    "en": "feel anxious"
+   },
+   {
+    "zh": "焦炭",
+    "py": "jiāo tàn",
+    "en": "coke"
+   },
+   {
+    "zh": "焦土",
+    "py": "jiāo tǔ",
+    "en": "scorched earth — ravages of war"
+   },
+   {
+    "zh": "焦头烂额",
+    "py": "jiāo tóu làn'é",
+    "en": "badly battered; in a terrible fix"
+   },
+   {
+    "zh": "**Example:** 这块饼被烤焦了。",
+    "py": "Zhè kuài bǐng bèi kǎo jiāo·le.",
+    "en": "This piece of biscuit is burnt."
+   }
+  ],
+  "example": {
+   "zh": "这块饼被烤焦了。",
+   "py": "Zhè kuài bǐng bèi kǎo jiāo·le.",
+   "en": "This piece of biscuit is burnt."
+  }
+ },
+ {
+  "id": "b2_p097",
+  "book": 2,
+  "pdfPage": 97,
+  "printedPage": "92",
+  "char": "难",
+  "trad": "難",
+  "pinyin": "nán",
+  "meaning_en": "difficult; not easy",
+  "strokes": 10,
+  "strokes_note": "10",
+  "etymology_en": "The phonetic 堇 is a contraction of yellow 黄 earth 土, sun-dried barren clay; adding bird 隹 suggests the plight of birds living in such a place, hence difficulty or distress. The simplified form makes it more forceful: a bird 隹 firmly grasped in the hand 又.",
+  "components": "堇 (yellow earth; phonetic), 黄 (yellow), 土 (earth), 隹 (bird), 又 (hand)",
+  "compounds": [
+   {
+    "zh": "难倒",
+    "py": "nán dǎo",
+    "en": "daunt"
+   },
+   {
+    "zh": "难得",
+    "py": "nán dé",
+    "en": "hard to come by; rare"
+   },
+   {
+    "zh": "难怪",
+    "py": "nán guài",
+    "en": "no wonder"
+   },
+   {
+    "zh": "难过",
+    "py": "nán guò",
+    "en": "have a hard time; be grieved"
+   },
+   {
+    "zh": "难堪",
+    "py": "nán kān",
+    "en": "intolerable; embarrassed"
+   },
+   {
+    "zh": "难看",
+    "py": "nán kàn",
+    "en": "ugly"
+   },
+   {
+    "zh": "难受",
+    "py": "nán shòu",
+    "en": "feel unwell"
+   },
+   {
+    "zh": "难忘",
+    "py": "nán wàng",
+    "en": "unforgettable"
+   },
+   {
+    "zh": "难为情",
+    "py": "nán wéi qíng",
+    "en": "ashamed; shy"
+   },
+   {
+    "zh": "难言之隐",
+    "py": "nán yán zhī yǐn",
+    "en": "something which would be awkward to disclose"
+   },
+   {
+    "zh": "**Example:** 这条路很难走。",
+    "py": "Zhè tiáo lù hěn nán zǒu.",
+    "en": "This road is difficult to pass."
+   }
+  ],
+  "example": {
+   "zh": "这条路很难走。",
+   "py": "Zhè tiáo lù hěn nán zǒu.",
+   "en": "This road is difficult to pass."
+  }
+ },
+ {
+  "id": "b2_p098",
+  "book": 2,
+  "pdfPage": 98,
+  "printedPage": "93",
+  "char": "杂",
+  "trad": "雜",
+  "pinyin": "zá",
+  "meaning_en": "mixed; assorted",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "Originally written with 衤 (cloth) as radical and 集 as phonetic, suggesting an assortment of cloth stitched together into a garment. The regular form 雜 mixed the components up, taking 隹 (bird) as radical and 杂 (contracted 衤+木) as phonetic. The simplified form straightens it out with nine 九 trees 木, i.e. variety.",
+  "components": "衤 (cloth), 集 (gather; phonetic), 隹 (bird), 木 (tree), 九 (nine)",
+  "compounds": [
+   {
+    "zh": "杂草",
+    "py": "zá cǎo",
+    "en": "weeds"
+   },
+   {
+    "zh": "杂费",
+    "py": "zá fèi",
+    "en": "sundry fees"
+   },
+   {
+    "zh": "杂货",
+    "py": "zá huò",
+    "en": "groceries"
+   },
+   {
+    "zh": "杂技",
+    "py": "zá jì",
+    "en": "acrobatics"
+   },
+   {
+    "zh": "杂乱",
+    "py": "zá luàn",
+    "en": "in a jumble"
+   },
+   {
+    "zh": "杂务",
+    "py": "zá wù",
+    "en": "sundry duties"
+   },
+   {
+    "zh": "杂志",
+    "py": "zá zhì",
+    "en": "magazine"
+   },
+   {
+    "zh": "夹杂",
+    "py": "jiā zá",
+    "en": "mingled; mixed"
+   },
+   {
+    "zh": "杂而不乱",
+    "py": "zá ér bù luàn",
+    "en": "mixed but not confused"
+   },
+   {
+    "zh": "杂乱无章",
+    "py": "zá luàn wú zhāng",
+    "en": "disorderly and unsystematic"
+   },
+   {
+    "zh": "**Example:** 这花盆长满了杂草。",
+    "py": "Zhè huā péng zhǎng mǎn·le zá cǎo.",
+    "en": "This flower pot is full of weeds."
+   }
+  ],
+  "example": {
+   "zh": "这花盆长满了杂草。",
+   "py": "Zhè huā péng zhǎng mǎn·le zá cǎo.",
+   "en": "This flower pot is full of weeds."
+  }
+ },
+ {
+  "id": "b2_p099",
+  "book": 2,
+  "pdfPage": 99,
+  "printedPage": "94",
+  "char": "离",
+  "trad": "離",
+  "pinyin": "lí",
+  "meaning_en": "part; leave; separate",
+  "strokes": 10,
+  "strokes_note": "10",
+  "etymology_en": "離 formerly named the oriole, an elegant golden bird: 离 meaning uncanny plus 隹 bird. Its rare spring appearance was the signal for marriageable daughters to wed and leave home, giving the sense \"to leave\". The bird 隹 has since separated from 离, leaving the simplified form.",
+  "components": "离 (uncanny), 隹 (bird)",
+  "compounds": [
+   {
+    "zh": "离别",
+    "py": "lí bié",
+    "en": "part; bid farewell"
+   },
+   {
+    "zh": "离婚",
+    "py": "lí hūn",
+    "en": "divorce"
+   },
+   {
+    "zh": "离间",
+    "py": "lí jiàn",
+    "en": "sow discord"
+   },
+   {
+    "zh": "离境",
+    "py": "lí jìng",
+    "en": "leave a country or place"
+   },
+   {
+    "zh": "离开",
+    "py": "lí kāi",
+    "en": "leave; depart from; deviate from"
+   },
+   {
+    "zh": "离奇",
+    "py": "lí qí",
+    "en": "odd; fantastic"
+   },
+   {
+    "zh": "离题",
+    "py": "lí tí",
+    "en": "stray from the subject"
+   },
+   {
+    "zh": "距离",
+    "py": "jù lí",
+    "en": "distance"
+   },
+   {
+    "zh": "离乡背井",
+    "py": "lí xiāng bèi jǐng",
+    "en": "leave one's native place"
+   },
+   {
+    "zh": "离群索居",
+    "py": "lí qún suǒ jū",
+    "en": "live in solitude"
+   },
+   {
+    "zh": "**Example:** 她离家已经三年了。",
+    "py": "Tā lí jiā yǐ jīng sān nián·le.",
+    "en": "She's been away from home for three years."
+   }
+  ],
+  "example": {
+   "zh": "她离家已经三年了。",
+   "py": "Tā lí jiā yǐ jīng sān nián·le.",
+   "en": "She's been away from home for three years."
+  }
+ },
+ {
+  "id": "b2_p100",
+  "book": 2,
+  "pdfPage": 100,
+  "printedPage": "95",
+  "char": "鸡",
+  "trad": "鷄",
+  "pinyin": "jī",
+  "meaning_en": "chicken",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "The radical 鳥 is bird; the phonetic 奚 shows an adult 大 with a hand (爫) on silk thread 糸, a spinner — women prisoners were once condemned to spin without benefit, like the chicken kept to lay eggs for its owner. The simplified form is a bird 鸟 in hand 又, a handy bird.",
+  "components": "鳥/鸟 (bird), 奚 (spinner; phonetic), 大 (adult), 爫 (hand), 糸 (silk thread), 又 (hand)",
+  "compounds": [
+   {
+    "zh": "鸡蛋",
+    "py": "jī dàn",
+    "en": "chicken's egg"
+   },
+   {
+    "zh": "鸡毛",
+    "py": "jī máo",
+    "en": "chicken's feather"
+   },
+   {
+    "zh": "鸡肉",
+    "py": "jī ròu",
+    "en": "meat of chicken"
+   },
+   {
+    "zh": "公鸡",
+    "py": "gōng jī",
+    "en": "cock; rooster"
+   },
+   {
+    "zh": "母鸡",
+    "py": "mǔ jī",
+    "en": "hen"
+   },
+   {
+    "zh": "鸡蛋糕",
+    "py": "jī dàn gāo",
+    "en": "sponge cake"
+   },
+   {
+    "zh": "鸡皮疙瘩",
+    "py": "jī pí gē·da",
+    "en": "goose flesh"
+   },
+   {
+    "zh": "鸡犬不宁",
+    "py": "jī quǎn bù níng",
+    "en": "even fowls and dogs are not left in peace — (fig.) general turmoil"
+   },
+   {
+    "zh": "鸡尾酒会",
+    "py": "jī wěi jiǔ huì",
+    "en": "cocktail party"
+   },
+   {
+    "zh": "鸡蛋里挑",
+    "py": "jī dàn lǐ tiāo",
+    "en": "look for a bone in an egg — (fig.) find fault"
+   },
+   {
+    "zh": "**Example:** 这些鸡蛋不新鲜，不可以吃。",
+    "py": "Zhè xiē jī dàn bù xīn xiān, bù kě yǐ chī.",
+    "en": "These eggs are not fresh, they cannot be eaten."
+   }
+  ],
+  "example": {
+   "zh": "这些鸡蛋不新鲜，不可以吃。",
+   "py": "Zhè xiē jī dàn bù xīn xiān, bù kě yǐ chī.",
+   "en": "These eggs are not fresh, they cannot be eaten."
+  }
+ },
+ {
+  "id": "b2_p101",
+  "book": 2,
+  "pdfPage": 101,
+  "printedPage": "96",
+  "char": "鸭",
+  "trad": "鴨",
+  "pinyin": "yā",
+  "meaning_en": "duck",
+  "strokes": 10,
+  "strokes_note": "10",
+  "etymology_en": "The phonetic 甲 means armour, protective covering or shell; the duck, hardiest of birds with natural immunity and endurance, is the well-protected bird 鳥. Proverb: compare a duck with a goose, and the duck will be unsaleable.",
+  "components": "甲 (armour/shell; phonetic), 鳥 (bird)",
+  "compounds": [
+   {
+    "zh": "鸭蛋",
+    "py": "yā dàn",
+    "en": "duck's egg"
+   },
+   {
+    "zh": "鸭绒",
+    "py": "yā róng",
+    "en": "duck's down; eiderdown"
+   },
+   {
+    "zh": "公鸭",
+    "py": "gōng yā",
+    "en": "drake"
+   },
+   {
+    "zh": "母鸭",
+    "py": "mǔ yā",
+    "en": "duck"
+   },
+   {
+    "zh": "小鸭",
+    "py": "xiǎo yā",
+    "en": "duckling"
+   },
+   {
+    "zh": "鸭舌帽",
+    "py": "yā shé mào",
+    "en": "peaked cap"
+   },
+   {
+    "zh": "鸭嘴笔",
+    "py": "yā zuǐ bǐ",
+    "en": "drawing pen; ruling pen"
+   },
+   {
+    "zh": "鸭嘴兽",
+    "py": "yā zuǐ shòu",
+    "en": "platypus; duckbill"
+   },
+   {
+    "zh": "**Example:** 你吃过北京鸭吗？",
+    "py": "Nǐ chī guò Běi Jīng yā·ma?",
+    "en": "Have you tried Beijing duck?"
+   }
+  ],
+  "example": {
+   "zh": "你吃过北京鸭吗？",
+   "py": "Nǐ chī guò Běi Jīng yā·ma?",
+   "en": "Have you tried Beijing duck?"
+  }
+ },
+ {
+  "id": "b2_p102",
+  "book": 2,
+  "pdfPage": 102,
+  "printedPage": "97",
+  "char": "鸽",
+  "trad": "鴿",
+  "pinyin": "gē",
+  "meaning_en": "dove; pigeon",
+  "strokes": 11,
+  "strokes_note": "11",
+  "etymology_en": "合 indicates the harmony of many (亼) mouths 口, 亼 being three lines in a balanced triangle symbolising unity. So 鴿 is the bird 鳥 that flocks together in peace, harmony and unity 合.",
+  "components": "合 (harmony/unity), 亼 (unity, triangle), 口 (mouth), 鳥 (bird)",
+  "compounds": [
+   {
+    "zh": "鸽子",
+    "py": "gē·zi",
+    "en": "pigeon; dove"
+   },
+   {
+    "zh": "家鸽",
+    "py": "jiā gē",
+    "en": "domestic pigeon"
+   },
+   {
+    "zh": "野鸽",
+    "py": "yě gē",
+    "en": "wild pigeon"
+   },
+   {
+    "zh": "鸽子笼",
+    "py": "gē·zi lóng",
+    "en": "pigeon cote"
+   },
+   {
+    "zh": "**Example:** 在伦敦的特拉法广场有许多鸽子。",
+    "py": "Zài Lún Dūn·de Tè Lā Fǎ guǎng chǎng yǒu xǔ duō gē·zi.",
+    "en": "There are many pigeons at the Trafalgar Square in London."
+   }
+  ],
+  "example": {
+   "zh": "在伦敦的特拉法广场有许多鸽子。",
+   "py": "Zài Lún Dūn·de Tè Lā Fǎ guǎng chǎng yǒu xǔ duō gē·zi.",
+   "en": "There are many pigeons at the Trafalgar Square in London."
+  }
+ },
+ {
+  "id": "b2_p103",
+  "book": 2,
+  "pdfPage": 103,
+  "printedPage": "98",
+  "char": "凤",
+  "trad": "鳳",
+  "pinyin": "fèng",
+  "meaning_en": "phoenix (male)",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "The phoenix was originally represented by 朋, its tail; as it flew it drew all birds to it in friendship, so 朋 became the symbol of friendship and a new character 鳳 (a pictograph of the bird, related to wind 風 in sound and shape) was adopted. The simplified form puts a friendly hand 又 in place of the bird.",
+  "components": "朋 (tail / friendship), 風 (wind), 又 (hand)",
+  "compounds": [
+   {
+    "zh": "凤凰",
+    "py": "fèng huáng",
+    "en": "phoenix"
+   },
+   {
+    "zh": "凤梨",
+    "py": "fèng lí",
+    "en": "pineapple"
+   },
+   {
+    "zh": "凤尾鱼",
+    "py": "fèng wěi yú",
+    "en": "anchovy"
+   },
+   {
+    "zh": "凤尾竹",
+    "py": "fèng wěi zhú",
+    "en": "fernleaf hedge bamboo"
+   },
+   {
+    "zh": "凤仙花",
+    "py": "fèng xiān huā",
+    "en": "balsam plant"
+   },
+   {
+    "zh": "凤毛麟角",
+    "py": "fèng máo lín jiǎo",
+    "en": "phoenix feathers and unicorn horns — (fig.) rarity of rarities"
+   },
+   {
+    "zh": "**Example:** 她的衣服上绣有一只凤凰。",
+    "py": "Tā·de yī fú shàng xiù yǒu yī zhī fèng huáng.",
+    "en": "There is a phoenix embroidered on her dress."
+   }
+  ],
+  "example": {
+   "zh": "她的衣服上绣有一只凤凰。",
+   "py": "Tā·de yī fú shàng xiù yǒu yī zhī fèng huáng.",
+   "en": "There is a phoenix embroidered on her dress."
+  }
+ },
+ {
+  "id": "b2_p104",
+  "book": 2,
+  "pdfPage": 104,
+  "printedPage": "99",
+  "char": "燕",
+  "trad": "",
+  "pinyin": "yàn",
+  "meaning_en": "swallow",
+  "strokes": 16,
+  "strokes_note": "16",
+  "etymology_en": "A symmetrical pictograph of the swallow flying upwards, a welcome sight in spring. It is remembered as a bird from the north 北, flying across the waters 灬, with a stalk 一 of grass 廿 in its mouth 口.",
+  "components": "北 (north), 灬 (waters), 一 (stalk), 廿 (grass), 口 (mouth)",
+  "compounds": [
+   {
+    "zh": "燕麦",
+    "py": "yàn mài",
+    "en": "oats"
+   },
+   {
+    "zh": "燕鸥",
+    "py": "yàn'ōu",
+    "en": "tern"
+   },
+   {
+    "zh": "燕隼",
+    "py": "yàn sǔn",
+    "en": "hobby"
+   },
+   {
+    "zh": "燕窝",
+    "py": "yàn wō",
+    "en": "edible bird's nest"
+   },
+   {
+    "zh": "燕鱼",
+    "py": "yàn yú",
+    "en": "Spanish mackerel"
+   },
+   {
+    "zh": "燕子",
+    "py": "yàn·zi",
+    "en": "swallow"
+   },
+   {
+    "zh": "燕尾服",
+    "py": "yàn wěi fú",
+    "en": "tuxedo"
+   },
+   {
+    "zh": "**Example:** 燕窝是一种珍贵的食品。",
+    "py": "Yàn wō shì yī zhǒng zhēn guì·de shí pǐn.",
+    "en": "Bird's nest is a valuable delicacy."
+   }
+  ],
+  "example": {
+   "zh": "燕窝是一种珍贵的食品。",
+   "py": "Yàn wō shì yī zhǒng zhēn guì·de shí pǐn.",
+   "en": "Bird's nest is a valuable delicacy."
+  }
+ },
+ {
+  "id": "b2_p105",
+  "book": 2,
+  "pdfPage": 105,
+  "printedPage": "100",
+  "char": "不",
+  "trad": "",
+  "pinyin": "bù",
+  "meaning_en": "not",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "It pictures a bird flying up towards the sky and disappearing, as if becoming non-existent; the horizontal stroke 一 is the sky, the limit that blocks the bird from reaching its goal, hence the negative \"not\". The cartoon shows arrogant man trying to fly, for whom too the sky is the limit.",
+  "components": "一 (sky/limit), bird form",
+  "compounds": [
+   {
+    "zh": "不安",
+    "py": "bù'ān",
+    "en": "uneasy; disturbed"
+   },
+   {
+    "zh": "不便",
+    "py": "bù biàn",
+    "en": "inconvenient"
+   },
+   {
+    "zh": "不断",
+    "py": "bù duàn",
+    "en": "continuous"
+   },
+   {
+    "zh": "不顾",
+    "py": "bù gù",
+    "en": "in spite of; regardless of"
+   },
+   {
+    "zh": "不得已",
+    "py": "bù dé yǐ",
+    "en": "act against one's will"
+   },
+   {
+    "zh": "不客气",
+    "py": "bù kè·qi",
+    "en": "impolite"
+   },
+   {
+    "zh": "不辞而别",
+    "py": "bù cí ér bié",
+    "en": "leave without saying goodbye"
+   },
+   {
+    "zh": "不得人心",
+    "py": "bù dé rén xīn",
+    "en": "be unpopular"
+   },
+   {
+    "zh": "不怀好意",
+    "py": "bù huái hǎo yì",
+    "en": "harbour evil designs"
+   },
+   {
+    "zh": "不欢而散",
+    "py": "bù huān ér sàn",
+    "en": "break up in discord"
+   },
+   {
+    "zh": "**Example:** 社会是在不断地进步中。",
+    "py": "Shè huì shì zài bù duàn·di jìn bù zhōng.",
+    "en": "Society is constantly making progress."
+   }
+  ],
+  "example": {
+   "zh": "社会是在不断地进步中。",
+   "py": "Shè huì shì zài bù duàn·di jìn bù zhōng.",
+   "en": "Society is constantly making progress."
+  }
+ },
+ {
+  "id": "b2_p106",
+  "book": 2,
+  "pdfPage": 106,
+  "printedPage": "101",
+  "char": "歪",
+  "trad": "",
+  "pinyin": "wāi",
+  "meaning_en": "crooked",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "An ideograph combining 不 (not) and 正 (upright): not straight, i.e. crooked. 正 itself shows stopping 止 at a line or limit 一 without going astray, hence upright. Proverb: stand upright and don't worry if your shadow is crooked.",
+  "components": "不 (not), 正 (upright), 止 (stop), 一 (line/limit)",
+  "compounds": [
+   {
+    "zh": "歪风",
+    "py": "wāi fēng",
+    "en": "unhealthy trend"
+   },
+   {
+    "zh": "歪曲",
+    "py": "wāi qū",
+    "en": "distort; misrepresent"
+   },
+   {
+    "zh": "歪诗",
+    "py": "wāi shī",
+    "en": "inelegant verses; doggerel"
+   },
+   {
+    "zh": "歪斜",
+    "py": "wāi xié",
+    "en": "crooked"
+   },
+   {
+    "zh": "歪歪扭扭",
+    "py": "wāi wāi niǔ niǔ",
+    "en": "crooked; askew; shapeless and twisted"
+   },
+   {
+    "zh": "邪门歪道",
+    "py": "xié mén wāi dào",
+    "en": "crooked ways; dishonest practices"
+   },
+   {
+    "zh": "**Example:** 这堵墙有点歪。",
+    "py": "Zhè dǔ qiáng yǒu diǎn wāi.",
+    "en": "This wall is a little tilted."
+   }
+  ],
+  "example": {
+   "zh": "这堵墙有点歪。",
+   "py": "Zhè dǔ qiáng yǒu diǎn wāi.",
+   "en": "This wall is a little tilted."
+  }
+ },
+ {
+  "id": "b2_p107",
+  "book": 2,
+  "pdfPage": 107,
+  "printedPage": "102",
+  "char": "至",
+  "trad": "",
+  "pinyin": "zhì",
+  "meaning_en": "arrive; reach",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "The book presents 至 as the opposite of 不, which shows a bird flying upward and failing to reach its goal; 至 is a pictograph of a bird folding its wings and swooping down to land on the earth, hence \"arrive\" or \"reach\".",
+  "components": "不 (bird flying upwards, contrasted)",
+  "compounds": [
+   {
+    "zh": "至诚",
+    "py": "zhì chéng",
+    "en": "utmost sincerity"
+   },
+   {
+    "zh": "至多",
+    "py": "zhì duō",
+    "en": "at the most"
+   },
+   {
+    "zh": "至交",
+    "py": "zhì jiāo",
+    "en": "most intimate friend"
+   },
+   {
+    "zh": "至今",
+    "py": "zhì jīn",
+    "en": "up to now; so far"
+   },
+   {
+    "zh": "至上",
+    "py": "zhì shàng",
+    "en": "supreme; the highest"
+   },
+   {
+    "zh": "至少",
+    "py": "zhì shǎo",
+    "en": "at the least"
+   },
+   {
+    "zh": "至死",
+    "py": "zhì sǐ",
+    "en": "till death"
+   },
+   {
+    "zh": "至于",
+    "py": "zhì yú",
+    "en": "as for; as to"
+   },
+   {
+    "zh": "至高无上",
+    "py": "zhì gāo wú shàng",
+    "en": "most lofty; supreme"
+   },
+   {
+    "zh": "至理名言",
+    "py": "zhì lǐ míng yán",
+    "en": "maxim; famous dictum"
+   },
+   {
+    "zh": "**Example:** 我至今还未得到他的答复。",
+    "py": "Wǒ zhì jīn hái wèi dé dào tā de dá fù.",
+    "en": "So far, I've had no reply from him yet."
+   }
+  ],
+  "example": {
+   "zh": "我至今还未得到他的答复。",
+   "py": "Wǒ zhì jīn hái wèi dé dào tā de dá fù.",
+   "en": "So far, I've had no reply from him yet."
+  }
+ },
+ {
+  "id": "b2_p108",
+  "book": 2,
+  "pdfPage": 108,
+  "printedPage": "103",
+  "char": "屋",
+  "trad": "",
+  "pinyin": "wū",
+  "meaning_en": "house",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "The phonetic 至 (arrive) combines with the radical 尸 (a reclining figure): a house is where you lie down to rest on arrival. The book adds the saying that one should know the neighbourhood before building a house, since a house once built stays put.",
+  "components": "至 (arrive; reach), 尸 (reclining figure)",
+  "compounds": [
+   {
+    "zh": "屋顶",
+    "py": "wū dǐng",
+    "en": "roof"
+   },
+   {
+    "zh": "屋脊",
+    "py": "wū jǐ",
+    "en": "ridge (of a roof)"
+   },
+   {
+    "zh": "屋架",
+    "py": "wū jià",
+    "en": "roof truss"
+   },
+   {
+    "zh": "屋檐",
+    "py": "wū yán",
+    "en": "eaves"
+   },
+   {
+    "zh": "屋宇",
+    "py": "wū yǔ",
+    "en": "house"
+   },
+   {
+    "zh": "屋子",
+    "py": "wū zi",
+    "en": "dwelling place"
+   },
+   {
+    "zh": "瓦屋面",
+    "py": "wǎ wū miàn",
+    "en": "tile roofing"
+   },
+   {
+    "zh": "世界屋脊",
+    "py": "shì jiè wū jǐ",
+    "en": "the roof of the world (The Himalayas)"
+   },
+   {
+    "zh": "**Example:** 她的屋子后面有个大花园。",
+    "py": "Tā de wū zi hòu miàn yǒu gè dà huā yuán.",
+    "en": "There is a big garden behind her house."
+   }
+  ],
+  "example": {
+   "zh": "她的屋子后面有个大花园。",
+   "py": "Tā de wū zi hòu miàn yǒu gè dà huā yuán.",
+   "en": "There is a big garden behind her house."
+  }
+ },
+ {
+  "id": "b2_p109",
+  "book": 2,
+  "pdfPage": 109,
+  "printedPage": "104",
+  "char": "室",
+  "trad": "",
+  "pinyin": "shì",
+  "meaning_en": "room; chamber",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "An ideograph combining 至 (arrival at a destination) under a roof 宀, giving a walled-in room. The book cites the proverb that one family builds a wall and two families enjoy it.",
+  "components": "至 (arrive), 宀 (roof)",
+  "compounds": [
+   {
+    "zh": "室外",
+    "py": "shì wài",
+    "en": "outdoor"
+   },
+   {
+    "zh": "课室",
+    "py": "kè shì",
+    "en": "classroom"
+   },
+   {
+    "zh": "卧室",
+    "py": "wò shì",
+    "en": "bedroom"
+   },
+   {
+    "zh": "办公室",
+    "py": "bàn gōng shì",
+    "en": "office"
+   },
+   {
+    "zh": "会客室",
+    "py": "huì kè shì",
+    "en": "reception room"
+   },
+   {
+    "zh": "室内设计",
+    "py": "shì nèi shè jì",
+    "en": "interior designing"
+   },
+   {
+    "zh": "室内装饰",
+    "py": "shì nèi zhuāng shì",
+    "en": "interior decorating"
+   },
+   {
+    "zh": "**Example:** 他把一架电视机放在卧室里。",
+    "py": "Tā bǎ yī jià diàn shì jī fàng zài wò shì lǐ.",
+    "en": "He put a TV set in his bedroom."
+   }
+  ],
+  "example": {
+   "zh": "他把一架电视机放在卧室里。",
+   "py": "Tā bǎ yī jià diàn shì jī fàng zài wò shì lǐ.",
+   "en": "He put a TV set in his bedroom."
+  }
+ }
+]

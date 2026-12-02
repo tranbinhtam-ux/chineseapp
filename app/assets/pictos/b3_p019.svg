@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1">
+<circle cx="36" cy="40" r="16" fill="#f2b632" stroke="#3a2a1e" stroke-width="3"/>
+<ellipse cx="110" cy="40" rx="30" ry="18" fill="#ffffff" stroke="#3a2a1e" stroke-width="3"/>
+<ellipse cx="146" cy="34" rx="32" ry="22" fill="#ffffff" stroke="#3a2a1e" stroke-width="3"/>
+<ellipse cx="182" cy="44" rx="26" ry="16" fill="#ffffff" stroke="#3a2a1e" stroke-width="3"/>
+<path d="M88 52 H204" stroke="#ffffff" stroke-width="10"/>
+<path d="M95 140 Q80 120 95 102 Q110 86 98 66 M125 138 Q112 116 128 98 Q142 82 130 62 M155 140 Q142 120 158 102 Q172 86 160 68" stroke="#9cc9e8" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M62 150 L188 150 L176 202 L74 202 Z" fill="#a86b3c" stroke="#3a2a1e" stroke-width="3" stroke-linejoin="round"/>
+<rect x="56" y="142" width="138" height="12" rx="5" fill="#c98a55" stroke="#3a2a1e" stroke-width="3"/>
+<path d="M68 142 Q125 126 182 142 Z" fill="#fffaf0" stroke="#3a2a1e" stroke-width="2"/>
+<path d="M82 230 Q78 210 92 202 Q96 214 104 206 Q112 216 108 230 Z" fill="#e8554a" stroke="#3a2a1e" stroke-width="2" stroke-linejoin="round"/>
+<path d="M112 230 Q110 206 126 198 Q130 212 138 204 Q148 214 142 230 Z" fill="#f2b632" stroke="#3a2a1e" stroke-width="2" stroke-linejoin="round"/>
+<path d="M146 230 Q144 212 156 204 Q162 216 170 210 Q174 220 168 230 Z" fill="#e8554a" stroke="#3a2a1e" stroke-width="2" stroke-linejoin="round"/>
+<path d="M66 232 H186" stroke="#a86b3c" stroke-width="5" stroke-linecap="round"/>
+</g>
+<g class="arrow a1" stroke="#c9b8a6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 134"/><path d="M281 131 L292 134 L292 122"/></g>
+<g class="s2" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path class="st" d="M330 62 Q360 44 390 62 Q420 78 450 60"/>
+<path class="st" d="M340 120 Q365 106 390 120 Q415 134 440 118"/>
+<path class="st" d="M330 178 Q360 162 390 178 Q412 190 432 182 Q448 190 446 216"/>
+</g>
+<g class="arrow a2" stroke="#c9b8a6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 134"/><path d="M501 131 L512 134 L512 122"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">气</text></g>
+</svg>

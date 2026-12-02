@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M125 22 L125 46 M125 204 L125 228 M19 125 L43 125 M207 125 L231 125 M50 50 L67 67 M183 183 L200 200 M200 50 L183 67 M67 183 L50 200" fill="none" stroke="#3a2a1e" stroke-width="13"/>
+<path d="M125 22 L125 46 M125 204 L125 228 M19 125 L43 125 M207 125 L231 125 M50 50 L67 67 M183 183 L200 200 M200 50 L183 67 M67 183 L50 200" fill="none" stroke="#f2b632" stroke-width="7"/>
+<circle cx="125" cy="125" r="70" fill="#f9c84a"/>
+<circle cx="125" cy="125" r="52" fill="#fbd96a" stroke="none"/>
+<circle cx="125" cy="125" r="15" fill="#e8554a"/>
+<circle cx="120" cy="120" r="4" fill="#ffffff" stroke="none"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M258 134 Q275 110 292 134"/><path d="M283 127 L292 134 L281 136"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M347 50 Q338 128 347 205"/>
+<path class="st" d="M347 50 L423 50 Q432 128 423 205"/>
+<path class="st" d="M366 127 L404 127"/>
+<path class="st" d="M347 205 L423 205"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M478 134 Q495 110 512 134"/><path d="M503 127 L512 134 L501 136"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">日</text></g>
+</svg>

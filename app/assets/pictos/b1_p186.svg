@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M110 52 Q100 42 110 32 Q120 24 112 14 M135 48 Q125 38 135 28 M160 52 Q150 42 160 32 Q170 24 162 14" fill="none" stroke="#7cc6f2" stroke-width="4"/>
+<path d="M130 178 C60 132 68 70 104 70 C120 70 130 82 130 94 C130 82 140 70 156 70 C192 70 200 132 130 178 Z" fill="#e8554a"/>
+<path d="M98 88 Q104 80 112 82" fill="none" stroke="#fff" stroke-width="4"/>
+<path d="M28 160 Q48 212 124 204 Q132 190 108 184 Q76 176 58 148 Q42 140 28 160 Z" fill="#f6c9a0"/>
+<path d="M232 160 Q212 212 136 204 Q128 190 152 184 Q184 176 202 148 Q218 140 232 160 Z" fill="#f6c9a0"/>
+<path d="M70 176 L82 166 M86 184 L96 172 M190 176 L178 166 M174 184 L164 172" fill="none" stroke-width="2.5"/>
+<path d="M210 70 L214 80 L224 84 L214 88 L210 98 L206 88 L196 84 L206 80 Z" fill="#f2b632"/>
+<path d="M46 90 L49 97 L56 100 L49 103 L46 110 L43 103 L36 100 L43 97 Z" fill="#f2b632"/>
+</g>
+<g class="arrow a1"><path d="M258 132 Q275 108 292 132" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round"/><path d="M281 128 L292 132 L292 120" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M345 42 L358 60"/>
+<path class="st" d="M385 36 V56"/>
+<path class="st" d="M425 42 L412 60"/>
+<path class="st" d="M330 92 V78 H440 V92"/>
+<path class="st" d="M385 176 Q345 160 345 138 Q347 118 385 132 Q423 118 425 138 Q425 160 385 176"/>
+<path class="st" d="M345 192 H418 Q400 210 355 218"/>
+<path class="st" d="M368 196 Q395 212 430 216"/>
+</g>
+<g class="arrow a2"><path d="M478 132 Q495 108 512 132" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round"/><path d="M501 128 L512 132 L512 120" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">爱</text><path d="M700 62 C688 54 688 42 695 42 C698 42 700 45 700 47 C700 45 702 42 705 42 C712 42 712 54 700 62 Z" fill="#e8554a"/></g>
+</svg>

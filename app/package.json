@@ -1,0 +1,67 @@
+{
+  "name": "han-tu-sinh-dong",
+  "productName": "Han Tu Sinh Dong",
+  "version": "1.0.0",
+  "description": "Fun With Chinese Characters - interactive trilingual learning app (Chinese / Vietnamese / English)",
+  "main": "main.js",
+  "author": "Fun With Chinese Characters project",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "build:data": "python tools/build_data.py",
+    "dist": "electron-builder --win"
+  },
+  "build": {
+    "appId": "vn.edu.hantu.sinhdong",
+    "productName": "Han Tu Sinh Dong",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "renderer/**/*",
+      "data/characters.json",
+      "data/strokes/**/*",
+      "assets/**/*",
+      "build/icon.ico",
+      "!node_modules/**/*"
+    ],
+    "asar": true,
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "shortcutName": "Han Tu Sinh Dong"
+    },
+    "portable": {
+      "artifactName": "HanTuSinhDong-portable-${version}.exe"
+    }
+  },
+  "devDependencies": {
+    "electron": "45.6.0",
+    "electron-builder": "26.18.0"
+  },
+  "dependencies": {
+    "hanzi-writer": "3.7.3",
+    "hanzi-writer-data": "2.0.1"
+  }
+}

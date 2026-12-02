@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1">
+<path d="M125 128 L136 112 L140 130 L158 124 L146 138 L162 148 L142 148 L144 166 L130 152 L118 166 L116 148 L96 150 L110 138 L94 126 L114 128 L110 110 Z" fill="#f2b632" stroke="#e8554a" stroke-width="3" stroke-linejoin="round"/>
+<rect x="88" y="34" width="74" height="32" rx="5" fill="#e8554a" stroke="#3a2a1e" stroke-width="3"/>
+<circle cx="104" cy="74" r="13" fill="#a86b3c" stroke="#3a2a1e" stroke-width="3"/><circle cx="104" cy="74" r="4" fill="#f2b632"/>
+<circle cx="146" cy="74" r="13" fill="#a86b3c" stroke="#3a2a1e" stroke-width="3"/><circle cx="146" cy="74" r="4" fill="#f2b632"/>
+<rect x="22" y="160" width="74" height="32" rx="5" fill="#7a6ad8" stroke="#3a2a1e" stroke-width="3"/>
+<circle cx="38" cy="200" r="13" fill="#a86b3c" stroke="#3a2a1e" stroke-width="3"/><circle cx="38" cy="200" r="4" fill="#f2b632"/>
+<circle cx="80" cy="200" r="13" fill="#a86b3c" stroke="#3a2a1e" stroke-width="3"/><circle cx="80" cy="200" r="4" fill="#f2b632"/>
+<rect x="154" y="160" width="74" height="32" rx="5" fill="#4aa3df" stroke="#3a2a1e" stroke-width="3"/>
+<circle cx="170" cy="200" r="13" fill="#a86b3c" stroke="#3a2a1e" stroke-width="3"/><circle cx="170" cy="200" r="4" fill="#f2b632"/>
+<circle cx="212" cy="200" r="13" fill="#a86b3c" stroke="#3a2a1e" stroke-width="3"/><circle cx="212" cy="200" r="4" fill="#f2b632"/>
+<path d="M68 46 H50 M70 58 H44 M4 172 H14 M140 172 H130" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round"/>
+<circle cx="20" cy="222" r="8" fill="#e0d6c8"/><circle cx="150" cy="222" r="8" fill="#e0d6c8"/><circle cx="232" cy="222" r="7" fill="#e0d6c8"/>
+</g>
+<g class="arrow a1" stroke="#c9b8a6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 134"/><path d="M281 131 L292 134 L292 122"/></g>
+<g class="s2" stroke="#8a4b2a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path class="st" d="M360 44 L410 44"/>
+<path class="st" d="M368 60 L402 60 L402 90 L368 90 Z"/>
+<path class="st" d="M360 106 L410 106"/>
+<path class="st" d="M385 32 L385 116"/>
+<path class="st" d="M315 146 L365 146"/>
+<path class="st" d="M323 162 L357 162 L357 192 L323 192 Z"/>
+<path class="st" d="M315 208 L365 208"/>
+<path class="st" d="M340 134 L340 218"/>
+<path class="st" d="M405 146 L455 146"/>
+<path class="st" d="M413 162 L447 162 L447 192 L413 192 Z"/>
+<path class="st" d="M405 208 L455 208"/>
+<path class="st" d="M430 134 L430 218"/>
+</g>
+<g class="arrow a2" stroke="#c9b8a6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 134"/><path d="M501 131 L512 134 L512 122"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">轰</text></g>
+</svg>

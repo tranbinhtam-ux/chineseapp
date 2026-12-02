@@ -1,0 +1,12 @@
+<!doctype html><meta charset="utf-8"><title>Picto review</title>
+<style>body{font:12px sans-serif;background:#fdf6ec;margin:8px}#g{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+figure{margin:0;background:#fff;border:1px solid #ddd}img{width:100%;display:block}figcaption{padding:2px 4px}</style>
+<div id="g"></div>
+<script>
+const q=new URLSearchParams(location.search);
+fetch('../data/characters.json').then(r=>r.json()).then(d=>{
+  const from=+(q.get('from')||0), n=+(q.get('n')||24), ids=q.get('ids');
+  const list=ids?d.filter(c=>ids.split(',').includes(c.char)||ids.split(',').includes(c.id)):d.slice(from,from+n);
+  g.innerHTML=list.map(c=>`<figure><img src="../assets/pictos/${c.id}.svg?${Date.now()}"><figcaption>${c.n} ${c.id} ${c.char}</figcaption></figure>`).join('');
+});
+</script>

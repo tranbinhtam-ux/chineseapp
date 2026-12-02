@@ -1,0 +1,42 @@
+import json,io,os,sys,hashlib,asyncio,re
+import edge_tts
+ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT=os.path.join(ROOT,"assets","audio")
+VOICE="zh-CN-XiaoxiaoNeural"
+def key(text): return hashlib.md5(text.encode("utf-8")).hexdigest()[:16]
+def collect():
+    texts=set()
+    E=json.load(io.open(os.path.join(ROOT,"data","base.json"),encoding="utf-8"))
+    for e in E:
+        texts.add(e["char"])
+        for c in e["compounds"]: texts.add(c["zh"].split("(")[0].split("（")[0].split(";")[0].split("；")[0].strip())
+        if e["example"]["zh"]: texts.add(e["example"]["zh"])
+    ed=os.path.join(ROOT,"data","enrich")
+    if os.path.isdir(ed):
+        for f in os.listdir(ed):
+            if f.endswith(".json"):
+                try: P=json.load(io.open(os.path.join(ed,f),encoding="utf-8"))
+                except Exception as ex: print("skip",f,ex); continue
+                for e in P:
+                    for x in e.get("extra_examples",[]): texts.add(x["zh"])
+                    for c in e.get("compounds",[]): texts.add(c["zh"].split("(")[0].split("（")[0].split(";")[0].split("；")[0].strip())
+    return sorted(t for t in texts if t and re.search(r"[\u4e00-\u9fff]",t))
+async def one(sem,text):
+    path=os.path.join(OUT,key(text)+".mp3")
+    if os.path.exists(path) and os.path.getsize(path)>500: return True
+    async with sem:
+        for attempt in range(4):
+            try:
+                await edge_tts.Communicate(text,VOICE,rate="-10%").save(path); return True
+            except Exception as ex:
+                await asyncio.sleep(2*(attempt+1))
+        print("FAIL",text); return False
+async def main():
+    texts=collect(); print("texts:",len(texts),flush=True)
+    sem=asyncio.Semaphore(6); done=0
+    tasks=[one(sem,t) for t in texts]
+    for i in range(0,len(tasks),120):
+        r=await asyncio.gather(*tasks[i:i+120]); done+=sum(r); print("progress",i+len(r),"/",len(tasks),flush=True)
+    json.dump({t:key(t) for t in texts},io.open(os.path.join(ROOT,"data","audio_index.json"),"w",encoding="utf-8"),ensure_ascii=False)
+    print("done",done)
+asyncio.run(main())

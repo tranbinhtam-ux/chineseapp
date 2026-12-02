@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M38 28 L116 142" fill="none" stroke-width="10"/>
+<path d="M38 28 L116 142" fill="none" stroke="#a86b3c" stroke-width="5"/>
+<path d="M218 28 L140 142" fill="none" stroke-width="10"/>
+<path d="M218 28 L140 142" fill="none" stroke="#a86b3c" stroke-width="5"/>
+<path d="M58 62 L40 80 L72 76 Z" fill="#b8c2cc"/>
+<path d="M198 62 L216 80 L184 76 Z" fill="#b8c2cc"/>
+<path d="M108 128 L126 158 L120 124 Z" fill="#b8c2cc"/>
+<path d="M148 128 L130 158 L136 124 Z" fill="#b8c2cc"/>
+<path d="M104 162 Q78 176 82 202 Q90 226 116 224 L110 204 L122 190 L110 174 Z" fill="#f4d9a8"/>
+<path d="M136 160 L126 174 L138 190 L127 204 L135 226 Q164 222 168 196 Q170 168 136 160 Z" fill="#f4d9a8"/>
+<circle cx="94" cy="192" r="4" fill="#c98a4b" stroke="none"/>
+<circle cx="154" cy="190" r="5" fill="#c98a4b" stroke="none"/>
+<circle cx="150" cy="212" r="3" fill="#c98a4b" stroke="none"/>
+<path d="M62 160 L50 154 M60 182 L46 184 M194 160 L206 154 M196 182 L210 184" fill="none" stroke="#e8554a" stroke-width="3.5"/>
+<path d="M70 222 L76 216 L80 224 Z M182 224 L188 218 L192 226 Z" fill="#f4d9a8" stroke-width="2"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 138"/><path d="M281 134 L292 138 L293 126"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M336 70 Q304 78 308 128 Q312 168 336 170 Q362 168 364 128 Q368 78 336 70"/>
+<path class="st" d="M336 90 L336 152"/>
+<path class="st" d="M318 172 L306 200"/>
+<path class="st" d="M354 172 L366 200"/>
+<path class="st" d="M388 72 L462 62"/>
+<path class="st" d="M404 42 Q422 90 456 122"/>
+<path class="st" d="M388 146 L462 136"/>
+<path class="st" d="M404 116 Q422 164 456 198"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 138"/><path d="M501 134 L512 138 L513 126"/></g>
+<g class="s3">
+<text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">贱</text>
+</g>
+</svg>

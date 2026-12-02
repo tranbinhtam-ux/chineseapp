@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M128 182 Q128 228 168 224 Q210 216 204 172 Q200 148 180 154" fill="none" stroke="#3a2a1e" stroke-width="20"/>
+<path d="M128 182 Q128 228 168 224 Q210 216 204 172 Q200 148 180 154" fill="none" stroke="#d9703f" stroke-width="13"/>
+<path d="M182 160 L172 140 L192 150 Z" fill="#3a2a1e"/>
+<path d="M105 140 L70 150 M105 160 L68 175 M105 178 L75 198 M151 140 L186 150 M151 160 L188 175 M151 178 L181 198" fill="none" stroke="#3a2a1e" stroke-width="5"/>
+<path d="M110 98 Q86 84 74 60" fill="none" stroke="#3a2a1e" stroke-width="13"/>
+<path d="M110 98 Q86 84 74 60" fill="none" stroke="#d9703f" stroke-width="7"/>
+<path d="M146 98 Q170 84 182 60" fill="none" stroke="#3a2a1e" stroke-width="13"/>
+<path d="M146 98 Q170 84 182 60" fill="none" stroke="#d9703f" stroke-width="7"/>
+<path d="M74 64 Q48 56 52 30 Q62 44 74 42 Q66 30 78 20 Q96 40 74 64 Z" fill="#e8823a" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M182 64 Q208 56 204 30 Q194 44 182 42 Q190 30 178 20 Q160 40 182 64 Z" fill="#e8823a" stroke="#3a2a1e" stroke-width="3.5"/>
+<ellipse cx="128" cy="152" rx="30" ry="40" fill="#c0603a" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M104 140 L152 140 M100 160 L156 160 M104 178 L152 178" fill="none" stroke="#8a3e22" stroke-width="3"/>
+<ellipse cx="128" cy="104" rx="24" ry="19" fill="#d9703f" stroke="#3a2a1e" stroke-width="3.5"/>
+<circle cx="119" cy="100" r="3.5" fill="#3a2a1e"/><circle cx="137" cy="100" r="3.5" fill="#3a2a1e"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M258 140 Q275 112 292 138"/><path d="M282 134 L292 138 L294 127"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path class="st" d="M345 80 Q328 52 350 36"/><path class="st" d="M425 80 Q442 52 420 36"/><path class="st" d="M345 80 Q385 100 425 80"/><path class="st" d="M385 92 L385 170"/><path class="st" d="M355 125 L415 125"/><path class="st" d="M385 170 Q385 212 418 205 Q434 196 422 180"/></g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M478 140 Q495 112 512 138"/><path d="M502 134 L512 138 L514 127"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">万</text></g>
+</svg>

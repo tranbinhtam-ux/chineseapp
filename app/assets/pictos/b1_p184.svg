@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<rect x="20" y="212" width="220" height="20" rx="8" fill="#8fcf6a"/>
+<path d="M66 180 V212 M86 180 V212" fill="none" stroke-width="7"/>
+<path d="M76 106 L42 186 H110 Z" fill="#f08aa0"/>
+<path d="M66 116 L48 150 M86 116 L104 150" fill="none" stroke-width="9"/>
+<path d="M66 116 L48 150 M86 116 L104 150" fill="none" stroke="#f6c9a0" stroke-width="4"/>
+<circle cx="52" cy="78" r="9" fill="#3a2a1e"/><circle cx="100" cy="78" r="9" fill="#3a2a1e"/>
+<circle cx="76" cy="84" r="22" fill="#f6c9a0"/>
+<path d="M54 80 Q56 60 76 60 Q96 60 98 80 Q86 70 76 72 Q64 70 54 80 Z" fill="#3a2a1e"/>
+<circle cx="69" cy="88" r="2" fill="#3a2a1e"/><circle cx="83" cy="88" r="2" fill="#3a2a1e"/>
+<path d="M70 97 Q76 101 82 97" fill="none" stroke-width="2.5"/>
+<circle cx="64" cy="95" r="3" fill="#f6a0a0" stroke="none"/><circle cx="88" cy="95" r="3" fill="#f6a0a0" stroke="none"/>
+<path d="M186 212 L188 140 L196 140 L198 212 Z" fill="#a86b3c"/>
+<circle cx="172" cy="140" r="15" fill="#a6dd7a"/><circle cx="210" cy="140" r="15" fill="#a6dd7a"/>
+<circle cx="192" cy="118" r="20" fill="#8fd68a"/>
+<circle cx="192" cy="92" r="7" fill="#a6dd7a"/>
+</g>
+<g class="arrow a1"><path d="M258 132 Q275 108 292 132" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round"/><path d="M281 128 L292 132 L292 120" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M345 50 Q326 120 362 176"/>
+<path class="st" d="M372 72 Q362 140 320 198"/>
+<path class="st" d="M312 128 H378"/>
+<path class="st" d="M410 78 H446"/>
+<path class="st" d="M396 112 H460"/>
+<path class="st" d="M428 45 V215"/>
+<path class="st" d="M428 116 L398 190"/>
+<path class="st" d="M428 116 L458 190"/>
+</g>
+<g class="arrow a2"><path d="M478 132 Q495 108 512 132" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round"/><path d="M501 128 L512 132 L512 120" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">妹</text></g>
+</svg>

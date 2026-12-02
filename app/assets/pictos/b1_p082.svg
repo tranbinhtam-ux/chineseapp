@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="127" cy="130" r="110" fill="#fff4e4" stroke="none"/>
+<path d="M66 24 L190 24 Q200 24 200 34 L200 72 Q200 82 190 82 L142 82 L124 100 L126 82 L66 82 Q56 82 56 72 L56 34 Q56 24 66 24 Z" fill="#ffffff"/>
+<circle cx="80" cy="42" r="6" fill="#f2b632"/><circle cx="104" cy="42" r="6" fill="#f2b632"/><circle cx="128" cy="42" r="6" fill="#f2b632"/><circle cx="152" cy="42" r="6" fill="#f2b632"/><circle cx="176" cy="42" r="6" fill="#f2b632"/>
+<circle cx="80" cy="64" r="6" fill="#e8554a"/><circle cx="104" cy="64" r="6" fill="#e8554a"/><circle cx="128" cy="64" r="6" fill="#e8554a"/><circle cx="152" cy="64" r="6" fill="#e8554a"/><circle cx="176" cy="64" r="6" fill="#e8554a"/>
+<rect x="28" y="108" width="198" height="116" rx="8" fill="#a86b3c"/>
+<rect x="40" y="120" width="174" height="92" rx="4" fill="#fff4e4"/>
+<path d="M62 120 L62 212 M95 120 L95 212 M128 120 L128 212 M161 120 L161 212 M194 120 L194 212" stroke="#a86b3c" stroke-width="3"/>
+<path d="M40 148 L214 148" stroke="#a86b3c" stroke-width="7"/>
+<ellipse cx="62" cy="133" rx="13" ry="8" fill="#e8554a"/><ellipse cx="95" cy="133" rx="13" ry="8" fill="#e8554a"/><ellipse cx="128" cy="133" rx="13" ry="8" fill="#e8554a"/><ellipse cx="161" cy="133" rx="13" ry="8" fill="#e8554a"/><ellipse cx="194" cy="133" rx="13" ry="8" fill="#e8554a"/>
+<ellipse cx="62" cy="164" rx="13" ry="8" fill="#7cc6f2"/><ellipse cx="62" cy="182" rx="13" ry="8" fill="#7cc6f2"/>
+<ellipse cx="95" cy="182" rx="13" ry="8" fill="#5bb35b"/><ellipse cx="95" cy="199" rx="13" ry="8" fill="#5bb35b"/>
+<ellipse cx="128" cy="164" rx="13" ry="8" fill="#f2b632"/><ellipse cx="128" cy="199" rx="13" ry="8" fill="#f2b632"/>
+<ellipse cx="161" cy="182" rx="13" ry="8" fill="#7a6ad8"/><ellipse cx="161" cy="199" rx="13" ry="8" fill="#7a6ad8"/>
+<ellipse cx="194" cy="164" rx="13" ry="8" fill="#7cc6f2"/><ellipse cx="194" cy="199" rx="13" ry="8" fill="#7cc6f2"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 138"/><path d="M282 133 L292 138 L295 127"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M334 44 L346 62"/>
+<path class="st" d="M316 90 L344 90 L344 200 L364 184"/>
+<path class="st" d="M374 116 L456 116"/>
+<path class="st" d="M415 42 L415 216"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 138"/><path d="M502 133 L512 138 L515 127"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">计</text></g>
+</svg>

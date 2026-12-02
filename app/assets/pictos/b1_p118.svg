@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="210" cy="46" r="18" fill="#f2b632"/>
+<path d="M68 222 L128 40 L188 222 Z" fill="#6f8f5f"/>
+<path d="M108 100 L128 40 L148 100 L138 92 L128 104 L118 92 Z" fill="#ffffff"/>
+<path d="M18 222 L64 100 L114 222 Z" fill="#8fae6f"/>
+<path d="M52 132 L64 100 L76 132 L68 126 L60 134 Z" fill="#ffffff"/>
+<path d="M142 222 L192 100 L238 222 Z" fill="#8fae6f"/>
+<path d="M180 130 L192 100 L204 130 L196 124 L188 132 Z" fill="#ffffff"/>
+<rect x="16" y="218" width="224" height="14" rx="4" fill="#5bb35b"/>
+<path d="M150 70 Q156 64 162 70 Q168 64 174 70" fill="none" stroke-width="2.5"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 138"/><path d="M281 134 L292 138 L293 126"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M362 200 L385 52 L408 200"/>
+<path class="st" d="M326 200 L340 118 L356 200"/>
+<path class="st" d="M414 200 L430 118 L444 200"/>
+<path class="st" d="M320 206 L450 206"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 138"/><path d="M501 134 L512 138 L513 126"/></g>
+<g class="s3">
+<text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">山</text>
+</g>
+</svg>

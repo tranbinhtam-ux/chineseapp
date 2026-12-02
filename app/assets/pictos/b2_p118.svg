@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M190 96 L178 222" fill="none" stroke="#3a2a1e" stroke-width="14"/><path d="M190 96 L178 222" fill="none" stroke="#a86b3c" stroke-width="7"/><path d="M182 96 Q192 86 200 96" fill="none" stroke="#3a2a1e" stroke-width="14"/><path d="M182 96 Q192 86 200 96" fill="none" stroke="#a86b3c" stroke-width="7"/>
+<path d="M126 96 Q88 112 94 170 L90 216 L152 216 L150 160 Q160 120 152 98 Z" fill="#7a6ad8" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M140 122 Q168 140 182 146" fill="none" stroke="#3a2a1e" stroke-width="20"/><path d="M140 122 Q168 140 182 146" fill="none" stroke="#7a6ad8" stroke-width="13"/>
+<circle cx="186" cy="146" r="9" fill="#f6c9a0" stroke="#3a2a1e" stroke-width="3.5"/>
+<ellipse cx="84" cy="218" rx="14" ry="7" fill="#3a2a1e"/><ellipse cx="150" cy="218" rx="14" ry="7" fill="#3a2a1e"/>
+<circle cx="138" cy="72" r="26" fill="#f6c9a0" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M112 70 Q112 40 140 42 Q164 42 166 62 Q148 52 128 58 Q118 64 118 84 Q96 92 100 112 Q92 90 112 70 Z" fill="#fff" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M124 88 Q138 128 152 88 Q138 96 124 88 Z" fill="#fff" stroke="#3a2a1e" stroke-width="3.5"/>
+<circle cx="146" cy="70" r="3.5" fill="#3a2a1e"/>
+<path d="M140 62 L152 60" fill="none" stroke="#fff" stroke-width="4"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M258 140 Q275 112 292 138"/><path d="M282 134 L292 138 L294 127"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path class="st" d="M352 40 L368 68"/><path class="st" d="M378 34 L384 66"/><path class="st" d="M404 38 L394 68"/><path class="st" d="M330 74 L440 74"/><path class="st" d="M392 76 Q376 124 340 160 Q326 184 344 210"/><path class="st" d="M368 124 L424 142"/><path class="st" d="M428 108 L428 214"/></g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M478 140 Q495 112 512 138"/><path d="M502 134 L512 138 L514 127"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">老</text></g>
+</svg>

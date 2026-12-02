@@ -1,0 +1,2867 @@
+[
+ {
+  "id": "b1_p136",
+  "book": 1,
+  "pdfPage": 136,
+  "printedPage": "121",
+  "char": "火",
+  "trad": "",
+  "pinyin": "huǒ",
+  "meaning_en": "fire",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "A pictograph of fire, which was made by striking stones together. A fearsome natural force bringing both disaster and comfort, fire is easy to start but hard to control; the book cites the proverb that paper cannot wrap up fire.",
+  "components": "(none; pictograph)",
+  "compounds": [
+   {
+    "zh": "火柴",
+    "py": "huǒ chái",
+    "en": "match"
+   },
+   {
+    "zh": "火车",
+    "py": "huǒ chē",
+    "en": "train"
+   },
+   {
+    "zh": "火光",
+    "py": "huǒ guāng",
+    "en": "flame; blaze"
+   },
+   {
+    "zh": "火海",
+    "py": "huǒ hǎi",
+    "en": "sea of fire"
+   },
+   {
+    "zh": "火花",
+    "py": "huǒ huā",
+    "en": "sparks"
+   },
+   {
+    "zh": "火化",
+    "py": "huǒ huà",
+    "en": "cremate"
+   },
+   {
+    "zh": "火箭",
+    "py": "huǒ jiàn",
+    "en": "rocket"
+   },
+   {
+    "zh": "火警",
+    "py": "huǒ jǐng",
+    "en": "fire alarm"
+   },
+   {
+    "zh": "火力",
+    "py": "huǒ lì",
+    "en": "fire-power"
+   },
+   {
+    "zh": "火炉",
+    "py": "huǒ lú",
+    "en": "furnace"
+   },
+   {
+    "zh": "火气",
+    "py": "huǒ qì",
+    "en": "temper"
+   },
+   {
+    "zh": "火山",
+    "py": "huǒ shān",
+    "en": "volcano"
+   },
+   {
+    "zh": "火星",
+    "py": "Huǒ Xīng",
+    "en": "Mars"
+   },
+   {
+    "zh": "火药",
+    "py": "huǒ yào",
+    "en": "gun-powder"
+   },
+   {
+    "zh": "火灾",
+    "py": "huǒ zāi",
+    "en": "fire (as a calamity)"
+   },
+   {
+    "zh": "**Example:** 火车上人山人海。",
+    "py": "Huǒ chē shàng rén shān rén hǎi.",
+    "en": "The train is crowded with people."
+   }
+  ],
+  "example": {
+   "zh": "火车上人山人海。",
+   "py": "Huǒ chē shàng rén shān rén hǎi.",
+   "en": "The train is crowded with people."
+  }
+ },
+ {
+  "id": "b1_p137",
+  "book": 1,
+  "pdfPage": 137,
+  "printedPage": "122",
+  "char": "炎",
+  "trad": "",
+  "pinyin": "yán",
+  "meaning_en": "blaze; flame",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "Two fires (火) stacked one on top of the other make a blaze or flame. Being inflammatory, it can spread like wildfire and scorch everyone nearby.",
+  "components": "火 (fire, doubled)",
+  "compounds": [
+   {
+    "zh": "炎凉",
+    "py": "yán liáng",
+    "en": "cold-shoulder"
+   },
+   {
+    "zh": "炎热",
+    "py": "yán rè",
+    "en": "burning (or scorching) hot"
+   },
+   {
+    "zh": "炎夏",
+    "py": "yán xià",
+    "en": "hot summer"
+   },
+   {
+    "zh": "炎炎",
+    "py": "yán yán",
+    "en": "sweltering"
+   },
+   {
+    "zh": "炎症",
+    "py": "yán zhèng",
+    "en": "inflammation"
+   },
+   {
+    "zh": "**Example:** 今天天气很炎热。",
+    "py": "Jīn tiān tiān qì hěn yán rè.",
+    "en": "The weather is scorching hot today."
+   }
+  ],
+  "example": {
+   "zh": "今天天气很炎热。",
+   "py": "Jīn tiān tiān qì hěn yán rè.",
+   "en": "The weather is scorching hot today."
+  }
+ },
+ {
+  "id": "b1_p138",
+  "book": 1,
+  "pdfPage": 138,
+  "printedPage": "123",
+  "char": "谈",
+  "trad": "談",
+  "pinyin": "tán",
+  "meaning_en": "chat; talk",
+  "strokes": 10,
+  "strokes_note": "10",
+  "etymology_en": "Words (言) beside a flame (炎) suggest an informal fireside chat, idle talk in which much is spoken but little said. The book cites the saying that too much talk brings trouble just as too much food brings indigestion.",
+  "components": "言 (words), 炎 (flame)",
+  "compounds": [
+   {
+    "zh": "谈到",
+    "py": "tán dào",
+    "en": "speak of"
+   },
+   {
+    "zh": "谈话",
+    "py": "tán huà",
+    "en": "talk; converse"
+   },
+   {
+    "zh": "谈论",
+    "py": "tán lùn",
+    "en": "discuss"
+   },
+   {
+    "zh": "谈判",
+    "py": "tán pàn",
+    "en": "negotiate"
+   },
+   {
+    "zh": "谈天",
+    "py": "tán tiān",
+    "en": "chit-chat"
+   },
+   {
+    "zh": "谈心",
+    "py": "tán xīn",
+    "en": "heart-to-heart talk"
+   },
+   {
+    "zh": "谈何容易",
+    "py": "tán hé róng yì",
+    "en": "easier said than done; by no means easy"
+   },
+   {
+    "zh": "谈笑风生",
+    "py": "tán xiào fēng shēng",
+    "en": "light-hearted and interesting talk"
+   },
+   {
+    "zh": "**Example:** 我们在树荫下谈天。",
+    "py": "Wǒ men zài shù yīn xià tán tiān.",
+    "en": "We chit-chat under the shady tree."
+   }
+  ],
+  "example": {
+   "zh": "我们在树荫下谈天。",
+   "py": "Wǒ men zài shù yīn xià tán tiān.",
+   "en": "We chit-chat under the shady tree."
+  }
+ },
+ {
+  "id": "b1_p139",
+  "book": 1,
+  "pdfPage": 139,
+  "printedPage": "124",
+  "char": "灰",
+  "trad": "灰",
+  "pinyin": "huī",
+  "meaning_en": "ashes; dust; lime",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "Fire (火) in the hand (𠂇) is ash or dust, the product of fire that can be handled. It also covers lime, which, though easily handled, seems to hold fire since it heats up when mixed with water.",
+  "components": "火 (fire), 𠂇 (hand)",
+  "compounds": [
+   {
+    "zh": "灰暗",
+    "py": "huī àn",
+    "en": "dim; obscure"
+   },
+   {
+    "zh": "灰尘",
+    "py": "huī chén",
+    "en": "dust"
+   },
+   {
+    "zh": "灰色",
+    "py": "huī sè",
+    "en": "grey"
+   },
+   {
+    "zh": "灰心",
+    "py": "huī xīn",
+    "en": "disheartened"
+   },
+   {
+    "zh": "灰心丧气",
+    "py": "huī xīn sàng qì",
+    "en": "downhearted"
+   },
+   {
+    "zh": "**Example:** 橱上有一层灰尘。",
+    "py": "Chú shàng yǒu yì céng huī chén.",
+    "en": "There is a layer of dust on top of the cupboard."
+   }
+  ],
+  "example": {
+   "zh": "橱上有一层灰尘。",
+   "py": "Chú shàng yǒu yì céng huī chén.",
+   "en": "There is a layer of dust on top of the cupboard."
+  }
+ },
+ {
+  "id": "b1_p140",
+  "book": 1,
+  "pdfPage": 140,
+  "printedPage": "125",
+  "char": "灾",
+  "trad": "災",
+  "pinyin": "zāi",
+  "meaning_en": "calamity",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "The regular form combines flood (巛, stream) and fire (火), the calamities once seen as divine judgement. The simplified form puts fire (火) under a roof (宀), placing the blame for disaster on man himself.",
+  "components": "巛 (stream/flood), 火 (fire), 宀 (roof)",
+  "compounds": [
+   {
+    "zh": "灾害",
+    "py": "zāi hài",
+    "en": "calamity; disaster"
+   },
+   {
+    "zh": "灾患",
+    "py": "zāi huàn",
+    "en": "calamity"
+   },
+   {
+    "zh": "灾荒",
+    "py": "zāi huāng",
+    "en": "famine"
+   },
+   {
+    "zh": "灾祸",
+    "py": "zāi huò",
+    "en": "disaster"
+   },
+   {
+    "zh": "灾情",
+    "py": "zāi qíng",
+    "en": "condition of a disaster"
+   },
+   {
+    "zh": "灾区",
+    "py": "zāi qū",
+    "en": "disaster area"
+   },
+   {
+    "zh": "灾民",
+    "py": "zāi mín",
+    "en": "victims of natural calamity"
+   },
+   {
+    "zh": "灾难",
+    "py": "zāi nàn",
+    "en": "misfortune"
+   },
+   {
+    "zh": "灾殃",
+    "py": "zāi yāng",
+    "en": "catastrophe"
+   },
+   {
+    "zh": "天灾",
+    "py": "tiān zāi",
+    "en": "natural disaster"
+   },
+   {
+    "zh": "水灾",
+    "py": "shuǐ zāi",
+    "en": "flood"
+   },
+   {
+    "zh": "**Example:** 新加坡很少发生水灾。",
+    "py": "Xīn Jiā Pō hěn shǎo fā shēng shuǐ zāi.",
+    "en": "Floods seldom occur in Singapore."
+   }
+  ],
+  "example": {
+   "zh": "新加坡很少发生水灾。",
+   "py": "Xīn Jiā Pō hěn shǎo fā shēng shuǐ zāi.",
+   "en": "Floods seldom occur in Singapore."
+  }
+ },
+ {
+  "id": "b1_p141",
+  "book": 1,
+  "pdfPage": 141,
+  "printedPage": "126",
+  "char": "煽",
+  "trad": "",
+  "pinyin": "shān",
+  "meaning_en": "incite; instigate; stir up",
+  "strokes": 14,
+  "strokes_note": "14",
+  "etymology_en": "Literally fanning (扇) a fire (火); figuratively, to excite, incite or stir up. The cartoon shows a firebrand illustrating the proverb that fuel alone will not light a fire.",
+  "components": "扇 (fan), 火 (fire)",
+  "compounds": [
+   {
+    "zh": "煽动",
+    "py": "shān dòng",
+    "en": "instigate; incite"
+   },
+   {
+    "zh": "煽乱",
+    "py": "shān luàn",
+    "en": "stir up revolt"
+   },
+   {
+    "zh": "煽动者",
+    "py": "shān dòng zhě",
+    "en": "agitator"
+   },
+   {
+    "zh": "煽风点火",
+    "py": "shān fēng diǎn huǒ",
+    "en": "create trouble"
+   },
+   {
+    "zh": "**Example:** 他煽动旧同学欺侮新同学。",
+    "py": "Tā shān dòng jiù tóng xué qī wǔ xīn tóng xué.",
+    "en": "He instigated his classmates to bully the new student."
+   }
+  ],
+  "example": {
+   "zh": "他煽动旧同学欺侮新同学。",
+   "py": "Tā shān dòng jiù tóng xué qī wǔ xīn tóng xué.",
+   "en": "He instigated his classmates to bully the new student."
+  }
+ },
+ {
+  "id": "b1_p142",
+  "book": 1,
+  "pdfPage": 142,
+  "printedPage": "127",
+  "char": "烧",
+  "trad": "燒",
+  "pinyin": "shāo",
+  "meaning_en": "burn; bake; roast",
+  "strokes": 10,
+  "strokes_note": "10",
+  "etymology_en": "Probably from firing (火) earthenware stacked on a support (兀) in a kiln. The phonetic 堯 shows earth (垚) piled high on a pedestal (兀), meaning high or great; with the fire radical it denotes the great heat needed for baking, roasting or burning.",
+  "components": "火 (fire), 堯 (phonetic; high), 垚 (earth piled up), 兀 (pedestal/support)",
+  "compounds": [
+   {
+    "zh": "烧毁",
+    "py": "shāo huǐ",
+    "en": "destroy by fire"
+   },
+   {
+    "zh": "烧火",
+    "py": "shāo huǒ",
+    "en": "make a fire"
+   },
+   {
+    "zh": "烧焦",
+    "py": "shāo jiāo",
+    "en": "scorch"
+   },
+   {
+    "zh": "烧肉",
+    "py": "shāo ròu",
+    "en": "roast meat"
+   },
+   {
+    "zh": "烧伤",
+    "py": "shāo shāng",
+    "en": "injury from burns"
+   },
+   {
+    "zh": "烧死",
+    "py": "shāo sǐ",
+    "en": "be burnt to death"
+   },
+   {
+    "zh": "烧香",
+    "py": "shāo xiāng",
+    "en": "incense-offering"
+   },
+   {
+    "zh": "烧窑",
+    "py": "shāo yáo",
+    "en": "kiln"
+   },
+   {
+    "zh": "发烧",
+    "py": "fā shāo",
+    "en": "fever"
+   },
+   {
+    "zh": "**Example:** 她常去寺庙烧香。",
+    "py": "Tā cháng qù sì miào shāo xiāng.",
+    "en": "She often goes to the temple to offer incense."
+   }
+  ],
+  "example": {
+   "zh": "她常去寺庙烧香。",
+   "py": "Tā cháng qù sì miào shāo xiāng.",
+   "en": "She often goes to the temple to offer incense."
+  }
+ },
+ {
+  "id": "b1_p143",
+  "book": 1,
+  "pdfPage": 143,
+  "printedPage": "128",
+  "char": "黑",
+  "trad": "",
+  "pinyin": "hēi",
+  "meaning_en": "black",
+  "strokes": 12,
+  "strokes_note": "12",
+  "etymology_en": "The seal form showed a flame (炎) under a smoke vent or window, blackening it with soot. Squaring the window (田-like 囱) and modifying the flame (灬) produced the modern character for black.",
+  "components": "炎 (flame), 囱/田 (window, smoke vent), 灬 (modified flame)",
+  "compounds": [
+   {
+    "zh": "黑暗",
+    "py": "hēi àn",
+    "en": "dark"
+   },
+   {
+    "zh": "黑白",
+    "py": "hēi bái",
+    "en": "black and white"
+   },
+   {
+    "zh": "黑板",
+    "py": "hēi bǎn",
+    "en": "blackboard"
+   },
+   {
+    "zh": "黑人",
+    "py": "hēi rén",
+    "en": "Black people"
+   },
+   {
+    "zh": "黑色",
+    "py": "hēi sè",
+    "en": "black"
+   },
+   {
+    "zh": "黑市",
+    "py": "hēi shì",
+    "en": "black market"
+   },
+   {
+    "zh": "黑心",
+    "py": "hēi xīn",
+    "en": "black-hearted; evil-minded"
+   },
+   {
+    "zh": "黑夜",
+    "py": "hēi yè",
+    "en": "dark night"
+   },
+   {
+    "zh": "黑名单",
+    "py": "hēi míng dān",
+    "en": "blacklist"
+   },
+   {
+    "zh": "黑啤酒",
+    "py": "hēi pí jiǔ",
+    "en": "stout"
+   },
+   {
+    "zh": "乌黑",
+    "py": "wū hēi",
+    "en": "jet black"
+   },
+   {
+    "zh": "**Example:** 她怕黑暗。",
+    "py": "Tā pà hēi àn.",
+    "en": "She is afraid of the dark."
+   }
+  ],
+  "example": {
+   "zh": "她怕黑暗。",
+   "py": "Tā pà hēi àn.",
+   "en": "She is afraid of the dark."
+  }
+ },
+ {
+  "id": "b1_p144",
+  "book": 1,
+  "pdfPage": 144,
+  "printedPage": "129",
+  "char": "墨",
+  "trad": "",
+  "pinyin": "mò",
+  "meaning_en": "ink; Chinese ink",
+  "strokes": 15,
+  "strokes_note": "15",
+  "etymology_en": "Chinese ink was first made by mixing smoke-soot (黑) with gum into an earthy (土) substance, moulded into a solid stick to be ground with water. The book cites the proverb that whoever is near ink gets black.",
+  "components": "黑 (soot/black), 土 (earth)",
+  "compounds": [
+   {
+    "zh": "墨迹",
+    "py": "mò jī",
+    "en": "ink mark"
+   },
+   {
+    "zh": "墨水",
+    "py": "mò shuǐ",
+    "en": "ink"
+   },
+   {
+    "zh": "墨砚",
+    "py": "mò yàn",
+    "en": "inkstone"
+   },
+   {
+    "zh": "墨鱼",
+    "py": "mò yú",
+    "en": "inkfish; cuttlefish"
+   },
+   {
+    "zh": "墨汁",
+    "py": "mò zhī",
+    "en": "prepared Chinese ink"
+   },
+   {
+    "zh": "墨水笔",
+    "py": "mò shuǐ bǐ",
+    "en": "fountain pen"
+   },
+   {
+    "zh": "**Example:** 我喜欢用墨水笔写字。",
+    "py": "Wǒ xǐ huān yòng mò shuǐ bǐ xiě zì.",
+    "en": "I like to write with a fountain pen."
+   }
+  ],
+  "example": {
+   "zh": "我喜欢用墨水笔写字。",
+   "py": "Wǒ xǐ huān yòng mò shuǐ bǐ xiě zì.",
+   "en": "I like to write with a fountain pen."
+  }
+ },
+ {
+  "id": "b1_p145",
+  "book": 1,
+  "pdfPage": 145,
+  "printedPage": "130",
+  "char": "点",
+  "trad": "點",
+  "pinyin": "diǎn",
+  "meaning_en": "point; spot; dot",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "The phonetic 占 means to divine by reading (口) the cracks (卜) on a heated tortoise shell, i.e. to point something out; the radical 黑 (black) was added to stress a black point or spot, giving 點. The simplified form 点 sets divination (占) over fire (灬).",
+  "components": "占 (divine), 口 (mouth), 卜 (cracks/divination), 黑 (black), 灬 (fire)",
+  "compounds": [
+   {
+    "zh": "点菜",
+    "py": "diǎn cài",
+    "en": "choose dishes from a menu"
+   },
+   {
+    "zh": "点滴",
+    "py": "diǎn dī",
+    "en": "droplet"
+   },
+   {
+    "zh": "点火",
+    "py": "diǎn huǒ",
+    "en": "light a fire"
+   },
+   {
+    "zh": "点名",
+    "py": "diǎn míng",
+    "en": "call the roll"
+   },
+   {
+    "zh": "点燃",
+    "py": "diǎn rán",
+    "en": "kindle"
+   },
+   {
+    "zh": "点头",
+    "py": "diǎn tóu",
+    "en": "nod one's head"
+   },
+   {
+    "zh": "点心",
+    "py": "diǎn xīn",
+    "en": "light refreshments"
+   },
+   {
+    "zh": "点缀",
+    "py": "diǎn zhuì",
+    "en": "decorate"
+   },
+   {
+    "zh": "**Example:** 他把蜡烛点燃了。",
+    "py": "Tā bǎ là zhú diǎn rán le.",
+    "en": "He lighted the candle."
+   }
+  ],
+  "example": {
+   "zh": "他把蜡烛点燃了。",
+   "py": "Tā bǎ là zhú diǎn rán le.",
+   "en": "He lighted the candle."
+  }
+ },
+ {
+  "id": "b1_p146",
+  "book": 1,
+  "pdfPage": 146,
+  "printedPage": "131",
+  "char": "草",
+  "trad": "",
+  "pinyin": "cǎo",
+  "meaning_en": "grass; weeds",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "艸 is a pictograph of grass, normally written 草; its contracted form 艹 is the radical. Though despised as a weed swaying in the wind, grass (艹) supplies the root for many plant characters.",
+  "components": "艸 / 艹 (grass)",
+  "compounds": [
+   {
+    "zh": "草包",
+    "py": "cǎo bāo",
+    "en": "block-head; good-for-nothing"
+   },
+   {
+    "zh": "草草",
+    "py": "cǎo cǎo",
+    "en": "done rashly"
+   },
+   {
+    "zh": "草稿",
+    "py": "cǎo gǎo",
+    "en": "manuscript; draft"
+   },
+   {
+    "zh": "草菇",
+    "py": "cǎo gū",
+    "en": "straw mushroom"
+   },
+   {
+    "zh": "草绿",
+    "py": "cǎo lǜ",
+    "en": "grass green"
+   },
+   {
+    "zh": "草帽",
+    "py": "cǎo mào",
+    "en": "straw hat"
+   },
+   {
+    "zh": "草莓",
+    "py": "cǎo méi",
+    "en": "strawberry"
+   },
+   {
+    "zh": "草皮",
+    "py": "cǎo pí",
+    "en": "turf; sod"
+   },
+   {
+    "zh": "草率",
+    "py": "cǎo shuài",
+    "en": "careless"
+   },
+   {
+    "zh": "草席",
+    "py": "cǎo xí",
+    "en": "straw mat"
+   },
+   {
+    "zh": "草药",
+    "py": "cǎo yào",
+    "en": "medicinal herb"
+   },
+   {
+    "zh": "草原",
+    "py": "cǎo yuán",
+    "en": "grasslands"
+   },
+   {
+    "zh": "**Example:** 马儿爱吃草。",
+    "py": "Mǎr ài chī cǎo.",
+    "en": "Horses like to eat grass."
+   }
+  ],
+  "example": {
+   "zh": "马儿爱吃草。",
+   "py": "Mǎr ài chī cǎo.",
+   "en": "Horses like to eat grass."
+  }
+ },
+ {
+  "id": "b1_p147",
+  "book": 1,
+  "pdfPage": 147,
+  "printedPage": "132",
+  "char": "苗",
+  "trad": "",
+  "pinyin": "miáo",
+  "meaning_en": "sprouts; shoots",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "The idea of a sprout comes from grain stalks (艹) growing in a cultivated field (田). By extension 苗 also refers to a man's offspring, his \"sprouts\".",
+  "components": "艹 (grass/stalks), 田 (field)",
+  "compounds": [
+   {
+    "zh": "苗条",
+    "py": "miáo tiáo",
+    "en": "slender and slim"
+   },
+   {
+    "zh": "苗族",
+    "py": "miáo zú",
+    "en": "the Miao tribe"
+   },
+   {
+    "zh": "树苗",
+    "py": "shù miáo",
+    "en": "sapling"
+   },
+   {
+    "zh": "幼苗",
+    "py": "yòu miáo",
+    "en": "seedling"
+   },
+   {
+    "zh": "**Example:** 那位小姐的身材很苗条。",
+    "py": "Nà wèi xiǎo jiě de shēng cái hěn miáo tiáo.",
+    "en": "That lady has a slender and slim figure."
+   }
+  ],
+  "example": {
+   "zh": "那位小姐的身材很苗条。",
+   "py": "Nà wèi xiǎo jiě de shēng cái hěn miáo tiáo.",
+   "en": "That lady has a slender and slim figure."
+  }
+ },
+ {
+  "id": "b1_p148",
+  "book": 1,
+  "pdfPage": 148,
+  "printedPage": "133",
+  "char": "叶",
+  "trad": "葉",
+  "pinyin": "yè",
+  "meaning_en": "leaves",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "The seal form depicts the thick foliage of a tree; the regular form 葉 shows the generations (世) of a tree-like (木) plant (艹), suggesting the seasonal sprouting of leaves. The simplified form just borrows the character 叶, which originally meant \"harmony\".",
+  "components": "世 (generations), 木 (tree), 艹 (plant), 叶 (harmony)",
+  "compounds": [
+   {
+    "zh": "叶柄",
+    "py": "yè bǐng",
+    "en": "leafstalk"
+   },
+   {
+    "zh": "叶子",
+    "py": "yè zǐ",
+    "en": "leaf"
+   },
+   {
+    "zh": "叶落归根",
+    "py": "yè luò guī gēn",
+    "en": "falling leaves settle on their roots—a person residing elsewhere finally returns to his ancestral home"
+   },
+   {
+    "zh": "枫叶",
+    "py": "fēng yè",
+    "en": "maple leaf"
+   },
+   {
+    "zh": "**Example:** 这片叶子好大啊！",
+    "py": "Zhè piàn yè zǐ hǎo dà a!",
+    "en": "What a big leaf!"
+   }
+  ],
+  "example": {
+   "zh": "这片叶子好大啊！",
+   "py": "Zhè piàn yè zǐ hǎo dà a!",
+   "en": "What a big leaf!"
+  }
+ },
+ {
+  "id": "b1_p149",
+  "book": 1,
+  "pdfPage": 149,
+  "printedPage": "134",
+  "char": "花",
+  "trad": "",
+  "pinyin": "huā",
+  "meaning_en": "flowers",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "化 originally pictured a man tumbling head over heels, meaning a complete change or metamorphosis. With the plant radical (艹) added, 花 denotes the part of a plant that is strikingly transformed from the rest: the flower.",
+  "components": "化 (change), 艹 (plant)",
+  "compounds": [
+   {
+    "zh": "花瓣",
+    "py": "huā bàn",
+    "en": "petal"
+   },
+   {
+    "zh": "花边",
+    "py": "huā biān",
+    "en": "lace"
+   },
+   {
+    "zh": "花草",
+    "py": "huā cǎo",
+    "en": "flowers and plants"
+   },
+   {
+    "zh": "花朵",
+    "py": "huā duǒ",
+    "en": "flower"
+   },
+   {
+    "zh": "花篮",
+    "py": "huā lán",
+    "en": "flower basket"
+   },
+   {
+    "zh": "花瓶",
+    "py": "huā píng",
+    "en": "vase"
+   },
+   {
+    "zh": "花圈",
+    "py": "huā quān",
+    "en": "wreath"
+   },
+   {
+    "zh": "花生",
+    "py": "huā shēng",
+    "en": "peanut"
+   },
+   {
+    "zh": "花园",
+    "py": "huā yuán",
+    "en": "garden"
+   },
+   {
+    "zh": "花生米",
+    "py": "huā shēng mǐ",
+    "en": "shelled peanut"
+   },
+   {
+    "zh": "花花公子",
+    "py": "huā huā gōng zǐ",
+    "en": "dandy; coxcomb; fop"
+   },
+   {
+    "zh": "花花绿绿",
+    "py": "huā huā lǜ lǜ",
+    "en": "colourful"
+   },
+   {
+    "zh": "花花世界",
+    "py": "huā huā shì jiè",
+    "en": "the dazzling human world with its myriad temptations; this mortal world"
+   },
+   {
+    "zh": "**Example:** 这朵花儿很美丽。",
+    "py": "Zhè duǒ huā ér hěn měi lì.",
+    "en": "This flower is very beautiful."
+   }
+  ],
+  "example": {
+   "zh": "这朵花儿很美丽。",
+   "py": "Zhè duǒ huā ér hěn měi lì.",
+   "en": "This flower is very beautiful."
+  }
+ },
+ {
+  "id": "b1_p150",
+  "book": 1,
+  "pdfPage": 150,
+  "printedPage": "135",
+  "char": "茶",
+  "trad": "",
+  "pinyin": "chá",
+  "meaning_en": "tea",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "The tea herb, picked from a tree-like (木) plant (艹), is fermented and dried under cover (人) before being brewed, giving 茶. Originally a medicine, tea refreshes, soothes and helps settle disputes amicably.",
+  "components": "艹 (plant), 人 (cover), 木 (tree)",
+  "compounds": [
+   {
+    "zh": "茶杯",
+    "py": "chá bēi",
+    "en": "teacup"
+   },
+   {
+    "zh": "茶匙",
+    "py": "chá chí",
+    "en": "teaspoon"
+   },
+   {
+    "zh": "茶点",
+    "py": "chá diǎn",
+    "en": "refreshments"
+   },
+   {
+    "zh": "茶巾",
+    "py": "chá jīn",
+    "en": "tea cloth"
+   },
+   {
+    "zh": "茶具",
+    "py": "chá jù",
+    "en": "tea-set"
+   },
+   {
+    "zh": "茶壶",
+    "py": "chá hú",
+    "en": "teapot"
+   },
+   {
+    "zh": "茶会",
+    "py": "chá huì",
+    "en": "tea-party"
+   },
+   {
+    "zh": "茶钱",
+    "py": "chá qian",
+    "en": "tip"
+   },
+   {
+    "zh": "茶水",
+    "py": "chá shuǐ",
+    "en": "tea or boiled water"
+   },
+   {
+    "zh": "茶叶",
+    "py": "chá yè",
+    "en": "tea-leaves"
+   },
+   {
+    "zh": "茶座",
+    "py": "chá zuò",
+    "en": "tea-house"
+   },
+   {
+    "zh": "茶园",
+    "py": "chá yuán",
+    "en": "tea plantation"
+   },
+   {
+    "zh": "喝茶",
+    "py": "hē chá",
+    "en": "drink tea"
+   },
+   {
+    "zh": "**Example:** 我喜欢喝茶。",
+    "py": "Wǒ xǐ huān hē chá.",
+    "en": "I like to drink tea."
+   }
+  ],
+  "example": {
+   "zh": "我喜欢喝茶。",
+   "py": "Wǒ xǐ huān hē chá.",
+   "en": "I like to drink tea."
+  }
+ },
+ {
+  "id": "b1_p151",
+  "book": 1,
+  "pdfPage": 151,
+  "printedPage": "136",
+  "char": "英",
+  "trad": "",
+  "pinyin": "yīng",
+  "meaning_en": "brave; heroic",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "A mature man (大) in the middle of a large space (冂) thick with vegetation (艹) suggests a brave man in a jungle; hence 英, brave or heroic.",
+  "components": "大 (mature man), 冂 (large space), 艹 (vegetation)",
+  "compounds": [
+   {
+    "zh": "英镑",
+    "py": "yīng bàng",
+    "en": "pound sterling"
+   },
+   {
+    "zh": "英才",
+    "py": "yīng cái",
+    "en": "person of outstanding ability"
+   },
+   {
+    "zh": "英国",
+    "py": "Yīng Guó",
+    "en": "England"
+   },
+   {
+    "zh": "英豪",
+    "py": "yīng háo",
+    "en": "hero"
+   },
+   {
+    "zh": "英俊",
+    "py": "yīng jùn",
+    "en": "handsome"
+   },
+   {
+    "zh": "英明",
+    "py": "yīng míng",
+    "en": "brilliant"
+   },
+   {
+    "zh": "英名",
+    "py": "yīng míng",
+    "en": "illustrious name"
+   },
+   {
+    "zh": "英文",
+    "py": "yīng wén",
+    "en": "English (language)"
+   },
+   {
+    "zh": "英雄",
+    "py": "yīng xióng",
+    "en": "hero"
+   },
+   {
+    "zh": "英勇",
+    "py": "yīng yǒng",
+    "en": "courageous"
+   },
+   {
+    "zh": "英语",
+    "py": "yīng yǔ",
+    "en": "English (language)"
+   },
+   {
+    "zh": "英姿",
+    "py": "yīng zī",
+    "en": "valiant and fine-looking"
+   },
+   {
+    "zh": "英国人",
+    "py": "yīng guó rén",
+    "en": "Englishman"
+   },
+   {
+    "zh": "英联邦",
+    "py": "yīng lián bāng",
+    "en": "British Commonwealth (of Nations)"
+   },
+   {
+    "zh": "**Example:** 岳飞是宋朝的一位英雄人物。",
+    "py": "Yuè Fēi shì Sòng cháo de yí wèi yīng xióng rén wù.",
+    "en": "Yue Fei was a heroic figure of the Song dynasty."
+   }
+  ],
+  "example": {
+   "zh": "岳飞是宋朝的一位英雄人物。",
+   "py": "Yuè Fēi shì Sòng cháo de yí wèi yīng xióng rén wù.",
+   "en": "Yue Fei was a heroic figure of the Song dynasty."
+  }
+ },
+ {
+  "id": "b1_p152",
+  "book": 1,
+  "pdfPage": 152,
+  "printedPage": "137",
+  "char": "竹",
+  "trad": "",
+  "pinyin": "zhú",
+  "meaning_en": "bamboo",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "Originally written as a pictograph of two whorls of bamboo leaves. Bamboo grows straight and upright into a useful and decorative plant, as the proverb about the bamboo stick making a good child suggests.",
+  "components": "(none beyond the pictograph itself)",
+  "compounds": [
+   {
+    "zh": "竹竿",
+    "py": "zhú gān",
+    "en": "bamboo pole"
+   },
+   {
+    "zh": "竹林",
+    "py": "zhú lín",
+    "en": "bamboo grove"
+   },
+   {
+    "zh": "竹笋",
+    "py": "zhú sǔn",
+    "en": "bamboo shoot"
+   },
+   {
+    "zh": "竹子",
+    "py": "zhú zi",
+    "en": "bamboo"
+   },
+   {
+    "zh": "竹叶青",
+    "py": "zhú yè qīng",
+    "en": "bamboo-leaf-green liqueur"
+   },
+   {
+    "zh": "山竹",
+    "py": "shān zhú",
+    "en": "mangosteen"
+   },
+   {
+    "zh": "**Example:** 这椅子是竹做的。",
+    "py": "Zhè yǐ zi shì zhú zuò de.",
+    "en": "This chair is made of bamboo."
+   }
+  ],
+  "example": {
+   "zh": "这椅子是竹做的。",
+   "py": "Zhè yǐ zi shì zhú zuò de.",
+   "en": "This chair is made of bamboo."
+  }
+ },
+ {
+  "id": "b1_p153",
+  "book": 1,
+  "pdfPage": 153,
+  "printedPage": "138",
+  "char": "笔",
+  "trad": "筆",
+  "pinyin": "bǐ",
+  "meaning_en": "pen; pencil",
+  "strokes": 10,
+  "strokes_note": "10",
+  "etymology_en": "A hand (彐) holding a stylus (丨) scratching lines (一) on a tablet (一) forms 聿, a writing stylus. Adding bamboo (⺮) gives 筆, \"pen\"; the simplified 笔 instead combines bamboo (⺮) with hair (毛), i.e. a brush.",
+  "components": "彐 (hand), 丨 (stylus), 一 (lines/tablet), 聿 (stylus), ⺮ (bamboo), 毛 (hair)",
+  "compounds": [
+   {
+    "zh": "笔调",
+    "py": "bǐ diào",
+    "en": "(of writing) tone"
+   },
+   {
+    "zh": "笔法",
+    "py": "bǐ fǎ",
+    "en": "technique of writing"
+   },
+   {
+    "zh": "笔画",
+    "py": "bǐ huà",
+    "en": "strokes of a Chinese character"
+   },
+   {
+    "zh": "笔记",
+    "py": "bǐ jì",
+    "en": "notes"
+   },
+   {
+    "zh": "笔迹",
+    "py": "bǐ jì",
+    "en": "writing"
+   },
+   {
+    "zh": "笔尖",
+    "py": "bǐ jiān",
+    "en": "pen nib"
+   },
+   {
+    "zh": "笔名",
+    "py": "bǐ míng",
+    "en": "pseudonym"
+   },
+   {
+    "zh": "笔墨",
+    "py": "bǐ mò",
+    "en": "pen and ink"
+   },
+   {
+    "zh": "笔试",
+    "py": "bǐ shì",
+    "en": "written examination"
+   },
+   {
+    "zh": "笔误",
+    "py": "bǐ wù",
+    "en": "slip of the pen"
+   },
+   {
+    "zh": "笔战",
+    "py": "bǐ zhàn",
+    "en": "written polemics"
+   },
+   {
+    "zh": "钢笔",
+    "py": "gāng bǐ",
+    "en": "fountain pen"
+   },
+   {
+    "zh": "铅笔",
+    "py": "qiān bǐ",
+    "en": "pencil"
+   },
+   {
+    "zh": "**Example:** 他的笔迹很美。",
+    "py": "Tā de bǐ jì hěn měi.",
+    "en": "He has beautiful handwriting."
+   }
+  ],
+  "example": {
+   "zh": "他的笔迹很美。",
+   "py": "Tā de bǐ jì hěn měi.",
+   "en": "He has beautiful handwriting."
+  }
+ },
+ {
+  "id": "b1_p154",
+  "book": 1,
+  "pdfPage": 154,
+  "printedPage": "139",
+  "char": "算",
+  "trad": "",
+  "pinyin": "suàn",
+  "meaning_en": "calculate; plan",
+  "strokes": 14,
+  "strokes_note": "14",
+  "etymology_en": "Two hands (廾) working an abacus (目) made of bamboo (⺮) give 算, to calculate. Though it stresses doing with the hands, it also means to contrive or plan.",
+  "components": "廾 (two hands), 目 (abacus), ⺮ (bamboo)",
+  "compounds": [
+   {
+    "zh": "算法",
+    "py": "suàn fǎ",
+    "en": "algorithm"
+   },
+   {
+    "zh": "算命",
+    "py": "suàn mìng",
+    "en": "fortune-telling"
+   },
+   {
+    "zh": "算盘",
+    "py": "suàn pān",
+    "en": "abacus"
+   },
+   {
+    "zh": "算术",
+    "py": "suàn shù",
+    "en": "arithmetic"
+   },
+   {
+    "zh": "计算",
+    "py": "jì suàn",
+    "en": "calculate"
+   },
+   {
+    "zh": "**Example:** 他的算术是班上最好的。",
+    "py": "Tā de suàn shù shì bān shàng zuì hǎo de.",
+    "en": "He tops the class in arithmetic."
+   }
+  ],
+  "example": {
+   "zh": "他的算术是班上最好的。",
+   "py": "Tā de suàn shù shì bān shàng zuì hǎo de.",
+   "en": "He tops the class in arithmetic."
+  }
+ },
+ {
+  "id": "b1_p155",
+  "book": 1,
+  "pdfPage": 155,
+  "printedPage": "140",
+  "char": "笑",
+  "trad": "",
+  "pinyin": "xiào",
+  "meaning_en": "laugh; smile",
+  "strokes": 10,
+  "strokes_note": "10",
+  "etymology_en": "The phonetic 夭 shows a man (大) tilting his head (丿) to laugh more easily, suggesting rocking or shaking; the bamboo radical (⺮) likens such laughter to bamboo swaying in the breeze.",
+  "components": "夭 (man inclining head), 大 (man), 丿 (inclined head), ⺮ (bamboo)",
+  "compounds": [
+   {
+    "zh": "笑柄",
+    "py": "xiào bǐng",
+    "en": "laughing-stock"
+   },
+   {
+    "zh": "笑话",
+    "py": "xiào huà",
+    "en": "joke"
+   },
+   {
+    "zh": "笑剧",
+    "py": "xiào jù",
+    "en": "farce"
+   },
+   {
+    "zh": "笑脸",
+    "py": "xiào liǎn",
+    "en": "smiling face"
+   },
+   {
+    "zh": "笑料",
+    "py": "xiào liào",
+    "en": "laughing-stock"
+   },
+   {
+    "zh": "笑骂",
+    "py": "xiào mà",
+    "en": "deride and taunt"
+   },
+   {
+    "zh": "笑容",
+    "py": "xiào róng",
+    "en": "smiling expression"
+   },
+   {
+    "zh": "笑哈哈",
+    "py": "xiào hā hā",
+    "en": "laughingly"
+   },
+   {
+    "zh": "笑面虎",
+    "py": "xiào miàn hǔ",
+    "en": "smiling tiger"
+   },
+   {
+    "zh": "笑嘻嘻",
+    "py": "xiào xī xī",
+    "en": "grinning"
+   },
+   {
+    "zh": "笑里藏刀",
+    "py": "xiào lǐ cáng dāo",
+    "en": "hide a dagger in a smile; (figuratively) with murderous intent behind one's smile"
+   },
+   {
+    "zh": "笑脸常开",
+    "py": "xiào liǎn chàng kāi",
+    "en": "put on a smiling face always"
+   },
+   {
+    "zh": "笑逐颜开",
+    "py": "xiào zhú yán kāi",
+    "en": "beam with smiles"
+   },
+   {
+    "zh": "**Example:** 他喜欢讲笑话。",
+    "py": "Tā xǐ huān jiǎng xiào huà.",
+    "en": "He likes to joke."
+   }
+  ],
+  "example": {
+   "zh": "他喜欢讲笑话。",
+   "py": "Tā xǐ huān jiǎng xiào huà.",
+   "en": "He likes to joke."
+  }
+ },
+ {
+  "id": "b1_p156",
+  "book": 1,
+  "pdfPage": 156,
+  "printedPage": "141",
+  "char": "禾",
+  "trad": "",
+  "pinyin": "hé",
+  "meaning_en": "grain",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "The grain radical is a tree (木) whose top bends over to represent the head of ripened grain; the fuller the head, the lower it bows, a lesson in humility.",
+  "components": "木 (tree)",
+  "compounds": [
+   {
+    "zh": "禾叉",
+    "py": "hé chā",
+    "en": "pitchfork"
+   },
+   {
+    "zh": "禾虫",
+    "py": "hé chóng",
+    "en": "harvest grub"
+   },
+   {
+    "zh": "禾苗",
+    "py": "hé miáo",
+    "en": "grain seedling"
+   },
+   {
+    "zh": "禾黍",
+    "py": "hé shǔ",
+    "en": "millet"
+   },
+   {
+    "zh": "禾穗",
+    "py": "hé suì",
+    "en": "a ear (of rice grain)"
+   },
+   {
+    "zh": "**Example:** 禾苗已经长大了。",
+    "py": "Hé miáo yǐ jīng zhǎng dà le.",
+    "en": "The grain seedlings have fully grown."
+   }
+  ],
+  "example": {
+   "zh": "禾苗已经长大了。",
+   "py": "Hé miáo yǐ jīng zhǎng dà le.",
+   "en": "The grain seedlings have fully grown."
+  }
+ },
+ {
+  "id": "b1_p157",
+  "book": 1,
+  "pdfPage": 157,
+  "printedPage": "142",
+  "char": "秋",
+  "trad": "",
+  "pinyin": "qiū",
+  "meaning_en": "autumn",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "In the autumn harvest the grain (禾) ripens under the fiery heat (火) of the sun, hence 秋; the leftover stalks are also burnt after threshing.",
+  "components": "禾 (grain), 火 (fire)",
+  "compounds": [
+   {
+    "zh": "秋波",
+    "py": "qiū bō",
+    "en": "bright eyes of a beautiful woman"
+   },
+   {
+    "zh": "秋季",
+    "py": "qiū jì",
+    "en": "autumn season"
+   },
+   {
+    "zh": "秋千",
+    "py": "qiū qiān",
+    "en": "swing"
+   },
+   {
+    "zh": "秋色",
+    "py": "qiū sè",
+    "en": "autumn scenery"
+   },
+   {
+    "zh": "秋收",
+    "py": "qiū shōu",
+    "en": "autumn harvest"
+   },
+   {
+    "zh": "秋水",
+    "py": "qiū shuǐ",
+    "en": "autumn waters"
+   },
+   {
+    "zh": "秋天",
+    "py": "qiū tiān",
+    "en": "autumn"
+   },
+   {
+    "zh": "秋种",
+    "py": "qiū zhòng",
+    "en": "autumn sowing"
+   },
+   {
+    "zh": "春秋时代",
+    "py": "Chūn Qiū Shí Dài",
+    "en": "The Spring and Autumn period (B.C. 722-481) in Chinese history"
+   },
+   {
+    "zh": "**Example:** 秋天的景色很美。",
+    "py": "Qiū tiān de jǐng sè hěn měi.",
+    "en": "The scenery in autumn is beautiful."
+   }
+  ],
+  "example": {
+   "zh": "秋天的景色很美。",
+   "py": "Qiū tiān de jǐng sè hěn měi.",
+   "en": "The scenery in autumn is beautiful."
+  }
+ },
+ {
+  "id": "b1_p158",
+  "book": 1,
+  "pdfPage": 158,
+  "printedPage": "143",
+  "char": "愁",
+  "trad": "",
+  "pinyin": "chóu",
+  "meaning_en": "sad; melancholy",
+  "strokes": 13,
+  "strokes_note": "13",
+  "etymology_en": "As falling leaves announce autumn (秋), the heart (心) grows heavy with nostalgic melancholy; 愁 is the effect of autumn on the heart.",
+  "components": "秋 (autumn), 心 (heart)",
+  "compounds": [
+   {
+    "zh": "愁肠",
+    "py": "chóu chāng",
+    "en": "pent-up feelings of sadness"
+   },
+   {
+    "zh": "愁苦",
+    "py": "chóu kǔ",
+    "en": "anxiety; distress"
+   },
+   {
+    "zh": "愁眉",
+    "py": "chóu méi",
+    "en": "knitted brows"
+   },
+   {
+    "zh": "愁闷",
+    "py": "chóu mèn",
+    "en": "feel gloomy"
+   },
+   {
+    "zh": "愁容",
+    "py": "chóu róng",
+    "en": "sorrowful countenance"
+   },
+   {
+    "zh": "愁绪",
+    "py": "chóu xù",
+    "en": "gloomy mood"
+   },
+   {
+    "zh": "愁眉苦脸",
+    "py": "chóu méi kǔ liǎn",
+    "en": "distressed look"
+   },
+   {
+    "zh": "**Example:** 她的脸充满愁容。",
+    "py": "Tā de liǎn chōng mǎn chóu róng.",
+    "en": "She looks sorrowful."
+   }
+  ],
+  "example": {
+   "zh": "她的脸充满愁容。",
+   "py": "Tā de liǎn chōng mǎn chóu róng.",
+   "en": "She looks sorrowful."
+  }
+ },
+ {
+  "id": "b1_p159",
+  "book": 1,
+  "pdfPage": 159,
+  "printedPage": "144",
+  "char": "税",
+  "trad": "",
+  "pinyin": "shuì",
+  "meaning_en": "tax",
+  "strokes": 12,
+  "strokes_note": "12",
+  "etymology_en": "税 joins grain (禾) and exchange (兑): farmers paid their taxes in grain in exchange for services and privileges.",
+  "components": "禾 (grain), 兑 (exchange)",
+  "compounds": [
+   {
+    "zh": "税额",
+    "py": "shuì é",
+    "en": "amount of tax to be paid"
+   },
+   {
+    "zh": "税款",
+    "py": "shuì kuǎn",
+    "en": "tax payment; taxation"
+   },
+   {
+    "zh": "税率",
+    "py": "shuì lǜ",
+    "en": "tax rate"
+   },
+   {
+    "zh": "税收",
+    "py": "shuì shōu",
+    "en": "tax revenue"
+   },
+   {
+    "zh": "税制",
+    "py": "shuì zhì",
+    "en": "tax system"
+   },
+   {
+    "zh": "税务局",
+    "py": "shuì wù jú",
+    "en": "tax bureau"
+   },
+   {
+    "zh": "税务员",
+    "py": "shuì wù yuán",
+    "en": "tax collector"
+   },
+   {
+    "zh": "**Example:** 我已经付了所得税。",
+    "py": "Wǒ yǐ jīng fù le suǒ dé shuì.",
+    "en": "I have paid my income tax."
+   }
+  ],
+  "example": {
+   "zh": "我已经付了所得税。",
+   "py": "Wǒ yǐ jīng fù le suǒ dé shuì.",
+   "en": "I have paid my income tax."
+  }
+ },
+ {
+  "id": "b1_p160",
+  "book": 1,
+  "pdfPage": 160,
+  "printedPage": "145",
+  "char": "秃",
+  "trad": "",
+  "pinyin": "tū",
+  "meaning_en": "bald; bare",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "The ideograph compares the head of a man (儿) to a field of grain (禾) after the harvest, hence bare or bald.",
+  "components": "禾 (grain), 儿 (man)",
+  "compounds": [
+   {
+    "zh": "秃笔",
+    "py": "tū bǐ",
+    "en": "bald writing brush—(figuratively) poor writing ability"
+   },
+   {
+    "zh": "秃顶",
+    "py": "tū dǐng",
+    "en": "bald"
+   },
+   {
+    "zh": "秃山",
+    "py": "tū shān",
+    "en": "barren hill"
+   },
+   {
+    "zh": "秃头",
+    "py": "tū tóu",
+    "en": "bald head"
+   },
+   {
+    "zh": "秃子",
+    "py": "tū zi",
+    "en": "baldhead"
+   },
+   {
+    "zh": "光秃秃",
+    "py": "guāng tū tū",
+    "en": "bare; bald"
+   },
+   {
+    "zh": "**Example:** 他的头光秃秃。",
+    "py": "Tā de tóu guāng tū tū.",
+    "en": "His head is bald."
+   }
+  ],
+  "example": {
+   "zh": "他的头光秃秃。",
+   "py": "Tā de tóu guāng tū tū.",
+   "en": "His head is bald."
+  }
+ },
+ {
+  "id": "b1_p161",
+  "book": 1,
+  "pdfPage": 161,
+  "printedPage": "146",
+  "char": "苏",
+  "trad": "蘇",
+  "pinyin": "sū",
+  "meaning_en": "revive",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "The original 穌 suggests reviving with a wholesome meal of fish (魚) and grain (禾); the grass radical (艹) was later added, making 蘇, the weed that revives easily. The simplified 苏 instead injects \"strength\" (力) balanced on both sides.",
+  "components": "魚 (fish), 禾 (grain), 艹 (grass), 力 (strength)",
+  "compounds": [
+   {
+    "zh": "苏打",
+    "py": "sū dá",
+    "en": "soda"
+   },
+   {
+    "zh": "苏丹",
+    "py": "Sū Dān",
+    "en": "Sultan; Sudan (in Africa)"
+   },
+   {
+    "zh": "苏联",
+    "py": "Sū Lián",
+    "en": "Soviet Union"
+   },
+   {
+    "zh": "苏息",
+    "py": "sū xí",
+    "en": "rest"
+   },
+   {
+    "zh": "苏醒",
+    "py": "sū xǐng",
+    "en": "revive; regain consciousness"
+   },
+   {
+    "zh": "苏州",
+    "py": "Sū Zhōu",
+    "en": "Suzhou (Soochow), China"
+   },
+   {
+    "zh": "苏格兰",
+    "py": "Sū Gé Lán",
+    "en": "Scotland"
+   },
+   {
+    "zh": "**Example:** 她苏醒过来了。",
+    "py": "Tā sū xǐng guò lái le.",
+    "en": "She has regained consciousness."
+   }
+  ],
+  "example": {
+   "zh": "她苏醒过来了。",
+   "py": "Tā sū xǐng guò lái le.",
+   "en": "She has regained consciousness."
+  }
+ },
+ {
+  "id": "b1_p162",
+  "book": 1,
+  "pdfPage": 162,
+  "printedPage": "147",
+  "char": "和",
+  "trad": "",
+  "pinyin": "hé",
+  "meaning_en": "harmony; and",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "Grain (禾), man's staple food, is most agreeable to the mouth (口); grain agreeing with mouth produces harmony, 和.",
+  "components": "禾 (grain), 口 (mouth)",
+  "compounds": [
+   {
+    "zh": "和蔼",
+    "py": "hé ǎi",
+    "en": "amiable"
+   },
+   {
+    "zh": "和风",
+    "py": "hé fēng",
+    "en": "gentle breeze"
+   },
+   {
+    "zh": "和服",
+    "py": "hé fú",
+    "en": "kimono"
+   },
+   {
+    "zh": "和缓",
+    "py": "hé huǎn",
+    "en": "gentle; mild"
+   },
+   {
+    "zh": "和会",
+    "py": "hé huì",
+    "en": "peace conference"
+   },
+   {
+    "zh": "和解",
+    "py": "hé jiě",
+    "en": "become reconciled"
+   },
+   {
+    "zh": "和局",
+    "py": "hé jú",
+    "en": "drawn game; tie"
+   },
+   {
+    "zh": "和暖",
+    "py": "hé nuǎn",
+    "en": "pleasantly warm"
+   },
+   {
+    "zh": "和平",
+    "py": "hé píng",
+    "en": "peace"
+   },
+   {
+    "zh": "和气",
+    "py": "hé qì",
+    "en": "friendly"
+   },
+   {
+    "zh": "和尚",
+    "py": "hé shàng",
+    "en": "Buddhist monk"
+   },
+   {
+    "zh": "和约",
+    "py": "hé yuē",
+    "en": "peace treaty"
+   },
+   {
+    "zh": "和平共处",
+    "py": "hé píng gòng chǔ",
+    "en": "peaceful co-existence"
+   },
+   {
+    "zh": "和颜悦色",
+    "py": "hé yán yuè sè",
+    "en": "benign countenance or amiable manner"
+   },
+   {
+    "zh": "和睦相处",
+    "py": "hé mù xiāng chǔ",
+    "en": "live harmoniously"
+   },
+   {
+    "zh": "**Example:** 同学们和睦相处！",
+    "py": "Tóng xué men hé mù xiāng chǔ.",
+    "en": "The students live harmoniously."
+   }
+  ],
+  "example": {
+   "zh": "同学们和睦相处！",
+   "py": "Tóng xué men hé mù xiāng chǔ.",
+   "en": "The students live harmoniously."
+  }
+ },
+ {
+  "id": "b1_p163",
+  "book": 1,
+  "pdfPage": 163,
+  "printedPage": "148",
+  "char": "年",
+  "trad": "",
+  "pinyin": "nián",
+  "meaning_en": "year",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "The original pictograph showed a man carrying a sheaf of grain, the year's work. It was replaced by an ideograph of 千 (thousand) and 禾 (grain), a thousand stalks or a year's harvest; later a form based on the radical 干 (shield) led to the contracted 年.",
+  "components": "千 (thousand), 禾 (grain), 干 (shield)",
+  "compounds": [
+   {
+    "zh": "年报",
+    "py": "nián bào",
+    "en": "annual report"
+   },
+   {
+    "zh": "年初",
+    "py": "nián chū",
+    "en": "beginning of a year"
+   },
+   {
+    "zh": "年代",
+    "py": "nián dài",
+    "en": "age; years; era"
+   },
+   {
+    "zh": "年底",
+    "py": "nián dǐ",
+    "en": "end of a year"
+   },
+   {
+    "zh": "年度",
+    "py": "nián dù",
+    "en": "year"
+   },
+   {
+    "zh": "年份",
+    "py": "nián fèn",
+    "en": "particular year"
+   },
+   {
+    "zh": "年糕",
+    "py": "nián gāo",
+    "en": "New Year cake made of glutinous rice flour"
+   },
+   {
+    "zh": "年关",
+    "py": "nián guān",
+    "en": "end of a year"
+   },
+   {
+    "zh": "年龄",
+    "py": "nián líng",
+    "en": "age"
+   },
+   {
+    "zh": "年迈",
+    "py": "nián mài",
+    "en": "aged"
+   },
+   {
+    "zh": "年年",
+    "py": "nián nián",
+    "en": "every year"
+   },
+   {
+    "zh": "年轻",
+    "py": "nián qīng",
+    "en": "young"
+   },
+   {
+    "zh": "年夜",
+    "py": "nián yè",
+    "en": "eve of the lunar New Year"
+   },
+   {
+    "zh": "成年",
+    "py": "chéng nián",
+    "en": "adult; all year round"
+   },
+   {
+    "zh": "新年",
+    "py": "xīn nián",
+    "en": "New Year"
+   },
+   {
+    "zh": "**Example:** 我很喜欢吃年糕。",
+    "py": "Wǒ hěn xǐ huān chī nián gāo.",
+    "en": "I like to eat New Year cake."
+   }
+  ],
+  "example": {
+   "zh": "我很喜欢吃年糕。",
+   "py": "Wǒ hěn xǐ huān chī nián gāo.",
+   "en": "I like to eat New Year cake."
+  }
+ },
+ {
+  "id": "b1_p164",
+  "book": 1,
+  "pdfPage": 164,
+  "printedPage": "149",
+  "char": "甘",
+  "trad": "",
+  "pinyin": "gān",
+  "meaning_en": "sweet",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "The radical for sweet pictures a mouth (口) holding something (一) worth keeping in it, i.e. something sweet; by extension anything pleasing to the senses.",
+  "components": "口 (mouth), 一 (something held)",
+  "compounds": [
+   {
+    "zh": "甘草",
+    "py": "gān cǎo",
+    "en": "licorice root"
+   },
+   {
+    "zh": "甘苦",
+    "py": "gān kǔ",
+    "en": "weal and woe"
+   },
+   {
+    "zh": "甘露",
+    "py": "gān lù",
+    "en": "sweet dew"
+   },
+   {
+    "zh": "甘美",
+    "py": "gān měi",
+    "en": "sweet and refreshing"
+   },
+   {
+    "zh": "甘心",
+    "py": "gān xīn",
+    "en": "willingly; readily"
+   },
+   {
+    "zh": "甘愿",
+    "py": "gān yuàn",
+    "en": "readily"
+   },
+   {
+    "zh": "甘蔗",
+    "py": "gān zhe",
+    "en": "sugarcane"
+   },
+   {
+    "zh": "甘心情愿",
+    "py": "gān xīn qíng yuàn",
+    "en": "willingly and gladly"
+   },
+   {
+    "zh": "苦尽甘来",
+    "py": "kǔ jìn gān lái",
+    "en": "after suffering comes happiness"
+   },
+   {
+    "zh": "**Example:** 我喜欢喝甘蔗汁。",
+    "py": "Wǒ xǐ huān hē gān zhè zhī.",
+    "en": "I like to drink sugarcane juice."
+   }
+  ],
+  "example": {
+   "zh": "我喜欢喝甘蔗汁。",
+   "py": "Wǒ xǐ huān hē gān zhè zhī.",
+   "en": "I like to drink sugarcane juice."
+  }
+ },
+ {
+  "id": "b1_p165",
+  "book": 1,
+  "pdfPage": 165,
+  "printedPage": "150",
+  "char": "香",
+  "trad": "",
+  "pinyin": "xiāng",
+  "meaning_en": "fragrant",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "The seal form shows the sweet (甘) odour of millet (黍) undergoing fermentation. Grain (禾), the essence of millet, was distilled into the modified version, leading to the modern 香.",
+  "components": "甘 (sweet), 黍 (millet), 禾 (grain)",
+  "compounds": [
+   {
+    "zh": "香肠",
+    "py": "xiāng cháng",
+    "en": "sausage"
+   },
+   {
+    "zh": "香菜",
+    "py": "xiāng cài",
+    "en": "coriander"
+   },
+   {
+    "zh": "香粉",
+    "py": "xiāng fěn",
+    "en": "face powder"
+   },
+   {
+    "zh": "香菇",
+    "py": "xiāng gū",
+    "en": "mushroom"
+   },
+   {
+    "zh": "香花",
+    "py": "xiāng huā",
+    "en": "fragrant flower"
+   },
+   {
+    "zh": "香蕉",
+    "py": "xiāng jiāo",
+    "en": "banana"
+   },
+   {
+    "zh": "香料",
+    "py": "xiāng liào",
+    "en": "spice"
+   },
+   {
+    "zh": "香气",
+    "py": "xiāng qì",
+    "en": "aroma"
+   },
+   {
+    "zh": "香水",
+    "py": "xiāng shuǐ",
+    "en": "perfume"
+   },
+   {
+    "zh": "香味",
+    "py": "xiāng wèi",
+    "en": "sweet smell"
+   },
+   {
+    "zh": "香烟",
+    "py": "xiāng yān",
+    "en": "cigarette"
+   },
+   {
+    "zh": "香皂",
+    "py": "xiāng zào",
+    "en": "soap"
+   },
+   {
+    "zh": "香槟酒",
+    "py": "xiāng bīn jiǔ",
+    "en": "champagne"
+   },
+   {
+    "zh": "香喷喷",
+    "py": "xiāng pēn pēn",
+    "en": "sweet-smelling"
+   },
+   {
+    "zh": "**Example:** 这朵花好香啊！",
+    "py": "Zhè duǒ huā hǎo xiāng a!",
+    "en": "What a sweet-scented flower!"
+   }
+  ],
+  "example": {
+   "zh": "这朵花好香啊！",
+   "py": "Zhè duǒ huā hǎo xiāng a!",
+   "en": "What a sweet-scented flower!"
+  }
+ },
+ {
+  "id": "b1_p166",
+  "book": 1,
+  "pdfPage": 166,
+  "printedPage": "151",
+  "char": "牛",
+  "trad": "",
+  "pinyin": "niú",
+  "meaning_en": "ox; cow; bull",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "The seal form is a pictograph of an ox, marked by its two prominent horns. The animal is exploited for labour, meat, milk, leather and more; even the modern form keeps its horn.",
+  "components": "(none; pictograph of an ox with horns)",
+  "compounds": [
+   {
+    "zh": "牛痘",
+    "py": "niú dòu",
+    "en": "cowpox"
+   },
+   {
+    "zh": "牛角",
+    "py": "niú jiǎo",
+    "en": "ox-horn"
+   },
+   {
+    "zh": "牛劲",
+    "py": "niú jìn",
+    "en": "great strength"
+   },
+   {
+    "zh": "牛马",
+    "py": "niú mǎ",
+    "en": "oxen and horses—beasts of burden"
+   },
+   {
+    "zh": "牛奶",
+    "py": "niú nǎi",
+    "en": "milk"
+   },
+   {
+    "zh": "牛排",
+    "py": "niú pái",
+    "en": "beef steak"
+   },
+   {
+    "zh": "牛棚",
+    "py": "niú péng",
+    "en": "cowshed"
+   },
+   {
+    "zh": "牛脾气",
+    "py": "niú pí qi",
+    "en": "stubbornness; obstinacy"
+   },
+   {
+    "zh": "牛肉",
+    "py": "niú ròu",
+    "en": "beef"
+   },
+   {
+    "zh": "牛尾",
+    "py": "niú wěi",
+    "en": "oxtail"
+   },
+   {
+    "zh": "牛仔裤",
+    "py": "niú zǎi kù",
+    "en": "jeans"
+   },
+   {
+    "zh": "**Example:** 多喝牛奶对身体有益。",
+    "py": "Duō hē niú nǎi duì shēn tǐ yǒu yì.",
+    "en": "Milk is good for the health."
+   }
+  ],
+  "example": {
+   "zh": "多喝牛奶对身体有益。",
+   "py": "Duō hē niú nǎi duì shēn tǐ yǒu yì.",
+   "en": "Milk is good for the health."
+  }
+ },
+ {
+  "id": "b1_p167",
+  "book": 1,
+  "pdfPage": 167,
+  "printedPage": "152",
+  "char": "件",
+  "trad": "",
+  "pinyin": "jiàn",
+  "meaning_en": "piece; article; item",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "Needing a classifier for things in general, man chose representatives of the two nobler classes, man himself (亻) and his selfless ox (牛), producing 件, a classifier for anything from man to beast.",
+  "components": "亻 (man), 牛 (ox)",
+  "compounds": [
+   {
+    "zh": "案件",
+    "py": "àn jiàn",
+    "en": "legal case"
+   },
+   {
+    "zh": "密件",
+    "py": "mì jiàn",
+    "en": "confidential document"
+   },
+   {
+    "zh": "事件",
+    "py": "shì jiàn",
+    "en": "matter; event; affair"
+   },
+   {
+    "zh": "文件",
+    "py": "wén jiàn",
+    "en": "document"
+   },
+   {
+    "zh": "一件行李",
+    "py": "yī jiàn xíng lǐ",
+    "en": "piece of luggage"
+   },
+   {
+    "zh": "**Example:** 他的抽屉里有很多机密文件。",
+    "py": "Tā de chōu tì lǐ yǒu hěn duō jī mì wén jiàn.",
+    "en": "There are many confidential documents in his drawer."
+   }
+  ],
+  "example": {
+   "zh": "他的抽屉里有很多机密文件。",
+   "py": "Tā de chōu tì lǐ yǒu hěn duō jī mì wén jiàn.",
+   "en": "There are many confidential documents in his drawer."
+  }
+ },
+ {
+  "id": "b1_p168",
+  "book": 1,
+  "pdfPage": 168,
+  "printedPage": "153",
+  "char": "牢",
+  "trad": "",
+  "pinyin": "láo",
+  "meaning_en": "cattle pen; prison",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "The seal form pictures a paddock confining an ox (牛) after the day's hard labour; the modern form puts a roof (宀) over the beast. By extension it means a prison for the \"beasts\" of human society.",
+  "components": "宀 (roof), 牛 (ox)",
+  "compounds": [
+   {
+    "zh": "牢固",
+    "py": "láo gù",
+    "en": "firm; secure"
+   },
+   {
+    "zh": "牢记",
+    "py": "láo jì",
+    "en": "remember well"
+   },
+   {
+    "zh": "牢牢",
+    "py": "láo láo",
+    "en": "firmly; safely"
+   },
+   {
+    "zh": "牢骚",
+    "py": "láo sāo",
+    "en": "grumbling; complaint"
+   },
+   {
+    "zh": "牢狱; 监牢",
+    "py": "láo yù; jiān láo",
+    "en": "prison; jail"
+   },
+   {
+    "zh": "牢不可破",
+    "py": "láo bù kě pò",
+    "en": "unbreakable"
+   },
+   {
+    "zh": "坐牢",
+    "py": "zuò láo",
+    "en": "be in prison"
+   },
+   {
+    "zh": "**Example:** 他因犯罪而被判坐牢。",
+    "py": "Tā yīn fàn zuì ér bèi pàn zuò láo.",
+    "en": "He was sentenced to jail."
+   }
+  ],
+  "example": {
+   "zh": "他因犯罪而被判坐牢。",
+   "py": "Tā yīn fàn zuì ér bèi pàn zuò láo.",
+   "en": "He was sentenced to jail."
+  }
+ },
+ {
+  "id": "b1_p169",
+  "book": 1,
+  "pdfPage": 169,
+  "printedPage": "154",
+  "char": "半",
+  "trad": "",
+  "pinyin": "bàn",
+  "meaning_en": "half",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "It comes from the butcher's practice of dividing (八) an ox (牛) lengthwise into two halves before cutting up; 牛 was slightly altered to aid exact division, giving 半.",
+  "components": "八 (divide), 牛 (ox)",
+  "compounds": [
+   {
+    "zh": "半边",
+    "py": "bàn biān",
+    "en": "one side (of something)"
+   },
+   {
+    "zh": "半岛",
+    "py": "bàn dǎo",
+    "en": "peninsula"
+   },
+   {
+    "zh": "半价",
+    "py": "bàn jià",
+    "en": "half-price"
+   },
+   {
+    "zh": "半票",
+    "py": "bàn piào",
+    "en": "half-price ticket"
+   },
+   {
+    "zh": "半生",
+    "py": "bàn shēng",
+    "en": "half a lifetime"
+   },
+   {
+    "zh": "半数",
+    "py": "bàn shù",
+    "en": "half the number"
+   },
+   {
+    "zh": "半天",
+    "py": "bàn tiān",
+    "en": "half of the day"
+   },
+   {
+    "zh": "半途",
+    "py": "bàn tú",
+    "en": "halfway"
+   },
+   {
+    "zh": "半夜",
+    "py": "bàn yè",
+    "en": "midnight"
+   },
+   {
+    "zh": "半官方",
+    "py": "bàn guān fāng",
+    "en": "semi-official"
+   },
+   {
+    "zh": "半决赛",
+    "py": "bàn jué sài",
+    "en": "semi-finals"
+   },
+   {
+    "zh": "半斤八两",
+    "py": "bàn jīn bā liǎng",
+    "en": "not much to choose between the two"
+   },
+   {
+    "zh": "半途而废",
+    "py": "bàn tú ér fèi",
+    "en": "give up halfway"
+   },
+   {
+    "zh": "**Example:** 他做事总是半途而废。",
+    "py": "Tā zuò shì zǒng shì bàn tú ér fèi.",
+    "en": "He always gives up his work halfway."
+   }
+  ],
+  "example": {
+   "zh": "他做事总是半途而废。",
+   "py": "Tā zuò shì zǒng shì bàn tú ér fèi.",
+   "en": "He always gives up his work halfway."
+  }
+ },
+ {
+  "id": "b1_p170",
+  "book": 1,
+  "pdfPage": 170,
+  "printedPage": "155",
+  "char": "伴",
+  "trad": "",
+  "pinyin": "bàn",
+  "meaning_en": "companion; associate; mate",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "Man (亻) plus half (半): a single man is only half of a pair and needs another half to be whole, hence companion or mate.",
+  "components": "亻 (man), 半 (half)",
+  "compounds": [
+   {
+    "zh": "伴唱",
+    "py": "bàn chàng",
+    "en": "vocal accompaniment"
+   },
+   {
+    "zh": "伴侣",
+    "py": "bàn lǚ",
+    "en": "companion; partner"
+   },
+   {
+    "zh": "伴娘",
+    "py": "bàn niáng",
+    "en": "bridesmaid; maid-of-honour"
+   },
+   {
+    "zh": "伴随",
+    "py": "bàn suí",
+    "en": "accompany; follow"
+   },
+   {
+    "zh": "伴奏",
+    "py": "bàn zòu",
+    "en": "accompany with musical instruments"
+   },
+   {
+    "zh": "做伴",
+    "py": "zuò bàn",
+    "en": "keep somebody company"
+   },
+   {
+    "zh": "**Example:** 她唱歌时需要有人伴奏。",
+    "py": "Tā chàng gē shí xū yào yǒu rén bàn zòu.",
+    "en": "Whenever she sings, she needs instrumental accompaniment."
+   }
+  ],
+  "example": {
+   "zh": "她唱歌时需要有人伴奏。",
+   "py": "Tā chàng gē shí xū yào yǒu rén bàn zòu.",
+   "en": "Whenever she sings, she needs instrumental accompaniment."
+  }
+ },
+ {
+  "id": "b1_p171",
+  "book": 1,
+  "pdfPage": 171,
+  "printedPage": "156",
+  "char": "告",
+  "trad": "",
+  "pinyin": "gào",
+  "meaning_en": "indict; tell; inform",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "Originally to indict or accuse: doing with the mouth (口) what the ox (牛) does with its horns, i.e. to gore. By extension it means to tell, inform or warn.",
+  "components": "口 (mouth), 牛 (ox)",
+  "compounds": [
+   {
+    "zh": "告别",
+    "py": "gào bié",
+    "en": "bid farewell to"
+   },
+   {
+    "zh": "告吹",
+    "py": "gào chuī",
+    "en": "fizzle out; fail"
+   },
+   {
+    "zh": "告辞",
+    "py": "gào cí",
+    "en": "take leave (of one's host)"
+   },
+   {
+    "zh": "告发",
+    "py": "gào fā",
+    "en": "report an offence"
+   },
+   {
+    "zh": "告假",
+    "py": "gào jiǎ",
+    "en": "ask for leave"
+   },
+   {
+    "zh": "告示",
+    "py": "gào shì",
+    "en": "official notice"
+   },
+   {
+    "zh": "告诉",
+    "py": "gào sù",
+    "en": "tell"
+   },
+   {
+    "zh": "自告奋勇",
+    "py": "zì gào fèn yǒng",
+    "en": "volunteer to do something"
+   },
+   {
+    "zh": "告退",
+    "py": "gào tuì",
+    "en": "ask for leave to withdraw from a meeting"
+   },
+   {
+    "zh": "告知",
+    "py": "gào zhī",
+    "en": "inform"
+   },
+   {
+    "zh": "告状",
+    "py": "gào zhuàng",
+    "en": "lodge complaint; bring a suit against"
+   },
+   {
+    "zh": "警告",
+    "py": "jǐng gào",
+    "en": "warning"
+   },
+   {
+    "zh": "不告而别",
+    "py": "bù gào ér bié",
+    "en": "leaving without saying goodbye"
+   },
+   {
+    "zh": "**Example:** 请你告诉我怎样去植物园？",
+    "py": "Qǐng nǐ gào sù wǒ zěn yàng qù Zhí Wù Yuán?",
+    "en": "Will you please tell me the way to the Botanic Gardens?"
+   }
+  ],
+  "example": {
+   "zh": "请你告诉我怎样去植物园？",
+   "py": "Qǐng nǐ gào sù wǒ zěn yàng qù Zhí Wù Yuán?",
+   "en": "Will you please tell me the way to the Botanic Gardens?"
+  }
+ },
+ {
+  "id": "b1_p172",
+  "book": 1,
+  "pdfPage": 172,
+  "printedPage": "157",
+  "char": "牧",
+  "trad": "",
+  "pinyin": "mù",
+  "meaning_en": "tend cattle",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "The phonetic 攵 is a variant of 攴 (oversee), a right hand (又) wielding a rod (卜); adding the radical 牛 (cattle) gives 牧, to oversee cattle.",
+  "components": "攵 / 攴 (oversee), 又 (right hand), 卜 (rod), 牛 (cattle)",
+  "compounds": [
+   {
+    "zh": "牧草",
+    "py": "mù cǎo",
+    "en": "forage grass"
+   },
+   {
+    "zh": "牧场",
+    "py": "mù chǎng",
+    "en": "grazing land"
+   },
+   {
+    "zh": "牧放",
+    "py": "mù fàng",
+    "en": "tend; herd"
+   },
+   {
+    "zh": "牧歌",
+    "py": "mù gē",
+    "en": "pastoral song"
+   },
+   {
+    "zh": "牧民",
+    "py": "mù mín",
+    "en": "herdsman"
+   },
+   {
+    "zh": "牧区",
+    "py": "mù qū",
+    "en": "pastoral area"
+   },
+   {
+    "zh": "牧师",
+    "py": "mù shī",
+    "en": "pastor; clergyman"
+   },
+   {
+    "zh": "牧童",
+    "py": "mù tóng",
+    "en": "shepherd boy"
+   },
+   {
+    "zh": "牧业",
+    "py": "mù yè",
+    "en": "animal husbandry"
+   },
+   {
+    "zh": "牧羊人",
+    "py": "mù yáng rén",
+    "en": "shepherd"
+   },
+   {
+    "zh": "游牧生活",
+    "py": "yóu mù shēng huó",
+    "en": "nomadic life"
+   },
+   {
+    "zh": "**Example:** 牧童在草原上牧羊。",
+    "py": "Mù tóng zài cǎo yuán shàng mù yáng.",
+    "en": "The shepherd boy is tending sheep on the plain."
+   }
+  ],
+  "example": {
+   "zh": "牧童在草原上牧羊。",
+   "py": "Mù tóng zài cǎo yuán shàng mù yáng.",
+   "en": "The shepherd boy is tending sheep on the plain."
+  }
+ },
+ {
+  "id": "b1_p173",
+  "book": 1,
+  "pdfPage": 173,
+  "printedPage": "158",
+  "char": "肉",
+  "trad": "",
+  "pinyin": "ròu",
+  "meaning_en": "flesh; meat",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "肉 is made of pieces of dried meat (仌) wrapped in a bundle (冂). The custom of giving dried meat to one's teacher gave rise to the term \"dried-meat money\" for a teacher's pay.",
+  "components": "仌 (pieces of dried meat), 冂 (bundle/wrapping)",
+  "compounds": [
+   {
+    "zh": "肉饼",
+    "py": "ròu bǐng",
+    "en": "meat pie"
+   },
+   {
+    "zh": "肉搏",
+    "py": "ròu bó",
+    "en": "fight hand-to-hand"
+   },
+   {
+    "zh": "肉店",
+    "py": "ròu diàn",
+    "en": "butcher's (shop)"
+   },
+   {
+    "zh": "肉干",
+    "py": "ròu gān",
+    "en": "barbequed meat"
+   },
+   {
+    "zh": "肉麻",
+    "py": "ròu má",
+    "en": "nauseating; disgusting"
+   },
+   {
+    "zh": "肉排",
+    "py": "ròu pái",
+    "en": "steak"
+   },
+   {
+    "zh": "肉片",
+    "py": "ròu piàn",
+    "en": "sliced meat"
+   },
+   {
+    "zh": "肉体",
+    "py": "ròu tǐ",
+    "en": "human body"
+   },
+   {
+    "zh": "肉丸",
+    "py": "ròu wán",
+    "en": "meatball"
+   },
+   {
+    "zh": "肉刑",
+    "py": "ròu xíng",
+    "en": "corporal punishment"
+   },
+   {
+    "zh": "牛肉",
+    "py": "niú ròu",
+    "en": "beef"
+   },
+   {
+    "zh": "羊肉",
+    "py": "yáng ròu",
+    "en": "mutton"
+   },
+   {
+    "zh": "猪肉",
+    "py": "zhū ròu",
+    "en": "pork"
+   },
+   {
+    "zh": "**Example:** 马来人不吃猪肉。",
+    "py": "Mǎ lái rén bù chī zhū ròu.",
+    "en": "The Malays do not eat pork."
+   }
+  ],
+  "example": {
+   "zh": "马来人不吃猪肉。",
+   "py": "Mǎ lái rén bù chī zhū ròu.",
+   "en": "The Malays do not eat pork."
+  }
+ },
+ {
+  "id": "b1_p174",
+  "book": 1,
+  "pdfPage": 174,
+  "printedPage": "159",
+  "char": "胖",
+  "trad": "",
+  "pinyin": "pàng",
+  "meaning_en": "fat; fleshy",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "半 originally suggested \"half a bull\", denoting size; the flesh radical (月) adds the idea of fleshiness, hence 胖, fleshy or fat.",
+  "components": "半 (half a bull), 月 (flesh)",
+  "compounds": [
+   {
+    "zh": "胖子",
+    "py": "pàng zi",
+    "en": "fat person"
+   },
+   {
+    "zh": "发胖",
+    "py": "fā pàng",
+    "en": "put on weight"
+   },
+   {
+    "zh": "**Example:** 他胖起来了。",
+    "py": "Tā pàng qǐ lái le.",
+    "en": "He is putting on weight."
+   }
+  ],
+  "example": {
+   "zh": "他胖起来了。",
+   "py": "Tā pàng qǐ lái le.",
+   "en": "He is putting on weight."
+  }
+ },
+ {
+  "id": "b1_p175",
+  "book": 1,
+  "pdfPage": 175,
+  "printedPage": "160",
+  "char": "有",
+  "trad": "",
+  "pinyin": "yǒu",
+  "meaning_en": "have",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "Early forms showed a hand (又) grasping a piece of meat (⺼), meaning to possess. Because meat and moon (月) look alike, the character came to be written as hand (𠂇) over moon (月) and is classified under \"moon\".",
+  "components": "又 / 𠂇 (hand), ⺼ (meat), 月 (moon)",
+  "compounds": [
+   {
+    "zh": "有功",
+    "py": "yǒu gōng",
+    "en": "have rendered great service"
+   },
+   {
+    "zh": "有关",
+    "py": "yǒu guān",
+    "en": "related to; have something to do with"
+   },
+   {
+    "zh": "有害",
+    "py": "yǒu hài",
+    "en": "harmful; detrimental"
+   },
+   {
+    "zh": "有理",
+    "py": "yǒu lǐ",
+    "en": "reasonable"
+   },
+   {
+    "zh": "有利",
+    "py": "yǒu lì",
+    "en": "advantageous; favourable"
+   },
+   {
+    "zh": "有力",
+    "py": "yǒu lì",
+    "en": "strong; powerful"
+   },
+   {
+    "zh": "有效",
+    "py": "yǒu xiào",
+    "en": "efficacious; valid"
+   },
+   {
+    "zh": "有机可乘",
+    "py": "yǒu jī kě chéng",
+    "en": "there's an opportunity to take advantage of"
+   },
+   {
+    "zh": "有利可图",
+    "py": "yǒu lì kě tú",
+    "en": "stand to gain"
+   },
+   {
+    "zh": "有目共睹",
+    "py": "yǒu mù gòng dǔ",
+    "en": "be there for all to see"
+   },
+   {
+    "zh": "有求必应",
+    "py": "yǒu qiú bì yìng",
+    "en": "respond to every plea"
+   },
+   {
+    "zh": "**Example:** 我没有汽车。",
+    "py": "Wǒ méi yǒu qì chē.",
+    "en": "I don't have a car."
+   }
+  ],
+  "example": {
+   "zh": "我没有汽车。",
+   "py": "Wǒ méi yǒu qì chē.",
+   "en": "I don't have a car."
+  }
+ }
+]

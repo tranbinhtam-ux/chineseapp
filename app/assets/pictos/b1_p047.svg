@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="15" y="22" width="222" height="198" rx="22" fill="#ffe2b8" stroke="none"/>
+<path d="M176 46 L176 56 M214 84 L204 84 M204 56 L196 64 M204 112 L196 104 M148 56 L156 64" fill="none" stroke="#f2a51a" stroke-width="5"/>
+<circle cx="176" cy="84" r="24" fill="#f7a440"/>
+<path d="M104 78 L146 84" fill="none" stroke="#e8554a" stroke-width="3" stroke-dasharray="4 7"/>
+<path d="M15 196 Q125 168 237 196 L237 200 Q237 220 215 220 L37 220 Q15 220 15 200 Z" fill="#5bb35b"/>
+<path d="M66 176 L60 204 M84 176 L90 204" fill="none" stroke="#3a2a1e" stroke-width="13"/>
+<path d="M66 176 L60 204 M84 176 L90 204" fill="none" stroke="#4a6fa5" stroke-width="7"/>
+<path d="M56 118 L94 118 L102 182 L48 182 Z" fill="#7a6ad8"/>
+<path d="M94 126 L104 160" fill="none" stroke="#a86b3c" stroke-width="5"/>
+<circle cx="75" cy="102" r="18" fill="#f6c9a0"/>
+<circle cx="81" cy="104" r="2.3" fill="#3a2a1e" stroke="none"/>
+<path d="M54 100 Q54 72 75 72 Q96 72 96 100 Z" fill="#f2b632"/>
+<path d="M75 74 L75 98 M60 88 L90 88" fill="none" stroke-width="3"/>
+<circle cx="75" cy="68" r="5" fill="#e8554a"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M258 134 Q275 110 292 134"/><path d="M283 127 L292 134 L281 136"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M350 40 L350 112"/>
+<path class="st" d="M350 40 L420 40 L420 112"/>
+<path class="st" d="M356 76 L414 76"/>
+<path class="st" d="M350 112 L420 112"/>
+<path class="st" d="M325 152 L445 152"/>
+<path class="st" d="M385 122 L385 215"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M478 134 Q495 110 512 134"/><path d="M503 127 L512 134 L501 136"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">早</text></g>
+</svg>

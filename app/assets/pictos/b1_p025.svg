@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="125" cy="212" rx="100" ry="10" fill="#8bc46a"/>
+<path d="M125 196 Q104 208 80 222 M125 196 Q146 208 170 222 M125 200 L125 226" fill="none" stroke="#3a2a1e" stroke-width="11"/>
+<path d="M125 196 Q104 208 80 222 M125 196 Q146 208 170 222 M125 200 L125 226" fill="none" stroke="#7a4a26" stroke-width="6"/>
+<path d="M121 128 Q96 104 70 72 M129 124 Q154 100 182 70 M125 112 L125 50" fill="none" stroke="#3a2a1e" stroke-width="15"/>
+<path d="M121 128 Q96 104 70 72 M129 124 Q154 100 182 70 M125 112 L125 50" fill="none" stroke="#a86b3c" stroke-width="9"/>
+<path d="M112 206 L116 110 L134 110 L138 206 Z" fill="#a86b3c"/>
+<path d="M122 140 Q126 160 122 180" fill="none" stroke="#7a4a26" stroke-width="2.5"/>
+<circle cx="66" cy="62" r="22" fill="#5bb35b"/>
+<circle cx="184" cy="60" r="22" fill="#5bb35b"/>
+<circle cx="125" cy="42" r="24" fill="#6cc46a"/>
+<circle cx="96" cy="86" r="13" fill="#6cc46a"/>
+<circle cx="156" cy="84" r="13" fill="#5bb35b"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M258 134 Q275 110 292 134"/><path d="M283 127 L292 134 L281 136"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M385 92 Q360 70 338 48"/>
+<path class="st" d="M385 92 Q410 70 432 48"/>
+<path class="st" d="M385 38 L385 214"/>
+<path class="st" d="M385 160 L340 206"/>
+<path class="st" d="M385 160 L430 206"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M478 134 Q495 110 512 134"/><path d="M503 127 L512 134 L501 136"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">木</text></g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1">
+<path d="M20 232 H230" stroke="#5bb35b" stroke-width="6" stroke-linecap="round"/>
+<circle cx="125" cy="128" r="98" fill="#a86b3c" stroke="#3a2a1e" stroke-width="4"/>
+<circle cx="125" cy="128" r="80" fill="#f3d9a8" stroke="#3a2a1e" stroke-width="3"/>
+<path d="M125 48 V208 M45 128 H205 M68 71 L182 185 M182 71 L68 185" stroke="#a86b3c" stroke-width="9" stroke-linecap="round"/>
+<circle cx="125" cy="128" r="20" fill="#e8554a" stroke="#3a2a1e" stroke-width="3"/>
+<circle cx="125" cy="128" r="6" fill="#f2b632"/>
+<circle cx="125" cy="39" r="3" fill="#f2b632"/><circle cx="125" cy="217" r="3" fill="#f2b632"/><circle cx="36" cy="128" r="3" fill="#f2b632"/><circle cx="214" cy="128" r="3" fill="#f2b632"/>
+<circle cx="62" cy="65" r="3" fill="#f2b632"/><circle cx="188" cy="65" r="3" fill="#f2b632"/><circle cx="62" cy="191" r="3" fill="#f2b632"/><circle cx="188" cy="191" r="3" fill="#f2b632"/>
+</g>
+<g class="arrow a1" stroke="#c9b8a6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 134"/><path d="M281 131 L292 134 L292 122"/></g>
+<g class="s2" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path class="st" d="M318 55 L372 55"/>
+<path class="st" d="M325 82 L365 82 L365 140 L325 140 Z"/>
+<path class="st" d="M325 111 L365 111"/>
+<path class="st" d="M318 166 L372 166"/>
+<path class="st" d="M345 38 L345 215"/>
+<path class="st" d="M418 38 L386 90"/>
+<path class="st" d="M418 38 L456 90"/>
+<path class="st" d="M396 116 L396 200"/>
+<path class="st" d="M418 110 L418 212"/>
+<path class="st" d="M440 116 L440 200"/>
+<path class="st" d="M386 160 L452 160"/>
+</g>
+<g class="arrow a2" stroke="#c9b8a6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 134"/><path d="M501 131 L512 134 L512 122"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">轮</text></g>
+</svg>

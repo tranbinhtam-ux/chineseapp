@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><path d="M104 26 Q98 130 76 236" fill="none" stroke="#3a2a1e" stroke-width="20"/><path d="M104 26 Q98 130 76 236" fill="none" stroke="#a86b3c" stroke-width="14"/><path d="M150 26 Q156 130 178 236" fill="none" stroke="#3a2a1e" stroke-width="20"/><path d="M150 26 Q156 130 178 236" fill="none" stroke="#a86b3c" stroke-width="14"/><path d="M58 78 L192 78 Q210 78 210 98 Q210 118 192 118 L72 118 Q54 118 54 138 Q54 158 72 158 L196 158" fill="none" stroke="#3a2a1e" stroke-width="15"/><path d="M58 78 L192 78 Q210 78 210 98 Q210 118 192 118 L72 118 Q54 118 54 138 Q54 158 72 158 L196 158" fill="none" stroke="#f2b632" stroke-width="9"/></g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 114 292 134"/><path d="M282 133 L292 134 L291 124"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path class="st" d="M318 80 L440 80 L440 120 L326 120 L326 160 L446 160"/><path class="st" d="M362 38 Q356 130 330 220"/><path class="st" d="M404 38 L410 220"/></g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 114 512 134"/><path d="M502 133 L512 134 L511 124"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">弗</text></g>
+</svg>

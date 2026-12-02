@@ -1,0 +1,4749 @@
+[
+ {
+  "id": "b1_p096",
+  "hanviet": "thổ",
+  "meaning_vi": "đất; đất đai; thổ địa",
+  "meaning_zh": "土地；泥土；地面",
+  "etymology_en": "Picture the ground cut open: two horizontal lines (二) are the layers of soil, topsoil resting on subsoil. Straight up through them pushes a single vertical stroke (丨), a young shoot breaking into the light. Earth is simply the stuff that makes things grow.",
+  "etymology_vi": "Hãy tưởng tượng một lát cắt của mặt đất: hai nét ngang (二) là hai tầng đất, lớp đất mặt nằm trên lớp đất sâu. Xuyên thẳng lên qua hai tầng ấy là một nét sổ (丨), tức một mầm non đang vươn lên đón ánh sáng. Đất chính là nơi nuôi cho vạn vật nảy nở.",
+  "etymology_zh": "两横（二）表示上下两层土，中间一竖（丨）像一棵小苗从土里钻出来。土，就是能让万物生长的泥土。",
+  "components": [
+   {
+    "char": "二",
+    "en": "two layers (of soil)",
+    "vi": "hai tầng đất",
+    "zh": "两层土"
+   },
+   {
+    "char": "丨",
+    "en": "sprouting shoot",
+    "vi": "mầm cây nhú lên",
+    "zh": "冒出的小苗"
+   }
+  ],
+  "mnemonic_vi": "Hai tầng ĐẤT 二 có mầm cây 丨 đâm lên, đó là chữ THỔ 土.",
+  "mnemonic_en": "A sprout 丨 pushing up through two layers of soil 二 is EARTH 土.",
+  "mnemonic_zh": "两层泥土二，中间冒出小苗丨，就是土。",
+  "category": "nature",
+  "compounds": [
+   {
+    "zh": "土产",
+    "py": "tǔ chǎn",
+    "en": "local commodities (natural produce)",
+    "vi": "đặc sản địa phương; thổ sản",
+    "hanviet": "thổ sản"
+   },
+   {
+    "zh": "土地",
+    "py": "tǔ dì",
+    "en": "land",
+    "vi": "đất đai; ruộng đất",
+    "hanviet": "thổ địa"
+   },
+   {
+    "zh": "土匪",
+    "py": "tǔ fěi",
+    "en": "bandit",
+    "vi": "thổ phỉ; giặc cướp",
+    "hanviet": "thổ phỉ"
+   },
+   {
+    "zh": "土话",
+    "py": "tǔ huà",
+    "en": "local dialect",
+    "vi": "tiếng địa phương",
+    "hanviet": ""
+   },
+   {
+    "zh": "土壤",
+    "py": "tǔ rǎng",
+    "en": "soil",
+    "vi": "đất trồng; thổ nhưỡng",
+    "hanviet": "thổ nhưỡng"
+   },
+   {
+    "zh": "土人",
+    "py": "tǔ rén",
+    "en": "native",
+    "vi": "người bản xứ; thổ dân",
+    "hanviet": "thổ nhân"
+   },
+   {
+    "zh": "土质",
+    "py": "tǔ zhì",
+    "en": "property of soil",
+    "vi": "chất đất",
+    "hanviet": ""
+   },
+   {
+    "zh": "土包子",
+    "py": "tǔ bāo zi",
+    "en": "country bumpkin",
+    "vi": "người nhà quê; kẻ quê mùa",
+    "hanviet": ""
+   },
+   {
+    "zh": "土耳其",
+    "py": "tǔ ěr qí",
+    "en": "Turkey",
+    "vi": "Thổ Nhĩ Kỳ",
+    "hanviet": "thổ nhĩ kỳ"
+   },
+   {
+    "zh": "土木工程",
+    "py": "tǔ mù gōng chéng",
+    "en": "civil engineering",
+    "vi": "công trình xây dựng dân dụng",
+    "hanviet": ""
+   },
+   {
+    "zh": "泥土",
+    "py": "ní tǔ",
+    "en": "soil, earth",
+    "vi": "bùn đất; đất",
+    "hanviet": ""
+   },
+   {
+    "zh": "**Example:** 这是一块肥沃的土地。",
+    "py": "Zhè shì yī kuài féi wò de tǔ dì.",
+    "en": "This piece of land is fertile.",
+    "vi": "Đây là một mảnh đất màu mỡ.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "这是一块肥沃的土地。",
+   "py": "Zhè shì yī kuài féi wò de tǔ dì.",
+   "en": "This piece of land is fertile.",
+   "vi": "Đây là một mảnh đất màu mỡ."
+  },
+  "extra_examples": [
+   {
+    "zh": "我们家有一块土地。",
+    "py": "Wǒ men jiā yǒu yī kuài tǔ dì.",
+    "en": "Our family has a piece of land.",
+    "vi": "Nhà chúng tôi có một mảnh đất."
+   },
+   {
+    "zh": "孩子的手上都是泥土。",
+    "py": "Hái zi de shǒu shang dōu shì ní tǔ.",
+    "en": "The child's hands are covered in dirt.",
+    "vi": "Tay đứa bé toàn là đất."
+   }
+  ]
+ },
+ {
+  "id": "b1_p097",
+  "hanviet": "tọa",
+  "meaning_vi": "ngồi; chỗ ngồi",
+  "meaning_zh": "坐下；座位",
+  "etymology_en": "Two people (人人) have settled down on the bare ground (土), facing each other for a long talk. Nothing else is needed: no chair, no bench, just bodies resting on earth. That everyday scene is the character for sitting.",
+  "etymology_vi": "Hai người (人人) ngồi bệt xuống nền đất (土), quay mặt vào nhau trò chuyện. Không cần ghế, không cần bàn, chỉ cần có mặt đất để đặt mình xuống. Cảnh tượng giản dị đó chính là chữ TỌA, nghĩa là ngồi.",
+  "etymology_zh": "两个人（人人）面对面坐在地上（土）聊天。不用椅子，只要有土地就能坐，这就是“坐”。",
+  "components": [
+   {
+    "char": "人",
+    "en": "person (two of them)",
+    "vi": "người (hai người)",
+    "zh": "人（两个人）"
+   },
+   {
+    "char": "土",
+    "en": "earth, ground",
+    "vi": "đất",
+    "zh": "土地"
+   }
+  ],
+  "mnemonic_vi": "Hai người 人人 ngồi trên nền đất 土, hóa ra là chữ NGỒI 坐.",
+  "mnemonic_en": "Two people 人人 resting on the ground 土 are SITTING 坐.",
+  "mnemonic_zh": "两个人人坐在土地上，就是坐。",
+  "category": "actions",
+  "compounds": [
+   {
+    "zh": "坐牢",
+    "py": "zuò láo",
+    "en": "be imprisoned",
+    "vi": "ngồi tù",
+    "hanviet": ""
+   },
+   {
+    "zh": "坐落",
+    "py": "zuò luò",
+    "en": "locate; situate",
+    "vi": "tọa lạc; nằm ở",
+    "hanviet": "tọa lạc"
+   },
+   {
+    "zh": "坐视",
+    "py": "zuò shì",
+    "en": "sit by and watch",
+    "vi": "ngồi nhìn; khoanh tay đứng nhìn",
+    "hanviet": "tọa thị"
+   },
+   {
+    "zh": "坐位",
+    "py": "zuò wèi",
+    "en": "seat",
+    "vi": "chỗ ngồi",
+    "hanviet": ""
+   },
+   {
+    "zh": "坐下",
+    "py": "zuò xià",
+    "en": "sit down",
+    "vi": "ngồi xuống",
+    "hanviet": ""
+   },
+   {
+    "zh": "坐立不安",
+    "py": "zuò lì bù ān",
+    "en": "be fidgety",
+    "vi": "đứng ngồi không yên",
+    "hanviet": "tọa lập bất an"
+   },
+   {
+    "zh": "坐井观天",
+    "py": "zuò jǐng guān tiān",
+    "en": "(literally) see the sky from the bottom of a well—take a narrow view of",
+    "vi": "ếch ngồi đáy giếng; tầm nhìn hạn hẹp",
+    "hanviet": "tọa tỉnh quan thiên"
+   },
+   {
+    "zh": "请坐",
+    "py": "qǐng zuò",
+    "en": "please sit down",
+    "vi": "mời ngồi",
+    "hanviet": ""
+   },
+   {
+    "zh": "**Example:** 他请客人坐下。",
+    "py": "Tā qǐng kè rén zuò xià.",
+    "en": "He invited the guest to sit down.",
+    "vi": "Anh ấy mời khách ngồi xuống.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "他请客人坐下。",
+   "py": "Tā qǐng kè rén zuò xià.",
+   "en": "He invited the guest to sit down.",
+   "vi": "Anh ấy mời khách ngồi xuống."
+  },
+  "extra_examples": [
+   {
+    "zh": "请坐，喝杯茶吧。",
+    "py": "Qǐng zuò, hē bēi chá ba.",
+    "en": "Please sit down and have a cup of tea.",
+    "vi": "Mời ngồi, uống chén trà nhé."
+   },
+   {
+    "zh": "我每天坐公交车上班。",
+    "py": "Wǒ měi tiān zuò gōng jiāo chē shàng bān.",
+    "en": "I take the bus to work every day.",
+    "vi": "Mỗi ngày tôi đi xe buýt đến chỗ làm."
+   }
+  ]
+ },
+ {
+  "id": "b1_p098",
+  "hanviet": "xuất",
+  "meaning_vi": "ra; đi ra; xuất ra; sản xuất",
+  "meaning_zh": "出去；出来；产生",
+  "etymology_en": "The old picture shows a plant stem (屮) climbing up out of an open-topped container (凵). Once the stem clears the rim and opens its leaves, it is truly out. From that image come all the senses of going out, coming out and bringing forth.",
+  "etymology_vi": "Hình xưa vẽ một cành cây (屮) vươn lên khỏi miệng một chiếc hộp hở nắp (凵). Khi ngọn cây vượt qua thành hộp và xòe lá, nó đã thật sự ở bên ngoài. Từ hình ảnh ấy mà có các nghĩa ra ngoài, đi ra, và sinh ra, sản xuất.",
+  "etymology_zh": "古字像一根草（屮）从敞口的容器（凵）里长出来。草伸出容器，就是“出”，后来也表示出去、出产。",
+  "components": [
+   {
+    "char": "屮",
+    "en": "plant stem, sprout",
+    "vi": "mầm cây, cành non",
+    "zh": "小草、嫩芽"
+   },
+   {
+    "char": "凵",
+    "en": "open container",
+    "vi": "hộp, vật đựng hở miệng",
+    "zh": "敞口的容器"
+   }
+  ],
+  "mnemonic_vi": "Cây non 屮 trồi RA khỏi hộp 凵 là chữ XUẤT 出, ra ngoài.",
+  "mnemonic_en": "A sprout 屮 climbing OUT of its box 凵 gives 出, to go out.",
+  "mnemonic_zh": "小草屮从盒子凵里长出来，就是出。",
+  "category": "actions",
+  "compounds": [
+   {
+    "zh": "出版",
+    "py": "chū bǎn",
+    "en": "publish",
+    "vi": "xuất bản",
+    "hanviet": "xuất bản"
+   },
+   {
+    "zh": "出产",
+    "py": "chū chǎn",
+    "en": "produce",
+    "vi": "sản xuất; sản sinh ra",
+    "hanviet": "xuất sản"
+   },
+   {
+    "zh": "出丑",
+    "py": "chū chǒu",
+    "en": "make a fool of oneself",
+    "vi": "bêu xấu; làm trò cười",
+    "hanviet": ""
+   },
+   {
+    "zh": "出国",
+    "py": "chū guó",
+    "en": "go abroad",
+    "vi": "đi nước ngoài; xuất ngoại",
+    "hanviet": ""
+   },
+   {
+    "zh": "出境",
+    "py": "chū jìng",
+    "en": "leave a country",
+    "vi": "xuất cảnh",
+    "hanviet": "xuất cảnh"
+   },
+   {
+    "zh": "出口",
+    "py": "chū kǒu",
+    "en": "export",
+    "vi": "xuất khẩu; lối ra",
+    "hanviet": "xuất khẩu"
+   },
+   {
+    "zh": "出来",
+    "py": "chū lái",
+    "en": "come out",
+    "vi": "đi ra; ra đây",
+    "hanviet": ""
+   },
+   {
+    "zh": "出卖",
+    "py": "chū mài",
+    "en": "betray",
+    "vi": "bán đứng; phản bội",
+    "hanviet": ""
+   },
+   {
+    "zh": "出门",
+    "py": "chū mén",
+    "en": "be away from home",
+    "vi": "ra khỏi nhà; đi xa",
+    "hanviet": ""
+   },
+   {
+    "zh": "出去",
+    "py": "chū qù",
+    "en": "go out",
+    "vi": "đi ra ngoài",
+    "hanviet": ""
+   },
+   {
+    "zh": "出身",
+    "py": "chū shēn",
+    "en": "family background",
+    "vi": "xuất thân; gốc gác",
+    "hanviet": "xuất thân"
+   },
+   {
+    "zh": "出现",
+    "py": "chū xiàn",
+    "en": "appear; emerge",
+    "vi": "xuất hiện",
+    "hanviet": "xuất hiện"
+   },
+   {
+    "zh": "出乎意料",
+    "py": "chū hū yì liào",
+    "en": "unexpected",
+    "vi": "ngoài dự đoán; bất ngờ",
+    "hanviet": ""
+   },
+   {
+    "zh": "出人头地",
+    "py": "chū rén tóu dì",
+    "en": "stand above others",
+    "vi": "nổi trội hơn người; xuất chúng",
+    "hanviet": ""
+   },
+   {
+    "zh": "出生入死",
+    "py": "chū shēng rù sǐ",
+    "en": "go through thick and thin",
+    "vi": "vào sinh ra tử",
+    "hanviet": "xuất sinh nhập tử"
+   },
+   {
+    "zh": "**Example:** 他出版了一本书。",
+    "py": "Tā chū bǎn le yī běn shū.",
+    "en": "He has published a book.",
+    "vi": "Anh ấy đã xuất bản một cuốn sách.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "他出版了一本书。",
+   "py": "Tā chū bǎn le yī běn shū.",
+   "en": "He has published a book.",
+   "vi": "Anh ấy đã xuất bản một cuốn sách."
+  },
+  "extra_examples": [
+   {
+    "zh": "妈妈出门买菜了。",
+    "py": "Mā ma chū mén mǎi cài le.",
+    "en": "Mom has gone out to buy groceries.",
+    "vi": "Mẹ đã ra ngoài đi chợ rồi."
+   },
+   {
+    "zh": "天上出现了一道彩虹。",
+    "py": "Tiān shàng chū xiàn le yī dào cǎi hóng.",
+    "en": "A rainbow appeared in the sky.",
+    "vi": "Trên trời xuất hiện một chiếc cầu vồng."
+   }
+  ]
+ },
+ {
+  "id": "b1_p099",
+  "hanviet": "sinh",
+  "meaning_vi": "sinh ra; sống; mọc; sinh sản",
+  "meaning_zh": "生长；出生；生命",
+  "etymology_en": "At the bottom sits the soil (土); on top of it a small plant (屮) stretches upward. Soil pushing out a living shoot is the clearest image of birth and growth there is. So 生 covers everything that comes alive: to be born, to grow, to live.",
+  "etymology_vi": "Phía dưới là mặt đất (土), phía trên là một mầm cây (屮) đang vươn thẳng. Đất đai nảy ra một mầm sống chính là hình ảnh rõ nhất của sự sinh sôi và lớn lên. Vì thế chữ SINH bao trùm mọi thứ có sự sống: sinh ra, mọc lên, sống.",
+  "etymology_zh": "下面是土，上面长出一棵小草（屮）。土里长出活的小苗，就是“生”：出生、生长、活着。",
+  "components": [
+   {
+    "char": "土",
+    "en": "earth, soil",
+    "vi": "đất",
+    "zh": "土地"
+   },
+   {
+    "char": "屮",
+    "en": "young plant",
+    "vi": "mầm cây",
+    "zh": "小草、嫩芽"
+   }
+  ],
+  "mnemonic_vi": "Mầm cây 屮 mọc lên từ đất 土 là SINH 生, sự sống nảy sinh.",
+  "mnemonic_en": "A plant 屮 rising from the soil 土 is LIFE being born: 生.",
+  "mnemonic_zh": "小草屮从土里长出来，就是生。",
+  "category": "abstract",
+  "compounds": [
+   {
+    "zh": "生病",
+    "py": "shēng bìng",
+    "en": "fall ill",
+    "vi": "bị bệnh; ốm",
+    "hanviet": ""
+   },
+   {
+    "zh": "生存",
+    "py": "shēng cún",
+    "en": "survive",
+    "vi": "sinh tồn; tồn tại",
+    "hanviet": "sinh tồn"
+   },
+   {
+    "zh": "生动",
+    "py": "shēng dòng",
+    "en": "vivid",
+    "vi": "sinh động",
+    "hanviet": "sinh động"
+   },
+   {
+    "zh": "生活",
+    "py": "shēng huó",
+    "en": "livelihood",
+    "vi": "cuộc sống; sinh hoạt",
+    "hanviet": "sinh hoạt"
+   },
+   {
+    "zh": "生理",
+    "py": "shēng lǐ",
+    "en": "physiology",
+    "vi": "sinh lý",
+    "hanviet": "sinh lý"
+   },
+   {
+    "zh": "生命",
+    "py": "shēng mìng",
+    "en": "life",
+    "vi": "sinh mệnh; sự sống",
+    "hanviet": "sinh mệnh"
+   },
+   {
+    "zh": "生气",
+    "py": "shēng qì",
+    "en": "angry",
+    "vi": "tức giận; nổi giận",
+    "hanviet": ""
+   },
+   {
+    "zh": "生日",
+    "py": "shēng rì",
+    "en": "birthday",
+    "vi": "sinh nhật",
+    "hanviet": "sinh nhật"
+   },
+   {
+    "zh": "生疏",
+    "py": "shēng shū",
+    "en": "unfamiliar",
+    "vi": "lạ lẫm; không quen",
+    "hanviet": ""
+   },
+   {
+    "zh": "生物",
+    "py": "shēng wù",
+    "en": "biology",
+    "vi": "sinh vật; sinh học",
+    "hanviet": "sinh vật"
+   },
+   {
+    "zh": "生效",
+    "py": "shēng xiào",
+    "en": "become effective",
+    "vi": "có hiệu lực",
+    "hanviet": ""
+   },
+   {
+    "zh": "生意",
+    "py": "shēng yi",
+    "en": "business",
+    "vi": "việc buôn bán; kinh doanh",
+    "hanviet": ""
+   },
+   {
+    "zh": "生硬",
+    "py": "shēng yìng",
+    "en": "rigid",
+    "vi": "cứng nhắc; gượng gạo",
+    "hanviet": ""
+   },
+   {
+    "zh": "生长",
+    "py": "shēng zhǎng",
+    "en": "grow up",
+    "vi": "sinh trưởng; lớn lên",
+    "hanviet": "sinh trưởng"
+   },
+   {
+    "zh": "生气勃勃",
+    "py": "shēng qì bó bó",
+    "en": "full of vigour and vitality",
+    "vi": "tràn đầy sức sống",
+    "hanviet": ""
+   },
+   {
+    "zh": "**Example:** 明天是她的生日。",
+    "py": "Míng tiān shì tā de shēng rì.",
+    "en": "Tomorrow is her birthday.",
+    "vi": "Mai là sinh nhật của cô ấy.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "明天是她的生日。",
+   "py": "Míng tiān shì tā de shēng rì.",
+   "en": "Tomorrow is her birthday.",
+   "vi": "Mai là sinh nhật của cô ấy."
+  },
+  "extra_examples": [
+   {
+    "zh": "他生病了，没来上课。",
+    "py": "Tā shēng bìng le, méi lái shàng kè.",
+    "en": "He fell ill and did not come to class.",
+    "vi": "Anh ấy bị ốm nên không đến lớp."
+   },
+   {
+    "zh": "我喜欢这里的生活。",
+    "py": "Wǒ xǐ huan zhè lǐ de shēng huó.",
+    "en": "I like the life here.",
+    "vi": "Tôi thích cuộc sống ở đây."
+   }
+  ]
+ },
+ {
+  "id": "b1_p100",
+  "hanviet": "tính",
+  "meaning_vi": "họ (tên họ)",
+  "meaning_zh": "姓氏；家族的名称",
+  "etymology_en": "On the left stands a woman (女); on the right is 生, to give birth. Together they read 'born of a woman'. In very ancient times family lines were traced through the mother, so the name a person inherited at birth, the surname, was written this way.",
+  "etymology_vi": "Bên trái là người phụ nữ (女), bên phải là chữ SINH (生), sinh ra. Ghép lại thành 'do người mẹ sinh ra'. Thời xa xưa dòng họ được tính theo mẹ, nên cái tên mà một người mang theo từ lúc sinh ra, tức họ, được viết bằng chữ này.",
+  "etymology_zh": "左边是女，右边是生，意思是“由母亲所生”。远古时代按母亲的血统来定家族，所以“姓”就是一个人生下来就有的家族名。",
+  "components": [
+   {
+    "char": "女",
+    "en": "woman",
+    "vi": "phụ nữ / nữ",
+    "zh": "女人"
+   },
+   {
+    "char": "生",
+    "en": "to be born",
+    "vi": "sinh ra / sinh",
+    "zh": "出生"
+   }
+  ],
+  "mnemonic_vi": "Người mẹ 女 sinh 生 ra con, con mang HỌ 姓 của mẹ.",
+  "mnemonic_en": "A woman 女 gives birth 生 and the child takes her SURNAME 姓.",
+  "mnemonic_zh": "母亲女生下孩子，孩子就有了姓。",
+  "category": "society",
+  "compounds": [
+   {
+    "zh": "姓名",
+    "py": "xìng míng",
+    "en": "surname and name",
+    "vi": "họ tên",
+    "hanviet": "tính danh"
+   },
+   {
+    "zh": "姓谱",
+    "py": "xìng pǔ",
+    "en": "genealogical record; family register",
+    "vi": "gia phả",
+    "hanviet": ""
+   },
+   {
+    "zh": "姓氏",
+    "py": "xìng shì",
+    "en": "surname",
+    "vi": "họ; dòng họ",
+    "hanviet": ""
+   },
+   {
+    "zh": "百姓",
+    "py": "bǎi xìng",
+    "en": "common people",
+    "vi": "dân thường; bách tính",
+    "hanviet": "bách tính"
+   },
+   {
+    "zh": "贵姓",
+    "py": "guì xìng",
+    "en": "what is your surname?",
+    "vi": "quý danh (ông/bà họ gì?)",
+    "hanviet": "quý tính"
+   },
+   {
+    "zh": "**Example:** 请问您姓什么？",
+    "py": "Qǐng wèn nín xìng shén me?",
+    "en": "What is your surname, please?",
+    "vi": "Xin hỏi ông/bà họ gì?",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "请问您姓什么？",
+   "py": "Qǐng wèn nín xìng shén me?",
+   "en": "What is your surname, please?",
+   "vi": "Xin hỏi ông/bà họ gì?"
+  },
+  "extra_examples": [
+   {
+    "zh": "我姓王，叫王小明。",
+    "py": "Wǒ xìng Wáng, jiào Wáng Xiǎomíng.",
+    "en": "My surname is Wang; my name is Wang Xiaoming.",
+    "vi": "Tôi họ Vương, tên là Vương Tiểu Minh."
+   },
+   {
+    "zh": "请写下你的姓名。",
+    "py": "Qǐng xiě xià nǐ de xìng míng.",
+    "en": "Please write down your full name.",
+    "vi": "Hãy viết họ tên của bạn."
+   }
+  ]
+ },
+ {
+  "id": "b1_p101",
+  "hanviet": "bối",
+  "meaning_vi": "vỏ sò; vật quý; tiền (xưa)",
+  "meaning_zh": "贝壳；珍贵的东西",
+  "etymology_en": "This is a drawing of a cowrie shell, the small glossy shell that ancient people used as money. Because cowries were cash, the character also came to mean anything valuable. The traditional 貝 still shows the shell with its two little feelers; the simplified 贝 is a hollowed-out outline, like a purse that has been emptied.",
+  "etymology_vi": "Đây là hình vẽ một con sò tiền (ốc tiền), loại vỏ bóng nhỏ mà người xưa dùng làm tiền. Vì vỏ sò là tiền, chữ này cũng mang nghĩa 'của quý'. Chữ phồn thể 貝 vẫn còn vẽ con sò với hai râu nhỏ; chữ giản thể 贝 chỉ còn khung rỗng, như một túi tiền đã tiêu hết.",
+  "etymology_zh": "这是贝壳的象形字。古人用贝壳当钱，所以“贝”也指珍贵的东西。繁体“貝”还画着贝壳的两根触角，简体“贝”只剩一个空壳。",
+  "components": [
+   {
+    "char": "貝",
+    "en": "cowrie shell (traditional form)",
+    "vi": "vỏ sò tiền (dạng phồn thể)",
+    "zh": "贝壳（繁体）"
+   },
+   {
+    "char": "贝",
+    "en": "simplified outline of the shell",
+    "vi": "khung sò rút gọn (giản thể)",
+    "zh": "简化的贝壳"
+   }
+  ],
+  "mnemonic_vi": "Vỏ sò 贝 xưa là tiền, nên BẢO BỐI 宝贝 là của quý giữ trong lòng.",
+  "mnemonic_en": "A cowrie SHELL 贝 was money, so a shell is a treasure: 宝贝.",
+  "mnemonic_zh": "贝壳贝从前当钱用，所以宝贝就是珍贵的东西。",
+  "category": "objects",
+  "compounds": [
+   {
+    "zh": "贝雕",
+    "py": "bèi diāo",
+    "en": "shell carving",
+    "vi": "đồ khắc vỏ sò",
+    "hanviet": ""
+   },
+   {
+    "zh": "贝壳",
+    "py": "bèi ké",
+    "en": "shell",
+    "vi": "vỏ sò; vỏ ốc",
+    "hanviet": ""
+   },
+   {
+    "zh": "贝类",
+    "py": "bèi lèi",
+    "en": "shellfish",
+    "vi": "loài sò ốc; động vật có vỏ",
+    "hanviet": ""
+   },
+   {
+    "zh": "贝玉",
+    "py": "bèi yù",
+    "en": "valuables; gems",
+    "vi": "châu báu; ngọc ngà",
+    "hanviet": ""
+   },
+   {
+    "zh": "贝子",
+    "py": "bèi zi",
+    "en": "cowries—used as currency in ancient times",
+    "vi": "vỏ sò dùng làm tiền thời xưa",
+    "hanviet": ""
+   },
+   {
+    "zh": "宝贝",
+    "py": "bǎo bèi",
+    "en": "precious; darling",
+    "vi": "bảo bối; cục cưng",
+    "hanviet": "bảo bối"
+   },
+   {
+    "zh": "**Example:** 这贝壳很美。",
+    "py": "Zhè bèi ké hěn měi.",
+    "en": "This shell is very beautiful.",
+    "vi": "Vỏ sò này rất đẹp.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "这贝壳很美。",
+   "py": "Zhè bèi ké hěn měi.",
+   "en": "This shell is very beautiful.",
+   "vi": "Vỏ sò này rất đẹp."
+  },
+  "extra_examples": [
+   {
+    "zh": "她是妈妈的宝贝。",
+    "py": "Tā shì mā ma de bǎo bèi.",
+    "en": "She is her mother's darling.",
+    "vi": "Cô bé là cục cưng của mẹ."
+   },
+   {
+    "zh": "我在海边捡了很多贝壳。",
+    "py": "Wǒ zài hǎi biān jiǎn le hěn duō bèi ké.",
+    "en": "I picked up a lot of shells at the beach.",
+    "vi": "Tôi nhặt được rất nhiều vỏ sò ở bờ biển."
+   }
+  ]
+ },
+ {
+  "id": "b1_p102",
+  "hanviet": "tiện",
+  "meaning_vi": "rẻ; hèn; thấp kém",
+  "meaning_zh": "价钱低；地位低；卑贱",
+  "etymology_en": "On the right, two spears (戔) are hacking away; on the left lies the cowrie money (貝). Spears smashing shells means the money is being ruined and loses its worth. So the character means cheap, worthless, lowly, and people once used it humbly about themselves.",
+  "etymology_vi": "Bên phải là hai cây giáo (戔) đang chém xuống, bên trái là vỏ sò tiền (贝). Giáo đập nát tiền thì tiền chẳng còn giá trị. Vì thế chữ TIỆN nghĩa là rẻ, hèn, thấp kém; người xưa còn dùng nó để tự khiêm, nói về chính mình.",
+  "etymology_zh": "右边两把戈（戔）把左边的贝壳钱（贝）砸坏了，钱就不值钱了。所以“贱”表示便宜、低下、卑贱，古人也用它谦称自己。",
+  "components": [
+   {
+    "char": "贝",
+    "en": "cowrie shell, money",
+    "vi": "vỏ sò, tiền / bối",
+    "zh": "贝壳、钱"
+   },
+   {
+    "char": "戔",
+    "en": "two spears (destroying)",
+    "vi": "hai cây giáo (phá hoại)",
+    "zh": "两把戈"
+   }
+  ],
+  "mnemonic_vi": "Hai cây giáo 戔 đâm nát tiền 贝, tiền hết giá trị thành RẺ, HÈN 贱.",
+  "mnemonic_en": "Spears 戔 smash the money 贝 until it is worthless: CHEAP 贱.",
+  "mnemonic_zh": "两把戈戔砸碎了贝壳钱，就变得贱了。",
+  "category": "abstract",
+  "compounds": [
+   {
+    "zh": "贱价",
+    "py": "jiàn jià",
+    "en": "cheap; low-priced",
+    "vi": "giá rẻ; giá bèo",
+    "hanviet": ""
+   },
+   {
+    "zh": "贱卖",
+    "py": "jiàn mài",
+    "en": "cheap sale",
+    "vi": "bán rẻ; bán tháo",
+    "hanviet": ""
+   },
+   {
+    "zh": "贱物（货）",
+    "py": "jiàn wù (huò)",
+    "en": "cheap and common things; inferior quality goods",
+    "vi": "hàng rẻ tiền; hàng kém chất lượng",
+    "hanviet": ""
+   },
+   {
+    "zh": "贫贱",
+    "py": "pín jiàn",
+    "en": "poor and humble",
+    "vi": "nghèo hèn; bần tiện",
+    "hanviet": "bần tiện"
+   },
+   {
+    "zh": "贱骨头",
+    "py": "jiàn gǔ tou",
+    "en": "miserable (or contemptible) wretch",
+    "vi": "kẻ hèn hạ; đồ đáng khinh",
+    "hanviet": ""
+   },
+   {
+    "zh": "**Example:** 她出生贫贱。",
+    "py": "Tā chū shēng pín jiàn.",
+    "en": "She comes from a poor and humble family.",
+    "vi": "Cô ấy xuất thân nghèo hèn.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "她出生贫贱。",
+   "py": "Tā chū shēng pín jiàn.",
+   "en": "She comes from a poor and humble family.",
+   "vi": "Cô ấy xuất thân nghèo hèn."
+  },
+  "extra_examples": [
+   {
+    "zh": "这些水果贱卖了。",
+    "py": "Zhè xiē shuǐ guǒ jiàn mài le.",
+    "en": "These fruits are being sold off cheaply.",
+    "vi": "Mấy loại trái cây này đang bán rẻ."
+   },
+   {
+    "zh": "今年菜价很贱。",
+    "py": "Jīn nián cài jià hěn jiàn.",
+    "en": "Vegetable prices are very low this year.",
+    "vi": "Năm nay giá rau rất rẻ."
+   }
+  ]
+ },
+ {
+  "id": "b1_p103",
+  "hanviet": "quý",
+  "meaning_vi": "quý; đắt; cao quý; đáng kính",
+  "meaning_zh": "价钱高；珍贵；地位高",
+  "etymology_en": "The top part is a basket or container, and underneath it sits the cowrie money (贝). A basket brimming with shells is a pile of wealth, so the character means expensive and precious. From costly things it extended to people of high standing, and became a polite word for 'your': 贵国, your country.",
+  "etymology_vi": "Phần trên là một chiếc giỏ hay vật đựng, phần dưới là vỏ sò tiền (贝). Giỏ đầy sò tiền là cả một gia tài, nên chữ này nghĩa là đắt, quý giá. Từ đồ vật quý, nó lan sang người có địa vị cao, rồi thành cách nói lịch sự 'quý' như 贵国, quý quốc.",
+  "etymology_zh": "上面像一个筐子，下面是贝壳钱（贝）。一筐装满贝壳，就是财富，所以“贵”表示价钱高、珍贵，也引申为地位高和敬称，如“贵国”。",
+  "components": [
+   {
+    "char": "虫 (top part, 中 over 一)",
+    "en": "basket or container",
+    "vi": "cái giỏ, vật đựng",
+    "zh": "筐子、容器"
+   },
+   {
+    "char": "贝",
+    "en": "cowrie shell, money",
+    "vi": "vỏ sò, tiền / bối",
+    "zh": "贝壳、钱"
+   }
+  ],
+  "mnemonic_vi": "Một giỏ đầy tiền sò 贝 thì thật QUÝ 贵, vừa đắt vừa sang.",
+  "mnemonic_en": "A basket heaped with cowrie money 贝 is PRECIOUS and expensive: 贵.",
+  "mnemonic_zh": "一筐装满贝壳钱，又贵又珍贵，就是贵。",
+  "category": "abstract",
+  "compounds": [
+   {
+    "zh": "贵宾",
+    "py": "guì bīn",
+    "en": "guest of honour",
+    "vi": "khách quý",
+    "hanviet": ""
+   },
+   {
+    "zh": "贵妇",
+    "py": "guì fù",
+    "en": "noblewoman",
+    "vi": "quý bà; mệnh phụ",
+    "hanviet": "quý phụ"
+   },
+   {
+    "zh": "贵国",
+    "py": "guì guó",
+    "en": "your nation (a polite expression)",
+    "vi": "quý quốc; nước của quý vị",
+    "hanviet": "quý quốc"
+   },
+   {
+    "zh": "贵贱",
+    "py": "guì jiàn",
+    "en": "the eminent and the humble",
+    "vi": "sang hèn; cao thấp",
+    "hanviet": "quý tiện"
+   },
+   {
+    "zh": "贵人",
+    "py": "guì rén",
+    "en": "distinguished person",
+    "vi": "quý nhân; người sang",
+    "hanviet": "quý nhân"
+   },
+   {
+    "zh": "贵姓",
+    "py": "guì xìng",
+    "en": "your name, please",
+    "vi": "quý danh (ông/bà họ gì?)",
+    "hanviet": "quý tính"
+   },
+   {
+    "zh": "贵重",
+    "py": "guì zhòng",
+    "en": "valuable; precious",
+    "vi": "quý giá; đáng giá",
+    "hanviet": "quý trọng"
+   },
+   {
+    "zh": "贵族",
+    "py": "guì zú",
+    "en": "aristocrat; noble",
+    "vi": "quý tộc",
+    "hanviet": "quý tộc"
+   },
+   {
+    "zh": "宝贵",
+    "py": "bǎo guì",
+    "en": "precious",
+    "vi": "quý báu; quý giá",
+    "hanviet": ""
+   },
+   {
+    "zh": "**Example:** 英国有许多贵族人家。",
+    "py": "Yīng guó yǒu xǔ duō guì zú rén jiā.",
+    "en": "There are many aristocratic families in England.",
+    "vi": "Nước Anh có nhiều gia đình quý tộc.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "英国有许多贵族人家。",
+   "py": "Yīng guó yǒu xǔ duō guì zú rén jiā.",
+   "en": "There are many aristocratic families in England.",
+   "vi": "Nước Anh có nhiều gia đình quý tộc."
+  },
+  "extra_examples": [
+   {
+    "zh": "这件衣服太贵了。",
+    "py": "Zhè jiàn yī fu tài guì le.",
+    "en": "This piece of clothing is too expensive.",
+    "vi": "Bộ quần áo này đắt quá."
+   },
+   {
+    "zh": "时间是很宝贵的。",
+    "py": "Shí jiān shì hěn bǎo guì de.",
+    "en": "Time is very precious.",
+    "vi": "Thời gian rất quý báu."
+   }
+  ]
+ },
+ {
+  "id": "b1_p104",
+  "hanviet": "mãi",
+  "meaning_vi": "mua",
+  "meaning_zh": "购买；用钱换东西",
+  "etymology_en": "The traditional 買 shows a net (罒, from 网) spread over cowrie money (貝). Buying is like casting a net: you haul in the goods you want by handing over shells, usually after some haggling. The simplified 买 keeps the idea in a quicker, six-stroke shape.",
+  "etymology_vi": "Chữ phồn thể 買 vẽ một chiếc lưới (罒, từ chữ 网) phủ lên trên tiền sò (貝). Mua hàng giống như quăng lưới: ta tung tiền ra để kéo về món đồ mình muốn, thường còn kèm cả mặc cả. Chữ giản thể 买 giữ ý đó trong một hình gọn hơn, chỉ sáu nét.",
+  "etymology_zh": "繁体“買”上面是网（罒），下面是贝壳钱（貝）。买东西就像撒网，用钱把想要的东西“网”回来。简体“买”写法更简单。",
+  "components": [
+   {
+    "char": "罒",
+    "en": "net (from 网)",
+    "vi": "cái lưới (từ chữ 网)",
+    "zh": "网"
+   },
+   {
+    "char": "贝",
+    "en": "cowrie shell, money",
+    "vi": "vỏ sò, tiền / bối",
+    "zh": "贝壳、钱"
+   }
+  ],
+  "mnemonic_vi": "Tung lưới 罒 ra kéo hàng về bằng tiền sò 贝, thế là MUA 买.",
+  "mnemonic_en": "Cast a net 罒 over goods and pay with shells 贝: that is to BUY 买.",
+  "mnemonic_zh": "用网罒把东西网回来，再付贝壳钱贝，就是买。",
+  "category": "actions",
+  "compounds": [
+   {
+    "zh": "买方",
+    "py": "mǎi fāng",
+    "en": "buyer",
+    "vi": "bên mua",
+    "hanviet": ""
+   },
+   {
+    "zh": "买好",
+    "py": "mǎi hǎo",
+    "en": "try to win somebody's favour",
+    "vi": "lấy lòng; mua chuộc cảm tình",
+    "hanviet": ""
+   },
+   {
+    "zh": "买价",
+    "py": "mǎi jià",
+    "en": "buying price",
+    "vi": "giá mua",
+    "hanviet": ""
+   },
+   {
+    "zh": "买卖",
+    "py": "mǎi mai",
+    "en": "buying and selling",
+    "vi": "mua bán; buôn bán",
+    "hanviet": "mãi mại"
+   },
+   {
+    "zh": "买通",
+    "py": "mǎi tōng",
+    "en": "bribe; buy over",
+    "vi": "mua chuộc; hối lộ",
+    "hanviet": ""
+   },
+   {
+    "zh": "买主",
+    "py": "mǎi zhǔ",
+    "en": "buyer",
+    "vi": "người mua; khách mua",
+    "hanviet": ""
+   },
+   {
+    "zh": "买空卖空",
+    "py": "mǎi kōng mài kōng",
+    "en": "speculate (in stocks, etc.)",
+    "vi": "đầu cơ; buôn nước bọt",
+    "hanviet": ""
+   },
+   {
+    "zh": "**Example:** 他是这辆新车的买主。",
+    "py": "Tā shì zhè liàng xīn chē de mǎi zhǔ.",
+    "en": "He is the buyer of this new car.",
+    "vi": "Anh ấy là người mua chiếc xe mới này.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "他是这辆新车的买主。",
+   "py": "Tā shì zhè liàng xīn chē de mǎi zhǔ.",
+   "en": "He is the buyer of this new car.",
+   "vi": "Anh ấy là người mua chiếc xe mới này."
+  },
+  "extra_examples": [
+   {
+    "zh": "我想买一本中文书。",
+    "py": "Wǒ xiǎng mǎi yī běn Zhōng wén shū.",
+    "en": "I want to buy a Chinese book.",
+    "vi": "Tôi muốn mua một cuốn sách tiếng Trung."
+   },
+   {
+    "zh": "他做买卖很多年了。",
+    "py": "Tā zuò mǎi mai hěn duō nián le.",
+    "en": "He has been in business for many years.",
+    "vi": "Anh ấy buôn bán đã nhiều năm rồi."
+   }
+  ]
+ },
+ {
+  "id": "b1_p105",
+  "hanviet": "mại",
+  "meaning_vi": "bán",
+  "meaning_zh": "出售；卖出",
+  "etymology_en": "Take the character for buying (買, netting in cowries) and put a little 士 on top; that 士 is a squeezed-down 出, 'out'. Selling is the mirror of buying: goods go out while the money comes netting in. The simplified 卖 keeps the same two-layer idea.",
+  "etymology_vi": "Lấy chữ MUA (買, lưới gom tiền sò) rồi đặt lên trên một chữ 士 nhỏ; 士 ấy chính là chữ 出 (ra) bị nén lại. Bán là mặt trái của mua: hàng đi ra, còn tiền thì được lưới gom về. Chữ giản thể 卖 vẫn giữ nguyên ý hai tầng đó.",
+  "etymology_zh": "在“买”的上面加一个“士”，这个“士”是“出”字压扁的样子。卖就是把东西送出去，把钱收进来，和买正好相反。",
+  "components": [
+   {
+    "char": "士",
+    "en": "compressed 出, 'out'",
+    "vi": "chữ 出 (ra) rút gọn",
+    "zh": "“出”的简写"
+   },
+   {
+    "char": "买",
+    "en": "to buy (net + money)",
+    "vi": "mua (lưới + tiền) / mãi",
+    "zh": "买"
+   }
+  ],
+  "mnemonic_vi": "Hàng đi RA 士(出) phía trên chữ mua 买, đó là BÁN 卖.",
+  "mnemonic_en": "Goods go OUT 士(出) on top of buying 买: that is to SELL 卖.",
+  "mnemonic_zh": "东西出去（士），钱买进来，上下一合就是卖。",
+  "category": "actions",
+  "compounds": [
+   {
+    "zh": "卖唱",
+    "py": "mài chàng",
+    "en": "sing for a living",
+    "vi": "hát rong kiếm sống",
+    "hanviet": ""
+   },
+   {
+    "zh": "卖方",
+    "py": "mài fāng",
+    "en": "seller",
+    "vi": "bên bán",
+    "hanviet": ""
+   },
+   {
+    "zh": "卖国",
+    "py": "mài guó",
+    "en": "betray one's country",
+    "vi": "bán nước",
+    "hanviet": "mại quốc"
+   },
+   {
+    "zh": "卖价",
+    "py": "mài jià",
+    "en": "selling price",
+    "vi": "giá bán",
+    "hanviet": ""
+   },
+   {
+    "zh": "卖力",
+    "py": "mài lì",
+    "en": "spare no effort",
+    "vi": "ra sức; dốc sức",
+    "hanviet": ""
+   },
+   {
+    "zh": "卖命",
+    "py": "mài mìng",
+    "en": "sweat one's guts out",
+    "vi": "bán mạng; làm việc quên mình",
+    "hanviet": ""
+   },
+   {
+    "zh": "卖弄",
+    "py": "mài nong",
+    "en": "show off",
+    "vi": "khoe khoang; phô trương",
+    "hanviet": ""
+   },
+   {
+    "zh": "卖笑",
+    "py": "mài xiào",
+    "en": "prostitution",
+    "vi": "bán nụ cười; làm nghề mại dâm",
+    "hanviet": ""
+   },
+   {
+    "zh": "卖艺",
+    "py": "mài yì",
+    "en": "make a living as a performer",
+    "vi": "biểu diễn kiếm sống; bán nghệ",
+    "hanviet": ""
+   },
+   {
+    "zh": "卖淫",
+    "py": "mài yín",
+    "en": "prostitution",
+    "vi": "mại dâm",
+    "hanviet": "mại dâm"
+   },
+   {
+    "zh": "卖国贼",
+    "py": "mài guó zéi",
+    "en": "traitor",
+    "vi": "kẻ bán nước; phản quốc",
+    "hanviet": ""
+   },
+   {
+    "zh": "卖人情",
+    "py": "mài rén qíng",
+    "en": "grant a favour",
+    "vi": "làm ơn để lấy lòng; ban ơn",
+    "hanviet": ""
+   },
+   {
+    "zh": "卖身契",
+    "py": "mài shēn qì",
+    "en": "indenture by which one sells oneself or family",
+    "vi": "giấy bán thân; khế ước bán mình",
+    "hanviet": ""
+   },
+   {
+    "zh": "出卖",
+    "py": "chū mài",
+    "en": "betray",
+    "vi": "bán đứng; phản bội",
+    "hanviet": ""
+   },
+   {
+    "zh": "非卖品",
+    "py": "fēi mài pǐn",
+    "en": "not for sale",
+    "vi": "hàng không bán",
+    "hanviet": ""
+   },
+   {
+    "zh": "拍卖",
+    "py": "pāi mài",
+    "en": "sale by auction",
+    "vi": "bán đấu giá",
+    "hanviet": ""
+   },
+   {
+    "zh": "**Example:** 他出卖了自己的哥哥。",
+    "py": "Tā chū mài le zì jǐ de gē ge.",
+    "en": "He has betrayed his own brother.",
+    "vi": "Anh ta đã bán đứng chính anh trai mình.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "他出卖了自己的哥哥。",
+   "py": "Tā chū mài le zì jǐ de gē ge.",
+   "en": "He has betrayed his own brother.",
+   "vi": "Anh ta đã bán đứng chính anh trai mình."
+  },
+  "extra_examples": [
+   {
+    "zh": "这家店卖水果。",
+    "py": "Zhè jiā diàn mài shuǐ guǒ.",
+    "en": "This shop sells fruit.",
+    "vi": "Cửa hàng này bán trái cây."
+   },
+   {
+    "zh": "这件衣服的卖价是一百元。",
+    "py": "Zhè jiàn yī fu de mài jià shì yī bǎi yuán.",
+    "en": "The selling price of this garment is one hundred yuan.",
+    "vi": "Giá bán của bộ quần áo này là một trăm tệ."
+   }
+  ]
+ },
+ {
+  "id": "b1_p106",
+  "hanviet": "thủy",
+  "meaning_vi": "nước",
+  "meaning_zh": "水；液体",
+  "etymology_en": "Look at 水 as a river seen from above: the long central stroke is the main current, and the short strokes on either side are the eddies and spray curling off it. When water becomes a building block of other characters it shrinks into three drops, 氵, which appear in hundreds of words about liquids.",
+  "etymology_vi": "Hãy nhìn chữ 水 như một dòng sông nhìn từ trên cao: nét dài ở giữa là luồng nước chính, các nét ngắn hai bên là những xoáy nước và bọt tung ra. Khi làm bộ phận trong chữ khác, nước co lại thành ba chấm 氵, xuất hiện trong hàng trăm chữ liên quan đến chất lỏng.",
+  "etymology_zh": "“水”像一条河：中间一长笔是主流，两边的短笔是水花和漩涡。做偏旁时写成三点水“氵”，很多和水有关的字都有它。",
+  "components": [
+   {
+    "char": "氵",
+    "en": "three drops, the water radical",
+    "vi": "ba chấm thủy, bộ nước",
+    "zh": "三点水"
+   }
+  ],
+  "mnemonic_vi": "Dòng sông chảy giữa, hai bên bọt tung: đó là NƯỚC 水, THỦY.",
+  "mnemonic_en": "A central current with spray on both sides is WATER 水.",
+  "mnemonic_zh": "中间一条河，两边溅水花，就是水。",
+  "category": "nature",
+  "compounds": [
+   {
+    "zh": "水彩",
+    "py": "shuǐ cǎi",
+    "en": "water colour",
+    "vi": "màu nước",
+    "hanviet": ""
+   },
+   {
+    "zh": "水池",
+    "py": "shuǐ chí",
+    "en": "pond; pool",
+    "vi": "ao; bể nước",
+    "hanviet": ""
+   },
+   {
+    "zh": "水沟",
+    "py": "shuǐ gōu",
+    "en": "drain; ditch",
+    "vi": "mương; rãnh nước",
+    "hanviet": ""
+   },
+   {
+    "zh": "水管",
+    "py": "shuǐ guǎn",
+    "en": "water pipe",
+    "vi": "ống nước",
+    "hanviet": ""
+   },
+   {
+    "zh": "水果",
+    "py": "shuǐ guǒ",
+    "en": "fruit",
+    "vi": "trái cây; hoa quả",
+    "hanviet": ""
+   },
+   {
+    "zh": "水库",
+    "py": "shuǐ kù",
+    "en": "reservoir; dam",
+    "vi": "hồ chứa nước; đập",
+    "hanviet": ""
+   },
+   {
+    "zh": "水泥",
+    "py": "shuǐ ní",
+    "en": "cement",
+    "vi": "xi măng",
+    "hanviet": ""
+   },
+   {
+    "zh": "水手",
+    "py": "shuǐ shǒu",
+    "en": "sailor; seaman",
+    "vi": "thủy thủ",
+    "hanviet": "thủy thủ"
+   },
+   {
+    "zh": "水塔",
+    "py": "shuǐ tǎ",
+    "en": "water tower",
+    "vi": "tháp nước",
+    "hanviet": ""
+   },
+   {
+    "zh": "水星",
+    "py": "shuǐ xīng",
+    "en": "Mercury",
+    "vi": "sao Thủy",
+    "hanviet": ""
+   },
+   {
+    "zh": "水银",
+    "py": "shuǐ yín",
+    "en": "mercury",
+    "vi": "thủy ngân",
+    "hanviet": "thủy ngân"
+   },
+   {
+    "zh": "水灾",
+    "py": "shuǐ zāi",
+    "en": "flood",
+    "vi": "lũ lụt; thủy tai",
+    "hanviet": "thủy tai"
+   },
+   {
+    "zh": "水龙头",
+    "py": "shuǐ lóng tóu",
+    "en": "tap; faucet",
+    "vi": "vòi nước",
+    "hanviet": ""
+   },
+   {
+    "zh": "水深火热",
+    "py": "shuǐ shēn huǒ rè",
+    "en": "(figuratively) an abyss of suffering",
+    "vi": "nước sôi lửa bỏng; khốn khổ cùng cực",
+    "hanviet": ""
+   },
+   {
+    "zh": "水蒸气",
+    "py": "shuǐ zhēng qì",
+    "en": "steam",
+    "vi": "hơi nước",
+    "hanviet": ""
+   },
+   {
+    "zh": "水泄不通",
+    "py": "shuǐ xiè bù tōng",
+    "en": "(figuratively) very crowded",
+    "vi": "chật như nêm; đông nghịt",
+    "hanviet": ""
+   },
+   {
+    "zh": "喝水",
+    "py": "hē shuǐ",
+    "en": "drink water",
+    "vi": "uống nước",
+    "hanviet": ""
+   },
+   {
+    "zh": "**Example:** 吃水果对身体有益。",
+    "py": "Chī shuǐ guǒ duì shēn tǐ yǒu yì.",
+    "en": "Eating fruits is good for our health.",
+    "vi": "Ăn trái cây tốt cho sức khỏe.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "吃水果对身体有益。",
+   "py": "Chī shuǐ guǒ duì shēn tǐ yǒu yì.",
+   "en": "Eating fruits is good for our health.",
+   "vi": "Ăn trái cây tốt cho sức khỏe."
+  },
+  "extra_examples": [
+   {
+    "zh": "我想喝一杯水。",
+    "py": "Wǒ xiǎng hē yī bēi shuǐ.",
+    "en": "I would like a glass of water.",
+    "vi": "Tôi muốn uống một cốc nước."
+   },
+   {
+    "zh": "水龙头坏了，一直滴水。",
+    "py": "Shuǐ lóng tóu huài le, yī zhí dī shuǐ.",
+    "en": "The tap is broken and keeps dripping.",
+    "vi": "Vòi nước hỏng rồi, cứ nhỏ nước mãi."
+   }
+  ]
+ },
+ {
+  "id": "b1_p107",
+  "hanviet": "vĩnh",
+  "meaning_vi": "mãi mãi; vĩnh viễn; lâu dài",
+  "meaning_zh": "永远；长久",
+  "etymology_en": "永 is 水 (water) with an extra dot of foam and a longer sweep of ripples. Rivers never stop: they ran before we were born and will still run after we are gone. That endless flow became the picture for 'forever'. Calligraphers love this character because it contains all eight basic brush strokes.",
+  "etymology_vi": "Chữ 永 là chữ 水 (nước) có thêm một chấm bọt và nét gợn sóng kéo dài hơn. Sông thì không bao giờ ngừng: nó đã chảy trước khi ta sinh ra và sẽ còn chảy mãi sau khi ta mất. Dòng chảy không dứt ấy trở thành hình ảnh của 'mãi mãi'. Người viết thư pháp rất quý chữ này vì nó chứa đủ tám nét cơ bản.",
+  "etymology_zh": "“永”是“水”加上一点水花和更长的波纹。河水日夜流淌，从不停止，所以用它表示“永远”。书法家说“永”字里有八种基本笔画。",
+  "components": [
+   {
+    "char": "水",
+    "en": "water, flowing river",
+    "vi": "nước, dòng sông / thủy",
+    "zh": "水、河流"
+   },
+   {
+    "char": "丶",
+    "en": "dot of foam",
+    "vi": "chấm bọt nước",
+    "zh": "一点水花"
+   }
+  ],
+  "mnemonic_vi": "Nước 水 thêm một chấm bọt, chảy không ngừng là VĨNH 永, mãi mãi.",
+  "mnemonic_en": "Water 水 with a dot of foam flows on FOREVER: 永.",
+  "mnemonic_zh": "水加一点水花，流个不停，就是永。",
+  "category": "abstract",
+  "compounds": [
+   {
+    "zh": "永生",
+    "py": "yǒng shēng",
+    "en": "eternal life",
+    "vi": "sống đời đời; vĩnh sinh",
+    "hanviet": "vĩnh sinh"
+   },
+   {
+    "zh": "永远",
+    "py": "yǒng yuǎn",
+    "en": "forever; everlasting",
+    "vi": "mãi mãi; vĩnh viễn",
+    "hanviet": "vĩnh viễn"
+   },
+   {
+    "zh": "永不分离",
+    "py": "yǒng bù fēn lí",
+    "en": "inseparable",
+    "vi": "không bao giờ chia lìa",
+    "hanviet": ""
+   },
+   {
+    "zh": "永垂不朽",
+    "py": "yǒng chuí bù xiǔ",
+    "en": "eternal glory",
+    "vi": "đời đời bất diệt; sống mãi",
+    "hanviet": "vĩnh thùy bất hủ"
+   },
+   {
+    "zh": "永别",
+    "py": "yǒng bié",
+    "en": "part forever",
+    "vi": "vĩnh biệt",
+    "hanviet": "vĩnh biệt"
+   },
+   {
+    "zh": "永不",
+    "py": "yǒng bù",
+    "en": "never",
+    "vi": "không bao giờ",
+    "hanviet": ""
+   },
+   {
+    "zh": "永固",
+    "py": "yǒng gù",
+    "en": "permanently fixed",
+    "vi": "bền vững mãi mãi",
+    "hanviet": ""
+   },
+   {
+    "zh": "永恒",
+    "py": "yǒng héng",
+    "en": "eternal; everlasting",
+    "vi": "vĩnh hằng; bất biến",
+    "hanviet": "vĩnh hằng"
+   },
+   {
+    "zh": "永久",
+    "py": "yǒng jiǔ",
+    "en": "permanent",
+    "vi": "vĩnh cửu; lâu dài",
+    "hanviet": "vĩnh cửu"
+   },
+   {
+    "zh": "**Example:** 他们的爱情是永恒的。",
+    "py": "Tā men de ài qíng shì yǒng héng de.",
+    "en": "Their love is everlasting.",
+    "vi": "Tình yêu của họ là vĩnh hằng.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "他们的爱情是永恒的。",
+   "py": "Tā men de ài qíng shì yǒng héng de.",
+   "en": "Their love is everlasting.",
+   "vi": "Tình yêu của họ là vĩnh hằng."
+  },
+  "extra_examples": [
+   {
+    "zh": "我永远不会忘记你。",
+    "py": "Wǒ yǒng yuǎn bù huì wàng jì nǐ.",
+    "en": "I will never forget you.",
+    "vi": "Tôi sẽ mãi mãi không quên bạn."
+   },
+   {
+    "zh": "我们永远是好朋友。",
+    "py": "Wǒ men yǒng yuǎn shì hǎo péng you.",
+    "en": "We will always be good friends.",
+    "vi": "Chúng ta mãi mãi là bạn tốt."
+   }
+  ]
+ },
+ {
+  "id": "b1_p108",
+  "hanviet": "băng",
+  "meaning_vi": "băng; nước đá",
+  "meaning_zh": "冰；冻结的水",
+  "etymology_en": "The two strokes on the left, 冫, are the ice radical: imagine water dripping and hardening into an icicle, or the thin cracks across a frozen pond. Put that beside 水 (water) and the water freezes solid. Ice is simply water that has stopped moving.",
+  "etymology_vi": "Hai nét bên trái, 冫, là bộ băng: hãy tưởng tượng nước nhỏ giọt rồi đông cứng thành cột băng, hay những vết nứt mảnh trên mặt hồ đóng băng. Đặt nó cạnh chữ 水 (nước) thì nước đông lại thành đá. Băng chỉ là nước đã ngừng chảy.",
+  "etymology_zh": "左边两点“冫”是冰的偏旁，像水滴冻成的冰柱，也像冰面上的裂纹。把它放在“水”旁边，水就结成冰了。",
+  "components": [
+   {
+    "char": "冫",
+    "en": "ice radical (icicle, cracks)",
+    "vi": "bộ băng (cột băng, vết nứt)",
+    "zh": "两点水（冰）"
+   },
+   {
+    "char": "水",
+    "en": "water",
+    "vi": "nước / thủy",
+    "zh": "水"
+   }
+  ],
+  "mnemonic_vi": "Hai giọt lạnh 冫 bám vào nước 水, nước hóa thành BĂNG 冰.",
+  "mnemonic_en": "Two frozen drops 冫 next to water 水 turn it into ICE 冰.",
+  "mnemonic_zh": "两点冰冫靠着水，水就冻成冰了。",
+  "category": "nature",
+  "compounds": [
+   {
+    "zh": "冰雹",
+    "py": "bīng báo",
+    "en": "hailstones",
+    "vi": "mưa đá",
+    "hanviet": ""
+   },
+   {
+    "zh": "冰川",
+    "py": "bīng chuān",
+    "en": "glacier",
+    "vi": "sông băng",
+    "hanviet": ""
+   },
+   {
+    "zh": "冰岛",
+    "py": "bīng dǎo",
+    "en": "Iceland",
+    "vi": "Iceland; Băng Đảo",
+    "hanviet": "băng đảo"
+   },
+   {
+    "zh": "冰冻",
+    "py": "bīng dòng",
+    "en": "freeze",
+    "vi": "đông lạnh; đóng băng",
+    "hanviet": ""
+   },
+   {
+    "zh": "冰块",
+    "py": "bīng kuài",
+    "en": "ice cube",
+    "vi": "viên đá; cục nước đá",
+    "hanviet": ""
+   },
+   {
+    "zh": "冰冷",
+    "py": "bīng lěng",
+    "en": "ice-cold",
+    "vi": "lạnh như băng; lạnh buốt",
+    "hanviet": ""
+   },
+   {
+    "zh": "冰凉",
+    "py": "bīng liáng",
+    "en": "ice-cold",
+    "vi": "lạnh ngắt; mát lạnh",
+    "hanviet": ""
+   },
+   {
+    "zh": "冰山",
+    "py": "bīng shān",
+    "en": "iceberg",
+    "vi": "núi băng",
+    "hanviet": "băng sơn"
+   },
+   {
+    "zh": "冰水",
+    "py": "bīng shuǐ",
+    "en": "ice water",
+    "vi": "nước đá",
+    "hanviet": ""
+   },
+   {
+    "zh": "冰箱",
+    "py": "bīng xiāng",
+    "en": "refrigerator",
+    "vi": "tủ lạnh",
+    "hanviet": ""
+   },
+   {
+    "zh": "冰淇淋",
+    "py": "bīng qí lín",
+    "en": "ice cream",
+    "vi": "kem",
+    "hanviet": ""
+   },
+   {
+    "zh": "冰上运动",
+    "py": "bīng shàng yùn dòng",
+    "en": "ice sports",
+    "vi": "thể thao trên băng",
+    "hanviet": ""
+   },
+   {
+    "zh": "冰天雪地",
+    "py": "bīng tiān xuě dì",
+    "en": "a world of ice and snow",
+    "vi": "trời băng đất tuyết; băng giá khắp nơi",
+    "hanviet": ""
+   },
+   {
+    "zh": "**Example:** 她喜欢吃冰淇淋。",
+    "py": "Tā xǐ huan chī bīng qí lín.",
+    "en": "She likes ice cream.",
+    "vi": "Cô ấy thích ăn kem.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "她喜欢吃冰淇淋。",
+   "py": "Tā xǐ huan chī bīng qí lín.",
+   "en": "She likes ice cream.",
+   "vi": "Cô ấy thích ăn kem."
+  },
+  "extra_examples": [
+   {
+    "zh": "冰箱里有牛奶和水果。",
+    "py": "Bīng xiāng lǐ yǒu niú nǎi hé shuǐ guǒ.",
+    "en": "There is milk and fruit in the fridge.",
+    "vi": "Trong tủ lạnh có sữa và trái cây."
+   },
+   {
+    "zh": "请给我一杯冰水。",
+    "py": "Qǐng gěi wǒ yī bēi bīng shuǐ.",
+    "en": "Please give me a glass of ice water.",
+    "vi": "Cho tôi một cốc nước đá."
+   }
+  ]
+ },
+ {
+  "id": "b1_p109",
+  "hanviet": "tuyền",
+  "meaning_vi": "suối; nguồn nước",
+  "meaning_zh": "泉水；水源",
+  "etymology_en": "The earliest drawings showed water bubbling out of a hole in a hillside. Today the character stacks 白 (white, clear) over 水 (water): clear water welling up from the ground, the spring that feeds streams and gives people the purest drink. It is the source, which is why Chinese says 'when you drink water, remember the spring'.",
+  "etymology_vi": "Hình xưa vẽ nước ùng ục trào ra từ một khe núi. Chữ ngày nay xếp 白 (trắng, trong) lên trên 水 (nước): nước trong vắt từ lòng đất tuôn lên, chính là con suối nuôi các dòng sông và cho người ta ngụm nước sạch nhất. Đó là nguồn, nên người Hoa có câu 'uống nước nhớ nguồn'.",
+  "etymology_zh": "古字画的是水从山缝里冒出来。现在的“泉”上面是白（清澈），下面是水：从地下涌出的清水就是泉，也就是水的源头。",
+  "components": [
+   {
+    "char": "白",
+    "en": "white, pure",
+    "vi": "trắng, trong sạch / bạch",
+    "zh": "白、清澈"
+   },
+   {
+    "char": "水",
+    "en": "water",
+    "vi": "nước / thủy",
+    "zh": "水"
+   }
+  ],
+  "mnemonic_vi": "Nước 水 trong trắng 白 trào lên từ đất là SUỐI 泉, TUYỀN.",
+  "mnemonic_en": "Pure white 白 water 水 welling from the ground is a SPRING 泉.",
+  "mnemonic_zh": "清白的水从地下冒出来，就是泉。",
+  "category": "nature",
+  "compounds": [
+   {
+    "zh": "泉水",
+    "py": "quán shuǐ",
+    "en": "spring water",
+    "vi": "nước suối",
+    "hanviet": ""
+   },
+   {
+    "zh": "泉源",
+    "py": "quán yuán",
+    "en": "source of spring; source",
+    "vi": "nguồn suối; nguồn gốc",
+    "hanviet": ""
+   },
+   {
+    "zh": "喷泉",
+    "py": "pēn quán",
+    "en": "fountain",
+    "vi": "đài phun nước",
+    "hanviet": ""
+   },
+   {
+    "zh": "**Example:** 这个喷泉很美。",
+    "py": "Zhè gè pēn quán hěn měi.",
+    "en": "This is a very beautiful fountain.",
+    "vi": "Đài phun nước này rất đẹp.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "这个喷泉很美。",
+   "py": "Zhè gè pēn quán hěn měi.",
+   "en": "This is a very beautiful fountain.",
+   "vi": "Đài phun nước này rất đẹp."
+  },
+  "extra_examples": [
+   {
+    "zh": "山上的泉水很干净。",
+    "py": "Shān shàng de quán shuǐ hěn gān jìng.",
+    "en": "The spring water on the mountain is very clean.",
+    "vi": "Nước suối trên núi rất sạch."
+   },
+   {
+    "zh": "公园里有一个大喷泉。",
+    "py": "Gōng yuán lǐ yǒu yī gè dà pēn quán.",
+    "en": "There is a big fountain in the park.",
+    "vi": "Trong công viên có một đài phun nước lớn."
+   }
+  ]
+ },
+ {
+  "id": "b1_p110",
+  "hanviet": "vũ",
+  "meaning_vi": "mưa",
+  "meaning_zh": "雨；从云里落下的水",
+  "etymology_en": "The top line (一) is the sky. Hanging beneath it is a cloud (冂), and inside the cloud the small strokes are drops of rain falling straight down. The whole character is a little weather picture: sky, cloud, rain.",
+  "etymology_vi": "Nét ngang trên cùng (一) là bầu trời. Treo bên dưới là đám mây (冂), và trong đám mây các nét nhỏ là những hạt mưa rơi thẳng xuống. Cả chữ là một bức tranh thời tiết thu nhỏ: trời, mây, mưa.",
+  "etymology_zh": "上面一横是天，下面的冂像一片云，云里的小点是落下来的雨点。整个字就是一幅下雨的画。",
+  "components": [
+   {
+    "char": "一",
+    "en": "the sky",
+    "vi": "bầu trời",
+    "zh": "天"
+   },
+   {
+    "char": "冂",
+    "en": "a cloud",
+    "vi": "đám mây",
+    "zh": "云"
+   },
+   {
+    "char": "丨",
+    "en": "falling raindrops",
+    "vi": "hạt mưa rơi xuống",
+    "zh": "落下的雨点"
+   }
+  ],
+  "mnemonic_vi": "Dưới trời 一 có mây 冂, trong mây hạt rơi lã chã: MƯA 雨, VŨ.",
+  "mnemonic_en": "Under the sky 一 a cloud 冂 drops its beads: RAIN 雨.",
+  "mnemonic_zh": "天一下面一片云冂，云里掉下小雨点，就是雨。",
+  "category": "nature",
+  "compounds": [
+   {
+    "zh": "雨点",
+    "py": "yǔ diǎn",
+    "en": "raindrop",
+    "vi": "hạt mưa",
+    "hanviet": ""
+   },
+   {
+    "zh": "雨季",
+    "py": "yǔ jì",
+    "en": "rainy season",
+    "vi": "mùa mưa",
+    "hanviet": ""
+   },
+   {
+    "zh": "雨量",
+    "py": "yǔ liàng",
+    "en": "rainfall",
+    "vi": "lượng mưa",
+    "hanviet": "vũ lượng"
+   },
+   {
+    "zh": "雨伞",
+    "py": "yǔ sǎn",
+    "en": "umbrella",
+    "vi": "ô; dù che mưa",
+    "hanviet": ""
+   },
+   {
+    "zh": "雨水",
+    "py": "yǔ shuǐ",
+    "en": "rain water",
+    "vi": "nước mưa",
+    "hanviet": ""
+   },
+   {
+    "zh": "雨天",
+    "py": "yǔ tiān",
+    "en": "rainy day",
+    "vi": "ngày mưa; trời mưa",
+    "hanviet": ""
+   },
+   {
+    "zh": "雨衣",
+    "py": "yǔ yī",
+    "en": "raincoat",
+    "vi": "áo mưa",
+    "hanviet": ""
+   },
+   {
+    "zh": "雨过天晴",
+    "py": "yǔ guò tiān qíng",
+    "en": "the sun shines again after the rain",
+    "vi": "sau cơn mưa trời lại sáng",
+    "hanviet": ""
+   },
+   {
+    "zh": "雨后春笋",
+    "py": "yǔ hòu chūn sǔn",
+    "en": "(spring up like) bamboo shoots after a spring rain",
+    "vi": "mọc lên như nấm sau mưa",
+    "hanviet": ""
+   },
+   {
+    "zh": "下雨",
+    "py": "xià yǔ",
+    "en": "raining",
+    "vi": "mưa; trời mưa",
+    "hanviet": ""
+   },
+   {
+    "zh": "**Example:** 下雨了，快进来吧！",
+    "py": "Xià yǔ le, kuài jìn lái ba!",
+    "en": "It's raining, come in quickly!",
+    "vi": "Mưa rồi, mau vào đi!",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "下雨了，快进来吧！",
+   "py": "Xià yǔ le, kuài jìn lái ba!",
+   "en": "It's raining, come in quickly!",
+   "vi": "Mưa rồi, mau vào đi!"
+  },
+  "extra_examples": [
+   {
+    "zh": "今天是雨天，别忘了带雨伞。",
+    "py": "Jīn tiān shì yǔ tiān, bié wàng le dài yǔ sǎn.",
+    "en": "It's a rainy day today; don't forget your umbrella.",
+    "vi": "Hôm nay trời mưa, đừng quên mang ô."
+   },
+   {
+    "zh": "明天会下雨吗？",
+    "py": "Míng tiān huì xià yǔ ma?",
+    "en": "Will it rain tomorrow?",
+    "vi": "Mai có mưa không?"
+   }
+  ]
+ },
+ {
+  "id": "b1_p111",
+  "hanviet": "lậu",
+  "meaning_vi": "rò; rỉ; dột; bỏ sót",
+  "meaning_zh": "漏水；渗出；遗漏",
+  "etymology_en": "The right side, 屚, is rain (雨) sitting under a roof (尸, a shortened form of 屋, house). Rain under the roof means it has dripped straight through into the room: a leak. Later the water radical 氵 was added on the left to make the dripping even wetter.",
+  "etymology_vi": "Bên phải là 屚: mưa (雨) nằm dưới mái nhà (尸, dạng rút gọn của 屋, nhà). Mưa mà ở dưới mái nghĩa là đã dột xuyên qua vào phòng: tức là rò, dột. Sau người ta thêm bộ nước 氵 bên trái để cái dột ấy càng thêm ướt át.",
+  "etymology_zh": "右边的“屚”是屋顶（尸，屋的省写）下面有雨，雨水从屋顶滴进屋里，就是漏。后来又加上三点水“氵”，强调漏水。",
+  "components": [
+   {
+    "char": "氵",
+    "en": "water radical",
+    "vi": "bộ nước",
+    "zh": "三点水"
+   },
+   {
+    "char": "尸",
+    "en": "roof (short for 屋, house)",
+    "vi": "mái nhà (rút từ 屋)",
+    "zh": "屋顶（屋的省写）"
+   },
+   {
+    "char": "雨",
+    "en": "rain",
+    "vi": "mưa / vũ",
+    "zh": "雨"
+   }
+  ],
+  "mnemonic_vi": "Mưa 雨 lọt dưới mái nhà 尸, nước 氵 nhỏ tong tong: DỘT 漏.",
+  "mnemonic_en": "Rain 雨 under the roof 尸 and water 氵 dripping in: a LEAK 漏.",
+  "mnemonic_zh": "屋顶尸下面有雨，水氵滴进来，就是漏。",
+  "category": "actions",
+  "compounds": [
+   {
+    "zh": "漏电",
+    "py": "lòu diàn",
+    "en": "leakage of electricity",
+    "vi": "rò điện",
+    "hanviet": ""
+   },
+   {
+    "zh": "漏洞",
+    "py": "lòu dòng",
+    "en": "flaw; loophole",
+    "vi": "lỗ hổng; sơ hở",
+    "hanviet": ""
+   },
+   {
+    "zh": "漏斗",
+    "py": "lòu dǒu",
+    "en": "funnel for liquids",
+    "vi": "cái phễu",
+    "hanviet": ""
+   },
+   {
+    "zh": "漏风",
+    "py": "lòu fēng",
+    "en": "air leak",
+    "vi": "lọt gió; hở gió",
+    "hanviet": ""
+   },
+   {
+    "zh": "漏光",
+    "py": "lòu guāng",
+    "en": "light leak",
+    "vi": "lọt sáng",
+    "hanviet": ""
+   },
+   {
+    "zh": "漏税",
+    "py": "lòu shuì",
+    "en": "evade taxation",
+    "vi": "trốn thuế",
+    "hanviet": ""
+   },
+   {
+    "zh": "漏雨",
+    "py": "lòu yǔ",
+    "en": "rain leaking through",
+    "vi": "dột mưa; nhà dột",
+    "hanviet": ""
+   },
+   {
+    "zh": "漏风声",
+    "py": "lòu fēng shēng",
+    "en": "leak out a secret",
+    "vi": "để lọt tin; lộ bí mật",
+    "hanviet": ""
+   },
+   {
+    "zh": "漏洞百出",
+    "py": "lòu dòng bǎi chū",
+    "en": "full of loopholes",
+    "vi": "đầy sơ hở; trăm chỗ hở",
+    "hanviet": ""
+   },
+   {
+    "zh": "失漏",
+    "py": "shī lòu",
+    "en": "lose track of",
+    "vi": "bỏ sót; để lọt",
+    "hanviet": ""
+   },
+   {
+    "zh": "**Example:** 他漏了一条重要新闻。",
+    "py": "Tā lòu le yī tiáo zhòng yào xīn wén.",
+    "en": "He missed an important piece of news.",
+    "vi": "Anh ấy bỏ sót một tin quan trọng.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "他漏了一条重要新闻。",
+   "py": "Tā lòu le yī tiáo zhòng yào xīn wén.",
+   "en": "He missed an important piece of news.",
+   "vi": "Anh ấy bỏ sót một tin quan trọng."
+  },
+  "extra_examples": [
+   {
+    "zh": "我家的屋顶漏雨了。",
+    "py": "Wǒ jiā de wū dǐng lòu yǔ le.",
+    "en": "The roof of my house is leaking.",
+    "vi": "Mái nhà tôi bị dột rồi."
+   },
+   {
+    "zh": "这个计划有很多漏洞。",
+    "py": "Zhè gè jì huà yǒu hěn duō lòu dòng.",
+    "en": "This plan has many loopholes.",
+    "vi": "Kế hoạch này có nhiều sơ hở."
+   }
+  ]
+ },
+ {
+  "id": "b1_p112",
+  "hanviet": "vân",
+  "meaning_vi": "mây",
+  "meaning_zh": "云；天上的云",
+  "etymology_en": "The curl at the bottom (厶) is warm vapour twisting upward, and the two lines above it (二) show it rising high into the cold where it thickens into a cloud. That was the whole original character. The traditional 雲 later piled rain (雨) on top; the simplified 云 drops the rain and returns to the light, airy original.",
+  "etymology_vi": "Nét cuộn ở dưới (厶) là luồng hơi ấm xoắn bay lên, hai nét ngang phía trên (二) cho thấy nó lên cao, gặp lạnh rồi tụ thành mây. Đó là toàn bộ chữ ban đầu. Chữ phồn thể 雲 sau này chất thêm mưa (雨) lên trên; chữ giản thể 云 bỏ mưa đi, trở về với dáng nhẹ bẫng ban đầu.",
+  "etymology_zh": "下面的“厶”像一团往上卷的水汽，上面两横表示升到高处，凝成了云。繁体“雲”上面加了雨，简体“云”去掉雨，回到最早的写法。",
+  "components": [
+   {
+    "char": "厶",
+    "en": "curling vapour",
+    "vi": "luồng hơi cuộn lên",
+    "zh": "卷起的水汽"
+   },
+   {
+    "char": "二",
+    "en": "rising up high",
+    "vi": "bay lên cao",
+    "zh": "上升"
+   },
+   {
+    "char": "雨",
+    "en": "rain (in traditional 雲)",
+    "vi": "mưa (trong chữ phồn thể 雲)",
+    "zh": "雨（繁体雲）"
+   }
+  ],
+  "mnemonic_vi": "Hơi nước 厶 cuộn lên cao 二 rồi tụ lại thành MÂY 云, VÂN.",
+  "mnemonic_en": "Vapour 厶 curling up high 二 gathers into a CLOUD 云.",
+  "mnemonic_zh": "水汽厶往上二升，聚成一团，就是云。",
+  "category": "nature",
+  "compounds": [
+   {
+    "zh": "云彩",
+    "py": "yún cai",
+    "en": "cloud",
+    "vi": "đám mây; mây",
+    "hanviet": ""
+   },
+   {
+    "zh": "云层",
+    "py": "yún céng",
+    "en": "layers of cloud",
+    "vi": "tầng mây",
+    "hanviet": ""
+   },
+   {
+    "zh": "云集",
+    "py": "yún jí",
+    "en": "gather together in crowds",
+    "vi": "tụ tập đông đúc; quy tụ",
+    "hanviet": ""
+   },
+   {
+    "zh": "云外",
+    "py": "yún wài",
+    "en": "beyond the clouds",
+    "vi": "ngoài tầng mây",
+    "hanviet": ""
+   },
+   {
+    "zh": "云雾",
+    "py": "yún wù",
+    "en": "mist; fog",
+    "vi": "mây mù; sương mù",
+    "hanviet": ""
+   },
+   {
+    "zh": "云霞",
+    "py": "yún xiá",
+    "en": "rosy clouds",
+    "vi": "mây hồng; ráng mây",
+    "hanviet": ""
+   },
+   {
+    "zh": "云霄",
+    "py": "yún xiāo",
+    "en": "the skies",
+    "vi": "tận trời mây; mây xanh",
+    "hanviet": ""
+   },
+   {
+    "zh": "云烟",
+    "py": "yún yān",
+    "en": "cloud and mist",
+    "vi": "mây khói",
+    "hanviet": ""
+   },
+   {
+    "zh": "云消雾散",
+    "py": "yún xiāo wù sàn",
+    "en": "the clouds have cleared and the mist dispersed—(figuratively) troubles have been cleared up",
+    "vi": "mây tan sương tản; phiền muộn tiêu tan",
+    "hanviet": ""
+   },
+   {
+    "zh": "白云",
+    "py": "bái yún",
+    "en": "white clouds",
+    "vi": "mây trắng",
+    "hanviet": "bạch vân"
+   },
+   {
+    "zh": "浮云",
+    "py": "fú yún",
+    "en": "passing cloud",
+    "vi": "mây trôi; phù vân",
+    "hanviet": "phù vân"
+   },
+   {
+    "zh": "乌云满布",
+    "py": "wū yún mǎn bù",
+    "en": "black clouds gather in the sky",
+    "vi": "mây đen phủ kín trời",
+    "hanviet": ""
+   },
+   {
+    "zh": "**Example:** 天上有朵朵白云。",
+    "py": "Tiān shàng yǒu duǒ duǒ bái yún.",
+    "en": "Billows of white clouds float in the sky.",
+    "vi": "Trên trời có từng đám mây trắng.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "天上有朵朵白云。",
+   "py": "Tiān shàng yǒu duǒ duǒ bái yún.",
+   "en": "Billows of white clouds float in the sky.",
+   "vi": "Trên trời có từng đám mây trắng."
+  },
+  "extra_examples": [
+   {
+    "zh": "今天天上没有云。",
+    "py": "Jīn tiān tiān shàng méi yǒu yún.",
+    "en": "There are no clouds in the sky today.",
+    "vi": "Hôm nay trên trời không có mây."
+   },
+   {
+    "zh": "山顶上云雾很多。",
+    "py": "Shān dǐng shàng yún wù hěn duō.",
+    "en": "There is a lot of mist on the mountain top.",
+    "vi": "Trên đỉnh núi nhiều mây mù."
+   }
+  ]
+ },
+ {
+  "id": "b1_p113",
+  "hanviet": "tuyết",
+  "meaning_vi": "tuyết",
+  "meaning_zh": "雪；冬天从云里落下的白色冰晶",
+  "etymology_en": "Rain (雨) sits on top; underneath is 彐, a hand (originally 彗, a broom). Snow is the kind of rain you can actually hold in your hand or sweep off the step with a broom. The picture tells you both what snow is made of and what you do with it.",
+  "etymology_vi": "Mưa (雨) ở trên; bên dưới là 彐, một bàn tay (gốc là 彗, cái chổi). Tuyết là loại 'mưa' mà ta có thể cầm trong tay hoặc quét khỏi bậc thềm bằng chổi. Hình chữ cho biết tuyết sinh ra từ đâu và người ta làm gì với nó.",
+  "etymology_zh": "上面是雨，下面的“彐”是手（最早是扫帚“彗”）。雪是能用手捧、能用扫帚扫的“雨”，所以雨加手就是雪。",
+  "components": [
+   {
+    "char": "雨",
+    "en": "rain",
+    "vi": "mưa / vũ",
+    "zh": "雨"
+   },
+   {
+    "char": "彐",
+    "en": "hand (from 彗, broom)",
+    "vi": "bàn tay (từ 彗, cái chổi)",
+    "zh": "手（来自彗，扫帚）"
+   }
+  ],
+  "mnemonic_vi": "Mưa 雨 mà hốt được bằng tay 彐 thì chỉ có thể là TUYẾT 雪.",
+  "mnemonic_en": "Rain 雨 you can scoop up with a hand 彐 is SNOW 雪.",
+  "mnemonic_zh": "能用手彐捧起来的雨，就是雪。",
+  "category": "nature",
+  "compounds": [
+   {
+    "zh": "雪白",
+    "py": "xuě bái",
+    "en": "snow-white",
+    "vi": "trắng như tuyết",
+    "hanviet": ""
+   },
+   {
+    "zh": "雪崩",
+    "py": "xuě bēng",
+    "en": "snowslide",
+    "vi": "tuyết lở",
+    "hanviet": ""
+   },
+   {
+    "zh": "雪恨",
+    "py": "xuě hèn",
+    "en": "avenge",
+    "vi": "rửa hận; trả thù",
+    "hanviet": ""
+   },
+   {
+    "zh": "雪花",
+    "py": "xuě huā",
+    "en": "snowflake",
+    "vi": "bông tuyết",
+    "hanviet": ""
+   },
+   {
+    "zh": "雪茄",
+    "py": "xuě jiā",
+    "en": "cigar",
+    "vi": "xì gà",
+    "hanviet": ""
+   },
+   {
+    "zh": "雪景",
+    "py": "xuě jǐng",
+    "en": "snow scenery",
+    "vi": "cảnh tuyết",
+    "hanviet": ""
+   },
+   {
+    "zh": "雪亮",
+    "py": "xuě liàng",
+    "en": "bright as snow",
+    "vi": "sáng loáng; sáng rực",
+    "hanviet": ""
+   },
+   {
+    "zh": "雪球",
+    "py": "xuě qiú",
+    "en": "snowball",
+    "vi": "quả cầu tuyết",
+    "hanviet": ""
+   },
+   {
+    "zh": "雪人",
+    "py": "xuě rén",
+    "en": "snowman",
+    "vi": "người tuyết",
+    "hanviet": ""
+   },
+   {
+    "zh": "雪山",
+    "py": "xuě shān",
+    "en": "snow-covered mountain",
+    "vi": "núi tuyết",
+    "hanviet": "tuyết sơn"
+   },
+   {
+    "zh": "雪花膏",
+    "py": "xuě huā gāo",
+    "en": "vanishing cream",
+    "vi": "kem dưỡng da (loại kem trắng)",
+    "hanviet": ""
+   },
+   {
+    "zh": "雪中送炭",
+    "py": "xuě zhōng sòng tàn",
+    "en": "(figuratively) timely assistance",
+    "vi": "giúp đỡ đúng lúc; tặng than ngày tuyết",
+    "hanviet": ""
+   },
+   {
+    "zh": "下雪",
+    "py": "xià xuě",
+    "en": "to snow",
+    "vi": "tuyết rơi",
+    "hanviet": ""
+   },
+   {
+    "zh": "**Example:** 冬天，小孩子喜欢造雪人。",
+    "py": "Dōng tiān, xiǎo hái zi xǐ huan zào xuě rén.",
+    "en": "In winter, children like to make snowmen.",
+    "vi": "Mùa đông, trẻ con thích đắp người tuyết.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "冬天，小孩子喜欢造雪人。",
+   "py": "Dōng tiān, xiǎo hái zi xǐ huan zào xuě rén.",
+   "en": "In winter, children like to make snowmen.",
+   "vi": "Mùa đông, trẻ con thích đắp người tuyết."
+  },
+  "extra_examples": [
+   {
+    "zh": "外面下雪了！",
+    "py": "Wài miàn xià xuě le!",
+    "en": "It's snowing outside!",
+    "vi": "Ngoài trời tuyết rơi rồi!"
+   },
+   {
+    "zh": "她的衣服雪白雪白的。",
+    "py": "Tā de yī fu xuě bái xuě bái de.",
+    "en": "Her clothes are snow-white.",
+    "vi": "Áo của cô ấy trắng như tuyết."
+   }
+  ]
+ },
+ {
+  "id": "b1_p114",
+  "hanviet": "điện",
+  "meaning_vi": "điện; sét; tia chớp",
+  "meaning_zh": "电；闪电",
+  "etymology_en": "The lower part of the traditional 電 is a zigzag streak of lightning with a hooked tail; rain (雨) was stacked on top because lightning comes with storms. When people learned that lightning is a flash of electricity, the same character took on that modern meaning. Simplified 电 keeps only the lightning bolt, cutting the strokes from thirteen to five.",
+  "etymology_vi": "Phần dưới của chữ phồn thể 電 là một tia chớp ngoằn ngoèo có đuôi móc; mưa (雨) được chất lên trên vì sét luôn đi cùng mưa bão. Khi người ta hiểu sét chính là luồng điện phóng ra, chữ này mang luôn nghĩa 'điện'. Chữ giản thể 电 chỉ giữ lại tia chớp, từ mười ba nét rút xuống còn năm.",
+  "etymology_zh": "繁体“電”下面是一道弯弯的闪电，上面加雨，因为闪电总是和雨一起来。后来人们知道闪电就是电，这个字也就表示电。简体“电”只留下闪电。",
+  "components": [
+   {
+    "char": "雨",
+    "en": "rain (in traditional 電)",
+    "vi": "mưa (trong chữ phồn thể 電) / vũ",
+    "zh": "雨（繁体電）"
+   },
+   {
+    "char": "电",
+    "en": "streak of lightning",
+    "vi": "tia chớp",
+    "zh": "闪电"
+   }
+  ],
+  "mnemonic_vi": "Tia chớp 电 ngoằn ngoèo xé mưa 雨 xuống đất chính là ĐIỆN 电.",
+  "mnemonic_en": "A zigzag bolt 电 tearing down from the rain 雨 is LIGHTNING, electricity.",
+  "mnemonic_zh": "一道弯弯的闪电从雨中劈下来，就是电。",
+  "category": "nature",
+  "compounds": [
+   {
+    "zh": "电报",
+    "py": "diàn bào",
+    "en": "telegram; cable",
+    "vi": "điện báo; điện tín",
+    "hanviet": "điện báo"
+   },
+   {
+    "zh": "电池",
+    "py": "diàn chí",
+    "en": "battery",
+    "vi": "pin",
+    "hanviet": ""
+   },
+   {
+    "zh": "电工",
+    "py": "diàn gōng",
+    "en": "electrician",
+    "vi": "thợ điện",
+    "hanviet": ""
+   },
+   {
+    "zh": "电话",
+    "py": "diàn huà",
+    "en": "telephone",
+    "vi": "điện thoại",
+    "hanviet": "điện thoại"
+   },
+   {
+    "zh": "电流",
+    "py": "diàn liú",
+    "en": "electric current",
+    "vi": "dòng điện",
+    "hanviet": ""
+   },
+   {
+    "zh": "电脑",
+    "py": "diàn nǎo",
+    "en": "computer",
+    "vi": "máy tính; máy vi tính",
+    "hanviet": ""
+   },
+   {
+    "zh": "电视",
+    "py": "diàn shì",
+    "en": "television",
+    "vi": "truyền hình; ti vi",
+    "hanviet": ""
+   },
+   {
+    "zh": "电梯",
+    "py": "diàn tī",
+    "en": "elevator",
+    "vi": "thang máy",
+    "hanviet": ""
+   },
+   {
+    "zh": "电线",
+    "py": "diàn xiàn",
+    "en": "wire; cable",
+    "vi": "dây điện",
+    "hanviet": ""
+   },
+   {
+    "zh": "电讯",
+    "py": "diàn xùn",
+    "en": "telegraphic message",
+    "vi": "điện tín; tin điện",
+    "hanviet": ""
+   },
+   {
+    "zh": "电影",
+    "py": "diàn yǐng",
+    "en": "movie show; film",
+    "vi": "phim; điện ảnh",
+    "hanviet": "điện ảnh"
+   },
+   {
+    "zh": "电唱机",
+    "py": "diàn chàng jī",
+    "en": "record player",
+    "vi": "máy hát; máy quay đĩa",
+    "hanviet": ""
+   },
+   {
+    "zh": "电单车",
+    "py": "diàn dān chē",
+    "en": "motorcycle",
+    "vi": "xe máy; xe mô tô",
+    "hanviet": ""
+   },
+   {
+    "zh": "电子计算机",
+    "py": "diàn zǐ jì suàn jī",
+    "en": "electronic calculator",
+    "vi": "máy tính điện tử",
+    "hanviet": ""
+   },
+   {
+    "zh": "手电筒",
+    "py": "shǒu diàn tǒng",
+    "en": "torch",
+    "vi": "đèn pin",
+    "hanviet": ""
+   },
+   {
+    "zh": "无线电",
+    "py": "wú xiàn diàn",
+    "en": "wireless",
+    "vi": "vô tuyến điện; radio",
+    "hanviet": "vô tuyến điện"
+   },
+   {
+    "zh": "**Example:** 他喜欢骑电单车。",
+    "py": "Tā xǐ huan qí diàn dān chē.",
+    "en": "He likes riding motorcycle.",
+    "vi": "Anh ấy thích đi xe máy.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "他喜欢骑电单车。",
+   "py": "Tā xǐ huan qí diàn dān chē.",
+   "en": "He likes riding motorcycle.",
+   "vi": "Anh ấy thích đi xe máy."
+  },
+  "extra_examples": [
+   {
+    "zh": "你的电话号码是多少？",
+    "py": "Nǐ de diàn huà hào mǎ shì duō shao?",
+    "en": "What is your phone number?",
+    "vi": "Số điện thoại của bạn là gì?"
+   },
+   {
+    "zh": "我们晚上去看电影吧。",
+    "py": "Wǒ men wǎn shang qù kàn diàn yǐng ba.",
+    "en": "Let's go see a movie tonight.",
+    "vi": "Tối nay chúng ta đi xem phim nhé."
+   }
+  ]
+ },
+ {
+  "id": "b1_p115",
+  "hanviet": "lôi",
+  "meaning_vi": "sấm; sét",
+  "meaning_zh": "雷；打雷的声音",
+  "etymology_en": "Rain (雨) hangs over a field (田). When a storm rolls across the farmland, the sky booms: that boom is thunder. Early forms repeated the 田 three or four times in a pattern, as if to show the rumble echoing on and on across the plain.",
+  "etymology_vi": "Mưa (雨) treo trên cánh đồng (田). Khi cơn bão tràn qua ruộng đồng, trời nổ ầm ầm: tiếng ầm ấy là sấm. Dạng chữ cổ lặp lại chữ 田 ba bốn lần thành một chùm, như muốn vẽ tiếng sấm dội đi dội lại khắp đồng.",
+  "etymology_zh": "雨下面是田：雨云压在田野上，天空轰隆作响，就是雷。古字里有三四个“田”排在一起，像雷声在田野上滚来滚去。",
+  "components": [
+   {
+    "char": "雨",
+    "en": "rain",
+    "vi": "mưa / vũ",
+    "zh": "雨"
+   },
+   {
+    "char": "田",
+    "en": "field",
+    "vi": "ruộng / điền",
+    "zh": "田地"
+   }
+  ],
+  "mnemonic_vi": "Mưa 雨 đổ xuống ruộng 田, trời nổ ầm ầm: đó là SẤM 雷, LÔI.",
+  "mnemonic_en": "Rain 雨 over the fields 田 and the sky booms: THUNDER 雷.",
+  "mnemonic_zh": "雨落在田上，天上轰隆响，就是雷。",
+  "category": "nature",
+  "compounds": [
+   {
+    "zh": "雷达",
+    "py": "léi dá",
+    "en": "radar",
+    "vi": "ra-đa",
+    "hanviet": ""
+   },
+   {
+    "zh": "雷击",
+    "py": "léi jī",
+    "en": "be struck by lightning",
+    "vi": "bị sét đánh",
+    "hanviet": ""
+   },
+   {
+    "zh": "雷鸣",
+    "py": "léi míng",
+    "en": "thunderous",
+    "vi": "sấm vang; vang như sấm",
+    "hanviet": ""
+   },
+   {
+    "zh": "雷声",
+    "py": "léi shēng",
+    "en": "thunderclap",
+    "vi": "tiếng sấm",
+    "hanviet": ""
+   },
+   {
+    "zh": "雷雨",
+    "py": "léi yǔ",
+    "en": "thunderstorm",
+    "vi": "mưa dông; mưa có sấm sét",
+    "hanviet": ""
+   },
+   {
+    "zh": "雷达网",
+    "py": "léi dá wǎng",
+    "en": "radar service network",
+    "vi": "mạng ra-đa",
+    "hanviet": ""
+   },
+   {
+    "zh": "雷同前人",
+    "py": "léi tóng qián rén",
+    "en": "mere follower of predecessors",
+    "vi": "rập khuôn người đi trước",
+    "hanviet": ""
+   },
+   {
+    "zh": "打雷",
+    "py": "dǎ léi",
+    "en": "to thunder",
+    "vi": "sấm nổ; nổi sấm",
+    "hanviet": ""
+   },
+   {
+    "zh": "地雷",
+    "py": "dì léi",
+    "en": "land mine",
+    "vi": "mìn; địa lôi",
+    "hanviet": "địa lôi"
+   },
+   {
+    "zh": "水雷",
+    "py": "shuǐ léi",
+    "en": "sea mine",
+    "vi": "thủy lôi",
+    "hanviet": "thủy lôi"
+   },
+   {
+    "zh": "鱼雷",
+    "py": "yú léi",
+    "en": "torpedo",
+    "vi": "ngư lôi",
+    "hanviet": "ngư lôi"
+   },
+   {
+    "zh": "鱼雷艇",
+    "py": "yú léi tǐng",
+    "en": "torpedo boat",
+    "vi": "tàu phóng ngư lôi",
+    "hanviet": ""
+   },
+   {
+    "zh": "大发雷霆",
+    "py": "dà fā léi tíng",
+    "en": "fly into a rage",
+    "vi": "nổi trận lôi đình; giận lôi đình",
+    "hanviet": ""
+   },
+   {
+    "zh": "**Example:** 管工对工人大发雷霆。",
+    "py": "Guǎn gōng duì gōng rén dà fā léi tíng.",
+    "en": "The supervisor flies into a rage at the workers.",
+    "vi": "Người quản lý nổi trận lôi đình với công nhân.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "管工对工人大发雷霆。",
+   "py": "Guǎn gōng duì gōng rén dà fā léi tíng.",
+   "en": "The supervisor flies into a rage at the workers.",
+   "vi": "Người quản lý nổi trận lôi đình với công nhân."
+  },
+  "extra_examples": [
+   {
+    "zh": "外面打雷了，我有点害怕。",
+    "py": "Wài miàn dǎ léi le, wǒ yǒu diǎn hài pà.",
+    "en": "It's thundering outside; I'm a little scared.",
+    "vi": "Ngoài trời sấm nổ, tôi hơi sợ."
+   },
+   {
+    "zh": "今天下午有雷雨。",
+    "py": "Jīn tiān xià wǔ yǒu léi yǔ.",
+    "en": "There will be a thunderstorm this afternoon.",
+    "vi": "Chiều nay có mưa dông."
+   }
+  ]
+ },
+ {
+  "id": "b1_p116",
+  "hanviet": "tán",
+  "meaning_vi": "cái ô; cái dù",
+  "meaning_zh": "伞；雨伞",
+  "etymology_en": "This is a straightforward drawing of an umbrella: the top stroke 人 is the canopy spread open, and the vertical stroke below is the handle. In the traditional 傘 four little 人 shapes (㐺) crowd under the canopy, as if the umbrella were sheltering a whole family; the simplified 伞 sends them home and keeps just the frame.",
+  "etymology_vi": "Đây là bức vẽ đơn giản của một chiếc ô: nét 人 trên cùng là mái ô đang xòe, nét sổ bên dưới là cán ô. Trong chữ phồn thể 傘, bốn chữ 人 nhỏ (㐺) chen chúc dưới mái, như cả một gia đình đang trú mưa; chữ giản thể 伞 cho họ về nhà, chỉ giữ lại khung ô.",
+  "etymology_zh": "“伞”就是一把伞的样子：上面的“人”是撑开的伞面，下面一竖是伞柄。繁体“傘”伞下还挤着四个小“人”，像一家人躲雨；简体“伞”只留下伞架。",
+  "components": [
+   {
+    "char": "人",
+    "en": "canopy spread like a roof (shape of 人)",
+    "vi": "mái ô xòe ra (hình chữ 人)",
+    "zh": "撑开的伞面（人形）"
+   },
+   {
+    "char": "十",
+    "en": "handle and ribs",
+    "vi": "cán và gọng ô",
+    "zh": "伞柄和伞骨"
+   }
+  ],
+  "mnemonic_vi": "Mái 人 xòe trên cán 十, cả nhà đứng trú bên dưới: chiếc Ô 伞, TÁN.",
+  "mnemonic_en": "A canopy 人 open above its handle 十 is an UMBRELLA 伞.",
+  "mnemonic_zh": "上面伞面人，下面伞柄十，就是一把伞。",
+  "category": "objects",
+  "compounds": [
+   {
+    "zh": "伞兵",
+    "py": "sǎn bīng",
+    "en": "paratrooper; parachutist",
+    "vi": "lính dù; lính nhảy dù",
+    "hanviet": ""
+   },
+   {
+    "zh": "雨伞",
+    "py": "yǔ sǎn",
+    "en": "umbrella",
+    "vi": "ô che mưa; dù",
+    "hanviet": ""
+   },
+   {
+    "zh": "降落伞",
+    "py": "jiàng luò sǎn",
+    "en": "parachute",
+    "vi": "dù (nhảy dù)",
+    "hanviet": ""
+   },
+   {
+    "zh": "**Example:** 快要下雨了，记得带一把雨伞。",
+    "py": "Kuài yào xià yǔ le, jì de dài yī bǎ yǔ sǎn.",
+    "en": "It's going to rain. Don't forget to bring an umbrella.",
+    "vi": "Sắp mưa rồi, nhớ mang theo một chiếc ô.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "快要下雨了，记得带一把雨伞。",
+   "py": "Kuài yào xià yǔ le, jì de dài yī bǎ yǔ sǎn.",
+   "en": "It's going to rain. Don't forget to bring an umbrella.",
+   "vi": "Sắp mưa rồi, nhớ mang theo một chiếc ô."
+  },
+  "extra_examples": [
+   {
+    "zh": "我的雨伞是红色的。",
+    "py": "Wǒ de yǔ sǎn shì hóng sè de.",
+    "en": "My umbrella is red.",
+    "vi": "Chiếc ô của tôi màu đỏ."
+   },
+   {
+    "zh": "你可以借我一把伞吗？",
+    "py": "Nǐ kě yǐ jiè wǒ yī bǎ sǎn ma?",
+    "en": "Can you lend me an umbrella?",
+    "vi": "Bạn cho tôi mượn một chiếc ô được không?"
+   }
+  ]
+ },
+ {
+  "id": "b1_p117",
+  "hanviet": "xuyên",
+  "meaning_vi": "sông; dòng sông",
+  "meaning_zh": "河流；江河",
+  "etymology_en": "Three flowing lines side by side are streams running down the land and joining into one river. The ancient form drew them wavy; today's 川 straightens them out but you can still feel the water moving in parallel channels. As a component it often appears as 巛.",
+  "etymology_vi": "Ba nét chảy song song là những dòng nước đổ xuống đồng bằng rồi nhập lại thành một con sông. Dạng chữ cổ vẽ chúng uốn lượn; chữ 川 ngày nay kéo thẳng ra nhưng vẫn gợi cảm giác nước chảy theo nhiều luồng. Khi làm bộ phận, nó thường xuất hiện dưới dạng 巛.",
+  "etymology_zh": "三条并排的线就是三条小溪，汇在一起成了大河。古字是弯弯的水纹，现在的“川”写直了。做偏旁时常写成“巛”。",
+  "components": [
+   {
+    "char": "巛",
+    "en": "flowing streams (component form)",
+    "vi": "những dòng nước chảy (dạng bộ phận)",
+    "zh": "流水（偏旁写法）"
+   }
+  ],
+  "mnemonic_vi": "Ba dòng nước 川 chảy song song đổ về một SÔNG lớn: XUYÊN 川.",
+  "mnemonic_en": "Three streams running side by side make a RIVER 川.",
+  "mnemonic_zh": "三条小溪并排流，汇成一条大河，就是川。",
+  "category": "nature",
+  "compounds": [
+   {
+    "zh": "川资",
+    "py": "chuān zī",
+    "en": "travelling expenses",
+    "vi": "lộ phí; tiền đi đường",
+    "hanviet": ""
+   },
+   {
+    "zh": "川流不息",
+    "py": "chuān liú bù xī",
+    "en": "uninterrupted flow; continuous flow",
+    "vi": "chảy mãi không ngừng; nối nhau không dứt",
+    "hanviet": "xuyên lưu bất tức"
+   },
+   {
+    "zh": "四川",
+    "py": "sì chuān",
+    "en": "Sichuan, China",
+    "vi": "Tứ Xuyên (Trung Quốc)",
+    "hanviet": "tứ xuyên"
+   },
+   {
+    "zh": "**Example:** 路上车辆川流不息。",
+    "py": "Lù shàng chē liàng chuān liú bù xī.",
+    "en": "There is a continuous flow of traffic on the road.",
+    "vi": "Xe cộ trên đường chạy nối nhau không ngớt.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "路上车辆川流不息。",
+   "py": "Lù shàng chē liàng chuān liú bù xī.",
+   "en": "There is a continuous flow of traffic on the road.",
+   "vi": "Xe cộ trên đường chạy nối nhau không ngớt."
+  },
+  "extra_examples": [
+   {
+    "zh": "四川菜很辣。",
+    "py": "Sì chuān cài hěn là.",
+    "en": "Sichuan food is very spicy.",
+    "vi": "Món ăn Tứ Xuyên rất cay."
+   },
+   {
+    "zh": "我的朋友住在四川。",
+    "py": "Wǒ de péng you zhù zài Sì chuān.",
+    "en": "My friend lives in Sichuan.",
+    "vi": "Bạn tôi sống ở Tứ Xuyên."
+   }
+  ]
+ },
+ {
+  "id": "b1_p118",
+  "hanviet": "sơn, san",
+  "meaning_vi": "núi; đồi",
+  "meaning_zh": "山；高出地面的土石堆",
+  "etymology_en": "Three peaks rise from a flat baseline, the middle one tallest. That is the whole character: a mountain range sketched in three strokes. It has barely changed in three thousand years because the picture needs no improving.",
+  "etymology_vi": "Ba ngọn núi nhô lên từ một đường chân ngang, ngọn giữa cao nhất. Toàn bộ chữ chỉ có vậy: một dãy núi phác bằng ba nét. Suốt ba nghìn năm chữ gần như không đổi, vì bức tranh ấy đã quá rõ rồi.",
+  "etymology_zh": "一条地平线上立着三座山峰，中间的最高，这就是“山”。几千年来写法几乎没变，因为这幅画已经很清楚了。",
+  "components": [
+   {
+    "char": "山",
+    "en": "three mountain peaks (pictograph)",
+    "vi": "ba ngọn núi (chữ tượng hình)",
+    "zh": "三座山峰（象形）"
+   }
+  ],
+  "mnemonic_vi": "Ba ngọn núi nhấp nhô, ngọn giữa cao nhất: NÚI 山, SƠN.",
+  "mnemonic_en": "Three peaks on a baseline, the middle one highest: MOUNTAIN 山.",
+  "mnemonic_zh": "三座山峰立在地上，中间最高，就是山。",
+  "category": "nature",
+  "compounds": [
+   {
+    "zh": "山川",
+    "py": "shān chuān",
+    "en": "mountains and rivers",
+    "vi": "núi sông; sơn xuyên",
+    "hanviet": "sơn xuyên"
+   },
+   {
+    "zh": "山峰",
+    "py": "shān fēng",
+    "en": "summit of a mountain",
+    "vi": "đỉnh núi; ngọn núi",
+    "hanviet": ""
+   },
+   {
+    "zh": "山东",
+    "py": "shān dōng",
+    "en": "Shandong, China",
+    "vi": "Sơn Đông (Trung Quốc)",
+    "hanviet": "sơn đông"
+   },
+   {
+    "zh": "山顶",
+    "py": "shān dǐng",
+    "en": "mountain top",
+    "vi": "đỉnh núi",
+    "hanviet": ""
+   },
+   {
+    "zh": "山歌",
+    "py": "shān gē",
+    "en": "folk song",
+    "vi": "dân ca miền núi; sơn ca",
+    "hanviet": "sơn ca"
+   },
+   {
+    "zh": "山谷",
+    "py": "shān gǔ",
+    "en": "valley",
+    "vi": "thung lũng; sơn cốc",
+    "hanviet": "sơn cốc"
+   },
+   {
+    "zh": "山脉",
+    "py": "shān mài",
+    "en": "mountain range",
+    "vi": "dãy núi; sơn mạch",
+    "hanviet": "sơn mạch"
+   },
+   {
+    "zh": "山坡",
+    "py": "shān pō",
+    "en": "hill slope",
+    "vi": "sườn núi; dốc núi",
+    "hanviet": ""
+   },
+   {
+    "zh": "山头",
+    "py": "shān tóu",
+    "en": "hilltop",
+    "vi": "đỉnh đồi; chóp núi",
+    "hanviet": ""
+   },
+   {
+    "zh": "山西",
+    "py": "shān xī",
+    "en": "Shanxi, China",
+    "vi": "Sơn Tây (Trung Quốc)",
+    "hanviet": "sơn tây"
+   },
+   {
+    "zh": "山崖",
+    "py": "shān yá",
+    "en": "cliff",
+    "vi": "vách núi; vách đá",
+    "hanviet": ""
+   },
+   {
+    "zh": "山盟海誓",
+    "py": "shān méng hǎi shì",
+    "en": "solemn oath",
+    "vi": "thề non hẹn biển",
+    "hanviet": ""
+   },
+   {
+    "zh": "山明水秀",
+    "py": "shān míng shuǐ xiù",
+    "en": "beautiful scenery",
+    "vi": "non xanh nước biếc; cảnh đẹp",
+    "hanviet": ""
+   },
+   {
+    "zh": "山穷水尽",
+    "py": "shān qióng shuǐ jìn",
+    "en": "circumstances of extreme need",
+    "vi": "sơn cùng thủy tận; đường cùng",
+    "hanviet": "sơn cùng thủy tận"
+   },
+   {
+    "zh": "山珍海味",
+    "py": "shān zhēn hǎi wèi",
+    "en": "delicacies",
+    "vi": "sơn hào hải vị; của ngon vật lạ",
+    "hanviet": ""
+   },
+   {
+    "zh": "**Example:** 他被山明水秀的西湖迷住了。",
+    "py": "Tā bèi shān míng shuǐ xiù de Xī Hú mí zhù le.",
+    "en": "He was enchanted by the beautiful scenery of the West Lake.",
+    "vi": "Anh ấy bị cảnh non xanh nước biếc của Tây Hồ mê hoặc.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "他被山明水秀的西湖迷住了。",
+   "py": "Tā bèi shān míng shuǐ xiù de Xī Hú mí zhù le.",
+   "en": "He was enchanted by the beautiful scenery of the West Lake.",
+   "vi": "Anh ấy bị cảnh non xanh nước biếc của Tây Hồ mê hoặc."
+  },
+  "extra_examples": [
+   {
+    "zh": "周末我们去爬山吧。",
+    "py": "Zhōu mò wǒ men qù pá shān ba.",
+    "en": "Let's go hiking in the mountains this weekend.",
+    "vi": "Cuối tuần chúng ta đi leo núi nhé."
+   },
+   {
+    "zh": "山顶上风很大。",
+    "py": "Shān dǐng shàng fēng hěn dà.",
+    "en": "It is very windy on the mountain top.",
+    "vi": "Trên đỉnh núi gió rất to."
+   }
+  ]
+ },
+ {
+  "id": "b1_p119",
+  "hanviet": "điểu",
+  "meaning_vi": "chim; loài chim",
+  "meaning_zh": "鸟；会飞的有羽毛的动物",
+  "etymology_en": "The traditional 鳥 is a side view of a long-tailed bird: head and beak at the top, an eye, a body with wing, and four strokes for the trailing feathers or feet at the bottom. The simplified 鸟 plucks away most of the plumage and keeps the outline, with the single dot still marking the eye.",
+  "etymology_vi": "Chữ phồn thể 鳥 là hình con chim đuôi dài nhìn nghiêng: đầu và mỏ ở trên, một con mắt, thân với cánh, và bốn nét dưới cùng là lông đuôi hay chân. Chữ giản thể 鸟 vặt gần hết lông, chỉ giữ đường viền, nhưng chấm nhỏ vẫn là con mắt.",
+  "etymology_zh": "繁体“鳥”是一只长尾鸟的侧面：上面是头和嘴，中间有眼睛和翅膀，下面四点是尾羽或脚。简体“鸟”去掉了羽毛，只留下轮廓，那一点还是眼睛。",
+  "components": [
+   {
+    "char": "鳥",
+    "en": "long-tailed bird (traditional form)",
+    "vi": "chim đuôi dài (dạng phồn thể)",
+    "zh": "长尾鸟（繁体）"
+   },
+   {
+    "char": "丶",
+    "en": "the bird's eye",
+    "vi": "con mắt chim",
+    "zh": "鸟的眼睛"
+   }
+  ],
+  "mnemonic_vi": "Con CHIM 鸟 đứng nghiêng: mỏ nhọn, mắt một chấm, đuôi buông: ĐIỂU.",
+  "mnemonic_en": "A bird in profile, beak up, one dot for the eye, tail down: BIRD 鸟.",
+  "mnemonic_zh": "一只侧身的鸟，尖嘴、一点眼睛、长尾巴，就是鸟。",
+  "category": "animals",
+  "compounds": [
+   {
+    "zh": "鸟巢",
+    "py": "niǎo cháo",
+    "en": "bird's nest",
+    "vi": "tổ chim",
+    "hanviet": ""
+   },
+   {
+    "zh": "鸟瞰",
+    "py": "niǎo kàn",
+    "en": "bird's eye view",
+    "vi": "nhìn từ trên cao; toàn cảnh",
+    "hanviet": ""
+   },
+   {
+    "zh": "鸟类",
+    "py": "niǎo lèi",
+    "en": "birds",
+    "vi": "loài chim",
+    "hanviet": ""
+   },
+   {
+    "zh": "鸟笼",
+    "py": "niǎo lóng",
+    "en": "bird cage",
+    "vi": "lồng chim",
+    "hanviet": ""
+   },
+   {
+    "zh": "鸟兽",
+    "py": "niǎo shòu",
+    "en": "birds and animals",
+    "vi": "chim muông; cầm thú",
+    "hanviet": ""
+   },
+   {
+    "zh": "鸟爪",
+    "py": "niǎo zhǎo",
+    "en": "bird's claws",
+    "vi": "móng chim; vuốt chim",
+    "hanviet": ""
+   },
+   {
+    "zh": "鸟语花香",
+    "py": "niǎo yǔ huā xiāng",
+    "en": "birds sing and flowers give forth their fragrance—characterizing a fine spring day",
+    "vi": "chim hót hoa thơm; cảnh xuân tươi đẹp",
+    "hanviet": ""
+   },
+   {
+    "zh": "小鸟",
+    "py": "xiǎo niǎo",
+    "en": "small bird",
+    "vi": "chim nhỏ; chim non",
+    "hanviet": ""
+   },
+   {
+    "zh": "**Example:** 你家里有养鸟吗？",
+    "py": "Nǐ jiā lǐ yǒu yǎng niǎo ma?",
+    "en": "Do you rear birds at home?",
+    "vi": "Nhà bạn có nuôi chim không?",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "你家里有养鸟吗？",
+   "py": "Nǐ jiā lǐ yǒu yǎng niǎo ma?",
+   "en": "Do you rear birds at home?",
+   "vi": "Nhà bạn có nuôi chim không?"
+  },
+  "extra_examples": [
+   {
+    "zh": "树上有一只小鸟。",
+    "py": "Shù shàng yǒu yī zhī xiǎo niǎo.",
+    "en": "There is a little bird in the tree.",
+    "vi": "Trên cây có một con chim nhỏ."
+   },
+   {
+    "zh": "小鸟在天上飞。",
+    "py": "Xiǎo niǎo zài tiān shàng fēi.",
+    "en": "The little bird is flying in the sky.",
+    "vi": "Chim nhỏ bay trên trời."
+   }
+  ]
+ },
+ {
+  "id": "b1_p120",
+  "hanviet": "đảo",
+  "meaning_vi": "đảo; hòn đảo",
+  "meaning_zh": "岛；海洋或湖里被水围住的陆地",
+  "etymology_en": "A bird (鸟) perches on top of a mountain (山). Far out at sea, the only land that breaks the surface is a rocky peak, and the only creatures living there are sea-birds nesting on the cliffs. A mountain in the sea with a bird on it is an island.",
+  "etymology_vi": "Một con chim (鸟) đậu trên đỉnh núi (山). Ngoài biển xa, mảnh đất duy nhất nhô lên khỏi mặt nước là một mỏm núi đá, và sinh vật duy nhất sống đó là chim biển làm tổ trên vách. Núi giữa biển có chim đậu, đó là hòn đảo.",
+  "etymology_zh": "上面是鸟，下面是山。大海中露出水面的只有山峰，山峰上住着海鸟。有鸟停着的海中山，就是岛。",
+  "components": [
+   {
+    "char": "鸟",
+    "en": "bird",
+    "vi": "chim / điểu",
+    "zh": "鸟"
+   },
+   {
+    "char": "山",
+    "en": "mountain",
+    "vi": "núi / sơn",
+    "zh": "山"
+   }
+  ],
+  "mnemonic_vi": "Chim 鸟 đậu trên núi 山 giữa biển, nơi ấy là ĐẢO 岛.",
+  "mnemonic_en": "A bird 鸟 resting on a mountain 山 in the sea: an ISLAND 岛.",
+  "mnemonic_zh": "鸟停在海中的山上，那就是岛。",
+  "category": "nature",
+  "compounds": [
+   {
+    "zh": "岛国",
+    "py": "dǎo guó",
+    "en": "island state",
+    "vi": "đảo quốc; quốc đảo",
+    "hanviet": "đảo quốc"
+   },
+   {
+    "zh": "岛屿",
+    "py": "dǎo yǔ",
+    "en": "islands",
+    "vi": "các đảo; đảo lớn nhỏ",
+    "hanviet": ""
+   },
+   {
+    "zh": "半岛",
+    "py": "bàn dǎo",
+    "en": "peninsula",
+    "vi": "bán đảo",
+    "hanviet": "bán đảo"
+   },
+   {
+    "zh": "群岛",
+    "py": "qún dǎo",
+    "en": "archipelago",
+    "vi": "quần đảo",
+    "hanviet": "quần đảo"
+   },
+   {
+    "zh": "**Example:** 新加坡是一个岛国。",
+    "py": "Xīn jiā pō shì yī gè dǎo guó.",
+    "en": "Singapore is an island state.",
+    "vi": "Singapore là một đảo quốc.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "新加坡是一个岛国。",
+   "py": "Xīn jiā pō shì yī gè dǎo guó.",
+   "en": "Singapore is an island state.",
+   "vi": "Singapore là một đảo quốc."
+  },
+  "extra_examples": [
+   {
+    "zh": "我们坐船去那个小岛。",
+    "py": "Wǒ men zuò chuán qù nà gè xiǎo dǎo.",
+    "en": "We take a boat to that small island.",
+    "vi": "Chúng tôi đi tàu ra hòn đảo nhỏ đó."
+   },
+   {
+    "zh": "日本是一个岛国。",
+    "py": "Rì běn shì yī gè dǎo guó.",
+    "en": "Japan is an island country.",
+    "vi": "Nhật Bản là một đảo quốc."
+   }
+  ]
+ },
+ {
+  "id": "b1_p121",
+  "hanviet": "ô",
+  "meaning_vi": "quạ; màu đen",
+  "meaning_zh": "乌鸦；黑色",
+  "etymology_en": "Compare 乌 with 鸟 (bird): it is the same bird, minus the dot for the eye. A crow is black all over, so against its black feathers you simply cannot see its black eye. Drop the eye and you have the crow, and by extension the colour black.",
+  "etymology_vi": "So 乌 với 鸟 (chim): vẫn là con chim ấy, chỉ thiếu chấm mắt. Con quạ đen tuyền, nên trên bộ lông đen ta không thể nhìn thấy con mắt đen của nó. Bỏ mắt đi là thành con quạ, và từ đó cũng có nghĩa là màu đen.",
+  "etymology_zh": "把“鸟”的那一点眼睛去掉，就是“乌”。乌鸦全身黑，黑羽毛上看不见黑眼睛，所以没有眼睛的鸟就是乌鸦，也表示黑色。",
+  "components": [
+   {
+    "char": "鸟",
+    "en": "bird (with the eye-dot removed)",
+    "vi": "chim (đã bỏ chấm mắt) / điểu",
+    "zh": "鸟（去掉眼睛那一点）"
+   }
+  ],
+  "mnemonic_vi": "Con chim 鸟 đen đến mức không thấy mắt, đó là QUẠ 乌, màu Ô đen.",
+  "mnemonic_en": "A bird 鸟 so black you cannot see its eye is a CROW 乌.",
+  "mnemonic_zh": "鸟黑得看不见眼睛，就是乌鸦的乌。",
+  "category": "animals",
+  "compounds": [
+   {
+    "zh": "乌龟",
+    "py": "wū guī",
+    "en": "tortoise",
+    "vi": "con rùa",
+    "hanviet": ""
+   },
+   {
+    "zh": "乌黑",
+    "py": "wū hēi",
+    "en": "jet black",
+    "vi": "đen nhánh; đen tuyền",
+    "hanviet": ""
+   },
+   {
+    "zh": "乌鸦",
+    "py": "wū yā",
+    "en": "crow",
+    "vi": "con quạ",
+    "hanviet": ""
+   },
+   {
+    "zh": "乌有",
+    "py": "wū yǒu",
+    "en": "naught",
+    "vi": "hư vô; không có gì",
+    "hanviet": "ô hữu"
+   },
+   {
+    "zh": "乌云",
+    "py": "wū yún",
+    "en": "dark clouds",
+    "vi": "mây đen",
+    "hanviet": "ô vân"
+   },
+   {
+    "zh": "乌贼",
+    "py": "wū zéi",
+    "en": "cuttlefish",
+    "vi": "con mực",
+    "hanviet": ""
+   },
+   {
+    "zh": "乌干达",
+    "py": "wū gān dá",
+    "en": "Uganda (Africa)",
+    "vi": "Uganda (châu Phi)",
+    "hanviet": ""
+   },
+   {
+    "zh": "乌拉圭",
+    "py": "wū lā guī",
+    "en": "Uruguay (Latin America)",
+    "vi": "Uruguay (Nam Mỹ)",
+    "hanviet": ""
+   },
+   {
+    "zh": "乌托邦",
+    "py": "wū tuō bāng",
+    "en": "Utopia",
+    "vi": "xứ Utopia; thế giới lý tưởng",
+    "hanviet": ""
+   },
+   {
+    "zh": "乌合之众",
+    "py": "wū hé zhī zhòng",
+    "en": "disorderly band",
+    "vi": "đám ô hợp; đám đông hỗn tạp",
+    "hanviet": "ô hợp chi chúng"
+   },
+   {
+    "zh": "乌烟瘴气",
+    "py": "wū yān zhàng qì",
+    "en": "foul atmosphere",
+    "vi": "khói đen khí độc; không khí ô uế, hỗn loạn",
+    "hanviet": ""
+   },
+   {
+    "zh": "**Example:** 乌龟是两栖动物。",
+    "py": "Wū guī shì liǎng qī dòng wù.",
+    "en": "The tortoise is an amphibian.",
+    "vi": "Rùa là động vật lưỡng cư.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "乌龟是两栖动物。",
+   "py": "Wū guī shì liǎng qī dòng wù.",
+   "en": "The tortoise is an amphibian.",
+   "vi": "Rùa là động vật lưỡng cư."
+  },
+  "extra_examples": [
+   {
+    "zh": "天上有很多乌云。",
+    "py": "Tiān shàng yǒu hěn duō wū yún.",
+    "en": "There are many dark clouds in the sky.",
+    "vi": "Trên trời có nhiều mây đen."
+   },
+   {
+    "zh": "她的头发乌黑乌黑的。",
+    "py": "Tā de tóu fa wū hēi wū hēi de.",
+    "en": "Her hair is jet black.",
+    "vi": "Tóc cô ấy đen nhánh."
+   }
+  ]
+ },
+ {
+  "id": "b1_p122",
+  "hanviet": "phi",
+  "meaning_vi": "bay",
+  "meaning_zh": "飞；在空中活动",
+  "etymology_en": "The traditional 飛 captures a crane in flight: a long neck curved back, wings beating on both sides, legs trailing behind. The simplified 飞 keeps only one swept wing and two feather strokes, three quick lines that still look like something lifting off.",
+  "etymology_vi": "Chữ phồn thể 飛 vẽ con hạc đang bay: cổ dài uốn ngược về sau, hai cánh vỗ hai bên, chân duỗi thẳng phía sau. Chữ giản thể 飞 chỉ giữ một cánh lượn và hai nét lông, ba nét nhanh gọn nhưng vẫn gợi cảm giác đang cất lên.",
+  "etymology_zh": "繁体“飛”像一只飞翔的鹤：长脖子向后弯，两边翅膀扇动，脚伸在后面。简体“飞”只留下一只翅膀和两根羽毛，三笔就飞起来了。",
+  "components": [
+   {
+    "char": "乙",
+    "en": "swept-back wing (hooked stroke)",
+    "vi": "cánh lượn (nét móc)",
+    "zh": "翅膀（弯钩）"
+   },
+   {
+    "char": "丶",
+    "en": "two feather strokes",
+    "vi": "hai nét lông vũ",
+    "zh": "两根羽毛"
+   }
+  ],
+  "mnemonic_vi": "Một cánh cong 乙 với hai nét lông vỗ lên trời: BAY 飞, PHI.",
+  "mnemonic_en": "One curved wing 乙 with two feathers beating upward: to FLY 飞.",
+  "mnemonic_zh": "一只弯弯的翅膀乙带着两根羽毛往上飞，就是飞。",
+  "category": "actions",
+  "compounds": [
+   {
+    "zh": "飞机师",
+    "py": "fēi jī shī",
+    "en": "pilot",
+    "vi": "phi công",
+    "hanviet": ""
+   },
+   {
+    "zh": "飞禽走兽",
+    "py": "fēi qín zǒu shòu",
+    "en": "birds and beasts",
+    "vi": "chim bay thú chạy; muông thú",
+    "hanviet": "phi cầm tẩu thú"
+   },
+   {
+    "zh": "**Example:** 他要做个飞机师",
+    "py": "Tā yào zuò gè fēi jī shī.",
+    "en": "He wants to be a pilot.",
+    "vi": "Anh ấy muốn làm phi công.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "他要做个飞机师",
+   "py": "Tā yào zuò gè fēi jī shī.",
+   "en": "He wants to be a pilot.",
+   "vi": "Anh ấy muốn làm phi công."
+  },
+  "extra_examples": [
+   {
+    "zh": "飞机飞得很高。",
+    "py": "Fēi jī fēi de hěn gāo.",
+    "en": "The plane flies very high.",
+    "vi": "Máy bay bay rất cao."
+   },
+   {
+    "zh": "我明天坐飞机去北京。",
+    "py": "Wǒ míng tiān zuò fēi jī qù Běi jīng.",
+    "en": "I am flying to Beijing tomorrow.",
+    "vi": "Mai tôi đi máy bay đến Bắc Kinh."
+   }
+  ]
+ },
+ {
+  "id": "b1_p123",
+  "hanviet": "vũ",
+  "meaning_vi": "lông vũ; lông chim; cánh",
+  "meaning_zh": "羽毛；翅膀",
+  "etymology_en": "Two identical halves stand side by side, each a wing with two short lines for the barbs of its feathers. A pair of wings spread open is the plumage of a bird. The drawing has stayed almost the same since the earliest inscriptions.",
+  "etymology_vi": "Hai nửa giống nhau đứng cạnh nhau, mỗi nửa là một chiếc cánh với hai nét ngắn là sợi lông. Đôi cánh xòe ra chính là bộ lông vũ của chim. Hình chữ gần như không đổi từ những bản khắc cổ nhất đến nay.",
+  "etymology_zh": "两个一样的部分并排，每个都是一只翅膀，里面两短笔是羽毛。一对展开的翅膀就是“羽”。这个字从古到今几乎没变。",
+  "components": [
+   {
+    "char": "习",
+    "en": "one wing with feather strokes (doubled)",
+    "vi": "một cánh có nét lông (lặp đôi)",
+    "zh": "一只翅膀（成双）"
+   }
+  ],
+  "mnemonic_vi": "Hai chiếc cánh 习习 xòe ra, lông VŨ 羽 rung rinh.",
+  "mnemonic_en": "Two wings side by side, feathers showing: FEATHERS 羽.",
+  "mnemonic_zh": "两只翅膀并排张开，就是羽。",
+  "category": "animals",
+  "compounds": [
+   {
+    "zh": "羽毛",
+    "py": "yǔ máo",
+    "en": "feather",
+    "vi": "lông vũ; lông chim",
+    "hanviet": ""
+   },
+   {
+    "zh": "羽毛球",
+    "py": "yǔ máo qiú",
+    "en": "badminton",
+    "vi": "cầu lông",
+    "hanviet": ""
+   },
+   {
+    "zh": "羽毛球拍",
+    "py": "yǔ máo qiú pāi",
+    "en": "badminton racket",
+    "vi": "vợt cầu lông",
+    "hanviet": ""
+   },
+   {
+    "zh": "羽毛未丰",
+    "py": "yǔ máo wèi fēng",
+    "en": "still young and immature",
+    "vi": "lông cánh chưa đủ; còn non nớt",
+    "hanviet": ""
+   },
+   {
+    "zh": "**Example:** 我喜欢打羽毛球。",
+    "py": "Wǒ xǐ huan dǎ yǔ máo qiú.",
+    "en": "I like to play badminton.",
+    "vi": "Tôi thích chơi cầu lông.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "我喜欢打羽毛球。",
+   "py": "Wǒ xǐ huan dǎ yǔ máo qiú.",
+   "en": "I like to play badminton.",
+   "vi": "Tôi thích chơi cầu lông."
+  },
+  "extra_examples": [
+   {
+    "zh": "这只鸟的羽毛很漂亮。",
+    "py": "Zhè zhī niǎo de yǔ máo hěn piào liang.",
+    "en": "This bird's feathers are very pretty.",
+    "vi": "Lông của con chim này rất đẹp."
+   },
+   {
+    "zh": "我们下午去打羽毛球吧。",
+    "py": "Wǒ men xià wǔ qù dǎ yǔ máo qiú ba.",
+    "en": "Let's go play badminton this afternoon.",
+    "vi": "Chiều nay chúng ta đi chơi cầu lông nhé."
+   }
+  ]
+ },
+ {
+  "id": "b1_p124",
+  "hanviet": "tập",
+  "meaning_vi": "luyện tập; học tập; thói quen",
+  "meaning_zh": "练习；学习；习惯",
+  "etymology_en": "In the traditional 習, a pair of wings (羽) beats above 白, a contracted form of 自, 'self'. Picture a fledgling flapping again and again on its own until it can finally fly: that repetition is practice. The simplified 习 keeps a single wing, still flapping.",
+  "etymology_vi": "Trong chữ phồn thể 習, đôi cánh (羽) vỗ phía trên chữ 白, dạng rút gọn của 自, 'tự mình'. Hãy tưởng tượng chú chim non tự vỗ cánh hết lần này đến lần khác cho đến khi bay được: sự lặp lại ấy là luyện tập. Chữ giản thể 习 chỉ giữ một cánh, vẫn đang vỗ.",
+  "etymology_zh": "繁体“習”上面是羽（翅膀），下面的“白”是“自”的省写。小鸟自己一遍一遍地拍翅膀，直到会飞，这就是练习。简体“习”只留一只翅膀。",
+  "components": [
+   {
+    "char": "羽",
+    "en": "wings",
+    "vi": "đôi cánh / vũ",
+    "zh": "翅膀"
+   },
+   {
+    "char": "白",
+    "en": "self (contracted 自)",
+    "vi": "tự mình (rút từ 自)",
+    "zh": "自己（自的省写）"
+   }
+  ],
+  "mnemonic_vi": "Chim non tự 白 vỗ cánh 羽 mãi cho đến khi bay được: TẬP 习.",
+  "mnemonic_en": "A young bird flaps its wing 羽 by itself 白 until it flies: PRACTISE 习.",
+  "mnemonic_zh": "小鸟自己白拍着翅膀羽，练到会飞，就是习。",
+  "category": "actions",
+  "compounds": [
+   {
+    "zh": "习惯",
+    "py": "xí guàn",
+    "en": "habit",
+    "vi": "thói quen; tập quán",
+    "hanviet": "tập quán"
+   },
+   {
+    "zh": "习气",
+    "py": "xí qì",
+    "en": "bad habit",
+    "vi": "tật xấu; thói hư",
+    "hanviet": "tập khí"
+   },
+   {
+    "zh": "习俗",
+    "py": "xí sú",
+    "en": "custom; tradition",
+    "vi": "tập tục; phong tục",
+    "hanviet": "tập tục"
+   },
+   {
+    "zh": "习题",
+    "py": "xí tí",
+    "en": "exercise (of school work)",
+    "vi": "bài tập",
+    "hanviet": ""
+   },
+   {
+    "zh": "习性",
+    "py": "xí xìng",
+    "en": "habits and characteristics",
+    "vi": "tập tính; bản tính",
+    "hanviet": "tập tính"
+   },
+   {
+    "zh": "习用",
+    "py": "xí yòng",
+    "en": "use habitually",
+    "vi": "quen dùng; thường dùng",
+    "hanviet": ""
+   },
+   {
+    "zh": "习语",
+    "py": "xí yǔ",
+    "en": "idiom",
+    "vi": "thành ngữ; quán ngữ",
+    "hanviet": ""
+   },
+   {
+    "zh": "习作",
+    "py": "xí zuò",
+    "en": "exercises in composition, drawing, etc.",
+    "vi": "bài tập (viết, vẽ); tác phẩm luyện tập",
+    "hanviet": ""
+   },
+   {
+    "zh": "习以为常",
+    "py": "xí yǐ wéi cháng",
+    "en": "be used (or accustomed) to",
+    "vi": "quen thành lệ; coi là bình thường",
+    "hanviet": ""
+   },
+   {
+    "zh": "习惯成自然",
+    "py": "xí guàn chéng zì rán",
+    "en": "habit becomes second nature",
+    "vi": "thói quen thành tự nhiên",
+    "hanviet": ""
+   },
+   {
+    "zh": "练习",
+    "py": "liàn xí",
+    "en": "practise; exercise",
+    "vi": "luyện tập; bài luyện",
+    "hanviet": "luyện tập"
+   },
+   {
+    "zh": "学习",
+    "py": "xué xí",
+    "en": "learning",
+    "vi": "học tập; học",
+    "hanviet": "học tập"
+   },
+   {
+    "zh": "**Example:** 我们应该向伟人学习。",
+    "py": "Wǒ men yīng gāi xiàng wěi rén xué xí.",
+    "en": "We should learn from great men.",
+    "vi": "Chúng ta nên học tập các bậc vĩ nhân.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "我们应该向伟人学习。",
+   "py": "Wǒ men yīng gāi xiàng wěi rén xué xí.",
+   "en": "We should learn from great men.",
+   "vi": "Chúng ta nên học tập các bậc vĩ nhân."
+  },
+  "extra_examples": [
+   {
+    "zh": "我每天学习汉语。",
+    "py": "Wǒ měi tiān xué xí Hàn yǔ.",
+    "en": "I study Chinese every day.",
+    "vi": "Mỗi ngày tôi học tiếng Trung."
+   },
+   {
+    "zh": "早起是一个好习惯。",
+    "py": "Zǎo qǐ shì yī gè hǎo xí guàn.",
+    "en": "Getting up early is a good habit.",
+    "vi": "Dậy sớm là một thói quen tốt."
+   }
+  ]
+ },
+ {
+  "id": "b1_p125",
+  "hanviet": "phiến",
+  "meaning_vi": "cái quạt; cánh (cửa); quạt (động từ)",
+  "meaning_zh": "扇子；门扇；扇动",
+  "etymology_en": "The top, 户, is one leaf of a door, hinged at the side so it swings. Below it is 羽, a wing or feathers. A door-leaf and a wing behave the same way: fixed at one edge, they swing out and spread open. Put them together and you have a fan, which in old China was often made of feathers.",
+  "etymology_vi": "Phần trên, 户, là một cánh cửa gắn bản lề ở một bên để xoay. Bên dưới là 羽, cánh hay lông vũ. Cánh cửa và cánh chim giống nhau: gắn ở một mép, rồi mở ra, xòe rộng. Ghép lại thành cái quạt, mà xưa ở Trung Hoa quạt thường làm bằng lông chim.",
+  "etymology_zh": "上面的“户”是一扇门，固定在一边可以开合；下面的“羽”是翅膀。门扇和翅膀一样，一头固定，可以摆动、张开，合起来就是扇子。古代的扇子常用羽毛做。",
+  "components": [
+   {
+    "char": "户",
+    "en": "door leaf",
+    "vi": "cánh cửa / hộ",
+    "zh": "门扇"
+   },
+   {
+    "char": "羽",
+    "en": "wing, feathers",
+    "vi": "cánh, lông vũ / vũ",
+    "zh": "翅膀、羽毛"
+   }
+  ],
+  "mnemonic_vi": "Cánh cửa 户 có gắn lông vũ 羽, phe phẩy qua lại là cái QUẠT 扇.",
+  "mnemonic_en": "A door leaf 户 fitted with feathers 羽 swings back and forth: a FAN 扇.",
+  "mnemonic_zh": "门扇户上装着羽毛羽，摇来摇去就是扇子。",
+  "category": "objects",
+  "compounds": [
+   {
+    "zh": "扇动",
+    "py": "shān dòng",
+    "en": "fan; flap",
+    "vi": "vỗ (cánh); quạt; xúi giục",
+    "hanviet": ""
+   },
+   {
+    "zh": "扇惑",
+    "py": "shān huò",
+    "en": "incite; agitate",
+    "vi": "xúi giục; kích động",
+    "hanviet": ""
+   },
+   {
+    "zh": "扇形",
+    "py": "shàn xíng",
+    "en": "fan-shaped",
+    "vi": "hình quạt",
+    "hanviet": ""
+   },
+   {
+    "zh": "扇子",
+    "py": "shàn zi",
+    "en": "fan",
+    "vi": "cái quạt (quạt tay)",
+    "hanviet": ""
+   },
+   {
+    "zh": "一扇门",
+    "py": "yī shàn mén",
+    "en": "a door",
+    "vi": "một cánh cửa",
+    "hanviet": ""
+   },
+   {
+    "zh": "**Example:** 这扇子真美丽。",
+    "py": "Zhè shàn zi zhēn měi lì.",
+    "en": "This is a beautiful fan.",
+    "vi": "Cái quạt này thật đẹp.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "这扇子真美丽。",
+   "py": "Zhè shàn zi zhēn měi lì.",
+   "en": "This is a beautiful fan.",
+   "vi": "Cái quạt này thật đẹp."
+  },
+  "extra_examples": [
+   {
+    "zh": "天气很热，我买了一把扇子。",
+    "py": "Tiān qì hěn rè, wǒ mǎi le yī bǎ shàn zi.",
+    "en": "It is very hot, so I bought a fan.",
+    "vi": "Trời nóng quá, tôi mua một cái quạt."
+   },
+   {
+    "zh": "请把这扇门关上。",
+    "py": "Qǐng bǎ zhè shàn mén guān shàng.",
+    "en": "Please close this door.",
+    "vi": "Làm ơn đóng cánh cửa này lại."
+   }
+  ]
+ },
+ {
+  "id": "b1_p126",
+  "hanviet": "ngư",
+  "meaning_vi": "cá",
+  "meaning_zh": "鱼；生活在水里的动物",
+  "etymology_en": "Read 鱼 from top to bottom as a fish seen from the side: the head at the top, the scaly body (田-shape) in the middle, and the tail at the bottom. In the traditional 魚 the tail is four dots, the same strokes used for fire (灬), which old commentators joked was the cooking fire already lit for the catch. Simplified 鱼 flattens the tail into one line.",
+  "etymology_vi": "Đọc chữ 鱼 từ trên xuống như con cá nhìn nghiêng: đầu ở trên, thân có vảy (hình 田) ở giữa, đuôi ở dưới. Trong chữ phồn thể 魚, đuôi là bốn chấm, giống nét lửa (灬), nên người xưa đùa rằng lửa nướng cá đã nhóm sẵn. Chữ giản thể 鱼 ép đuôi thành một nét ngang.",
+  "etymology_zh": "“鱼”从上到下就是一条侧着的鱼：上面是头，中间像田的是带鳞的身体，下面是尾巴。繁体“魚”的尾巴是四点，和火（灬）一样，古人说那是烤鱼的火。简体“鱼”把尾巴写成一横。",
+  "components": [
+   {
+    "char": "田",
+    "en": "scaly body of the fish",
+    "vi": "thân cá có vảy",
+    "zh": "带鳞的鱼身"
+   },
+   {
+    "char": "灬",
+    "en": "tail (four dots, also 'fire')",
+    "vi": "đuôi cá (bốn chấm, cũng là lửa)",
+    "zh": "尾巴（四点，也是火）"
+   }
+  ],
+  "mnemonic_vi": "Đầu nhọn, thân vảy 田, đuôi vẫy phía dưới: con CÁ 鱼, NGƯ.",
+  "mnemonic_en": "Head on top, scaly body 田, tail below: a FISH 鱼.",
+  "mnemonic_zh": "上面鱼头，中间鱼身田，下面鱼尾，就是鱼。",
+  "category": "animals",
+  "compounds": [
+   {
+    "zh": "鱼翅",
+    "py": "yú chì",
+    "en": "shark's fin (a delicacy)",
+    "vi": "vi cá mập",
+    "hanviet": ""
+   },
+   {
+    "zh": "鱼饵",
+    "py": "yú ěr",
+    "en": "fish bait",
+    "vi": "mồi câu cá",
+    "hanviet": ""
+   },
+   {
+    "zh": "鱼钩",
+    "py": "yú gōu",
+    "en": "fish hook",
+    "vi": "lưỡi câu",
+    "hanviet": ""
+   },
+   {
+    "zh": "鱼雷",
+    "py": "yú léi",
+    "en": "torpedo",
+    "vi": "ngư lôi",
+    "hanviet": "ngư lôi"
+   },
+   {
+    "zh": "鱼鳞",
+    "py": "yú lín",
+    "en": "fish scales",
+    "vi": "vảy cá",
+    "hanviet": ""
+   },
+   {
+    "zh": "鱼群",
+    "py": "yú qún",
+    "en": "shoal of fish",
+    "vi": "đàn cá",
+    "hanviet": ""
+   },
+   {
+    "zh": "鱼网",
+    "py": "yú wǎng",
+    "en": "fishing net",
+    "vi": "lưới đánh cá",
+    "hanviet": ""
+   },
+   {
+    "zh": "鱼肝油",
+    "py": "yú gān yóu",
+    "en": "cod-liver oil",
+    "vi": "dầu gan cá",
+    "hanviet": ""
+   },
+   {
+    "zh": "鱼米之乡",
+    "py": "yú mǐ zhī xiāng",
+    "en": "district where fish and rice are abundant",
+    "vi": "vùng đất giàu cá gạo; miền trù phú",
+    "hanviet": ""
+   },
+   {
+    "zh": "**Example:** 鱼翅是珍贵的食品。",
+    "py": "Yú chì shì zhēn guì de shí pǐn.",
+    "en": "Shark's fin is an expensive delicacy.",
+    "vi": "Vi cá mập là món ăn quý.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "鱼翅是珍贵的食品。",
+   "py": "Yú chì shì zhēn guì de shí pǐn.",
+   "en": "Shark's fin is an expensive delicacy.",
+   "vi": "Vi cá mập là món ăn quý."
+  },
+  "extra_examples": [
+   {
+    "zh": "我晚饭想吃鱼。",
+    "py": "Wǒ wǎn fàn xiǎng chī yú.",
+    "en": "I want to eat fish for dinner.",
+    "vi": "Bữa tối tôi muốn ăn cá."
+   },
+   {
+    "zh": "河里有很多鱼群。",
+    "py": "Hé lǐ yǒu hěn duō yú qún.",
+    "en": "There are many shoals of fish in the river.",
+    "vi": "Trong sông có nhiều đàn cá."
+   }
+  ]
+ },
+ {
+  "id": "b1_p127",
+  "hanviet": "ngư",
+  "meaning_vi": "đánh cá; nghề cá",
+  "meaning_zh": "捕鱼；打鱼",
+  "etymology_en": "Water (氵) on the left, fish (鱼) on the right: the two things you cannot fish without. The oldest form showed a whole school of fish swimming in the water; later writers kept just one, perhaps because the fisherman had already hauled the others in.",
+  "etymology_vi": "Nước (氵) bên trái, cá (鱼) bên phải: hai thứ không có thì không thể đánh cá. Dạng cổ nhất vẽ cả một đàn cá bơi trong nước; về sau chỉ còn một con, có lẽ vì người đánh cá đã kéo hết số còn lại lên bờ.",
+  "etymology_zh": "左边是水（氵），右边是鱼，有水有鱼才能捕鱼。古字里水中有好几条鱼，后来只剩一条，也许是其他的都被捕走了。",
+  "components": [
+   {
+    "char": "氵",
+    "en": "water radical",
+    "vi": "bộ nước",
+    "zh": "三点水"
+   },
+   {
+    "char": "鱼",
+    "en": "fish",
+    "vi": "cá / ngư",
+    "zh": "鱼"
+   }
+  ],
+  "mnemonic_vi": "Xuống nước 氵 bắt cá 鱼 là ĐÁNH CÁ 渔, nghề ngư dân.",
+  "mnemonic_en": "Go into the water 氵 after the fish 鱼: that is FISHING 渔.",
+  "mnemonic_zh": "到水氵里去捕鱼，就是渔。",
+  "category": "actions",
+  "compounds": [
+   {
+    "zh": "渔村",
+    "py": "yú cūn",
+    "en": "fishing village",
+    "vi": "làng chài; làng đánh cá",
+    "hanviet": ""
+   },
+   {
+    "zh": "渔夫",
+    "py": "yú fū",
+    "en": "fisherman",
+    "vi": "người đánh cá; ngư phủ",
+    "hanviet": "ngư phủ"
+   },
+   {
+    "zh": "渔港",
+    "py": "yú gǎng",
+    "en": "fishing port",
+    "vi": "cảng cá",
+    "hanviet": ""
+   },
+   {
+    "zh": "渔歌",
+    "py": "yú gē",
+    "en": "fisherman's song",
+    "vi": "bài ca của ngư dân",
+    "hanviet": ""
+   },
+   {
+    "zh": "渔利",
+    "py": "yú lì",
+    "en": "reap unfair gains",
+    "vi": "trục lợi; kiếm lợi bất chính",
+    "hanviet": ""
+   },
+   {
+    "zh": "渔民",
+    "py": "yú mín",
+    "en": "fisherman",
+    "vi": "ngư dân",
+    "hanviet": "ngư dân"
+   },
+   {
+    "zh": "渔业",
+    "py": "yú yè",
+    "en": "fishery",
+    "vi": "ngư nghiệp; nghề cá",
+    "hanviet": "ngư nghiệp"
+   },
+   {
+    "zh": "渔舟",
+    "py": "yú zhōu",
+    "en": "fishing boat",
+    "vi": "thuyền đánh cá",
+    "hanviet": ""
+   },
+   {
+    "zh": "**Example:** 他是一个勤劳的渔夫。",
+    "py": "Tā shì yī gè qín láo de yú fū.",
+    "en": "He is a hardworking fisherman.",
+    "vi": "Ông ấy là một người đánh cá chăm chỉ.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "他是一个勤劳的渔夫。",
+   "py": "Tā shì yī gè qín láo de yú fū.",
+   "en": "He is a hardworking fisherman.",
+   "vi": "Ông ấy là một người đánh cá chăm chỉ."
+  },
+  "extra_examples": [
+   {
+    "zh": "渔民早上很早出海。",
+    "py": "Yú mín zǎo shang hěn zǎo chū hǎi.",
+    "en": "The fishermen go out to sea very early in the morning.",
+    "vi": "Ngư dân ra khơi rất sớm vào buổi sáng."
+   },
+   {
+    "zh": "这是一个小渔村。",
+    "py": "Zhè shì yī gè xiǎo yú cūn.",
+    "en": "This is a small fishing village.",
+    "vi": "Đây là một làng chài nhỏ."
+   }
+  ]
+ },
+ {
+  "id": "b1_p128",
+  "hanviet": "lỗ",
+  "meaning_vi": "thô lỗ; ngu đần; chậm hiểu",
+  "meaning_zh": "愚笨；粗鲁",
+  "etymology_en": "A fish (鱼) sits on top of 曰, 'to say', which was originally 自, a nose. A fish has no voice and, as far as anyone can tell, no sense of smell either: it blunders about dumb and nose-blind. Such a creature is the picture of dullness, so 鲁 means stupid, clumsy or crude.",
+  "etymology_vi": "Con cá (鱼) nằm trên chữ 曰, 'nói', mà gốc là 自, cái mũi. Cá thì không có tiếng nói, cũng chẳng ai thấy nó biết ngửi: nó quơ quào vừa câm vừa mù mũi. Một sinh vật như thế là hình ảnh của sự đần độn, nên 鲁 nghĩa là ngu, vụng về, thô lỗ.",
+  "etymology_zh": "上面是鱼，下面的“曰”原来是“自”（鼻子）。鱼不会说话，好像也闻不到气味，又笨又钝，所以“鲁”表示愚笨、粗鲁。",
+  "components": [
+   {
+    "char": "鱼",
+    "en": "fish",
+    "vi": "cá / ngư",
+    "zh": "鱼"
+   },
+   {
+    "char": "曰",
+    "en": "to say (originally 自, nose)",
+    "vi": "nói (gốc là 自, cái mũi)",
+    "zh": "说（原是自，鼻子）"
+   }
+  ],
+  "mnemonic_vi": "Con cá 鱼 có miệng 曰 mà không nói được, ngơ ngơ ngốc ngốc: LỖ 鲁.",
+  "mnemonic_en": "A fish 鱼 with a mouth 曰 that cannot speak: dumb and CRUDE 鲁.",
+  "mnemonic_zh": "鱼有嘴曰却不会说话，傻傻的，就是鲁。",
+  "category": "abstract",
+  "compounds": [
+   {
+    "zh": "鲁钝",
+    "py": "lǔ dùn",
+    "en": "stupid",
+    "vi": "ngu đần; chậm hiểu",
+    "hanviet": "lỗ độn"
+   },
+   {
+    "zh": "鲁莽",
+    "py": "lǔ mǎng",
+    "en": "reckless; careless",
+    "vi": "lỗ mãng; liều lĩnh, bất cẩn",
+    "hanviet": "lỗ mãng"
+   },
+   {
+    "zh": "**Example:** 他做事很鲁莽。",
+    "py": "Tā zuò shì hěn lǔ mǎng.",
+    "en": "He does his work carelessly.",
+    "vi": "Anh ấy làm việc rất lỗ mãng.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "他做事很鲁莽。",
+   "py": "Tā zuò shì hěn lǔ mǎng.",
+   "en": "He does his work carelessly.",
+   "vi": "Anh ấy làm việc rất lỗ mãng."
+  },
+  "extra_examples": [
+   {
+    "zh": "开车不能太鲁莽。",
+    "py": "Kāi chē bù néng tài lǔ mǎng.",
+    "en": "You must not drive too recklessly.",
+    "vi": "Lái xe không được quá liều lĩnh."
+   },
+   {
+    "zh": "他说话有点鲁莽。",
+    "py": "Tā shuō huà yǒu diǎn lǔ mǎng.",
+    "en": "He speaks a bit rashly.",
+    "vi": "Anh ấy nói chuyện hơi lỗ mãng."
+   }
+  ]
+ },
+ {
+  "id": "b1_p129",
+  "hanviet": "dương",
+  "meaning_vi": "con dê; con cừu",
+  "meaning_zh": "羊；绵羊或山羊",
+  "etymology_en": "This is a sheep's face seen head-on: the two strokes at the top are its curling horns, the horizontal lines are its ears and brow, and the vertical stroke runs down the nose. The sheep stands for gentleness in Chinese culture. When it joins other characters it often loses its 'tail' and becomes ⺶.",
+  "etymology_vi": "Đây là mặt con dê nhìn thẳng: hai nét trên là đôi sừng cong, các nét ngang là tai và trán, nét sổ chạy dọc sống mũi. Trong văn hóa Trung Hoa, dê cừu là biểu tượng của sự hiền hòa. Khi ghép vào chữ khác, nó thường mất 'đuôi' và viết thành ⺶.",
+  "etymology_zh": "“羊”是正面看的羊头：上面两笔是弯弯的角，几横是耳朵和额头，中间一竖是鼻子。羊是温顺的象征。做偏旁时常常去掉尾巴写成“⺶”。",
+  "components": [
+   {
+    "char": "丷",
+    "en": "pair of horns",
+    "vi": "đôi sừng",
+    "zh": "一对羊角"
+   },
+   {
+    "char": "⺶",
+    "en": "sheep component form (no tail)",
+    "vi": "dạng bộ phận của chữ dê (bỏ đuôi)",
+    "zh": "羊字偏旁（无尾）"
+   }
+  ],
+  "mnemonic_vi": "Hai sừng 丷 cong trên mặt, mũi thẳng xuống: con DÊ 羊, DƯƠNG.",
+  "mnemonic_en": "Two horns 丷 over a long face and nose: a SHEEP 羊.",
+  "mnemonic_zh": "两只羊角丷，长长的脸和鼻子，就是羊。",
+  "category": "animals",
+  "compounds": [
+   {
+    "zh": "羊角",
+    "py": "yáng jiǎo",
+    "en": "ram's horn",
+    "vi": "sừng dê",
+    "hanviet": ""
+   },
+   {
+    "zh": "羊毛",
+    "py": "yáng máo",
+    "en": "sheep's wool",
+    "vi": "lông cừu; len",
+    "hanviet": ""
+   },
+   {
+    "zh": "羊排",
+    "py": "yáng pái",
+    "en": "mutton chop",
+    "vi": "sườn cừu",
+    "hanviet": ""
+   },
+   {
+    "zh": "羊皮",
+    "py": "yáng pí",
+    "en": "sheep skin",
+    "vi": "da dê; da cừu",
+    "hanviet": ""
+   },
+   {
+    "zh": "羊群",
+    "py": "yáng qún",
+    "en": "flock of sheep",
+    "vi": "đàn dê; đàn cừu",
+    "hanviet": ""
+   },
+   {
+    "zh": "羊肉",
+    "py": "yáng ròu",
+    "en": "mutton",
+    "vi": "thịt dê; thịt cừu",
+    "hanviet": ""
+   },
+   {
+    "zh": "羊毛衫",
+    "py": "yáng máo shān",
+    "en": "knitted sweater",
+    "vi": "áo len",
+    "hanviet": ""
+   },
+   {
+    "zh": "羊肠小道",
+    "py": "yáng cháng xiǎo dào",
+    "en": "winding path",
+    "vi": "đường mòn quanh co; đường nhỏ ngoằn ngoèo",
+    "hanviet": ""
+   },
+   {
+    "zh": "羊毛出在羊身上",
+    "py": "yáng máo chū zài yáng shēn shàng",
+    "en": "in the long run, you pay for whatever you are given",
+    "vi": "lông cừu mọc trên lưng cừu; của cho rồi cũng lấy lại từ mình",
+    "hanviet": ""
+   },
+   {
+    "zh": "羔羊",
+    "py": "gāo yáng",
+    "en": "lamb; kid",
+    "vi": "cừu non; dê con",
+    "hanviet": "cao dương"
+   },
+   {
+    "zh": "**Example:** 他不吃羊肉。",
+    "py": "Tā bù chī yáng ròu.",
+    "en": "He does not eat mutton.",
+    "vi": "Anh ấy không ăn thịt dê.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "他不吃羊肉。",
+   "py": "Tā bù chī yáng ròu.",
+   "en": "He does not eat mutton.",
+   "vi": "Anh ấy không ăn thịt dê."
+  },
+  "extra_examples": [
+   {
+    "zh": "山上有一群羊。",
+    "py": "Shān shàng yǒu yī qún yáng.",
+    "en": "There is a flock of sheep on the hill.",
+    "vi": "Trên núi có một đàn dê."
+   },
+   {
+    "zh": "妈妈给我买了一件羊毛衫。",
+    "py": "Mā ma gěi wǒ mǎi le yī jiàn yáng máo shān.",
+    "en": "Mom bought me a wool sweater.",
+    "vi": "Mẹ mua cho tôi một chiếc áo len."
+   }
+  ]
+ },
+ {
+  "id": "b1_p130",
+  "hanviet": "tiên, tiển",
+  "meaning_vi": "tươi; mới; ngon tươi",
+  "meaning_zh": "新鲜；味道好",
+  "etymology_en": "Fish (鱼) on the left, sheep (羊) on the right: the two favourite meats of ancient China. Most meat in those days was salted, dried or smoked to keep it, but fish and mutton were best eaten the day they were caught or slaughtered. The pair therefore came to mean fresh, and by extension bright and delicious.",
+  "etymology_vi": "Cá (鱼) bên trái, dê (羊) bên phải: hai loại thịt được ưa chuộng nhất ở Trung Hoa cổ. Ngày xưa thịt phần lớn phải muối, phơi hay hun khói để giữ, nhưng cá và thịt dê thì ngon nhất khi ăn ngay trong ngày. Vì thế cặp đôi này mang nghĩa tươi, rồi mở rộng thành tươi sáng, ngon lành.",
+  "etymology_zh": "左边是鱼，右边是羊，这是古人最爱吃的两种肉。别的肉常常要腌、晒、熏来保存，而鱼和羊肉要趁新鲜吃才好，所以鱼加羊就是“鲜”。",
+  "components": [
+   {
+    "char": "鱼",
+    "en": "fish",
+    "vi": "cá / ngư",
+    "zh": "鱼"
+   },
+   {
+    "char": "羊",
+    "en": "sheep",
+    "vi": "dê, cừu / dương",
+    "zh": "羊"
+   }
+  ],
+  "mnemonic_vi": "Cá 鱼 với thịt dê 羊 phải ăn thật TƯƠI 鲜 mới ngon.",
+  "mnemonic_en": "Fish 鱼 and mutton 羊 are only good when FRESH 鲜.",
+  "mnemonic_zh": "鱼和羊肉都要趁新鲜吃，鱼加羊就是鲜。",
+  "category": "abstract",
+  "compounds": [
+   {
+    "zh": "鲜果",
+    "py": "xiān guǒ",
+    "en": "fresh fruit",
+    "vi": "trái cây tươi",
+    "hanviet": ""
+   },
+   {
+    "zh": "鲜红",
+    "py": "xiān hóng",
+    "en": "bright red",
+    "vi": "đỏ tươi",
+    "hanviet": ""
+   },
+   {
+    "zh": "鲜花",
+    "py": "xiān huā",
+    "en": "fresh flower",
+    "vi": "hoa tươi",
+    "hanviet": ""
+   },
+   {
+    "zh": "鲜美",
+    "py": "xiān měi",
+    "en": "delicious; tasty",
+    "vi": "tươi ngon; thơm ngon",
+    "hanviet": ""
+   },
+   {
+    "zh": "鲜明",
+    "py": "xiān míng",
+    "en": "vividness",
+    "vi": "rõ nét; tươi sáng; rõ ràng",
+    "hanviet": ""
+   },
+   {
+    "zh": "鲜奶",
+    "py": "xiān nǎi",
+    "en": "fresh milk",
+    "vi": "sữa tươi",
+    "hanviet": ""
+   },
+   {
+    "zh": "鲜血",
+    "py": "xiān xuè",
+    "en": "blood",
+    "vi": "máu tươi",
+    "hanviet": ""
+   },
+   {
+    "zh": "鲜艳",
+    "py": "xiān yàn",
+    "en": "colourful; bright-coloured",
+    "vi": "tươi tắn; rực rỡ",
+    "hanviet": ""
+   },
+   {
+    "zh": "鲜艳夺目",
+    "py": "xiān yàn duó mù",
+    "en": "attractive to the eyes",
+    "vi": "rực rỡ bắt mắt",
+    "hanviet": ""
+   },
+   {
+    "zh": "新鲜",
+    "py": "xīn xiān",
+    "en": "fresh",
+    "vi": "tươi; mới mẻ",
+    "hanviet": "tân tiên"
+   },
+   {
+    "zh": "**Example:** 植物园里，花儿鲜艳夺目。",
+    "py": "Zhí wù yuán lǐ, huār xiān yàn duó mù.",
+    "en": "The flowers in the Botanic Gardens are very attractive.",
+    "vi": "Trong vườn thực vật, hoa rực rỡ bắt mắt.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "植物园里，花儿鲜艳夺目。",
+   "py": "Zhí wù yuán lǐ, huār xiān yàn duó mù.",
+   "en": "The flowers in the Botanic Gardens are very attractive.",
+   "vi": "Trong vườn thực vật, hoa rực rỡ bắt mắt."
+  },
+  "extra_examples": [
+   {
+    "zh": "这些水果很新鲜。",
+    "py": "Zhè xiē shuǐ guǒ hěn xīn xiān.",
+    "en": "These fruits are very fresh.",
+    "vi": "Mấy loại trái cây này rất tươi."
+   },
+   {
+    "zh": "他送给我一束鲜花。",
+    "py": "Tā sòng gěi wǒ yī shù xiān huā.",
+    "en": "He gave me a bouquet of fresh flowers.",
+    "vi": "Anh ấy tặng tôi một bó hoa tươi."
+   }
+  ]
+ },
+ {
+  "id": "b1_p131",
+  "hanviet": "cao",
+  "meaning_vi": "cừu non; dê con",
+  "meaning_zh": "小羊；羔羊",
+  "etymology_en": "A sheep (羊) stands over four small strokes (灬). Read those strokes as four little legs and you see a newborn lamb just finding its feet. But 灬 is also the sign for fire, so the same picture can be a lamb over the flames, roasting: a reminder that tender young animals were prized at the table.",
+  "etymology_vi": "Con dê (羊) đứng trên bốn nét nhỏ (灬). Nhìn bốn nét ấy như bốn cái chân bé thì đó là chú cừu non vừa tập đứng. Nhưng 灬 cũng là ký hiệu của lửa, nên cùng hình ấy có thể là cừu non trên bếp lửa đang nướng: gợi nhớ rằng thịt thú non xưa rất được ưa chuộng.",
+  "etymology_zh": "羊下面有四点（灬）。把四点看成四条小腿，就是刚学会站立的小羊；四点也是火，所以也像架在火上烤的小羊。",
+  "components": [
+   {
+    "char": "羊",
+    "en": "sheep",
+    "vi": "dê, cừu / dương",
+    "zh": "羊"
+   },
+   {
+    "char": "灬",
+    "en": "four little legs, or fire",
+    "vi": "bốn chân nhỏ, hoặc lửa",
+    "zh": "四条小腿，也是火"
+   }
+  ],
+  "mnemonic_vi": "Con dê 羊 bé xíu trên bốn chân chập chững 灬 là CỪU NON 羔.",
+  "mnemonic_en": "A sheep 羊 wobbling on four tiny legs 灬 is a LAMB 羔.",
+  "mnemonic_zh": "小羊站在四条小腿灬上，就是羔。",
+  "category": "animals",
+  "compounds": [
+   {
+    "zh": "羔皮",
+    "py": "gāo pí",
+    "en": "lamb skin",
+    "vi": "da cừu non",
+    "hanviet": ""
+   },
+   {
+    "zh": "羔羊",
+    "py": "gāo yáng",
+    "en": "kid; lamb",
+    "vi": "cừu non; dê con",
+    "hanviet": "cao dương"
+   },
+   {
+    "zh": "羔子",
+    "py": "gāo zi",
+    "en": "lamb; fawn",
+    "vi": "con non (cừu, dê, hươu)",
+    "hanviet": ""
+   },
+   {
+    "zh": "**Example:** 母羊不见了羔羊。",
+    "py": "Mǔ yáng bù jiàn le gāo yáng.",
+    "en": "The ewe has lost her lamb.",
+    "vi": "Cừu mẹ mất con cừu non.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "母羊不见了羔羊。",
+   "py": "Mǔ yáng bù jiàn le gāo yáng.",
+   "en": "The ewe has lost her lamb.",
+   "vi": "Cừu mẹ mất con cừu non."
+  },
+  "extra_examples": [
+   {
+    "zh": "草地上有一只小羔羊。",
+    "py": "Cǎo dì shàng yǒu yī zhī xiǎo gāo yáng.",
+    "en": "There is a little lamb on the grass.",
+    "vi": "Trên bãi cỏ có một con cừu non."
+   },
+   {
+    "zh": "羔羊跟着妈妈走。",
+    "py": "Gāo yáng gēn zhe mā ma zǒu.",
+    "en": "The lamb follows its mother.",
+    "vi": "Cừu non đi theo mẹ."
+   }
+  ]
+ },
+ {
+  "id": "b1_p132",
+  "hanviet": "mỹ",
+  "meaning_vi": "đẹp; tốt đẹp; mỹ",
+  "meaning_zh": "美丽；好",
+  "etymology_en": "On top is a sheep (羊), and underneath is 大, 'big', which was originally a drawing of a grown person with arms outstretched. A full-grown person who carries the mild, gentle nature of a sheep is someone admirable, someone beautiful inside and out. (Another old reading sees a dancer wearing a horned headdress.)",
+  "etymology_vi": "Phía trên là con dê (羊), phía dưới là 大, 'lớn', mà gốc là hình người trưởng thành dang hai tay. Một người lớn mang tính hiền hòa, dịu dàng của con dê là người đáng quý, đẹp cả bên trong lẫn bên ngoài. (Một cách giải thích khác thấy đây là vũ công đội mũ sừng.)",
+  "etymology_zh": "上面是羊，下面的“大”原来是张开双臂的大人。一个像羊一样温和善良的大人，就是美好的人，所以“美”表示美丽、美好。",
+  "components": [
+   {
+    "char": "羊",
+    "en": "sheep (gentleness)",
+    "vi": "dê, cừu (sự hiền hòa) / dương",
+    "zh": "羊（温顺）"
+   },
+   {
+    "char": "大",
+    "en": "big; a grown person",
+    "vi": "to lớn; người trưởng thành / đại",
+    "zh": "大；大人"
+   }
+  ],
+  "mnemonic_vi": "Người lớn 大 mà hiền như dê 羊 thì thật ĐẸP 美, MỸ.",
+  "mnemonic_en": "A big person 大 as gentle as a sheep 羊 is BEAUTIFUL 美.",
+  "mnemonic_zh": "像羊一样温和的大人，就是美。",
+  "category": "abstract",
+  "compounds": [
+   {
+    "zh": "美观",
+    "py": "měi guān",
+    "en": "nice looking",
+    "vi": "đẹp mắt; mỹ quan",
+    "hanviet": "mỹ quan"
+   },
+   {
+    "zh": "美国",
+    "py": "měi guó",
+    "en": "America",
+    "vi": "nước Mỹ; Hoa Kỳ",
+    "hanviet": "mỹ quốc"
+   },
+   {
+    "zh": "美好",
+    "py": "měi hǎo",
+    "en": "fine; glorious",
+    "vi": "tốt đẹp; đẹp đẽ",
+    "hanviet": ""
+   },
+   {
+    "zh": "美化",
+    "py": "měi huà",
+    "en": "beautify",
+    "vi": "làm đẹp; tô điểm",
+    "hanviet": "mỹ hóa"
+   },
+   {
+    "zh": "美景",
+    "py": "měi jǐng",
+    "en": "beautiful scenery",
+    "vi": "cảnh đẹp",
+    "hanviet": "mỹ cảnh"
+   },
+   {
+    "zh": "美丽",
+    "py": "měi lì",
+    "en": "beautiful",
+    "vi": "đẹp; xinh đẹp",
+    "hanviet": "mỹ lệ"
+   },
+   {
+    "zh": "美梦",
+    "py": "měi mèng",
+    "en": "fond dream",
+    "vi": "giấc mơ đẹp",
+    "hanviet": ""
+   },
+   {
+    "zh": "美妙",
+    "py": "měi miào",
+    "en": "splendid",
+    "vi": "tuyệt vời; kỳ diệu",
+    "hanviet": ""
+   },
+   {
+    "zh": "美满",
+    "py": "měi mǎn",
+    "en": "happy",
+    "vi": "mỹ mãn; hạnh phúc trọn vẹn",
+    "hanviet": "mỹ mãn"
+   },
+   {
+    "zh": "美术",
+    "py": "měi shù",
+    "en": "fine arts",
+    "vi": "mỹ thuật",
+    "hanviet": "mỹ thuật"
+   },
+   {
+    "zh": "美味",
+    "py": "měi wèi",
+    "en": "delicious",
+    "vi": "ngon; món ngon",
+    "hanviet": "mỹ vị"
+   },
+   {
+    "zh": "美元",
+    "py": "měi yuán",
+    "en": "U.S. dollar",
+    "vi": "đô la Mỹ",
+    "hanviet": ""
+   },
+   {
+    "zh": "美联社",
+    "py": "měi lián shè",
+    "en": "Associated Press",
+    "vi": "hãng tin AP (Mỹ)",
+    "hanviet": ""
+   },
+   {
+    "zh": "美容院",
+    "py": "měi róng yuàn",
+    "en": "beauty parlour",
+    "vi": "thẩm mỹ viện",
+    "hanviet": ""
+   },
+   {
+    "zh": "美术家",
+    "py": "měi shù jiā",
+    "en": "artist",
+    "vi": "nhà mỹ thuật; họa sĩ",
+    "hanviet": ""
+   },
+   {
+    "zh": "**Example:** 她的脸型很美。",
+    "py": "Tā de liǎn xíng hěn měi.",
+    "en": "She has a pretty face.",
+    "vi": "Khuôn mặt cô ấy rất đẹp.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "她的脸型很美。",
+   "py": "Tā de liǎn xíng hěn měi.",
+   "en": "She has a pretty face.",
+   "vi": "Khuôn mặt cô ấy rất đẹp."
+  },
+  "extra_examples": [
+   {
+    "zh": "这里的风景很美丽。",
+    "py": "Zhè lǐ de fēng jǐng hěn měi lì.",
+    "en": "The scenery here is very beautiful.",
+    "vi": "Phong cảnh ở đây rất đẹp."
+   },
+   {
+    "zh": "他去美国学习。",
+    "py": "Tā qù Měi guó xué xí.",
+    "en": "He went to America to study.",
+    "vi": "Anh ấy đi Mỹ học."
+   }
+  ]
+ },
+ {
+  "id": "b1_p133",
+  "hanviet": "nghĩa",
+  "meaning_vi": "nghĩa; chính nghĩa; đạo nghĩa; ý nghĩa",
+  "meaning_zh": "正义；道理；意义",
+  "etymology_en": "The traditional 義 places a sheep (羊) above 我, 'I', which itself is a hand (手) gripping a spear (戈). The armed, self-centred 'I' is held in check by the gentle sheep above it: that is righteousness, doing what is proper rather than what suits you. The simplified 义 reduces all this to three balanced strokes.",
+  "etymology_vi": "Chữ phồn thể 義 đặt con dê (羊) lên trên chữ 我, 'ta', mà bản thân nó là bàn tay (手) nắm cây giáo (戈). Cái 'ta' cầm vũ khí, đầy tư lợi, được con dê hiền lành bên trên kìm lại: đó là nghĩa, làm điều đúng thay vì điều có lợi cho mình. Chữ giản thể 义 rút tất cả lại thành ba nét cân đối.",
+  "etymology_zh": "繁体“義”上面是羊，下面是“我”（手拿着戈）。拿着武器的“我”被温顺的羊管住，不乱来，就是“义”，做该做的事。简体“义”只有三笔。",
+  "components": [
+   {
+    "char": "羊",
+    "en": "sheep (gentleness)",
+    "vi": "dê (sự hiền hòa) / dương",
+    "zh": "羊（温顺）"
+   },
+   {
+    "char": "我",
+    "en": "I, me (hand holding a spear)",
+    "vi": "ta, tôi (tay cầm giáo) / ngã",
+    "zh": "我（手拿戈）"
+   },
+   {
+    "char": "戈",
+    "en": "spear, halberd",
+    "vi": "cây giáo / qua",
+    "zh": "戈"
+   }
+  ],
+  "mnemonic_vi": "Cái 'ta' 我 cầm giáo được con dê hiền 羊 kìm lại, sống phải đạo: NGHĨA 义.",
+  "mnemonic_en": "The armed 'I' 我 tamed by a gentle sheep 羊 does what is RIGHT: 义.",
+  "mnemonic_zh": "拿着戈的我被温顺的羊管住，做正当的事，就是义。",
+  "category": "abstract",
+  "compounds": [
+   {
+    "zh": "义愤",
+    "py": "yì fèn",
+    "en": "indignation",
+    "vi": "căm phẫn chính nghĩa; phẫn nộ",
+    "hanviet": "nghĩa phẫn"
+   },
+   {
+    "zh": "义气",
+    "py": "yì qì",
+    "en": "code of brotherhood",
+    "vi": "nghĩa khí; tình nghĩa anh em",
+    "hanviet": "nghĩa khí"
+   },
+   {
+    "zh": "义士",
+    "py": "yì shì",
+    "en": "high-minded or chivalrous person",
+    "vi": "nghĩa sĩ; người hào hiệp",
+    "hanviet": "nghĩa sĩ"
+   },
+   {
+    "zh": "义务",
+    "py": "yì wù",
+    "en": "obligation; duty",
+    "vi": "nghĩa vụ; bổn phận",
+    "hanviet": "nghĩa vụ"
+   },
+   {
+    "zh": "义演",
+    "py": "yì yǎn",
+    "en": "benefit performance",
+    "vi": "biểu diễn từ thiện",
+    "hanviet": ""
+   },
+   {
+    "zh": "义不容辞",
+    "py": "yì bù róng cí",
+    "en": "be duty-bound",
+    "vi": "nghĩa không thể từ chối; trách nhiệm phải làm",
+    "hanviet": "nghĩa bất dung từ"
+   },
+   {
+    "zh": "义务劳动",
+    "py": "yì wù láo dòng",
+    "en": "voluntary labour",
+    "vi": "lao động nghĩa vụ; lao động tình nguyện",
+    "hanviet": ""
+   },
+   {
+    "zh": "意义",
+    "py": "yì yì",
+    "en": "meaning",
+    "vi": "ý nghĩa",
+    "hanviet": "ý nghĩa"
+   },
+   {
+    "zh": "正义",
+    "py": "zhèng yì",
+    "en": "justice",
+    "vi": "chính nghĩa; công lý",
+    "hanviet": "chính nghĩa"
+   },
+   {
+    "zh": "**Example:** 保卫国家是人民的义务。",
+    "py": "Bǎo wèi guó jiā shì rén mín de yì wù.",
+    "en": "It is the duty of the people to defend their own country.",
+    "vi": "Bảo vệ đất nước là nghĩa vụ của nhân dân.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "保卫国家是人民的义务。",
+   "py": "Bǎo wèi guó jiā shì rén mín de yì wù.",
+   "en": "It is the duty of the people to defend their own country.",
+   "vi": "Bảo vệ đất nước là nghĩa vụ của nhân dân."
+  },
+  "extra_examples": [
+   {
+    "zh": "这个词是什么意义？",
+    "py": "Zhè gè cí shì shén me yì yì?",
+    "en": "What is the meaning of this word?",
+    "vi": "Từ này có ý nghĩa gì?"
+   },
+   {
+    "zh": "他是一个很有义气的人。",
+    "py": "Tā shì yī gè hěn yǒu yì qì de rén.",
+    "en": "He is a very loyal, big-hearted person.",
+    "vi": "Anh ấy là người rất có nghĩa khí."
+   }
+  ]
+ },
+ {
+  "id": "b1_p134",
+  "hanviet": "dương",
+  "meaning_vi": "đại dương; biển lớn; ngoại quốc, Tây",
+  "meaning_zh": "海洋；外国的",
+  "etymology_en": "Water (氵) is the meaning; 羊 (sheep, yáng) gives the sound. But the sheep also helps the picture: sheep graze on inland pastures, as far from the coast as you can get, so the water that lies far beyond the sheep is the open ocean. Since foreign lands lie across that ocean, 洋 also came to mean 'foreign' or 'Western'.",
+  "etymology_vi": "Nước (氵) cho nghĩa; 羊 (dê, yáng) cho âm đọc. Nhưng con dê cũng góp vào hình ảnh: dê gặm cỏ ở đồng nội sâu trong đất liền, xa bờ biển hết mức, nên vùng nước nằm xa tít ngoài kia chính là đại dương. Vì các nước ngoài nằm bên kia đại dương, 洋 cũng mang nghĩa 'ngoại quốc', 'Tây'.",
+  "etymology_zh": "左边水（氵）表示意思，右边羊表示读音。羊在内陆吃草，离海很远，离羊很远很远的水就是大洋。外国在大洋那边，所以“洋”也表示外国的。",
+  "components": [
+   {
+    "char": "氵",
+    "en": "water radical",
+    "vi": "bộ nước",
+    "zh": "三点水"
+   },
+   {
+    "char": "羊",
+    "en": "sheep (gives the sound yáng)",
+    "vi": "dê (cho âm đọc yáng) / dương",
+    "zh": "羊（表音）"
+   }
+  ],
+  "mnemonic_vi": "Nước 氵 xa tít khỏi đồng cỏ của dê 羊 là ĐẠI DƯƠNG 洋.",
+  "mnemonic_en": "Water 氵 far beyond where sheep 羊 graze is the OCEAN 洋.",
+  "mnemonic_zh": "离羊吃草的地方很远的水，就是洋。",
+  "category": "nature",
+  "compounds": [
+   {
+    "zh": "洋葱",
+    "py": "yáng cōng",
+    "en": "onion",
+    "vi": "hành tây",
+    "hanviet": ""
+   },
+   {
+    "zh": "洋服",
+    "py": "yáng fú",
+    "en": "Western-style clothes",
+    "vi": "âu phục; quần áo Tây",
+    "hanviet": ""
+   },
+   {
+    "zh": "洋行",
+    "py": "yáng háng",
+    "en": "foreign firm",
+    "vi": "hãng buôn nước ngoài",
+    "hanviet": ""
+   },
+   {
+    "zh": "洋化",
+    "py": "yáng huà",
+    "en": "westernized",
+    "vi": "Tây hóa",
+    "hanviet": ""
+   },
+   {
+    "zh": "洋灰",
+    "py": "yáng huī",
+    "en": "cement",
+    "vi": "xi măng",
+    "hanviet": ""
+   },
+   {
+    "zh": "洋货",
+    "py": "yáng huò",
+    "en": "imported goods; foreign goods",
+    "vi": "hàng ngoại; hàng nhập",
+    "hanviet": ""
+   },
+   {
+    "zh": "洋人",
+    "py": "yáng rén",
+    "en": "foreigner",
+    "vi": "người Tây; người ngoại quốc",
+    "hanviet": ""
+   },
+   {
+    "zh": "洋溢",
+    "py": "yáng yì",
+    "en": "fill with",
+    "vi": "tràn ngập; dạt dào",
+    "hanviet": ""
+   },
+   {
+    "zh": "洋洋得意",
+    "py": "yáng yáng dé yì",
+    "en": "be very pleased with oneself",
+    "vi": "hớn hở đắc ý; vênh vang",
+    "hanviet": "dương dương đắc ý"
+   },
+   {
+    "zh": "海洋",
+    "py": "hǎi yáng",
+    "en": "ocean",
+    "vi": "hải dương; biển cả",
+    "hanviet": "hải dương"
+   },
+   {
+    "zh": "大西洋",
+    "py": "dà xī yáng",
+    "en": "Atlantic Ocean",
+    "vi": "Đại Tây Dương",
+    "hanviet": "đại tây dương"
+   },
+   {
+    "zh": "太平洋",
+    "py": "tài píng yáng",
+    "en": "Pacific Ocean",
+    "vi": "Thái Bình Dương",
+    "hanviet": "thái bình dương"
+   },
+   {
+    "zh": "**Example:** 他的女朋友很洋化。",
+    "py": "Tā de nǚ péng you hěn yáng huà.",
+    "en": "His girlfriend is very westernized.",
+    "vi": "Bạn gái anh ấy rất Tây hóa.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "他的女朋友很洋化。",
+   "py": "Tā de nǚ péng you hěn yáng huà.",
+   "en": "His girlfriend is very westernized.",
+   "vi": "Bạn gái anh ấy rất Tây hóa."
+  },
+  "extra_examples": [
+   {
+    "zh": "太平洋是最大的海洋。",
+    "py": "Tài píng yáng shì zuì dà de hǎi yáng.",
+    "en": "The Pacific is the largest ocean.",
+    "vi": "Thái Bình Dương là đại dương lớn nhất."
+   },
+   {
+    "zh": "我不喜欢吃洋葱。",
+    "py": "Wǒ bù xǐ huan chī yáng cōng.",
+    "en": "I don't like eating onions.",
+    "vi": "Tôi không thích ăn hành tây."
+   }
+  ]
+ },
+ {
+  "id": "b1_p135",
+  "hanviet": "tiện",
+  "meaning_vi": "ao ước; thèm muốn; ngưỡng mộ",
+  "meaning_zh": "羡慕；因喜爱而希望得到",
+  "etymology_en": "A sheep (羊) sits on top; beneath it is 次, which in old script stood for 涎, drool. Someone smells roast mutton and their mouth begins to water: that longing look at something you wish were yours is what 羡 captures. From wanting the meat it broadened to envying or admiring anything.",
+  "etymology_vi": "Con dê (羊) ở trên; bên dưới là 次, trong chữ cổ thay cho 涎, nước dãi. Ai đó ngửi mùi thịt dê nướng mà nước miếng chảy ra: cái nhìn khao khát về thứ mình ước có được chính là chữ 羡. Từ thèm miếng thịt, nghĩa mở rộng thành ao ước, ngưỡng mộ bất cứ điều gì.",
+  "etymology_zh": "上面是羊，下面的“次”在古代写法里是“涎”（口水）。闻到羊肉的香味，口水都流出来了，这种想要得到的心情就是“羡”，后来泛指羡慕。",
+  "components": [
+   {
+    "char": "羊",
+    "en": "sheep, mutton",
+    "vi": "dê, thịt dê / dương",
+    "zh": "羊、羊肉"
+   },
+   {
+    "char": "次",
+    "en": "drool (old form of 涎)",
+    "vi": "nước dãi (dạng cổ của 涎)",
+    "zh": "口水（涎的古写）"
+   }
+  ],
+  "mnemonic_vi": "Nhìn thịt dê 羊 mà nước miếng 次 chảy ròng ròng: THÈM, ao ước 羡.",
+  "mnemonic_en": "Drooling 次 at the sight of mutton 羊: to COVET, to envy 羡.",
+  "mnemonic_zh": "看见羊肉就流口水次，就是羡。",
+  "category": "abstract",
+  "compounds": [
+   {
+    "zh": "羡慕",
+    "py": "xiàn mù",
+    "en": "admire; envy",
+    "vi": "ngưỡng mộ; ao ước; ghen tị",
+    "hanviet": "tiện mộ"
+   },
+   {
+    "zh": "**Example:** 他很羡慕我有这么一个好教师。",
+    "py": "Tā hěn xiàn mù wǒ yǒu zhè me yī gè hǎo jiào shī.",
+    "en": "He envied me for having such a good teacher.",
+    "vi": "Anh ấy rất ao ước khi tôi có một giáo viên tốt như vậy.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "他很羡慕我有这么一个好教师。",
+   "py": "Tā hěn xiàn mù wǒ yǒu zhè me yī gè hǎo jiào shī.",
+   "en": "He envied me for having such a good teacher.",
+   "vi": "Anh ấy rất ao ước khi tôi có một giáo viên tốt như vậy."
+  },
+  "extra_examples": [
+   {
+    "zh": "我很羡慕你的工作。",
+    "py": "Wǒ hěn xiàn mù nǐ de gōng zuò.",
+    "en": "I really envy your job.",
+    "vi": "Tôi rất ngưỡng mộ công việc của bạn."
+   },
+   {
+    "zh": "大家都羡慕他们一家人。",
+    "py": "Dà jiā dōu xiàn mù tā men yī jiā rén.",
+    "en": "Everyone envies their family.",
+    "vi": "Ai cũng ao ước được như gia đình họ."
+   }
+  ]
+ }
+]

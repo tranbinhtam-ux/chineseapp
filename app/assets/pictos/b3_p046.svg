@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M95 40 L155 40 L232 92 L212 128 L174 106 L192 226 L58 226 L76 106 L38 128 L18 92 Z" fill="#7a6ad8"/>
+<path d="M212 128 L232 92 M18 92 L38 128" fill="none"/>
+<path d="M95 40 L150 120 L160 106 L114 40 Z" fill="#f6e7c8"/>
+<path d="M155 40 L110 102 L98 92 L136 40 Z" fill="#f6e7c8"/>
+<rect x="72" y="124" width="106" height="14" rx="5" fill="#f2b632"/>
+<path d="M62 206 L188 206" fill="none" stroke="#f2b632" stroke-width="6"/>
+<path d="M200 118 L222 104 M30 104 L50 118" fill="none" stroke="#f2b632" stroke-width="5"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M257 138 Q275 108 293 138"/><path d="M282 132 L293 138 L296 126"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M385 30 L385 60"/>
+<path class="st" d="M322 72 L448 72"/>
+<path class="st" d="M362 72 L418 152"/>
+<path class="st" d="M408 72 L352 152"/>
+<path class="st" d="M352 152 Q342 190 328 216"/>
+<path class="st" d="M418 152 Q430 190 448 214"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M477 138 Q495 108 513 138"/><path d="M502 132 L513 138 L516 126"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">衣</text></g>
+</svg>

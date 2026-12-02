@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M60 216 Q40 130 120 60 Q160 30 208 28 Q176 52 160 86 Q132 150 150 216 Z" fill="#f3e3c3" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M58 186 Q100 176 146 190 M62 156 Q102 144 142 156 M76 126 Q112 114 146 122 M98 96 Q126 84 156 90 M126 68 Q150 58 176 58" fill="none" stroke="#c9a26a" stroke-width="5"/>
+<path d="M176 40 Q194 30 208 28 Q196 38 186 50 Z" fill="#7a5a3a" stroke="#3a2a1e" stroke-width="3.5"/>
+<ellipse cx="105" cy="216" rx="47" ry="11" fill="#a86b3c" stroke="#3a2a1e" stroke-width="3.5"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M258 140 Q275 112 292 138"/><path d="M282 134 L292 138 L294 127"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path class="st" d="M385 34 Q342 72 346 130 L346 210"/><path class="st" d="M385 34 Q428 72 424 130 L424 210"/><path class="st" d="M352 112 L418 150"/><path class="st" d="M352 150 L418 112"/><path class="st" d="M385 74 L385 206"/></g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M478 140 Q495 112 512 138"/><path d="M502 134 L512 138 L514 127"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">角</text></g>
+</svg>

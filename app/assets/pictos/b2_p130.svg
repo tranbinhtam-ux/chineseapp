@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M16 214 L240 214" fill="none" stroke="#a86b3c" stroke-width="5"/>
+<path d="M92 150 L70 120 L56 126 M98 154 L90 196 L74 212 M118 156 L124 198 L112 212 M136 154 L158 194 L170 212 M130 150 L150 118 L166 120 M110 148 L106 116" fill="none" stroke="#3a2a1e" stroke-width="5"/>
+<ellipse cx="62" cy="158" rx="34" ry="26" fill="#7a3a26" stroke="#3a2a1e" stroke-width="3.5"/>
+<ellipse cx="114" cy="152" rx="18" ry="14" fill="#7a3a26" stroke="#3a2a1e" stroke-width="3.5"/>
+<circle cx="168" cy="144" r="22" fill="#7a3a26" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M176 126 Q186 96 206 88 M184 132 Q206 112 228 116" fill="none" stroke="#3a2a1e" stroke-width="3.5"/>
+<circle cx="176" cy="140" r="5" fill="#fff"/>
+<path d="M90 136 L112 92 L148 110 L130 140 Z" fill="#f2b632" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M54 146 Q62 140 72 146" fill="none" stroke="#b5604a" stroke-width="3"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M258 140 Q275 112 292 138"/><path d="M282 134 L292 138 L294 127"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path class="st" d="M335 55 C361 55 363 98 335 102 C307 98 309 55 335 55 Z"/><path class="st" d="M335 102 L335 205"/><path class="st" d="M311 150 L359 150"/><path class="st" d="M349 172 L359 190"/><path class="st" d="M418 44 L428 70"/><path class="st" d="M378 82 Q410 152 456 206"/><path class="st" d="M452 82 Q420 152 374 206"/></g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M478 140 Q495 112 512 138"/><path d="M502 134 L512 138 L514 127"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">蚁</text></g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1">
+<rect x="28" y="178" width="196" height="46" rx="4" fill="#fffaf0" stroke="#3a2a1e" stroke-width="3"/>
+<rect x="160" y="186" width="40" height="28" rx="3" fill="#e8554a" opacity="0.85"/>
+<path d="M168 194 H192 M168 200 H186 M180 194 V210" stroke="#fffaf0" stroke-width="3"/>
+<path d="M70 80 L34 28 L62 18 L106 66 Z" fill="#7a6ad8" stroke="#3a2a1e" stroke-width="3"/>
+<rect x="70" y="122" width="50" height="50" rx="6" fill="#f2b632" stroke="#3a2a1e" stroke-width="3"/>
+<rect x="68" y="168" width="54" height="10" rx="2" fill="#e8554a" stroke="#3a2a1e" stroke-width="3"/>
+<circle cx="95" cy="114" r="14" fill="#f2b632" stroke="#3a2a1e" stroke-width="3"/>
+<ellipse cx="95" cy="88" rx="36" ry="21" fill="#f6c9a0" stroke="#3a2a1e" stroke-width="3"/>
+<rect x="68" y="96" width="12" height="26" rx="6" fill="#f6c9a0" stroke="#3a2a1e" stroke-width="3"/>
+<rect x="84" y="100" width="12" height="24" rx="6" fill="#f6c9a0" stroke="#3a2a1e" stroke-width="3"/>
+<rect x="110" y="96" width="12" height="26" rx="6" fill="#f6c9a0" stroke="#3a2a1e" stroke-width="3"/>
+<path d="M140 140 L156 132 M140 156 L158 156 M50 140 L36 132" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round"/>
+</g>
+<g class="arrow a1" stroke="#c9b8a6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 134"/><path d="M281 131 L292 134 L292 122"/></g>
+<g class="s2" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path class="st" d="M395 42 Q362 58 335 70"/>
+<path class="st" d="M335 70 L335 195 L395 195"/>
+<path class="st" d="M340 130 L385 130"/>
+<path class="st" d="M415 60 L455 60 L455 140 Q455 156 438 150"/>
+<path class="st" d="M415 60 L415 215"/>
+</g>
+<g class="arrow a2" stroke="#c9b8a6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 134"/><path d="M501 131 L512 134 L512 122"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">印</text></g>
+</svg>

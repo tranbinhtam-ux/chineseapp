@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M18 230 L66 140 L100 186 L150 100 L196 176 L218 150 L242 230 Z" fill="#5bb35b"/>
+<path d="M130 136 L150 100 L170 136 Q160 130 150 138 Q140 130 130 136 Z" fill="#fffaf0"/>
+<path d="M30 200 Q50 186 70 200 Q90 186 110 200 Q100 212 70 210 Q40 214 30 200 Z" fill="#fff" stroke="#c9b8a6"/>
+<path d="M170 214 Q190 200 210 214 Q228 202 240 216 Q220 226 196 222 Q176 226 170 214 Z" fill="#fff" stroke="#c9b8a6"/>
+<path d="M136 98 L164 98 L170 64 L130 64 Z" fill="#7cc6f2"/>
+<circle cx="150" cy="48" r="16" fill="#f6c9a0"/>
+<path d="M136 42 Q140 28 150 28 Q162 28 164 42 Q150 36 136 42 Z" fill="#fffaf0"/>
+<path d="M140 54 Q150 80 160 54 Z" fill="#fffaf0"/>
+<circle cx="145" cy="47" r="2" fill="#3a2a1e"/><circle cx="155" cy="47" r="2" fill="#3a2a1e"/>
+<path d="M178 30 L178 100" fill="none" stroke="#a86b3c" stroke-width="5"/>
+<path d="M166 74 L178 66" fill="none" stroke="#f6c9a0" stroke-width="7"/>
+<path d="M40 50 Q54 36 70 48 Q86 40 92 56 Q70 64 40 50 Z" fill="#fff" stroke="#c9b8a6"/>
+<circle cx="218" cy="44" r="14" fill="#f2b632"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 134"/><path d="M281 132 L292 134 L293 123"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M346 50 Q334 110 312 140"/>
+<path class="st" d="M336 104 L336 204"/>
+<path class="st" d="M410 70 L410 192"/>
+<path class="st" d="M370 120 L370 192 L450 192"/>
+<path class="st" d="M450 120 L450 192"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 134"/><path d="M501 132 L512 134 L513 123"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">仙</text>
+<path d="M684 40 Q694 32 704 40 Q714 34 718 44 Q700 50 684 40 Z" fill="#fff" stroke="#c9b8a6" stroke-width="2"/></g>
+</svg>

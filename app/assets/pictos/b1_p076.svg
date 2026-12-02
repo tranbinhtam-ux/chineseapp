@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="127" cy="130" r="110" fill="#fff4e4" stroke="none"/>
+<ellipse cx="127" cy="226" rx="100" ry="8" fill="#e6d3bd" stroke="none"/>
+<path d="M68 214 L64 230 M102 214 L106 230" stroke-width="10"/>
+<path d="M58 106 L112 106 L124 216 L46 216 Z" fill="#7cc6f2"/>
+<path d="M108 124 L146 102 L150 84" stroke-width="10" fill="none"/>
+<path d="M108 124 L146 102 L150 84" stroke="#f6c9a0" stroke-width="5" fill="none"/>
+<circle cx="84" cy="66" r="36" fill="#f6c9a0"/>
+<path d="M48 62 Q50 30 84 30 Q120 30 120 60 Q96 44 48 62 Z" fill="#3a2a1e"/>
+<path d="M88 52 L104 56" stroke-width="4" fill="none"/>
+<circle cx="98" cy="62" r="3" fill="#3a2a1e"/>
+<ellipse cx="104" cy="84" rx="15" ry="12" fill="#7a1f1a"/>
+<path d="M128 70 L146 62 M130 86 L150 88" stroke="#f2b632" stroke-width="4" fill="none"/>
+<path d="M176 212 L174 228 M196 212 L198 228" stroke-width="7"/>
+<path d="M172 166 L200 166 L208 214 L164 214 Z" fill="#5bb35b"/>
+<circle cx="186" cy="146" r="20" fill="#f6c9a0"/>
+<path d="M166 144 Q168 126 186 126 Q206 126 206 142 Q188 134 166 144 Z" fill="#3a2a1e"/>
+<circle cx="178" cy="150" r="2.5" fill="#3a2a1e"/>
+<path d="M174 160 Q178 157 182 160" fill="none" stroke-width="2.5"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 138"/><path d="M282 133 L292 138 L295 127"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M345 44 L345 120"/>
+<path class="st" d="M345 44 L425 44 L425 120"/>
+<path class="st" d="M347 118 L423 118"/>
+<path class="st" d="M368 126 Q358 182 322 212"/>
+<path class="st" d="M404 126 L404 200 Q404 212 420 212 L456 212"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 138"/><path d="M502 133 L512 138 L515 127"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">兄</text></g>
+</svg>

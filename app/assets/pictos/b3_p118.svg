@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="100" cy="222" rx="80" ry="10" fill="#e9dccb" stroke="none"/>
+<path d="M40 220 L140 220 Q144 192 116 184 L112 136 Q92 124 72 136 L64 186 Q40 196 40 220 Z" fill="#e8554a"/>
+<path d="M70 162 Q96 184 124 160" fill="none" stroke="#f6c9a0" stroke-width="12"/>
+<path d="M70 162 Q96 184 124 160" fill="none" stroke="#3a2a1e" stroke-width="2"/>
+<circle cx="94" cy="104" r="28" fill="#f6c9a0"/>
+<path d="M66 102 Q66 72 96 74 Q118 76 122 96 Q100 86 84 100 Z" fill="#3a2a1e"/>
+<circle cx="70" cy="80" r="11" fill="#3a2a1e"/>
+<circle cx="106" cy="104" r="3" fill="#3a2a1e"/>
+<path d="M110 116 Q116 122 122 116" fill="#e8554a"/>
+<circle cx="88" cy="114" r="5" fill="#f4a3a0" stroke="none"/>
+<path d="M140 50 L226 50 Q238 50 238 62 L238 108 Q238 120 226 120 L170 120 L150 138 L156 120 Q140 120 140 108 Z" fill="#fffaf0"/>
+<path d="M164 82 Q172 70 180 82 Q188 70 196 82 Q196 94 180 104 Q164 94 164 82 Z" fill="#e8554a"/>
+<path d="M206 76 Q214 86 222 76" fill="none" stroke="#f2b632" stroke-width="4"/>
+<path d="M206 94 Q214 104 222 94" fill="none" stroke="#f2b632" stroke-width="4"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 134"/><path d="M281 132 L292 134 L293 123"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M350 64 Q330 120 342 186"/>
+<path class="st" d="M318 116 Q350 150 382 112"/>
+<path class="st" d="M342 186 L380 170"/>
+<path class="st" d="M406 110 L406 164"/>
+<path class="st" d="M406 110 L456 110 L456 164"/>
+<path class="st" d="M406 164 L456 164"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 134"/><path d="M501 132 L512 134 L513 123"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">如</text>
+<path d="M694 40 Q700 32 706 40 Q706 48 700 52 Q694 48 694 40 Z" fill="#e8554a"/></g>
+</svg>

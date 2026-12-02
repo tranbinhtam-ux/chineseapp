@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M78 46 Q66 46 66 36 Q66 24 80 26 Q86 12 104 16 Q120 8 130 20 Q148 18 148 32 Q150 46 136 46 Z" fill="#aebccc"/>
+<path d="M84 52 L82 60 M104 52 L102 60 M124 52 L122 60 M190 40 L188 48 M206 52 L204 60 M40 64 L38 72" fill="none" stroke="#4aa3df" stroke-width="3"/>
+<rect x="62" y="122" width="132" height="104" fill="#fff5e4"/>
+<rect x="50" y="122" width="12" height="104" fill="#d9a86a"/>
+<rect x="194" y="122" width="12" height="104" fill="#d9a86a"/>
+<path d="M36 126 L128 66 L220 126 Z" fill="#e8554a"/>
+<path d="M118 92 L126 100 L120 108 L130 116 L126 124" fill="none" stroke-width="3.5"/>
+<path d="M134 144 Q142 156 134 162 Q126 156 134 144 Z" fill="#4aa3df" stroke-width="2.5"/>
+<path d="M130 170 Q138 182 130 188 Q122 182 130 170 Z" fill="#4aa3df" stroke-width="2.5"/>
+<path d="M110 198 L150 198 L145 226 L115 226 Z" fill="#a8b4c0"/>
+<path d="M114 206 L146 206" fill="none" stroke="#4aa3df" stroke-width="3"/>
+<path d="M40 226 L216 226" fill="none" stroke-width="4"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 138"/><path d="M281 134 L292 138 L293 126"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M330 54 L442 54 L442 84 L330 84"/>
+<path class="st" d="M330 54 Q332 150 306 212"/>
+<path class="st" d="M352 108 L440 108"/>
+<path class="st" d="M360 204 L360 130 L432 130 L432 204"/>
+<path class="st" d="M396 110 L396 172"/>
+<path class="st" d="M376 150 L376 162"/>
+<path class="st" d="M416 150 L416 162"/>
+<path class="st" d="M376 180 L376 192"/>
+<path class="st" d="M416 180 L416 192"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 138"/><path d="M501 134 L512 138 L513 126"/></g>
+<g class="s3">
+<text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">漏</text>
+</g>
+</svg>

@@ -1,0 +1,2992 @@
+[
+ {
+  "id": "b1_p056",
+  "book": 1,
+  "pdfPage": 56,
+  "printedPage": "41",
+  "char": "手",
+  "trad": "",
+  "pinyin": "shǒu",
+  "meaning_en": "hand",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "The earliest pictograph of a hand stressed the palm lines; later forms emphasised the fingers, and straight lines gave the modern form with fingers of unequal length. It serves as a radical with the variants 扌 and 龵.",
+  "components": "扌, 龵 (radical variants of 手)",
+  "compounds": [
+   {
+    "zh": "手臂",
+    "py": "shǒu bì",
+    "en": "arm"
+   },
+   {
+    "zh": "手笔",
+    "py": "shǒu bǐ",
+    "en": "somebody's own handwriting or painting"
+   },
+   {
+    "zh": "手表",
+    "py": "shǒu biǎo",
+    "en": "wrist-watch"
+   },
+   {
+    "zh": "手册",
+    "py": "shǒu cè",
+    "en": "handbook"
+   },
+   {
+    "zh": "手段",
+    "py": "shǒu duàn",
+    "en": "means; measure"
+   },
+   {
+    "zh": "手法",
+    "py": "shǒu fǎ",
+    "en": "skill; tricks"
+   },
+   {
+    "zh": "手工",
+    "py": "shǒu gōng",
+    "en": "handwork"
+   },
+   {
+    "zh": "手巾",
+    "py": "shǒu jin",
+    "en": "towel"
+   },
+   {
+    "zh": "手铐",
+    "py": "shǒu kào",
+    "en": "handcuffs"
+   },
+   {
+    "zh": "手枪",
+    "py": "shǒu qiāng",
+    "en": "pistol"
+   },
+   {
+    "zh": "手术",
+    "py": "shǒu shù",
+    "en": "surgical operation"
+   },
+   {
+    "zh": "手书",
+    "py": "shǒu shū",
+    "en": "handwritten letter"
+   },
+   {
+    "zh": "手套",
+    "py": "shǒu tào",
+    "en": "gloves"
+   },
+   {
+    "zh": "手电筒",
+    "py": "shǒu diàn tǒng",
+    "en": "torch"
+   },
+   {
+    "zh": "手榴弹",
+    "py": "shǒu liú dàn",
+    "en": "hand-grenade"
+   },
+   {
+    "zh": "**Example:** 我有一双手。",
+    "py": "Wǒ yǒu yī shuāng shǒu.",
+    "en": "I have a pair of hands."
+   }
+  ],
+  "example": {
+   "zh": "我有一双手。",
+   "py": "Wǒ yǒu yī shuāng shǒu.",
+   "en": "I have a pair of hands."
+  }
+ },
+ {
+  "id": "b1_p057",
+  "book": 1,
+  "pdfPage": 57,
+  "printedPage": "42",
+  "char": "戈",
+  "trad": "",
+  "pinyin": "gē",
+  "meaning_en": "spear; lance",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "A pictograph of an ancient weapon of war: a spear-like lance fitted with a hook and crossbar.",
+  "components": "none (pictograph)",
+  "compounds": [
+   {
+    "zh": "戈壁",
+    "py": "Gē bí",
+    "en": "the Gobi Desert"
+   },
+   {
+    "zh": "干戈",
+    "py": "gān gē",
+    "en": "weapons; war"
+   },
+   {
+    "zh": "倒戈相向",
+    "py": "dǎo gē xiāng xiàng",
+    "en": "betray one's own party"
+   },
+   {
+    "zh": "**Example:** 化干戈为玉帛。",
+    "py": "Huà gān gē wéi yù bó.",
+    "en": "Stop war and make peace."
+   }
+  ],
+  "example": {
+   "zh": "化干戈为玉帛。",
+   "py": "Huà gān gē wéi yù bó.",
+   "en": "Stop war and make peace."
+  }
+ },
+ {
+  "id": "b1_p058",
+  "book": 1,
+  "pdfPage": 58,
+  "printedPage": "43",
+  "char": "我",
+  "trad": "",
+  "pinyin": "wǒ",
+  "meaning_en": "I; me",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "The earliest forms show two spears in direct confrontation, two rights being asserted; a later form pictures a hand (手) grasping a spear (戈), the idea being that when a man wields a weapon his ego, the big \"I\", emerges.",
+  "components": "手 (hand), 戈 (spear)",
+  "compounds": [
+   {
+    "zh": "我们",
+    "py": "wǒ men",
+    "en": "we"
+   },
+   {
+    "zh": "我爱你",
+    "py": "wǒ ài nǐ",
+    "en": "I love you"
+   },
+   {
+    "zh": "我们的",
+    "py": "wǒ men de",
+    "en": "our; ours"
+   },
+   {
+    "zh": "我行我素",
+    "py": "wǒ xíng wǒ sù",
+    "en": "persist in one's old ways"
+   },
+   {
+    "zh": "**Example:** 大家你帮我，我帮你很快就把活儿干完了。",
+    "py": "Dà jiā nǐ bāng wǒ, wǒ bāng nǐ hěn kuài jiù bǎ huó er gàn wán liǎo.",
+    "en": "With each one giving the other a helping hand, they soon got the job done."
+   }
+  ],
+  "example": {
+   "zh": "大家你帮我，我帮你很快就把活儿干完了。",
+   "py": "Dà jiā nǐ bāng wǒ, wǒ bāng nǐ hěn kuài jiù bǎ huó er gàn wán liǎo.",
+   "en": "With each one giving the other a helping hand, they soon got the job done."
+  }
+ },
+ {
+  "id": "b1_p059",
+  "book": 1,
+  "pdfPage": 59,
+  "printedPage": "44",
+  "char": "你",
+  "trad": "",
+  "pinyin": "nǐ",
+  "meaning_en": "you",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "The classical character for \"you\" (爾) pictured a balance loaded equally on both sides, topped by a phonetic; it was contracted to 尔, and adding 人 (person) gave 你, a person who carries the same weight as oneself, an equal.",
+  "components": "爾/尔 (balance, phonetic), 人 (person)",
+  "compounds": [
+   {
+    "zh": "你好",
+    "py": "nǐ hǎo",
+    "en": "how do you do"
+   },
+   {
+    "zh": "你们",
+    "py": "nǐ men",
+    "en": "you (plural)"
+   },
+   {
+    "zh": "你们的",
+    "py": "nǐ men de",
+    "en": "your; yours (plural)"
+   },
+   {
+    "zh": "你死我活",
+    "py": "nǐ sǐ wǒ huó",
+    "en": "life and death struggle"
+   },
+   {
+    "zh": "你追我赶",
+    "py": "nǐ zhuī wǒ gǎn",
+    "en": "try to overtake each other in friendly emulation"
+   },
+   {
+    "zh": "**Example:** 你好吗？",
+    "py": "Nǐ hǎo ma?",
+    "en": "How do you do?; how are you?; hello."
+   }
+  ],
+  "example": {
+   "zh": "你好吗？",
+   "py": "Nǐ hǎo ma?",
+   "en": "How do you do?; how are you?; hello."
+  }
+ },
+ {
+  "id": "b1_p060",
+  "book": 1,
+  "pdfPage": 60,
+  "printedPage": "45",
+  "char": "也",
+  "trad": "",
+  "pinyin": "yě",
+  "meaning_en": "also; in addition to",
+  "strokes": 3,
+  "strokes_note": "3",
+  "etymology_en": "Originally a pictograph of an ancient funnel-shaped drinking horn, which man kept in addition to his other belongings; the picture was borrowed for the conjunction \"also\".",
+  "components": "none (pictograph of a drinking horn)",
+  "compounds": [
+   {
+    "zh": "也罢",
+    "py": "yě bà",
+    "en": "let it be"
+   },
+   {
+    "zh": "也好",
+    "py": "yě hǎo",
+    "en": "may as well"
+   },
+   {
+    "zh": "也行",
+    "py": "yě xíng",
+    "en": "all right"
+   },
+   {
+    "zh": "也许",
+    "py": "yě xǔ",
+    "en": "perhaps"
+   },
+   {
+    "zh": "也有",
+    "py": "yě yǒu",
+    "en": "also have"
+   },
+   {
+    "zh": "**Example:** 他也许会来。",
+    "py": "Tā yě xǔ huì lái.",
+    "en": "Perhaps he may come."
+   }
+  ],
+  "example": {
+   "zh": "他也许会来。",
+   "py": "Tā yě xǔ huì lái.",
+   "en": "Perhaps he may come."
+  }
+ },
+ {
+  "id": "b1_p061",
+  "book": 1,
+  "pdfPage": 61,
+  "printedPage": "46",
+  "char": "他",
+  "trad": "",
+  "pinyin": "tā",
+  "meaning_en": "he; she",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "Made of 人 (person) and 也 (also): \"that person also\", i.e. the other person, he or she.",
+  "components": "人 (person), 也 (also)",
+  "compounds": [
+   {
+    "zh": "他处",
+    "py": "tā chu",
+    "en": "elsewhere"
+   },
+   {
+    "zh": "他的",
+    "py": "tā de",
+    "en": "his"
+   },
+   {
+    "zh": "他们",
+    "py": "tā men",
+    "en": "they"
+   },
+   {
+    "zh": "他人",
+    "py": "tā rén",
+    "en": "the other person"
+   },
+   {
+    "zh": "他日",
+    "py": "tā rì",
+    "en": "some other day"
+   },
+   {
+    "zh": "他乡",
+    "py": "tā xiāng",
+    "en": "place far away from home"
+   },
+   {
+    "zh": "他自己",
+    "py": "tā zì jǐ",
+    "en": "himself"
+   },
+   {
+    "zh": "**Example:** 他是一个渔夫。",
+    "py": "Tā shì yī gè yú fū.",
+    "en": "He is a fisherman."
+   }
+  ],
+  "example": {
+   "zh": "他是一个渔夫。",
+   "py": "Tā shì yī gè yú fū.",
+   "en": "He is a fisherman."
+  }
+ },
+ {
+  "id": "b1_p062",
+  "book": 1,
+  "pdfPage": 62,
+  "printedPage": "47",
+  "char": "目",
+  "trad": "",
+  "pinyin": "mù",
+  "meaning_en": "eye",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "Originally a natural picture of an eye with eyelids and pupil; the stylised form looked too much like 四 (four), so it was stood on end and squared off into 目.",
+  "components": "四 (four) — mentioned for its resemblance",
+  "compounds": [
+   {
+    "zh": "目标",
+    "py": "mù biāo",
+    "en": "aim"
+   },
+   {
+    "zh": "目的",
+    "py": "mù dì",
+    "en": "purpose; aim; goal"
+   },
+   {
+    "zh": "目睹",
+    "py": "mù dǔ",
+    "en": "witness; see for oneself"
+   },
+   {
+    "zh": "目光",
+    "py": "mù guāng",
+    "en": "sight; vision; view"
+   },
+   {
+    "zh": "目见",
+    "py": "mù jiàn",
+    "en": "see for oneself"
+   },
+   {
+    "zh": "目力",
+    "py": "mù lì",
+    "en": "eyesight"
+   },
+   {
+    "zh": "目录",
+    "py": "mù lù",
+    "en": "contents page or index (of book); catalogue"
+   },
+   {
+    "zh": "目前",
+    "py": "mù qián",
+    "en": "at present"
+   },
+   {
+    "zh": "目送",
+    "py": "mù sòng",
+    "en": "watch somebody go"
+   },
+   {
+    "zh": "目下",
+    "py": "mù xià",
+    "en": "now; at present"
+   },
+   {
+    "zh": "目不转睛",
+    "py": "mù bù zhuǎn jīng",
+    "en": "stare"
+   },
+   {
+    "zh": "目瞪口呆",
+    "py": "mù dèng kǒu dāi",
+    "en": "stunned"
+   },
+   {
+    "zh": "目空一切",
+    "py": "mù kōng yī qiè",
+    "en": "supercilious"
+   },
+   {
+    "zh": "目中无人",
+    "py": "mù zhōng wú rén",
+    "en": "look down on others; be overweening"
+   },
+   {
+    "zh": "**Example:** 我目前还不想结婚。",
+    "py": "Wǒ mù qián hái bù xiǎng jié hūn.",
+    "en": "I don't intend to get married now."
+   }
+  ],
+  "example": {
+   "zh": "我目前还不想结婚。",
+   "py": "Wǒ mù qián hái bù xiǎng jié hūn.",
+   "en": "I don't intend to get married now."
+  }
+ },
+ {
+  "id": "b1_p063",
+  "book": 1,
+  "pdfPage": 63,
+  "printedPage": "48",
+  "char": "见",
+  "trad": "見",
+  "pinyin": "jiàn",
+  "meaning_en": "see",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "For the verb \"to see\", an eye (目) was placed on top of a man (人); the eye grew and the man shrank, producing 見, now simplified to 见.",
+  "components": "目 (eye), 人 (man)",
+  "compounds": [
+   {
+    "zh": "见报",
+    "py": "jiàn bào",
+    "en": "appear in the newspaper"
+   },
+   {
+    "zh": "见鬼",
+    "py": "jiàn guǐ",
+    "en": "preposterous"
+   },
+   {
+    "zh": "见解",
+    "py": "jiàn jiě",
+    "en": "opinions"
+   },
+   {
+    "zh": "见谅",
+    "py": "jiàn liàng",
+    "en": "excuse me; forgive me"
+   },
+   {
+    "zh": "见面",
+    "py": "jiàn miàn",
+    "en": "meet"
+   },
+   {
+    "zh": "见识",
+    "py": "jiàn shi",
+    "en": "widen one's knowledge; enrich one's experience"
+   },
+   {
+    "zh": "见闻",
+    "py": "jiàn wén",
+    "en": "knowledge"
+   },
+   {
+    "zh": "见习",
+    "py": "jiàn xí",
+    "en": "learn on the job"
+   },
+   {
+    "zh": "见效",
+    "py": "jiàn xiào",
+    "en": "effective"
+   },
+   {
+    "zh": "见笑",
+    "py": "jiàn xiào",
+    "en": "laugh at (me or us)"
+   },
+   {
+    "zh": "见证",
+    "py": "jiàn zhèng",
+    "en": "witness; testimony"
+   },
+   {
+    "zh": "见异思迁",
+    "py": "jiàn yì sī qiān",
+    "en": "fickle; inconstant"
+   },
+   {
+    "zh": "见义勇为",
+    "py": "jiàn yì yǒng wéi",
+    "en": "ready to take up the cudgels for a just cause"
+   },
+   {
+    "zh": "不见",
+    "py": "bù jiàn",
+    "en": "lost; disappeared"
+   },
+   {
+    "zh": "**Example:** 我不见了一本书。",
+    "py": "Wǒ bù jiàn le yī běn shū.",
+    "en": "I lost a book."
+   }
+  ],
+  "example": {
+   "zh": "我不见了一本书。",
+   "py": "Wǒ bù jiàn le yī běn shū.",
+   "en": "I lost a book."
+  }
+ },
+ {
+  "id": "b1_p064",
+  "book": 1,
+  "pdfPage": 64,
+  "printedPage": "49",
+  "char": "看",
+  "trad": "",
+  "pinyin": "kàn",
+  "meaning_en": "see",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "A hand (手) raised above the eye (目) to shade it from the sun's rays so as to see clearly.",
+  "components": "手 (hand), 目 (eye)",
+  "compounds": [
+   {
+    "zh": "看病",
+    "py": "kàn bìng",
+    "en": "consult a doctor"
+   },
+   {
+    "zh": "看穿",
+    "py": "kàn chuān",
+    "en": "see through"
+   },
+   {
+    "zh": "看待",
+    "py": "kàn dài",
+    "en": "look upon; regard; treat"
+   },
+   {
+    "zh": "看到",
+    "py": "kàn dào",
+    "en": "catch sight of; see"
+   },
+   {
+    "zh": "看法",
+    "py": "kàn fa",
+    "en": "view; opinion"
+   },
+   {
+    "zh": "看见",
+    "py": "kàn jiàn",
+    "en": "see"
+   },
+   {
+    "zh": "看来",
+    "py": "kàn lai",
+    "en": "it looks as if"
+   },
+   {
+    "zh": "看破",
+    "py": "kàn pò",
+    "en": "see through"
+   },
+   {
+    "zh": "看齐",
+    "py": "kàn qí",
+    "en": "keep abreast of"
+   },
+   {
+    "zh": "看轻",
+    "py": "kàn qīng",
+    "en": "underestimate"
+   },
+   {
+    "zh": "看中",
+    "py": "kàn zhòng",
+    "en": "take a fancy to"
+   },
+   {
+    "zh": "看重",
+    "py": "kàn zhòng",
+    "en": "think highly of"
+   },
+   {
+    "zh": "看不惯",
+    "py": "kàn bu guàn",
+    "en": "cannot bear the sight of"
+   },
+   {
+    "zh": "看得起",
+    "py": "kàn de qǐ",
+    "en": "think highly of"
+   },
+   {
+    "zh": "另眼相看",
+    "py": "lìng yǎn xiāng kàn",
+    "en": "treated favourably"
+   },
+   {
+    "zh": "**Example:** 他是来看病的。",
+    "py": "Tā shì lái kàn bìng de.",
+    "en": "He comes to consult a doctor."
+   }
+  ],
+  "example": {
+   "zh": "他是来看病的。",
+   "py": "Tā shì lái kàn bìng de.",
+   "en": "He comes to consult a doctor."
+  }
+ },
+ {
+  "id": "b1_p065",
+  "book": 1,
+  "pdfPage": 65,
+  "printedPage": "50",
+  "char": "口",
+  "trad": "",
+  "pinyin": "kǒu",
+  "meaning_en": "mouth; opening",
+  "strokes": 3,
+  "strokes_note": "3",
+  "etymology_en": "A pictograph of an open mouth, which broadened into a smile, stiffened and finally contracted into a square; it also means an opening.",
+  "components": "none (pictograph)",
+  "compounds": [
+   {
+    "zh": "口才",
+    "py": "kǒu cái",
+    "en": "eloquence"
+   },
+   {
+    "zh": "口吃",
+    "py": "kǒu chī",
+    "en": "stutter"
+   },
+   {
+    "zh": "口臭",
+    "py": "kǒu chòu",
+    "en": "bad breath"
+   },
+   {
+    "zh": "口袋",
+    "py": "kǒu dài",
+    "en": "pocket"
+   },
+   {
+    "zh": "口福",
+    "py": "kǒu fú",
+    "en": "gourmet's luck"
+   },
+   {
+    "zh": "口供",
+    "py": "kǒu gòng",
+    "en": "testimony"
+   },
+   {
+    "zh": "口号",
+    "py": "kǒu hào",
+    "en": "slogan"
+   },
+   {
+    "zh": "口红",
+    "py": "kǒu hóng",
+    "en": "lipstick"
+   },
+   {
+    "zh": "口角",
+    "py": "kǒu jué",
+    "en": "quarrel"
+   },
+   {
+    "zh": "口渴",
+    "py": "kǒu kě",
+    "en": "thirsty"
+   },
+   {
+    "zh": "人口",
+    "py": "rén kǒu",
+    "en": "population"
+   },
+   {
+    "zh": "口气",
+    "py": "kǒu qì",
+    "en": "tone"
+   },
+   {
+    "zh": "口试",
+    "py": "kǒu shì",
+    "en": "oral examination"
+   },
+   {
+    "zh": "口水",
+    "py": "kǒu shuǐ",
+    "en": "saliva"
+   },
+   {
+    "zh": "口是心非",
+    "py": "kǒu shì xīn fēi",
+    "en": "says yes when one means no"
+   },
+   {
+    "zh": "夸口",
+    "py": "kuā kǒu",
+    "en": "boasting"
+   },
+   {
+    "zh": "**Example:** 他的口才很好。",
+    "py": "Tā de kǒu cái hěn hǎo.",
+    "en": "He is very eloquent."
+   }
+  ],
+  "example": {
+   "zh": "他的口才很好。",
+   "py": "Tā de kǒu cái hěn hǎo.",
+   "en": "He is very eloquent."
+  }
+ },
+ {
+  "id": "b1_p066",
+  "book": 1,
+  "pdfPage": 66,
+  "printedPage": "51",
+  "char": "言",
+  "trad": "",
+  "pinyin": "yán",
+  "meaning_en": "words; speak",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "Originally a mouth from which a \"mistake\" (an old form of 过) issued; to correct that, the form was changed so that a mouth (口) speaks its lines (三), turning soundwaves into words.",
+  "components": "口 (mouth), 辛/过 (old form meaning mistake), 三 (lines)",
+  "compounds": [
+   {
+    "zh": "言辞",
+    "py": "yán cí",
+    "en": "one's words"
+   },
+   {
+    "zh": "言和",
+    "py": "yán hé",
+    "en": "make peace"
+   },
+   {
+    "zh": "言论",
+    "py": "yán lùn",
+    "en": "speech"
+   },
+   {
+    "zh": "言谈",
+    "py": "yán tán",
+    "en": "the way one speaks or the words one says"
+   },
+   {
+    "zh": "言行",
+    "py": "yán xíng",
+    "en": "words and deeds"
+   },
+   {
+    "zh": "言语",
+    "py": "yán yǔ",
+    "en": "spoken language"
+   },
+   {
+    "zh": "言不由衷",
+    "py": "yán bù yóu zhōng",
+    "en": "speak insincerely"
+   },
+   {
+    "zh": "言而无信",
+    "py": "yán ér wú xìn",
+    "en": "fail to keep faith"
+   },
+   {
+    "zh": "言过其实",
+    "py": "yán guò qí shí",
+    "en": "exaggerate"
+   },
+   {
+    "zh": "言听计从",
+    "py": "yán tīng jì cóng",
+    "en": "readily accept one's advice"
+   },
+   {
+    "zh": "言外之意",
+    "py": "yán wài zhī yì",
+    "en": "implications"
+   },
+   {
+    "zh": "**Example:** 他言行不一致。",
+    "py": "Tā yán xíng bù yī zhì.",
+    "en": "His words do not correspond with his actions."
+   }
+  ],
+  "example": {
+   "zh": "他言行不一致。",
+   "py": "Tā yán xíng bù yī zhì.",
+   "en": "His words do not correspond with his actions."
+  }
+ },
+ {
+  "id": "b1_p067",
+  "book": 1,
+  "pdfPage": 67,
+  "printedPage": "52",
+  "char": "信",
+  "trad": "",
+  "pinyin": "xìn",
+  "meaning_en": "believe; trust; letter",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "A man (人) standing by his word (言), a symbol of faith and trust; ancient forms show a man and a mouth, or a heart and words (sincere words from the heart). Since only man transmits his word in writing, it also came to mean a letter.",
+  "components": "人 (man), 言 (word)",
+  "compounds": [
+   {
+    "zh": "信封",
+    "py": "xìn fēng",
+    "en": "envelope"
+   },
+   {
+    "zh": "信奉",
+    "py": "xìn fèng",
+    "en": "believe in"
+   },
+   {
+    "zh": "信服",
+    "py": "xìn fú",
+    "en": "be convinced"
+   },
+   {
+    "zh": "信号",
+    "py": "xìn hào",
+    "en": "signal"
+   },
+   {
+    "zh": "信件",
+    "py": "xìn jiàn",
+    "en": "letter"
+   },
+   {
+    "zh": "信笺",
+    "py": "xìn jiān",
+    "en": "letter pad"
+   },
+   {
+    "zh": "信教",
+    "py": "xìn jiào",
+    "en": "believe in a religion"
+   },
+   {
+    "zh": "信赖",
+    "py": "xìn lài",
+    "en": "trust"
+   },
+   {
+    "zh": "信任",
+    "py": "xìn rèn",
+    "en": "have confidence in"
+   },
+   {
+    "zh": "信条",
+    "py": "xìn tiáo",
+    "en": "creed"
+   },
+   {
+    "zh": "信徒",
+    "py": "xìn tú",
+    "en": "disciple"
+   },
+   {
+    "zh": "信托",
+    "py": "xìn tuō",
+    "en": "trust"
+   },
+   {
+    "zh": "信箱",
+    "py": "xìn xiāng",
+    "en": "post box"
+   },
+   {
+    "zh": "信心",
+    "py": "xìn xīn",
+    "en": "confidence; faith"
+   },
+   {
+    "zh": "信仰",
+    "py": "xìn yǎng",
+    "en": "belief"
+   },
+   {
+    "zh": "信用",
+    "py": "xìn yòng",
+    "en": "trustworthiness"
+   },
+   {
+    "zh": "写信",
+    "py": "xiě xìn",
+    "en": "write letters"
+   },
+   {
+    "zh": "**Example:** 请给我一个信封。",
+    "py": "Qǐng gěi wǒ yī gè xìn fēng.",
+    "en": "Please give me an envelope."
+   }
+  ],
+  "example": {
+   "zh": "请给我一个信封。",
+   "py": "Qǐng gěi wǒ yī gè xìn fēng.",
+   "en": "Please give me an envelope."
+  }
+ },
+ {
+  "id": "b1_p068",
+  "book": 1,
+  "pdfPage": 68,
+  "printedPage": "53",
+  "char": "工",
+  "trad": "",
+  "pinyin": "gōng",
+  "meaning_en": "work; labour; skill",
+  "strokes": 3,
+  "strokes_note": "3",
+  "etymology_en": "A pictograph of the ancient workman's square or carpenter's ruler, by extension meaning work, labour or skill; an early form included three parallel lines traced with the square.",
+  "components": "none (pictograph of a carpenter's square)",
+  "compounds": [
+   {
+    "zh": "工厂",
+    "py": "gōng chǎng",
+    "en": "factory"
+   },
+   {
+    "zh": "工党",
+    "py": "Gōng Dǎng",
+    "en": "the Labour Party"
+   },
+   {
+    "zh": "工地",
+    "py": "gōng dì",
+    "en": "construction site"
+   },
+   {
+    "zh": "工夫",
+    "py": "gōng fu",
+    "en": "time; effort"
+   },
+   {
+    "zh": "工具",
+    "py": "gōng jù",
+    "en": "tools"
+   },
+   {
+    "zh": "工会",
+    "py": "gōng huì",
+    "en": "trade union"
+   },
+   {
+    "zh": "工匠",
+    "py": "gōng jiàng",
+    "en": "craftsman"
+   },
+   {
+    "zh": "工农",
+    "py": "gōng nóng",
+    "en": "workers and peasants"
+   },
+   {
+    "zh": "工钱",
+    "py": "gōng qián",
+    "en": "service charges"
+   },
+   {
+    "zh": "工人",
+    "py": "gōng rén",
+    "en": "worker"
+   },
+   {
+    "zh": "工业",
+    "py": "gōng yè",
+    "en": "industry"
+   },
+   {
+    "zh": "工艺",
+    "py": "gōng yì",
+    "en": "technology"
+   },
+   {
+    "zh": "工资",
+    "py": "gōng zī",
+    "en": "wages"
+   },
+   {
+    "zh": "工作",
+    "py": "gōng zuò",
+    "en": "job"
+   },
+   {
+    "zh": "工程师",
+    "py": "gōng chéng shī",
+    "en": "engineer"
+   },
+   {
+    "zh": "工业化",
+    "py": "gōng yè huà",
+    "en": "industralize"
+   },
+   {
+    "zh": "工艺品",
+    "py": "gōng yì pǐn",
+    "en": "crafts"
+   },
+   {
+    "zh": "**Example:** 他是个工人。",
+    "py": "Tā shì gè gōng rén.",
+    "en": "He is a worker."
+   }
+  ],
+  "example": {
+   "zh": "他是个工人。",
+   "py": "Tā shì gè gōng rén.",
+   "en": "He is a worker."
+  }
+ },
+ {
+  "id": "b1_p069",
+  "book": 1,
+  "pdfPage": 69,
+  "printedPage": "54",
+  "char": "左",
+  "trad": "",
+  "pinyin": "zuǒ",
+  "meaning_en": "left; also a Chinese surname",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "The hand (𠂇) that holds the carpenter's square (工) is the left hand, the helper of the more skilled right hand, e.g. holding the ruler while the right hand draws the line.",
+  "components": "𠂇 (hand), 工 (carpenter's square)",
+  "compounds": [
+   {
+    "zh": "左边",
+    "py": "zuǒ bian",
+    "en": "left side"
+   },
+   {
+    "zh": "左面",
+    "py": "zuǒ miàn",
+    "en": "left side"
+   },
+   {
+    "zh": "左派",
+    "py": "zuǒ pài",
+    "en": "leftist"
+   },
+   {
+    "zh": "左倾",
+    "py": "zuǒ qīng",
+    "en": "left-leaning"
+   },
+   {
+    "zh": "左手",
+    "py": "zuǒ shǒu",
+    "en": "left hand"
+   },
+   {
+    "zh": "左翼",
+    "py": "zuǒ yì",
+    "en": "left wing"
+   },
+   {
+    "zh": "左右",
+    "py": "zuǒ yòu",
+    "en": "left and right"
+   },
+   {
+    "zh": "左右手",
+    "py": "zuǒ yòu shǒu",
+    "en": "the right-hand man"
+   },
+   {
+    "zh": "左右逢源",
+    "py": "zuǒ yòu féng yuán",
+    "en": "win advantages from both sides"
+   },
+   {
+    "zh": "左右为难",
+    "py": "zuǒ yòu wéi nán",
+    "en": "in a dilemma"
+   },
+   {
+    "zh": "**Example:** 他用左手写字。",
+    "py": "Tā yòng zuǒ shǒu xiě zì.",
+    "en": "He writes with his left hand."
+   }
+  ],
+  "example": {
+   "zh": "他用左手写字。",
+   "py": "Tā yòng zuǒ shǒu xiě zì.",
+   "en": "He writes with his left hand."
+  }
+ },
+ {
+  "id": "b1_p070",
+  "book": 1,
+  "pdfPage": 70,
+  "printedPage": "55",
+  "char": "右",
+  "trad": "",
+  "pinyin": "yòu",
+  "meaning_en": "right",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "A hand (𠂇) and a mouth (口): the hand you eat with, the right hand.",
+  "components": "𠂇 (hand), 口 (mouth)",
+  "compounds": [
+   {
+    "zh": "右边",
+    "py": "yòu bian",
+    "en": "right side"
+   },
+   {
+    "zh": "右面",
+    "py": "yòu miàn",
+    "en": "right side"
+   },
+   {
+    "zh": "右派",
+    "py": "yòu pài",
+    "en": "rightist"
+   },
+   {
+    "zh": "右倾",
+    "py": "yòu qīng",
+    "en": "right deviation"
+   },
+   {
+    "zh": "右手",
+    "py": "yòu shǒu",
+    "en": "right hand"
+   },
+   {
+    "zh": "右翼",
+    "py": "yòu yì",
+    "en": "right wing"
+   },
+   {
+    "zh": "向右",
+    "py": "xiàng yòu",
+    "en": "turn right"
+   },
+   {
+    "zh": "**Example:** 他向右转。",
+    "py": "Tā xiàng yòu zhuǎn.",
+    "en": "He turns right."
+   }
+  ],
+  "example": {
+   "zh": "他向右转。",
+   "py": "Tā xiàng yòu zhuǎn.",
+   "en": "He turns right."
+  }
+ },
+ {
+  "id": "b1_p071",
+  "book": 1,
+  "pdfPage": 71,
+  "printedPage": "56",
+  "char": "舌",
+  "trad": "",
+  "pinyin": "shé",
+  "meaning_en": "tongue",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "Early forms show a forked tongue thrust out of a mouth; the fork was smoothed out and straightened into the modern form.",
+  "components": "口 (mouth) implied; forked tongue",
+  "compounds": [
+   {
+    "zh": "舌尖",
+    "py": "shé jiān",
+    "en": "tip of the tongue"
+   },
+   {
+    "zh": "舌头",
+    "py": "shé tou",
+    "en": "tongue"
+   },
+   {
+    "zh": "舌音",
+    "py": "shé yīn",
+    "en": "lingual sounds"
+   },
+   {
+    "zh": "舌战",
+    "py": "shé zhàn",
+    "en": "heated discussion"
+   },
+   {
+    "zh": "**Example:** 辩论会中，双方展开舌战。",
+    "py": "Biàn lùn huì zhōng, shuāng fāng zhǎn kāi shé zhàn.",
+    "en": "Both sides are having a heated discussion at the debate."
+   }
+  ],
+  "example": {
+   "zh": "辩论会中，双方展开舌战。",
+   "py": "Biàn lùn huì zhōng, shuāng fāng zhǎn kāi shé zhàn.",
+   "en": "Both sides are having a heated discussion at the debate."
+  }
+ },
+ {
+  "id": "b1_p072",
+  "book": 1,
+  "pdfPage": 72,
+  "printedPage": "57",
+  "char": "话",
+  "trad": "話",
+  "pinyin": "huà",
+  "meaning_en": "talk; speech; language",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "Words (言) combined with tongue (舌) give speech or language; the book quotes the proverb that water and words are easy to pour out but impossible to recover.",
+  "components": "言 (words), 舌 (tongue)",
+  "compounds": [
+   {
+    "zh": "话别",
+    "py": "huà bié",
+    "en": "say goodbye"
+   },
+   {
+    "zh": "话柄",
+    "py": "huà bǐng",
+    "en": "subject for ridicule"
+   },
+   {
+    "zh": "话旧",
+    "py": "huà jiù",
+    "en": "talk about old times"
+   },
+   {
+    "zh": "话剧",
+    "py": "huà jù",
+    "en": "stage play"
+   },
+   {
+    "zh": "话题",
+    "py": "huà tí",
+    "en": "subject of a talk"
+   },
+   {
+    "zh": "话里有话",
+    "py": "huà lǐ yǒu huà",
+    "en": "there's more to it than what is merely said"
+   },
+   {
+    "zh": "笑话",
+    "py": "xiào huà",
+    "en": "joke"
+   },
+   {
+    "zh": "**Example:** 他讲话很大声。",
+    "py": "Tā jiǎng huà hěn dà shēng.",
+    "en": "He talks very loudly."
+   }
+  ],
+  "example": {
+   "zh": "他讲话很大声。",
+   "py": "Tā jiǎng huà hěn dà shēng.",
+   "en": "He talks very loudly."
+  }
+ },
+ {
+  "id": "b1_p073",
+  "book": 1,
+  "pdfPage": 73,
+  "printedPage": "58",
+  "char": "耳",
+  "trad": "",
+  "pinyin": "ěr",
+  "meaning_en": "ear",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "A pictograph of the listening ear, starting from a natural drawing and ending in a stylised form 耳; the book notes the proverb that a good talker is inferior to a good listener.",
+  "components": "none (pictograph)",
+  "compounds": [
+   {
+    "zh": "耳朵",
+    "py": "ěr duo",
+    "en": "ear"
+   },
+   {
+    "zh": "耳光",
+    "py": "ěr guāng",
+    "en": "a box on the ear"
+   },
+   {
+    "zh": "耳环",
+    "py": "ěr huán",
+    "en": "earrings"
+   },
+   {
+    "zh": "耳机",
+    "py": "ěr jī",
+    "en": "earphones"
+   },
+   {
+    "zh": "耳孔",
+    "py": "ěr kǒng",
+    "en": "earhole"
+   },
+   {
+    "zh": "耳鸣",
+    "py": "ěr míng",
+    "en": "tinnitus"
+   },
+   {
+    "zh": "耳目",
+    "py": "ěr mù",
+    "en": "informer"
+   },
+   {
+    "zh": "耳塞",
+    "py": "ěr sai",
+    "en": "earplug"
+   },
+   {
+    "zh": "耳屎",
+    "py": "ěr shǐ",
+    "en": "earwax"
+   },
+   {
+    "zh": "耳语",
+    "py": "ěr yǔ",
+    "en": "whisper"
+   },
+   {
+    "zh": "耳边风",
+    "py": "ěr biān fēng",
+    "en": "turn a deaf ear to"
+   },
+   {
+    "zh": "耳目一新",
+    "py": "ěr mù yī xīn",
+    "en": "pleasant change of atmosphere"
+   },
+   {
+    "zh": "耳闻目睹",
+    "py": "ěr wén mù dǔ",
+    "en": "what one hears and sees"
+   },
+   {
+    "zh": "**Example:** 他的耳朵很灵。",
+    "py": "Tā de ěr duo hěn líng.",
+    "en": "He has sharp ears."
+   }
+  ],
+  "example": {
+   "zh": "他的耳朵很灵。",
+   "py": "Tā de ěr duo hěn líng.",
+   "en": "He has sharp ears."
+  }
+ },
+ {
+  "id": "b1_p074",
+  "book": 1,
+  "pdfPage": 74,
+  "printedPage": "59",
+  "char": "取",
+  "trad": "",
+  "pinyin": "qǔ",
+  "meaning_en": "take; select; seize",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "A hand (又) laid on an ear (耳) to get a firm hold on a person; hence to take hold of, select or seize.",
+  "components": "又 (hand), 耳 (ear)",
+  "compounds": [
+   {
+    "zh": "取材",
+    "py": "qǔ cái",
+    "en": "acquire material (for writing)"
+   },
+   {
+    "zh": "取代",
+    "py": "qǔ dài",
+    "en": "replace"
+   },
+   {
+    "zh": "取道",
+    "py": "qǔ dào",
+    "en": "by way of; via"
+   },
+   {
+    "zh": "取得",
+    "py": "qǔ dé",
+    "en": "obtain"
+   },
+   {
+    "zh": "取缔",
+    "py": "qǔ dì",
+    "en": "ban; suppress"
+   },
+   {
+    "zh": "取决",
+    "py": "qǔ jué",
+    "en": "be decided by"
+   },
+   {
+    "zh": "取巧",
+    "py": "qǔ qiǎo",
+    "en": "resort to trickery"
+   },
+   {
+    "zh": "取舍",
+    "py": "qǔ shě",
+    "en": "make one's choice"
+   },
+   {
+    "zh": "取胜",
+    "py": "qǔ shèng",
+    "en": "score a success"
+   },
+   {
+    "zh": "取消",
+    "py": "qǔ xiāo",
+    "en": "cancel"
+   },
+   {
+    "zh": "取笑",
+    "py": "qǔ xiào",
+    "en": "make fun of"
+   },
+   {
+    "zh": "取长补短",
+    "py": "qǔ cháng bǔ duǎn",
+    "en": "learn from other's strong points to remedy one's weaknesses"
+   },
+   {
+    "zh": "**Example:** 他取消一个宴会。",
+    "py": "Tā qǔ xiāo yī gè yàn huì.",
+    "en": "He has cancelled a dinner."
+   }
+  ],
+  "example": {
+   "zh": "他取消一个宴会。",
+   "py": "Tā qǔ xiāo yī gè yàn huì.",
+   "en": "He has cancelled a dinner."
+  }
+ },
+ {
+  "id": "b1_p075",
+  "book": 1,
+  "pdfPage": 75,
+  "printedPage": "60",
+  "char": "娶",
+  "trad": "",
+  "pinyin": "qǔ",
+  "meaning_en": "marry",
+  "strokes": 11,
+  "strokes_note": "11",
+  "etymology_en": "取 (take hold of a person by the ear with the hand) placed over 女 (woman): to select a woman, i.e. to marry.",
+  "components": "取 (take), 耳 (ear), 又 (hand), 女 (woman)",
+  "compounds": [
+   {
+    "zh": "娶亲",
+    "py": "qǔ qīn",
+    "en": "marry (a woman); take a wife"
+   },
+   {
+    "zh": "**Example:** 他娶了亲以后，日子过得很幸福。",
+    "py": "Tā qǔ le qīn yǐ hòu, rì zǐ guò de hěn xìng fú.",
+    "en": "He leads a happy life after marriage."
+   }
+  ],
+  "example": {
+   "zh": "他娶了亲以后，日子过得很幸福。",
+   "py": "Tā qǔ le qīn yǐ hòu, rì zǐ guò de hěn xìng fú.",
+   "en": "He leads a happy life after marriage."
+  }
+ },
+ {
+  "id": "b1_p076",
+  "book": 1,
+  "pdfPage": 76,
+  "printedPage": "61",
+  "char": "兄",
+  "trad": "",
+  "pinyin": "xiōng",
+  "meaning_en": "elder brother",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "Person (人) combined with mouth (口): a person with a big mouth, one who speaks with authority to exhort or correct a younger brother.",
+  "components": "人 (person), 口 (mouth)",
+  "compounds": [
+   {
+    "zh": "兄弟",
+    "py": "xiōng dì",
+    "en": "brothers"
+   },
+   {
+    "zh": "兄长",
+    "py": "xiōng zhǎng",
+    "en": "respectful form of address for an elder brother or a man friend"
+   },
+   {
+    "zh": "兄弟之邦",
+    "py": "xiōng dì zhī bāng",
+    "en": "fraternal states"
+   },
+   {
+    "zh": "长兄",
+    "py": "zhǎng xiōng",
+    "en": "elder brother"
+   },
+   {
+    "zh": "**Example:** 我有很多兄弟姐妹。",
+    "py": "Wǒ yǒu hěn duō xiōng dì jiě mèi.",
+    "en": "I have many brothers and sisters."
+   }
+  ],
+  "example": {
+   "zh": "我有很多兄弟姐妹。",
+   "py": "Wǒ yǒu hěn duō xiōng dì jiě mèi.",
+   "en": "I have many brothers and sisters."
+  }
+ },
+ {
+  "id": "b1_p077",
+  "book": 1,
+  "pdfPage": 77,
+  "printedPage": "62",
+  "char": "八",
+  "trad": "",
+  "pinyin": "bā",
+  "meaning_en": "eight",
+  "strokes": 2,
+  "strokes_note": "2",
+  "etymology_en": "Etymologically 八 means to divide or separate, two strokes forming a symmetrical sign; it probably came to stand for 8 because that number is so easily divided. The original seal form happens to have 8 lines.",
+  "components": "none (two separating strokes)",
+  "compounds": [
+   {
+    "zh": "八仙",
+    "py": "Bā Xiān",
+    "en": "The Eight Immortals"
+   },
+   {
+    "zh": "八月",
+    "py": "bā yuè",
+    "en": "August"
+   },
+   {
+    "zh": "八字",
+    "py": "bā zì",
+    "en": "Eight Characters (in four pairs, indicating the year, month, day and hour of a person's birth, each pair consisting of one Heavenly Stem and one Earthly Branch, used in fortune telling)."
+   },
+   {
+    "zh": "**Example:** 这个月是八月。",
+    "py": "Zhè gè yuè shì bā yuè.",
+    "en": "This month is August."
+   }
+  ],
+  "example": {
+   "zh": "这个月是八月。",
+   "py": "Zhè gè yuè shì bā yuè.",
+   "en": "This month is August."
+  }
+ },
+ {
+  "id": "b1_p078",
+  "book": 1,
+  "pdfPage": 78,
+  "printedPage": "63",
+  "char": "兑",
+  "trad": "",
+  "pinyin": "duì",
+  "meaning_en": "exchange; barter",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "Originally meaning to speak, bless or rejoice: elder brother (兄) dissipating his breath (八) into words of encouragement, an exchange of words. As money came to talk louder than words, the meaning shifted to exchanging money or bartering.",
+  "components": "兄 (elder brother), 八 (divide; dispersed breath)",
+  "compounds": [
+   {
+    "zh": "兑付",
+    "py": "duì fù",
+    "en": "cash (a cheque, etc)"
+   },
+   {
+    "zh": "兑换",
+    "py": "duì huàn",
+    "en": "exchange"
+   },
+   {
+    "zh": "兑现",
+    "py": "duì xiàn",
+    "en": "pay cash"
+   },
+   {
+    "zh": "兑换表",
+    "py": "duì huàn biǎo",
+    "en": "exchange table"
+   },
+   {
+    "zh": "**Example:** 他去银行兑现支票。",
+    "py": "Tā qù yíng háng duì xiàn zhī piào.",
+    "en": "He went to the bank to cash a cheque."
+   }
+  ],
+  "example": {
+   "zh": "他去银行兑现支票。",
+   "py": "Tā qù yíng háng duì xiàn zhī piào.",
+   "en": "He went to the bank to cash a cheque."
+  }
+ },
+ {
+  "id": "b1_p079",
+  "book": 1,
+  "pdfPage": 79,
+  "printedPage": "64",
+  "char": "说",
+  "trad": "說",
+  "pinyin": "shuō",
+  "meaning_en": "speak; theory; story",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "Words (言) plus 兑 (exchange): elder brother (兄) separating (八) his words and exchanging them in speech. It can also mean theory, opinion or story, as in 小说, a \"small story\" or novel.",
+  "components": "言 (words), 兑 (exchange), 兄 (elder brother), 八 (separate)",
+  "compounds": [
+   {
+    "zh": "说穿",
+    "py": "shuō chuān",
+    "en": "expose"
+   },
+   {
+    "zh": "说法",
+    "py": "shuō fǎ",
+    "en": "way of saying a thing"
+   },
+   {
+    "zh": "说服",
+    "py": "shuō fú",
+    "en": "persuade; convince"
+   },
+   {
+    "zh": "说话",
+    "py": "shuō huà",
+    "en": "talk"
+   },
+   {
+    "zh": "说谎",
+    "py": "shuō huǎng",
+    "en": "tell a lie"
+   },
+   {
+    "zh": "说教",
+    "py": "shuō jiào",
+    "en": "preach"
+   },
+   {
+    "zh": "说理",
+    "py": "shuō lǐ",
+    "en": "reason things out"
+   },
+   {
+    "zh": "说媒",
+    "py": "shuō méi",
+    "en": "act as matchmaker"
+   },
+   {
+    "zh": "说明",
+    "py": "shuō míng",
+    "en": "explain"
+   },
+   {
+    "zh": "说亲",
+    "py": "shuō qīn",
+    "en": "act as matchmaker"
+   },
+   {
+    "zh": "说情",
+    "py": "shuō qíng",
+    "en": "plead for mercy for somebody"
+   },
+   {
+    "zh": "说笑",
+    "py": "shuō xiào",
+    "en": "chatting and laughing"
+   },
+   {
+    "zh": "说不定",
+    "py": "shuō bu dìng",
+    "en": "perhaps"
+   },
+   {
+    "zh": "说大话",
+    "py": "shuō dà huà",
+    "en": "talk big; boast"
+   },
+   {
+    "zh": "说得来",
+    "py": "shuō de lái",
+    "en": "can get along"
+   },
+   {
+    "zh": "说到做到",
+    "py": "shuō dào zuò dào",
+    "en": "do what one says"
+   },
+   {
+    "zh": "小说",
+    "py": "xiǎo shuō",
+    "en": "novel"
+   },
+   {
+    "zh": "**Example:** 他不能说服我。",
+    "py": "Tā bù néng shuō fú wǒ.",
+    "en": "He cannot convince me."
+   }
+  ],
+  "example": {
+   "zh": "他不能说服我。",
+   "py": "Tā bù néng shuō fú wǒ.",
+   "en": "He cannot convince me."
+  }
+ },
+ {
+  "id": "b1_p080",
+  "book": 1,
+  "pdfPage": 80,
+  "printedPage": "65",
+  "char": "十",
+  "trad": "",
+  "pinyin": "shí",
+  "meaning_en": "ten",
+  "strokes": 2,
+  "strokes_note": "2",
+  "etymology_en": "A symbol of completeness: extent in two dimensions (一 and 丨), joining the five cardinal points east, west, south, north and centre; hence a fitting sign for 10, the complete number containing all the simple numbers.",
+  "components": "一 (horizontal), 丨 (vertical)",
+  "compounds": [
+   {
+    "zh": "十分",
+    "py": "shí fēn",
+    "en": "very; fully"
+   },
+   {
+    "zh": "十万",
+    "py": "shí wàn",
+    "en": "one hundred thousand"
+   },
+   {
+    "zh": "十月",
+    "py": "shí yuè",
+    "en": "October"
+   },
+   {
+    "zh": "十足",
+    "py": "shí zú",
+    "en": "100 per cent"
+   },
+   {
+    "zh": "十二月",
+    "py": "shí èr yuè",
+    "en": "December"
+   },
+   {
+    "zh": "十一月",
+    "py": "shí yī yuè",
+    "en": "November"
+   },
+   {
+    "zh": "十字架",
+    "py": "shí zì jià",
+    "en": "cross"
+   },
+   {
+    "zh": "十拿九稳",
+    "py": "shí ná jiǔ wěn",
+    "en": "90 per cent certain of"
+   },
+   {
+    "zh": "十全十美",
+    "py": "shí quán shí měi",
+    "en": "faultless"
+   },
+   {
+    "zh": "十之八九",
+    "py": "shí zhī bā jiǔ",
+    "en": "in eight or nine cases out of ten"
+   },
+   {
+    "zh": "十字路口",
+    "py": "shí zì lù kǒu",
+    "en": "crossroad"
+   },
+   {
+    "zh": "**Example:** 他对你的工作十分满意。",
+    "py": "Tā duì nǐ de gōng zuò shí fēn mǎn yì.",
+    "en": "He is very satisfied with your work."
+   }
+  ],
+  "example": {
+   "zh": "他对你的工作十分满意。",
+   "py": "Tā duì nǐ de gōng zuò shí fēn mǎn yì.",
+   "en": "He is very satisfied with your work."
+  }
+ },
+ {
+  "id": "b1_p081",
+  "book": 1,
+  "pdfPage": 81,
+  "printedPage": "66",
+  "char": "古",
+  "trad": "",
+  "pinyin": "gǔ",
+  "meaning_en": "old; ancient; also a Chinese surname",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "Something that has passed through ten (十) mouths (口), a tradition handed down over ten generations; hence anything very old or ancient.",
+  "components": "十 (ten), 口 (mouth)",
+  "compounds": [
+   {
+    "zh": "古巴",
+    "py": "Gǔ Bā",
+    "en": "Cuba"
+   },
+   {
+    "zh": "古代",
+    "py": "gǔ dài",
+    "en": "ancient times"
+   },
+   {
+    "zh": "古典",
+    "py": "gǔ diǎn",
+    "en": "classical"
+   },
+   {
+    "zh": "古董",
+    "py": "gǔ dǒng",
+    "en": "antique"
+   },
+   {
+    "zh": "古怪",
+    "py": "gǔ guài",
+    "en": "peculiar; strange"
+   },
+   {
+    "zh": "古国",
+    "py": "gǔ guó",
+    "en": "ancient state"
+   },
+   {
+    "zh": "古迹",
+    "py": "gǔ jì",
+    "en": "historic monuments"
+   },
+   {
+    "zh": "古旧",
+    "py": "gǔ jiù",
+    "en": "archaic"
+   },
+   {
+    "zh": "古老",
+    "py": "gǔ lǎo",
+    "en": "ancient"
+   },
+   {
+    "zh": "古人",
+    "py": "gǔ rén",
+    "en": "our forefathers"
+   },
+   {
+    "zh": "古书",
+    "py": "gǔ shū",
+    "en": "ancient book"
+   },
+   {
+    "zh": "古玩",
+    "py": "gǔ wán",
+    "en": "curio"
+   },
+   {
+    "zh": "古装",
+    "py": "gǔ zhuāng",
+    "en": "ancient costume"
+   },
+   {
+    "zh": "古色古香",
+    "py": "gǔ sè gǔ xiāng",
+    "en": "quaint"
+   },
+   {
+    "zh": "古为今用",
+    "py": "gǔ wéi jīn yòng",
+    "en": "make the past serve the present"
+   },
+   {
+    "zh": "**Example:** 罗马有许多古迹。",
+    "py": "Luó Mǎ yǒu xǔ duō gǔ jì.",
+    "en": "There are many historical monuments in Rome."
+   }
+  ],
+  "example": {
+   "zh": "罗马有许多古迹。",
+   "py": "Luó Mǎ yǒu xǔ duō gǔ jì.",
+   "en": "There are many historical monuments in Rome."
+  }
+ },
+ {
+  "id": "b1_p082",
+  "book": 1,
+  "pdfPage": 82,
+  "printedPage": "67",
+  "char": "计",
+  "trad": "計",
+  "pinyin": "jì",
+  "meaning_en": "calculate; plan; scheme",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "Sayings/words (言) in tens (十): being able to enumerate the ten numbers of the decimal system, i.e. to calculate; by extension to reckon, plan or scheme.",
+  "components": "言 (words), 十 (ten)",
+  "compounds": [
+   {
+    "zh": "计策",
+    "py": "jì cè",
+    "en": "stratagem"
+   },
+   {
+    "zh": "计划",
+    "py": "jì huà",
+    "en": "plan"
+   },
+   {
+    "zh": "计较",
+    "py": "jì jiào",
+    "en": "haggle over"
+   },
+   {
+    "zh": "计谋",
+    "py": "jì móu",
+    "en": "scheme"
+   },
+   {
+    "zh": "计时",
+    "py": "jì shí",
+    "en": "reckon by time"
+   },
+   {
+    "zh": "计算",
+    "py": "jì suàn",
+    "en": "calculate"
+   },
+   {
+    "zh": "计议",
+    "py": "jì yì",
+    "en": "deliberate; talk over"
+   },
+   {
+    "zh": "计算机",
+    "py": "jì suàn jī",
+    "en": "calculator"
+   },
+   {
+    "zh": "生计",
+    "py": "shēng jì",
+    "en": "livelihood"
+   },
+   {
+    "zh": "家庭计划",
+    "py": "jiā tíng jì huà",
+    "en": "family planning"
+   },
+   {
+    "zh": "**Example:** 这个计算机多少钱？",
+    "py": "Zhè gè jì suàn jī duō shǎo qián?",
+    "en": "How much does this calculator cost?"
+   }
+  ],
+  "example": {
+   "zh": "这个计算机多少钱？",
+   "py": "Zhè gè jì suàn jī duō shǎo qián?",
+   "en": "How much does this calculator cost?"
+  }
+ },
+ {
+  "id": "b1_p083",
+  "book": 1,
+  "pdfPage": 83,
+  "printedPage": "68",
+  "char": "心",
+  "trad": "",
+  "pinyin": "xīn",
+  "meaning_en": "heart",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "A pictograph of the physical heart with its membranous sac ripped open and the aorta drawn below; stylisation gave the modern 心. The heart is seen as the seat of motivation for good and evil (\"Honey mouth, dagger heart\").",
+  "components": "none (pictograph)",
+  "compounds": [
+   {
+    "zh": "心爱",
+    "py": "xīn ài",
+    "en": "dear"
+   },
+   {
+    "zh": "心得",
+    "py": "xīn dé",
+    "en": "personal insight"
+   },
+   {
+    "zh": "心烦",
+    "py": "xīn fán",
+    "en": "vexed"
+   },
+   {
+    "zh": "心腹",
+    "py": "xīn fù",
+    "en": "trusted subordinate"
+   },
+   {
+    "zh": "心理",
+    "py": "xīn lǐ",
+    "en": "psychology"
+   },
+   {
+    "zh": "心事",
+    "py": "xīn shì",
+    "en": "things that weigh on one's mind"
+   },
+   {
+    "zh": "心目",
+    "py": "xīn mù",
+    "en": "frame of mind"
+   },
+   {
+    "zh": "心情",
+    "py": "xīn qíng",
+    "en": "state of mind"
+   },
+   {
+    "zh": "心思",
+    "py": "xīn si",
+    "en": "thought; idea"
+   },
+   {
+    "zh": "心甘情愿",
+    "py": "xīn gān qíng yuàn",
+    "en": "willingly"
+   },
+   {
+    "zh": "心花怒放",
+    "py": "xīn huā nù fàng",
+    "en": "elated"
+   },
+   {
+    "zh": "心神不定",
+    "py": "xīn shén bù dìng",
+    "en": "restless mind"
+   },
+   {
+    "zh": "心心相印",
+    "py": "xīn xīn xiāng yìn",
+    "en": "have mutual affinity"
+   },
+   {
+    "zh": "灰心",
+    "py": "huī xīn",
+    "en": "disheartened"
+   },
+   {
+    "zh": "**Example:** 不要因失败而灰心。",
+    "py": "Bù yào yīn shī bài ér huī xīn.",
+    "en": "Do not be disheartened by failures."
+   }
+  ],
+  "example": {
+   "zh": "不要因失败而灰心。",
+   "py": "Bù yào yīn shī bài ér huī xīn.",
+   "en": "Do not be disheartened by failures."
+  }
+ },
+ {
+  "id": "b1_p084",
+  "book": 1,
+  "pdfPage": 84,
+  "printedPage": "69",
+  "char": "怒",
+  "trad": "",
+  "pinyin": "nù",
+  "meaning_en": "anger; rage; passion",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "Slave (奴) bonded to heart (心): a warning that giving way to anger or passion makes one a slave to the dictates of the heart.",
+  "components": "奴 (slave), 心 (heart)",
+  "compounds": [
+   {
+    "zh": "怒斥",
+    "py": "nù chì",
+    "en": "rebuke angrily"
+   },
+   {
+    "zh": "怒吼",
+    "py": "nù hǒu",
+    "en": "howl"
+   },
+   {
+    "zh": "怒火",
+    "py": "nù huǒ",
+    "en": "fury"
+   },
+   {
+    "zh": "怒气",
+    "py": "nù qì",
+    "en": "rage; fury"
+   },
+   {
+    "zh": "怒容",
+    "py": "nù róng",
+    "en": "angry look"
+   },
+   {
+    "zh": "怒色",
+    "py": "nù sè",
+    "en": "angry look"
+   },
+   {
+    "zh": "怒视",
+    "py": "nù shì",
+    "en": "stare at someone or something in anger"
+   },
+   {
+    "zh": "怒冲冲",
+    "py": "nù chōng chōng",
+    "en": "angrily"
+   },
+   {
+    "zh": "怒发冲冠",
+    "py": "nù fà chōng guān",
+    "en": "in utmost anger"
+   },
+   {
+    "zh": "怒目而视",
+    "py": "nù mù ér shì",
+    "en": "stare angrily"
+   },
+   {
+    "zh": "愤怒",
+    "py": "fèn nù",
+    "en": "angry"
+   },
+   {
+    "zh": "**Example:** 他们两人怒目而视。",
+    "py": "Tā men liǎng rén nù mù ér shì.",
+    "en": "They stare angrily at each other."
+   }
+  ],
+  "example": {
+   "zh": "他们两人怒目而视。",
+   "py": "Tā men liǎng rén nù mù ér shì.",
+   "en": "They stare angrily at each other."
+  }
+ },
+ {
+  "id": "b1_p085",
+  "book": 1,
+  "pdfPage": 85,
+  "printedPage": "70",
+  "char": "怕",
+  "trad": "",
+  "pinyin": "pà",
+  "meaning_en": "fear",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "The heart radical 忄 (variant of 心) with the phonetic 白 (white): literally a \"white heart\", i.e. fear or lack of courage.",
+  "components": "忄/心 (heart), 白 (white, phonetic)",
+  "compounds": [
+   {
+    "zh": "怕人",
+    "py": "pà rén",
+    "en": "terrifying"
+   },
+   {
+    "zh": "怕生",
+    "py": "pà shēng",
+    "en": "(of a child) shy with strangers"
+   },
+   {
+    "zh": "怕事",
+    "py": "pà shì",
+    "en": "afraid of getting into trouble"
+   },
+   {
+    "zh": "怕死",
+    "py": "pà sǐ",
+    "en": "fear death"
+   },
+   {
+    "zh": "怕羞",
+    "py": "pà xiū",
+    "en": "bashful; shy"
+   },
+   {
+    "zh": "害怕",
+    "py": "hài pà",
+    "en": "scared"
+   },
+   {
+    "zh": "**Example:** 她很怕我。",
+    "py": "Tā hěn pà wǒ.",
+    "en": "She is scared of me."
+   }
+  ],
+  "example": {
+   "zh": "她很怕我。",
+   "py": "Tā hěn pà wǒ.",
+   "en": "She is scared of me."
+  }
+ },
+ {
+  "id": "b1_p086",
+  "book": 1,
+  "pdfPage": 86,
+  "printedPage": "71",
+  "char": "身",
+  "trad": "",
+  "pinyin": "shēn",
+  "meaning_en": "body",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "Originally meant \"pregnant\": a human figure with a prominent belly and one leg thrust forward for balance; the modern form also means the human body in general.",
+  "components": "none (pictograph)",
+  "compounds": [
+   {
+    "zh": "身边",
+    "py": "shēn biān",
+    "en": "at (or by) one's side"
+   },
+   {
+    "zh": "身材",
+    "py": "shēn cái",
+    "en": "figure (body)"
+   },
+   {
+    "zh": "身分",
+    "py": "shēn fèn",
+    "en": "social status"
+   },
+   {
+    "zh": "身价",
+    "py": "shēn jià",
+    "en": "social status"
+   },
+   {
+    "zh": "身躯",
+    "py": "shēn qū",
+    "en": "body; stature"
+   },
+   {
+    "zh": "身世",
+    "py": "shēn shì",
+    "en": "one's lot"
+   },
+   {
+    "zh": "身体",
+    "py": "shēn tǐ",
+    "en": "body"
+   },
+   {
+    "zh": "身心",
+    "py": "shēn xīn",
+    "en": "body and mind"
+   },
+   {
+    "zh": "身孕",
+    "py": "shēn yùn",
+    "en": "pregnancy"
+   },
+   {
+    "zh": "身分证",
+    "py": "shēn fèn zhèng",
+    "en": "identity card"
+   },
+   {
+    "zh": "身临其境",
+    "py": "shēn lín qí jìng",
+    "en": "be present on the spot"
+   },
+   {
+    "zh": "**Example:** 他的身体很弱。",
+    "py": "Tā de shēn tǐ hěn ruò.",
+    "en": "He is very weak."
+   }
+  ],
+  "example": {
+   "zh": "他的身体很弱。",
+   "py": "Tā de shēn tǐ hěn ruò.",
+   "en": "He is very weak."
+  }
+ },
+ {
+  "id": "b1_p087",
+  "book": 1,
+  "pdfPage": 87,
+  "printedPage": "72",
+  "char": "自",
+  "trad": "",
+  "pinyin": "zì",
+  "meaning_en": "self; oneself",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "A pictograph of the nose; because the nose sticks out most from the face and characterises a person, the picture came to stand not for the nose but for \"self\".",
+  "components": "none (pictograph of a nose)",
+  "compounds": [
+   {
+    "zh": "自白",
+    "py": "zì bái",
+    "en": "self-confession"
+   },
+   {
+    "zh": "自卑",
+    "py": "zì bēi",
+    "en": "inferiority complex; self-abased"
+   },
+   {
+    "zh": "自动",
+    "py": "zì dòng",
+    "en": "automatic"
+   },
+   {
+    "zh": "自杀",
+    "py": "zì shā",
+    "en": "commit suicide"
+   },
+   {
+    "zh": "自首",
+    "py": "zì shǒu",
+    "en": "give oneself up"
+   },
+   {
+    "zh": "自传",
+    "py": "zì zhuàn",
+    "en": "autobiography"
+   },
+   {
+    "zh": "自己",
+    "py": "zì jǐ",
+    "en": "oneself"
+   },
+   {
+    "zh": "自立",
+    "py": "zì lì",
+    "en": "independent"
+   },
+   {
+    "zh": "自满",
+    "py": "zì mǎn",
+    "en": "complacent"
+   },
+   {
+    "zh": "自由",
+    "py": "zì yóu",
+    "en": "freedom"
+   },
+   {
+    "zh": "自愿",
+    "py": "zì yuàn",
+    "en": "voluntarily"
+   },
+   {
+    "zh": "自来水",
+    "py": "zì lái shuǐ",
+    "en": "tap water"
+   },
+   {
+    "zh": "自暴自弃",
+    "py": "zì bào zì qì",
+    "en": "self-forsaking"
+   },
+   {
+    "zh": "自告奋勇",
+    "py": "zì gào fèn yǒng",
+    "en": "volunteer one's service"
+   },
+   {
+    "zh": "自高自大",
+    "py": "zì gāo zì dà",
+    "en": "conceited; egoistic"
+   },
+   {
+    "zh": "自食其力",
+    "py": "zì shí qí lì",
+    "en": "self-supporting"
+   },
+   {
+    "zh": "自相矛盾",
+    "py": "zì xiāng máo dùn",
+    "en": "self-contradiction"
+   },
+   {
+    "zh": "**Example:** 他很自私。",
+    "py": "Tā hěn zì sī.",
+    "en": "He is very selfish."
+   }
+  ],
+  "example": {
+   "zh": "他很自私。",
+   "py": "Tā hěn zì sī.",
+   "en": "He is very selfish."
+  }
+ },
+ {
+  "id": "b1_p088",
+  "book": 1,
+  "pdfPage": 88,
+  "printedPage": "73",
+  "char": "齿",
+  "trad": "齒",
+  "pinyin": "chǐ",
+  "meaning_en": "teeth",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "Earliest forms show a mouth full of teeth, later only the front teeth; the regular form sharpened the teeth and capped them with the phonetic 止, and the simplified form reduces the teeth to one.",
+  "components": "止 (phonetic), 口 (mouth, implied)",
+  "compounds": [
+   {
+    "zh": "齿轮",
+    "py": "chǐ lún",
+    "en": "gear-wheel"
+   },
+   {
+    "zh": "齿腔",
+    "py": "chǐ qiāng",
+    "en": "dental cavity"
+   },
+   {
+    "zh": "齿痛",
+    "py": "chǐ tòng",
+    "en": "toothache"
+   },
+   {
+    "zh": "齿龈",
+    "py": "chǐ yín",
+    "en": "the gums"
+   },
+   {
+    "zh": "牙齿",
+    "py": "yá chǐ",
+    "en": "tooth"
+   },
+   {
+    "zh": "**Example:** 他的牙齿痛。",
+    "py": "Tā de yá chǐ tòng.",
+    "en": "He has a toothache."
+   }
+  ],
+  "example": {
+   "zh": "他的牙齿痛。",
+   "py": "Tā de yá chǐ tòng.",
+   "en": "He has a toothache."
+  }
+ },
+ {
+  "id": "b1_p089",
+  "book": 1,
+  "pdfPage": 89,
+  "printedPage": "74",
+  "char": "止",
+  "trad": "",
+  "pinyin": "zhǐ",
+  "meaning_en": "halt; stop",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "A crude picture of a motionless foot with the five toes reduced to three; it does not mean \"foot\" but, by extension, to halt, stop or stand still.",
+  "components": "none (pictograph of a foot)",
+  "compounds": [
+   {
+    "zh": "止步",
+    "py": "zhǐ bù",
+    "en": "halt; stop"
+   },
+   {
+    "zh": "止境",
+    "py": "zhǐ jìng",
+    "en": "limit; end"
+   },
+   {
+    "zh": "止渴",
+    "py": "zhǐ kě",
+    "en": "quench thirst"
+   },
+   {
+    "zh": "止咳",
+    "py": "zhǐ ké",
+    "en": "relieve a cough"
+   },
+   {
+    "zh": "止痛",
+    "py": "zhǐ tòng",
+    "en": "allay pains"
+   },
+   {
+    "zh": "止血",
+    "py": "zhǐ xuè",
+    "en": "stop bleeding"
+   },
+   {
+    "zh": "止咳药",
+    "py": "zhǐ ké yào",
+    "en": "cough mixture"
+   },
+   {
+    "zh": "停止",
+    "py": "tíng zhǐ",
+    "en": "halt; stop"
+   },
+   {
+    "zh": "终止",
+    "py": "zhōng zhǐ",
+    "en": "put an end to; cease"
+   },
+   {
+    "zh": "望梅止渴",
+    "py": "wàng méi zhǐ kě",
+    "en": "gaze at plums to quench one's thirst; vain hopes"
+   },
+   {
+    "zh": "**Example:** 酸梅可以止渴。",
+    "py": "Suān méi kě yǐ zhǐ kě.",
+    "en": "Sour plums can quench your thirst."
+   }
+  ],
+  "example": {
+   "zh": "酸梅可以止渴。",
+   "py": "Suān méi kě yǐ zhǐ kě.",
+   "en": "Sour plums can quench your thirst."
+  }
+ },
+ {
+  "id": "b1_p090",
+  "book": 1,
+  "pdfPage": 90,
+  "printedPage": "75",
+  "char": "足",
+  "trad": "",
+  "pinyin": "zú",
+  "meaning_en": "foot",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "A knee-cap (a full circle, suggesting completion and rest) resting on a foot (止): a foot at rest, applied to feet in general.",
+  "components": "口 (circle/knee-cap), 止 (foot)",
+  "compounds": [
+   {
+    "zh": "足够",
+    "py": "zú gòu",
+    "en": "enough"
+   },
+   {
+    "zh": "足迹",
+    "py": "zú jī",
+    "en": "footprint"
+   },
+   {
+    "zh": "足金",
+    "py": "zú jīn",
+    "en": "pure gold"
+   },
+   {
+    "zh": "足球",
+    "py": "zú qiú",
+    "en": "soccer; football"
+   },
+   {
+    "zh": "足下",
+    "py": "zú xià",
+    "en": "polite form of address between friends"
+   },
+   {
+    "zh": "足球队",
+    "py": "zú qiú duì",
+    "en": "soccer team"
+   },
+   {
+    "zh": "足球迷",
+    "py": "zú qiú mí",
+    "en": "soccer fan"
+   },
+   {
+    "zh": "满足",
+    "py": "mǎn zú",
+    "en": "satisfied; satisfy"
+   },
+   {
+    "zh": "手足情深",
+    "py": "shǒu zú qíng shēn",
+    "en": "brotherly affection"
+   },
+   {
+    "zh": "**Example:** 他喜欢看足球赛。",
+    "py": "Tā xǐ huān kàn zú qiú sài.",
+    "en": "He likes to watch football matches."
+   }
+  ],
+  "example": {
+   "zh": "他喜欢看足球赛。",
+   "py": "Tā xǐ huān kàn zú qiú sài.",
+   "en": "He likes to watch football matches."
+  }
+ },
+ {
+  "id": "b1_p091",
+  "book": 1,
+  "pdfPage": 91,
+  "printedPage": "76",
+  "char": "疋",
+  "trad": "",
+  "pinyin": "pǐ",
+  "meaning_en": "piece of cloth; bale or roll",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "An uncompleted circle flowing into a foot, meaning a foot in motion; that sense is obsolete and the character is now used for a bale, bolt or roll of cloth, which is unrolled by a repeated turning motion.",
+  "components": "止 (foot), incomplete circle",
+  "compounds": [
+   {
+    "zh": "疋头",
+    "py": "pǐ tóu",
+    "en": "piece goods"
+   },
+   {
+    "zh": "一疋布",
+    "py": "yī pǐ bù",
+    "en": "one piece of cloth"
+   },
+   {
+    "zh": "**Example:** 她买了一疋布。",
+    "py": "Tā mǎi le yī pǐ bù.",
+    "en": "She bought a piece of cloth."
+   }
+  ],
+  "example": {
+   "zh": "她买了一疋布。",
+   "py": "Tā mǎi le yī pǐ bù.",
+   "en": "She bought a piece of cloth."
+  }
+ },
+ {
+  "id": "b1_p092",
+  "book": 1,
+  "pdfPage": 92,
+  "printedPage": "77",
+  "char": "步",
+  "trad": "",
+  "pinyin": "bù",
+  "meaning_en": "step; pace",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "An ideograph of a right foot and a left foot, one following the other in close succession, conveying walking or taking steps.",
+  "components": "止 (foot) ×2 (right and left foot)",
+  "compounds": [
+   {
+    "zh": "步兵",
+    "py": "bù bīng",
+    "en": "infantry"
+   },
+   {
+    "zh": "步步",
+    "py": "bù bù",
+    "en": "step by step"
+   },
+   {
+    "zh": "步调",
+    "py": "bù diào",
+    "en": "pace or speed (in walking or running)"
+   },
+   {
+    "zh": "步伐",
+    "py": "bù fá",
+    "en": "pace"
+   },
+   {
+    "zh": "步法",
+    "py": "bù fǎ",
+    "en": "footwork"
+   },
+   {
+    "zh": "步枪",
+    "py": "bù qiāng",
+    "en": "rifle"
+   },
+   {
+    "zh": "步行",
+    "py": "bù xíng",
+    "en": "go on foot"
+   },
+   {
+    "zh": "步骤",
+    "py": "bù zhòu",
+    "en": "move; measure"
+   },
+   {
+    "zh": "步步高升",
+    "py": "bù bù gāo shēng",
+    "en": "rise step by step (promotions)"
+   },
+   {
+    "zh": "进步",
+    "py": "jìng bù",
+    "en": "progress; improve"
+   },
+   {
+    "zh": "跑步",
+    "py": "pǎo bù",
+    "en": "jog"
+   },
+   {
+    "zh": "散步",
+    "py": "sàn bù",
+    "en": "take a stroll"
+   },
+   {
+    "zh": "**Example:** 他的功课进步得很快。",
+    "py": "Tā de gōng kè jìn bù de hěn kuài.",
+    "en": "His lessons have improved rapidly."
+   }
+  ],
+  "example": {
+   "zh": "他的功课进步得很快。",
+   "py": "Tā de gōng kè jìn bù de hěn kuài.",
+   "en": "His lessons have improved rapidly."
+  }
+ },
+ {
+  "id": "b1_p093",
+  "book": 1,
+  "pdfPage": 93,
+  "printedPage": "78",
+  "char": "正",
+  "trad": "",
+  "pinyin": "zhèng",
+  "meaning_en": "straight; upright; correct; exact",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "A foot (止, \"stop\") with a straight line (一) above it: arriving and stopping at the line or proper limit without going astray; also a foot walking in a straight line. Hence straight, upright, proper, correct.",
+  "components": "止 (foot; stop), 一 (line)",
+  "compounds": [
+   {
+    "zh": "正常",
+    "py": "zhèng cháng",
+    "en": "normal"
+   },
+   {
+    "zh": "正当",
+    "py": "zhèng dàng",
+    "en": "proper; rightful"
+   },
+   {
+    "zh": "正派",
+    "py": "zhèng pài",
+    "en": "upright; decent"
+   },
+   {
+    "zh": "正确",
+    "py": "zhèng què",
+    "en": "correct; right"
+   },
+   {
+    "zh": "正式",
+    "py": "zhèng shì",
+    "en": "official"
+   },
+   {
+    "zh": "正统",
+    "py": "zhèng tǒng",
+    "en": "orthodox"
+   },
+   {
+    "zh": "正义",
+    "py": "zhèng yì",
+    "en": "justice"
+   },
+   {
+    "zh": "正月",
+    "py": "zhèng yuè",
+    "en": "January"
+   },
+   {
+    "zh": "正常化",
+    "py": "zhèng cháng huà",
+    "en": "normalize"
+   },
+   {
+    "zh": "正规军",
+    "py": "zhèng guī jūn",
+    "en": "regular army"
+   },
+   {
+    "zh": "改正",
+    "py": "gǎi zhèng",
+    "en": "correct"
+   },
+   {
+    "zh": "纠正",
+    "py": "jiū zhèng",
+    "en": "amend; correct"
+   },
+   {
+    "zh": "改邪归正",
+    "py": "gǎi xié guī zhèng",
+    "en": "turn over a new leaf"
+   },
+   {
+    "zh": "**Example:** 那犯人已改邪归正。",
+    "py": "Nà fàn rén yǐ gǎi xié guī zhèng.",
+    "en": "That convict has turned over a new leaf."
+   }
+  ],
+  "example": {
+   "zh": "那犯人已改邪归正。",
+   "py": "Nà fàn rén yǐ gǎi xié guī zhèng.",
+   "en": "That convict has turned over a new leaf."
+  }
+ },
+ {
+  "id": "b1_p094",
+  "book": 1,
+  "pdfPage": 94,
+  "printedPage": "79",
+  "char": "是",
+  "trad": "",
+  "pinyin": "shì",
+  "meaning_en": "right; yes; am, are, is",
+  "strokes": 9,
+  "strokes_note": "9",
+  "etymology_en": "The sun (日) placed over 正 (right, correct; modified to 疋): the sun exactly on the meridian, taken as the standard of correctness; hence \"right; yes; is\".",
+  "components": "日 (sun), 正/疋 (correct)",
+  "compounds": [
+   {
+    "zh": "是的",
+    "py": "shì de",
+    "en": "yes; right"
+   },
+   {
+    "zh": "是非",
+    "py": "shì fēi",
+    "en": "right and wrong"
+   },
+   {
+    "zh": "是否",
+    "py": "shì fǒu",
+    "en": "whether or not?"
+   },
+   {
+    "zh": "是故",
+    "py": "shì gù",
+    "en": "for this reason"
+   },
+   {
+    "zh": "不是",
+    "py": "bù shì",
+    "en": "not so"
+   },
+   {
+    "zh": "**Example:** 这把雨伞不是我的。",
+    "py": "Zhè bǎ yǔ sǎn bù shì wǒ de.",
+    "en": "This umbrella is not mine."
+   }
+  ],
+  "example": {
+   "zh": "这把雨伞不是我的。",
+   "py": "Zhè bǎ yǔ sǎn bù shì wǒ de.",
+   "en": "This umbrella is not mine."
+  }
+ },
+ {
+  "id": "b1_p095",
+  "book": 1,
+  "pdfPage": 95,
+  "printedPage": "80",
+  "char": "走",
+  "trad": "",
+  "pinyin": "zǒu",
+  "meaning_en": "walk; run; hasten; depart",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "In the seal form the upper part is a man (大/夭, later 土) bending his head forward to move quickly, and the lower part is 止 (stop); bending plus stopping indicates walking, with the bent toes also suggesting swift movement.",
+  "components": "夭/大/土 (bending man), 止 (stop; foot)",
+  "compounds": [
+   {
+    "zh": "走动",
+    "py": "zǒu dòng",
+    "en": "move around"
+   },
+   {
+    "zh": "走访",
+    "py": "zǒu fǎng",
+    "en": "have an interview with"
+   },
+   {
+    "zh": "走狗",
+    "py": "zǒu gǒu",
+    "en": "running dog; lackey"
+   },
+   {
+    "zh": "走廊",
+    "py": "zǒu láng",
+    "en": "corridor"
+   },
+   {
+    "zh": "走漏",
+    "py": "zǒu lòu",
+    "en": "leak out (secret)"
+   },
+   {
+    "zh": "走路",
+    "py": "zǒu lù",
+    "en": "walk"
+   },
+   {
+    "zh": "走私",
+    "py": "zǒu sī",
+    "en": "smuggling"
+   },
+   {
+    "zh": "走失",
+    "py": "zǒu shī",
+    "en": "be lost"
+   },
+   {
+    "zh": "走兽",
+    "py": "zǒu shòu",
+    "en": "beast"
+   },
+   {
+    "zh": "走向",
+    "py": "zǒu xiàng",
+    "en": "walk towards"
+   },
+   {
+    "zh": "走样",
+    "py": "zǒu yàng",
+    "en": "change in shape"
+   },
+   {
+    "zh": "走卒",
+    "py": "zǒu zú",
+    "en": "lackey"
+   },
+   {
+    "zh": "走漏风声",
+    "py": "zǒu lòu fēng shēng",
+    "en": "leak out a secret"
+   },
+   {
+    "zh": "走马看花",
+    "py": "zǒu mǎ kàn huā",
+    "en": "taking a hurried glance"
+   },
+   {
+    "zh": "**Example:** 他走路去学校。",
+    "py": "Tā zǒu lù qù xué xiào.",
+    "en": "He walks to school."
+   }
+  ],
+  "example": {
+   "zh": "他走路去学校。",
+   "py": "Tā zǒu lù qù xué xiào.",
+   "en": "He walks to school."
+  }
+ }
+]

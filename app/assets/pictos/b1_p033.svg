@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="20" y="194" width="210" height="24" rx="10" fill="#5bb35b"/>
+<path d="M40 202 L52 202 M150 206 L166 206 M196 202 L210 202" fill="none" stroke="#3f8f3f" stroke-width="3"/>
+<path d="M114 140 L108 190 M136 140 L142 190" fill="none" stroke="#3a2a1e" stroke-width="18"/>
+<path d="M114 140 L108 190 M136 140 L142 190" fill="none" stroke="#4a6fa5" stroke-width="11"/>
+<ellipse cx="104" cy="193" rx="14" ry="6" fill="#3a2a1e"/>
+<ellipse cx="146" cy="193" rx="14" ry="6" fill="#3a2a1e"/>
+<path d="M66 92 L184 92" fill="none" stroke="#3a2a1e" stroke-width="18"/>
+<path d="M66 92 L184 92" fill="none" stroke="#e8554a" stroke-width="11"/>
+<circle cx="60" cy="92" r="8" fill="#f6c9a0"/>
+<circle cx="190" cy="92" r="8" fill="#f6c9a0"/>
+<rect x="102" y="80" width="46" height="66" rx="10" fill="#e8554a"/>
+<circle cx="125" cy="52" r="23" fill="#f6c9a0"/>
+<path d="M102 48 Q105 27 125 28 Q145 27 148 48 Q136 39 125 40 Q113 39 102 48 Z" fill="#3a2a1e"/>
+<circle cx="118" cy="53" r="2.4" fill="#3a2a1e" stroke="none"/>
+<circle cx="132" cy="53" r="2.4" fill="#3a2a1e" stroke="none"/>
+<path d="M118 62 Q125 67 132 62" fill="none" stroke-width="2.2"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M258 134 Q275 110 292 134"/><path d="M283 127 L292 134 L281 136"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M385 38 L385 60"/>
+<path class="st" d="M335 88 L435 88"/>
+<path class="st" d="M368 112 L352 180"/>
+<path class="st" d="M402 112 L418 180"/>
+<path class="st" d="M320 205 L450 205"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M478 134 Q495 110 512 134"/><path d="M503 127 L512 134 L501 136"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">立</text></g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="130" cy="226" rx="90" ry="12" fill="#8fcf6a"/>
+<circle cx="62" cy="150" r="28" fill="#5bb35b"/><circle cx="198" cy="150" r="28" fill="#5bb35b"/>
+<path d="M120 226 L124 158 L102 126 L112 120 L130 146 L148 120 L158 126 L136 158 L140 226 Z" fill="#a86b3c"/>
+<circle cx="100" cy="92" r="16" fill="#f2b632"/><circle cx="130" cy="84" r="17" fill="#f2b632"/><circle cx="160" cy="92" r="16" fill="#f2b632"/>
+<path d="M92 76 L100 60 L108 76 Z M122 67 L130 50 L138 67 Z M152 76 L160 60 L168 76 Z" fill="#e8554a"/>
+<circle cx="95" cy="90" r="2.2" fill="#3a2a1e"/><circle cx="125" cy="82" r="2.2" fill="#3a2a1e"/><circle cx="155" cy="90" r="2.2" fill="#3a2a1e"/>
+<path d="M62 104 Q130 168 198 104 Q130 120 62 104 Z" fill="#a86b3c"/>
+<path d="M80 116 L120 132 M110 118 L150 136 M140 116 L180 124 M90 128 L170 112" fill="none" stroke="#d9a066" stroke-width="3"/>
+</g>
+<g class="arrow a1"><path d="M258 132 Q275 108 292 132" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round"/><path d="M281 128 L292 132 L292 120" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M335 42 L345 60 L355 42"/>
+<path class="st" d="M375 36 L385 54 L395 36"/>
+<path class="st" d="M415 42 L425 60 L435 42"/>
+<path class="st" d="M335 80 H435"/>
+<path class="st" d="M335 80 Q385 140 435 80"/>
+<path class="st" d="M385 110 V215"/>
+<path class="st" d="M350 152 H420"/>
+<path class="st" d="M385 152 L350 205"/>
+<path class="st" d="M385 152 L420 205"/>
+</g>
+<g class="arrow a2"><path d="M478 132 Q495 108 512 132" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round"/><path d="M501 128 L512 132 L512 120" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">巢</text></g>
+</svg>

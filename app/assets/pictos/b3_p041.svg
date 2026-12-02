@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M98 100 L152 100 L200 230 L50 230 Z" fill="#f2b632"/>
+<path d="M112 100 L138 100 L146 230 L104 230 Z" fill="#e8554a"/>
+<path d="M100 106 L34 156 L48 176 L108 136 Z" fill="#e8554a"/>
+<path d="M150 106 L216 156 L202 176 L142 136 Z" fill="#e8554a"/>
+<circle cx="40" cy="170" r="10" fill="#f6c9a0"/><circle cx="210" cy="170" r="10" fill="#f6c9a0"/>
+<rect x="84" y="136" width="82" height="12" rx="4" fill="#5bb35b"/>
+<circle cx="125" cy="76" r="24" fill="#f6c9a0"/>
+<path d="M114 90 Q125 98 136 90" fill="none"/>
+<circle cx="116" cy="74" r="3" fill="#3a2a1e"/><circle cx="134" cy="74" r="3" fill="#3a2a1e"/>
+<rect x="104" y="44" width="42" height="12" fill="#3a2a1e"/>
+<rect x="70" y="32" width="110" height="12" rx="3" fill="#f2b632"/>
+<path d="M80 44 L80 66 M94 44 L94 62 M156 44 L156 62 M170 44 L170 66" fill="none"/>
+<circle cx="80" cy="68" r="4" fill="#e8554a"/><circle cx="94" cy="64" r="4" fill="#e8554a"/><circle cx="156" cy="64" r="4" fill="#e8554a"/><circle cx="170" cy="68" r="4" fill="#e8554a"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M257 138 Q275 108 293 138"/><path d="M282 132 L293 138 L296 126"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M358 44 L412 44"/>
+<path class="st" d="M330 84 L440 84"/>
+<path class="st" d="M385 44 L385 218"/>
+<path class="st" d="M345 140 L425 140"/>
+<path class="st" d="M385 140 L336 206"/>
+<path class="st" d="M385 140 L434 206"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M477 138 Q495 108 513 138"/><path d="M502 132 L513 138 L516 126"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">帝</text></g>
+</svg>

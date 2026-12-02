@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="130" cy="58" r="30" fill="#f6c9a0"/>
+<path d="M100 54 Q102 26 130 26 Q158 26 160 54 Q146 42 130 44 Q114 42 100 54 Z" fill="#3a2a1e"/>
+<circle cx="118" cy="58" r="8" fill="#f2b632"/><circle cx="142" cy="58" r="8" fill="#f2b632"/>
+<path d="M116 58 H120 M140 58 H144" fill="none" stroke-width="2"/>
+<path d="M118 74 Q130 84 142 74" fill="none" stroke-width="3"/>
+<path d="M138 80 Q140 92 136 94 Q132 92 134 82" fill="#7cc6f2" stroke-width="2"/>
+<path d="M20 120 Q46 112 66 130 L74 124 L78 132 L84 128 L86 138 L76 146 Q54 140 20 144 Z" fill="#f6c9a0"/>
+<path d="M240 120 Q214 112 194 130 L186 124 L182 132 L176 128 L174 138 L184 146 Q206 140 240 144 Z" fill="#f6c9a0"/>
+<ellipse cx="130" cy="178" rx="62" ry="44" fill="#f7e3b5"/>
+<path d="M130 138 Q120 158 130 178 Q140 198 130 218" fill="none" stroke-width="4"/>
+<path d="M124 150 H116 M126 164 H118 M126 178 H118 M128 192 H120 M126 206 H118 M136 150 H144 M134 164 H142 M134 178 H142 M136 192 H144 M134 206 H142" fill="none" stroke-width="2.5"/>
+<path d="M86 160 Q92 150 102 148" fill="none" stroke="#fff" stroke-width="5"/>
+<path d="M206 176 L210 186 L220 190 L210 194 L206 204 L202 194 L192 190 L202 186 Z M54 190 L57 197 L64 200 L57 203 L54 210 L51 203 L44 200 L51 197 Z" fill="#f2b632"/>
+</g>
+<g class="arrow a1"><path d="M258 132 Q275 108 292 132" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round"/><path d="M281 128 L292 132 L292 120" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M385 34 L328 76"/>
+<path class="st" d="M385 34 L442 76"/>
+<path class="st" d="M366 88 H404"/>
+<path class="st" d="M350 104 H420 L396 126"/>
+<path class="st" d="M385 214 Q340 196 346 160 Q352 140 385 140 Q418 140 424 160 Q430 196 385 214"/>
+<path class="st" d="M385 146 V206"/>
+<path class="st" d="M358 206 L344 222"/>
+<path class="st" d="M412 206 L426 222"/>
+</g>
+<g class="arrow a2"><path d="M478 132 Q495 108 512 132" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round"/><path d="M501 128 L512 132 L512 120" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">贪</text></g>
+</svg>

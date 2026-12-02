@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M226 46 H28 V216 H226 V194 H52 V68 H226 Z" fill="#a86b3c"/>
+<rect x="52" y="68" width="174" height="126" fill="#f6e3c3"/>
+<path d="M40 60 V204 M226 46 H28" fill="none" stroke="#7a4a2a" stroke-width="3"/>
+<path d="M196 88 L104 176" fill="none" stroke-width="11"/>
+<path d="M196 88 L104 176" fill="none" stroke="#d9a066" stroke-width="6"/>
+<path d="M108 172 L124 156 L148 172 Q140 190 124 190 Z" fill="#9aa1aa"/>
+<path d="M128 184 Q138 182 142 174" fill="none" stroke="#e6ebef" stroke-width="3"/>
+<path d="M160 160 q10 -14 22 -4 q8 8 -2 14 M190 120 q12 -10 20 2 q4 10 -8 10 M130 96 q10 -10 18 0" fill="none" stroke="#d9a066" stroke-width="4"/>
+<ellipse cx="130" cy="228" rx="100" ry="8" fill="#c98b4f"/>
+</g>
+<g class="arrow a1"><path d="M258 132 Q275 108 292 132" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round"/><path d="M281 128 L292 132 L292 120" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M325 50 H448"/>
+<path class="st" d="M325 50 V206 H452"/>
+<path class="st" d="M354 90 Q384 82 414 74"/>
+<path class="st" d="M358 92 Q356 130 346 160"/>
+<path class="st" d="M362 122 H438"/>
+<path class="st" d="M406 122 V184"/>
+</g>
+<g class="arrow a2"><path d="M478 132 Q495 108 512 132" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round"/><path d="M501 128 L512 132 L512 120" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">匠</text></g>
+</svg>

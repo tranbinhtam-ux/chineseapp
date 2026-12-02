@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="110" cy="214" rx="96" ry="8" fill="#e9dcc8" stroke="none"/>
+<g transform="translate(-31 38) scale(0.8)" stroke-width="4.4">
+<path d="M100 96 Q122 86 146 96 L156 164 L198 190 Q206 212 186 215 L88 215 Q76 200 88 164 Z" fill="#7cc6f2"/>
+<rect x="90" y="150" width="66" height="12" rx="5" fill="#f2b632"/>
+<circle cx="123" cy="66" r="25" fill="#f6c9a0"/>
+<path d="M98 64 Q98 38 124 38 Q150 39 148 62 Q136 50 120 52 Q106 54 98 64 Z" fill="#3a2a1e"/>
+<circle cx="100" cy="44" r="11" fill="#3a2a1e"/>
+<path d="M130 70 Q134 67 138 70" fill="none"/>
+<path d="M128 82 Q134 79 140 82" fill="none"/>
+<path d="M104 106 Q118 136 160 130" fill="none" stroke="#4a8fc4" stroke-width="13"/>
+<path d="M142 104 Q160 126 116 140" fill="none" stroke="#5a9fd4" stroke-width="13"/>
+<circle cx="162" cy="129" r="7" fill="#f6c9a0"/>
+<circle cx="113" cy="141" r="7" fill="#f6c9a0"/>
+</g>
+<path d="M236 30 L112 92" fill="none" stroke="#3a2a1e" stroke-width="28"/>
+<path d="M236 30 L112 92" fill="none" stroke="#7a6ad8" stroke-width="21"/>
+<path d="M90 100 L84 118 M99 104 L95 122 M108 106 L106 122" fill="none" stroke="#3a2a1e" stroke-width="10"/>
+<path d="M90 100 L84 118 M99 104 L95 122 M108 106 L106 122" fill="none" stroke="#f6c9a0" stroke-width="5"/>
+<ellipse cx="104" cy="96" rx="20" ry="13" fill="#f6c9a0" transform="rotate(-20 104 96)"/>
+<path d="M118 84 Q126 74 120 66" fill="none" stroke="#3a2a1e" stroke-width="10"/>
+<path d="M118 84 Q126 74 120 66" fill="none" stroke="#f6c9a0" stroke-width="5"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M258 134 Q275 110 292 134"/><path d="M283 127 L292 134 L281 136"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M350 50 Q333 110 352 145 Q366 180 334 212"/>
+<path class="st" d="M314 100 Q350 125 384 92"/>
+<path class="st" d="M316 150 Q356 140 378 200"/>
+<path class="st" d="M398 80 L450 80 Q440 140 400 200"/>
+<path class="st" d="M410 110 Q430 165 458 205"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M478 134 Q495 110 512 134"/><path d="M503 127 L512 134 L501 136"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">奴</text></g>
+</svg>

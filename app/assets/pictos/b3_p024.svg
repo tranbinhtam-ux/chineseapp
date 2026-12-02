@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1">
+<rect x="45" y="98" width="160" height="130" fill="#f3d9a8" stroke="#3a2a1e" stroke-width="3"/>
+<path d="M18 92 Q125 46 232 92 L212 104 L38 104 Z" fill="#e8554a" stroke="#3a2a1e" stroke-width="3" stroke-linejoin="round"/>
+<rect x="85" y="112" width="80" height="34" rx="4" fill="#f2b632" stroke="#3a2a1e" stroke-width="3"/>
+<path d="M108 126 Q125 142 142 126 Z" fill="#fffaf0" stroke="#3a2a1e" stroke-width="2"/>
+<path d="M118 122 Q114 116 118 112 M132 122 Q128 116 132 112" stroke="#a86b3c" stroke-width="2" fill="none"/>
+<rect x="103" y="162" width="44" height="66" fill="#a86b3c" stroke="#3a2a1e" stroke-width="3"/>
+<circle cx="140" cy="196" r="3" fill="#f2b632"/>
+<rect x="58" y="160" width="30" height="28" fill="#7cc6f2" stroke="#3a2a1e" stroke-width="3"/>
+<rect x="162" y="160" width="30" height="28" fill="#7cc6f2" stroke="#3a2a1e" stroke-width="3"/>
+<path d="M50 104 V116 M200 104 V116" stroke="#3a2a1e" stroke-width="2"/>
+<ellipse cx="50" cy="128" rx="10" ry="13" fill="#e8554a" stroke="#3a2a1e" stroke-width="3"/>
+<ellipse cx="200" cy="128" rx="10" ry="13" fill="#e8554a" stroke="#3a2a1e" stroke-width="3"/>
+</g>
+<g class="arrow a1" stroke="#c9b8a6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 134"/><path d="M281 131 L292 134 L292 122"/></g>
+<g class="s2" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path class="st" d="M315 85 L345 40 L370 75"/>
+<path class="st" d="M325 100 L365 100 L365 165 L325 165 Z"/>
+<path class="st" d="M325 132 L365 132"/>
+<path class="st" d="M345 165 L345 210 Q350 216 368 206"/>
+<path class="st" d="M420 32 L424 46"/>
+<path class="st" d="M385 76 L385 58 L455 58 L455 76"/>
+<path class="st" d="M400 88 L400 210"/>
+<path class="st" d="M400 88 L440 88 L440 136 L400 136"/>
+<path class="st" d="M400 152 L446 152 L446 206 L400 206"/>
+</g>
+<g class="arrow a2" stroke="#c9b8a6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 134"/><path d="M501 131 L512 134 L512 122"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">馆</text></g>
+</svg>

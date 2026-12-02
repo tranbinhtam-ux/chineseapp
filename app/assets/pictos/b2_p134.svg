@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="128" cy="208" rx="86" ry="24" fill="#5f9e4a" stroke="#3a2a1e" stroke-width="3.5"/>
+<ellipse cx="128" cy="196" rx="62" ry="18" fill="#7cbf5a" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M150 192 Q170 150 140 120 Q120 100 128 80" fill="none" stroke="#3a2a1e" stroke-width="27"/><path d="M150 192 Q170 150 140 120 Q120 100 128 80" fill="none" stroke="#7cbf5a" stroke-width="20"/>
+<path d="M128 112 Q84 96 92 60 Q104 34 128 34 Q152 34 164 60 Q172 96 128 112 Z" fill="#7cbf5a" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M114 72 Q128 66 142 72 Q138 92 128 98 Q118 92 114 72 Z" fill="#f2b632"/>
+<circle cx="117" cy="50" r="4.5" fill="#3a2a1e"/><circle cx="139" cy="50" r="4.5" fill="#3a2a1e"/>
+<path d="M128 36 L128 18 L120 8 M128 18 L136 8" fill="none" stroke="#e8554a" stroke-width="3.5"/>
+<path d="M76 200 L92 206 M112 206 L130 208 M160 204 L178 200" fill="none" stroke="#f2b632" stroke-width="4"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M258 140 Q275 112 292 138"/><path d="M282 134 L292 138 L294 127"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path class="st" d="M330 55 C356 55 358 98 330 102 C302 98 304 55 330 55 Z"/><path class="st" d="M330 102 L330 205"/><path class="st" d="M306 150 L354 150"/><path class="st" d="M344 172 L354 190"/><path class="st" d="M375 74 Q420 36 462 74"/><path class="st" d="M420 30 L420 52"/><path class="st" d="M396 92 L396 190 Q402 212 458 202"/><path class="st" d="M446 102 L398 142"/></g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M478 140 Q495 112 512 138"/><path d="M502 134 L512 138 L514 127"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">蛇</text></g>
+</svg>

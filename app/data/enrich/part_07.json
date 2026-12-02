@@ -1,0 +1,4390 @@
+[
+ {
+  "id": "b2_p070",
+  "hanviet": "mã",
+  "meaning_vi": "con ngựa",
+  "meaning_zh": "马；一种家畜",
+  "etymology_en": "The ancient form of 馬 was a lively sketch of a horse rearing up, complete with flowing mane, eye and four legs. Centuries of writing wore the picture down, and the simplified 马 keeps only a bare three-stroke skeleton: the head and neck on top, the body in the middle, and one sweeping stroke for the legs.",
+  "etymology_vi": "Chữ 馬 cổ vốn là một bức vẽ sinh động: con ngựa đang tung vó, bờm bay, mắt sáng, bốn chân rõ ràng. Qua hàng nghìn năm viết tay, hình vẽ bị mài mòn dần; chữ giản thể 马 chỉ còn lại 'bộ xương' ba nét: phần đầu và cổ ở trên, thân ở giữa và một nét ngang móc dài tượng trưng cho bốn chân.",
+  "etymology_zh": "古文字的马是一匹扬起前蹄的马，有鬃毛、眼睛和四条腿。经过长期简化，今天的马只剩三笔：上面是头和颈，中间是身体，下面一横折钩代表四条腿。",
+  "components": [
+   {
+    "char": "马",
+    "en": "horse (pictograph)",
+    "vi": "con ngựa (chữ tượng hình)",
+    "zh": "马（象形字）"
+   }
+  ],
+  "mnemonic_vi": "Chữ 马 là con NGỰA gầy chỉ còn bộ xương: đầu ở trên, thân ở giữa, một nét dài làm chân đang phi.",
+  "mnemonic_en": "马 is a skeleton horse: head on top, body in the middle, and one long stroke for its galloping legs.",
+  "mnemonic_zh": "马就像一匹只剩骨架的马：上面是头，中间是身，下面一笔是奔跑的腿。",
+  "category": "animals",
+  "compounds": [
+   {
+    "zh": "马鞍",
+    "py": "mǎ'ān",
+    "en": "saddle",
+    "vi": "yên ngựa",
+    "hanviet": "mã yên"
+   },
+   {
+    "zh": "马鞭",
+    "py": "mǎ biān",
+    "en": "horsewhip",
+    "vi": "roi ngựa",
+    "hanviet": "mã tiên"
+   },
+   {
+    "zh": "马车",
+    "py": "mǎ chē",
+    "en": "horse-drawn carriage",
+    "vi": "xe ngựa",
+    "hanviet": "mã xa"
+   },
+   {
+    "zh": "马虎",
+    "py": "mǎ hu",
+    "en": "careless; casual",
+    "vi": "qua loa; cẩu thả",
+    "hanviet": "mã hổ"
+   },
+   {
+    "zh": "马上",
+    "py": "mǎ shàng",
+    "en": "at once; immediately",
+    "vi": "ngay lập tức; lát nữa thôi",
+    "hanviet": "mã thượng"
+   },
+   {
+    "zh": "马戏",
+    "py": "mǎ xì",
+    "en": "circus",
+    "vi": "xiếc",
+    "hanviet": "mã hí"
+   },
+   {
+    "zh": "马戏团",
+    "py": "mǎ xì tuán",
+    "en": "circus troupe",
+    "vi": "đoàn xiếc",
+    "hanviet": "mã hí đoàn"
+   },
+   {
+    "zh": "马拉松",
+    "py": "mǎ lā sōng",
+    "en": "marathon",
+    "vi": "ma-ra-tông (chạy đường dài)",
+    "hanviet": ""
+   },
+   {
+    "zh": "马铃薯",
+    "py": "mǎ líng shǔ",
+    "en": "potato",
+    "vi": "khoai tây",
+    "hanviet": "mã linh thự"
+   },
+   {
+    "zh": "马不停蹄",
+    "py": "mǎ bù tíng tí",
+    "en": "nonstop",
+    "vi": "không ngừng nghỉ; liên tục",
+    "hanviet": "mã bất đình đề"
+   },
+   {
+    "zh": "马到成功",
+    "py": "mǎ dào chéng gōng",
+    "en": "gain an immediate victory",
+    "vi": "mã đáo thành công; thành công nhanh chóng",
+    "hanviet": "mã đáo thành công"
+   },
+   {
+    "zh": "马马虎虎",
+    "py": "mǎ mǎ hū hū",
+    "en": "careless; just passable",
+    "vi": "tàm tạm; qua quýt",
+    "hanviet": ""
+   },
+   {
+    "zh": "**Example:** 马儿跑得快。",
+    "py": "Mǎr pǎo de kuài.",
+    "en": "A horse runs very fast.",
+    "vi": "Ngựa chạy rất nhanh.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "马儿跑得快。",
+   "py": "Mǎr pǎo de kuài.",
+   "en": "A horse runs very fast.",
+   "vi": "Ngựa chạy rất nhanh."
+  },
+  "extra_examples": [
+   {
+    "zh": "我马上就来。",
+    "py": "Wǒ mǎ shàng jiù lái.",
+    "en": "I'm coming right away.",
+    "vi": "Tôi đến ngay đây."
+   },
+   {
+    "zh": "他骑马去学校。",
+    "py": "Tā qí mǎ qù xué xiào.",
+    "en": "He rides a horse to school.",
+    "vi": "Anh ấy cưỡi ngựa đi học."
+   }
+  ]
+ },
+ {
+  "id": "b2_p071",
+  "hanviet": "kỵ, kị",
+  "meaning_vi": "cưỡi (ngựa, xe); ngồi dạng chân",
+  "meaning_zh": "骑乘；跨坐",
+  "etymology_en": "On the left stands the horse 马, and on the right 奇, meaning strange or marvellous. Put a wooden 木 frame under 奇 and you get a chair 椅, once a curious contraption; put a horse under it and you get 骑, the marvellous feeling of sitting astride a living animal.",
+  "etymology_vi": "Bên trái là con ngựa 马, bên phải là chữ 奇 nghĩa là lạ lùng, kỳ diệu. Ghép 奇 với gỗ 木 thì thành cái ghế 椅, một vật 'kỳ lạ' với người xưa quen ngồi đất; thay gỗ bằng ngựa thì thành 骑: ngồi vắt vẻo trên lưng ngựa, cảm giác thật kỳ diệu.",
+  "etymology_zh": "左边是马，右边的奇表示奇妙。奇加木是椅子，奇加马就是骑：跨坐在马背上，是一件奇妙的事。",
+  "components": [
+   {
+    "char": "马",
+    "en": "horse",
+    "vi": "con ngựa / mã",
+    "zh": "马"
+   },
+   {
+    "char": "奇",
+    "en": "strange; marvellous (phonetic)",
+    "vi": "kỳ lạ, kỳ diệu / kỳ (biểu âm)",
+    "zh": "奇妙（表音）"
+   }
+  ],
+  "mnemonic_vi": "Ngồi trên lưng NGỰA 马 là chuyện KỲ 奇 diệu, đó chính là CƯỠI 骑.",
+  "mnemonic_en": "Sitting on a horse 马 is something marvellous 奇, and that is riding 骑.",
+  "mnemonic_zh": "坐在马上真奇妙，这就是骑。",
+  "category": "actions",
+  "compounds": [
+   {
+    "zh": "骑兵",
+    "py": "qí bīng",
+    "en": "cavalryman",
+    "vi": "kỵ binh",
+    "hanviet": "kỵ binh"
+   },
+   {
+    "zh": "骑马",
+    "py": "qí mǎ",
+    "en": "ride a horse",
+    "vi": "cưỡi ngựa",
+    "hanviet": "kỵ mã"
+   },
+   {
+    "zh": "骑士",
+    "py": "qí shì",
+    "en": "knight",
+    "vi": "kỵ sĩ; hiệp sĩ",
+    "hanviet": "kỵ sĩ"
+   },
+   {
+    "zh": "骑术",
+    "py": "qí shù",
+    "en": "horsemanship",
+    "vi": "thuật cưỡi ngựa",
+    "hanviet": "kỵ thuật"
+   },
+   {
+    "zh": "**Example:** 那将军骑在一匹白马上。",
+    "py": "Nà jiāng jūn qí zài yì pǐ bái mǎ shàng.",
+    "en": "That general was riding on a white horse.",
+    "vi": "Vị tướng ấy cưỡi trên một con ngựa trắng.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "那将军骑在一匹白马上。",
+   "py": "Nà jiāng jūn qí zài yì pǐ bái mǎ shàng.",
+   "en": "That general was riding on a white horse.",
+   "vi": "Vị tướng ấy cưỡi trên một con ngựa trắng."
+  },
+  "extra_examples": [
+   {
+    "zh": "我每天骑车上班。",
+    "py": "Wǒ měi tiān qí chē shàng bān.",
+    "en": "I ride a bike to work every day.",
+    "vi": "Mỗi ngày tôi đi làm bằng xe đạp."
+   },
+   {
+    "zh": "你会骑马吗？",
+    "py": "Nǐ huì qí mǎ ma?",
+    "en": "Can you ride a horse?",
+    "vi": "Bạn biết cưỡi ngựa không?"
+   }
+  ]
+ },
+ {
+  "id": "b2_p072",
+  "hanviet": "tuần",
+  "meaning_vi": "thuần hóa; thuần, dễ bảo",
+  "meaning_zh": "驯服；使顺从",
+  "etymology_en": "A horse 马 beside a river 川. A river looks wild, yet its banks keep the water flowing in one direction; in the same way a trainer channels a horse's wild energy until it follows the path it is given. So 驯 means to tame, and also the gentle, obedient nature of a tamed animal.",
+  "etymology_vi": "Con ngựa 马 đứng cạnh dòng sông 川. Nước sông tuy mạnh nhưng luôn chảy theo dòng do hai bờ dẫn lối; người huấn luyện cũng dẫn dắt sức hoang dã của ngựa vào 'dòng' như vậy. Vì thế 驯 là thuần hóa, và cũng chỉ tính nết ngoan ngoãn, dễ bảo của con vật đã được thuần.",
+  "etymology_zh": "左边是马，右边是川。河水顺着河道流，马也被人引导着顺从，这就是驯：驯服，使它温顺听话。",
+  "components": [
+   {
+    "char": "马",
+    "en": "horse",
+    "vi": "con ngựa / mã",
+    "zh": "马"
+   },
+   {
+    "char": "川",
+    "en": "river",
+    "vi": "dòng sông / xuyên",
+    "zh": "河流"
+   }
+  ],
+  "mnemonic_vi": "Dẫn NGỰA 马 đi theo dòng như SÔNG 川 chảy, con ngựa trở nên THUẦN 驯.",
+  "mnemonic_en": "Guide a horse 马 to flow along like a river 川 and it becomes tame 驯.",
+  "mnemonic_zh": "让马像河川一样顺着走，马就驯服了。",
+  "category": "actions",
+  "compounds": [
+   {
+    "zh": "驯服",
+    "py": "xún fú",
+    "en": "docile; tame",
+    "vi": "thuần phục; ngoan ngoãn",
+    "hanviet": "tuần phục"
+   },
+   {
+    "zh": "驯化",
+    "py": "xún huà",
+    "en": "domestication",
+    "vi": "thuần hóa",
+    "hanviet": "tuần hóa"
+   },
+   {
+    "zh": "驯良",
+    "py": "xún liáng",
+    "en": "tame and gentle",
+    "vi": "thuần tính, hiền lành",
+    "hanviet": "tuần lương"
+   },
+   {
+    "zh": "驯鹿",
+    "py": "xún lù",
+    "en": "reindeer",
+    "vi": "tuần lộc",
+    "hanviet": "tuần lộc"
+   },
+   {
+    "zh": "驯顺",
+    "py": "xún shùn",
+    "en": "tame and docile",
+    "vi": "thuần thục, dễ bảo",
+    "hanviet": "tuần thuận"
+   },
+   {
+    "zh": "驯养",
+    "py": "xún yǎng",
+    "en": "domesticate",
+    "vi": "nuôi và thuần dưỡng",
+    "hanviet": "tuần dưỡng"
+   },
+   {
+    "zh": "**Example:** 他善于驯虎。",
+    "py": "Tā shàn yú xún hǔ.",
+    "en": "He is good at taming tigers.",
+    "vi": "Anh ấy giỏi thuần hóa hổ.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "他善于驯虎。",
+   "py": "Tā shàn yú xún hǔ.",
+   "en": "He is good at taming tigers.",
+   "vi": "Anh ấy giỏi thuần hóa hổ."
+  },
+  "extra_examples": [
+   {
+    "zh": "这匹马很驯服。",
+    "py": "Zhè pǐ mǎ hěn xún fú.",
+    "en": "This horse is very tame.",
+    "vi": "Con ngựa này rất thuần."
+   },
+   {
+    "zh": "我在动物园看到了驯鹿。",
+    "py": "Wǒ zài dòng wù yuán kàn dào le xún lù.",
+    "en": "I saw reindeer at the zoo.",
+    "vi": "Tôi đã thấy tuần lộc ở vườn thú."
+   }
+  ]
+ },
+ {
+  "id": "b2_p073",
+  "hanviet": "loa",
+  "meaning_vi": "con la (lai giữa lừa và ngựa)",
+  "meaning_zh": "骡子（马和驴杂交的后代）",
+  "etymology_en": "The horse 马 on the left tells us this is a member of the horse family. The right side 累 means burdened, piled up and weary; it once showed goods 田 bound up with thread 糸. A mule is exactly that: a sturdy animal of the horse family built to carry heavy loads, patient and famously stubborn.",
+  "etymology_vi": "Bộ ngựa 马 bên trái cho biết đây là con vật họ ngựa. Bên phải là 累 nghĩa là chất chồng, nặng gánh, mệt nhọc, xưa vẽ hàng hóa 田 được buộc bằng dây tơ 糸. Con la đúng là như vậy: con vật họ ngựa chuyên thồ hàng nặng, chịu khó mà cũng nổi tiếng bướng bỉnh.",
+  "etymology_zh": "左边的马表示它属于马类。右边的累表示负担重、劳累，古字像用丝线捆着东西。骡子就是驮重物的、能吃苦也很倔的马类动物。",
+  "components": [
+   {
+    "char": "马",
+    "en": "horse",
+    "vi": "con ngựa / mã",
+    "zh": "马"
+   },
+   {
+    "char": "累",
+    "en": "burdened; weary (phonetic)",
+    "vi": "chất chồng, nặng gánh / lụy (biểu âm)",
+    "zh": "负担、劳累（表音）"
+   },
+   {
+    "char": "糸",
+    "en": "silk thread",
+    "vi": "sợi tơ / mịch",
+    "zh": "丝线"
+   }
+  ],
+  "mnemonic_vi": "Con vật họ NGỰA 马 chuyên GÁNH NẶNG 累 cả đời chính là con LA 骡.",
+  "mnemonic_en": "The horse-family 马 animal that carries heavy burdens 累 all its life is the mule 骡.",
+  "mnemonic_zh": "一辈子驮着重担累的马类动物，就是骡子。",
+  "category": "animals",
+  "compounds": [
+   {
+    "zh": "骡夫",
+    "py": "luó fū",
+    "en": "a muleteer",
+    "vi": "người đánh la",
+    "hanviet": "loa phu"
+   },
+   {
+    "zh": "骡马",
+    "py": "luó mǎ",
+    "en": "mules and horses",
+    "vi": "la và ngựa",
+    "hanviet": "loa mã"
+   },
+   {
+    "zh": "骡子",
+    "py": "luó zi",
+    "en": "mule (the offspring of an ass and a mare)",
+    "vi": "con la",
+    "hanviet": ""
+   },
+   {
+    "zh": "骡马店",
+    "py": "luó mǎ diàn",
+    "en": "an inn with sheds for carts and animals",
+    "vi": "quán trọ có chuồng cho xe và ngựa la",
+    "hanviet": ""
+   },
+   {
+    "zh": "**Example:** 骡子可以拉车子。",
+    "py": "Luó zi kě yǐ lā chē zi.",
+    "en": "Mules can draw carriages.",
+    "vi": "Con la có thể kéo xe.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "骡子可以拉车子。",
+   "py": "Luó zi kě yǐ lā chē zi.",
+   "en": "Mules can draw carriages.",
+   "vi": "Con la có thể kéo xe."
+  },
+  "extra_examples": [
+   {
+    "zh": "山路上有很多骡子。",
+    "py": "Shān lù shàng yǒu hěn duō luó zi.",
+    "en": "There are many mules on the mountain road.",
+    "vi": "Trên đường núi có rất nhiều con la."
+   },
+   {
+    "zh": "骡子比马有力气。",
+    "py": "Luó zi bǐ mǎ yǒu lì qi.",
+    "en": "Mules are stronger than horses.",
+    "vi": "La khỏe hơn ngựa."
+   }
+  ]
+ },
+ {
+  "id": "b2_p074",
+  "hanviet": "lạc",
+  "meaning_vi": "lạc (trong 'lạc đà')",
+  "meaning_zh": "骆驼（用于“骆驼”一词）",
+  "etymology_en": "The horse radical 马 marks a large beast of burden. The right part 各 means 'each one on its own way', going along without minding anyone else. That fits the camel perfectly: a self-reliant animal that plods across the desert for weeks without food or water.",
+  "etymology_vi": "Bộ ngựa 马 chỉ con vật lớn dùng để chở hàng. Phần bên phải 各 mang nghĩa 'mỗi người một ngả', cứ đi đường mình chẳng cần ai. Thật hợp với lạc đà: con vật tự lập, lầm lũi băng qua sa mạc hàng tuần không cần ăn uống.",
+  "etymology_zh": "马字旁表示大型的驮运动物。右边的各有“各走各的路”的意思。骆驼正是这样：独立、耐劳，几个星期不吃不喝也能走过沙漠。",
+  "components": [
+   {
+    "char": "马",
+    "en": "horse; beast of burden",
+    "vi": "con ngựa, con vật thồ hàng / mã",
+    "zh": "马、驮运动物"
+   },
+   {
+    "char": "各",
+    "en": "each; go one's own way (phonetic)",
+    "vi": "mỗi, các (đi đường riêng) / các (biểu âm)",
+    "zh": "各自（表音）"
+   }
+  ],
+  "mnemonic_vi": "Con vật to như NGỰA 马 mà CÁC 各 bước đi một mình giữa sa mạc chính là LẠC 骆 đà.",
+  "mnemonic_en": "A horse-sized 马 beast that goes its own way 各 across the desert is the camel 骆.",
+  "mnemonic_zh": "像马一样高大、各走各路穿过沙漠的，就是骆驼。",
+  "category": "animals",
+  "compounds": [
+   {
+    "zh": "骆驼",
+    "py": "luò tuo",
+    "en": "camel",
+    "vi": "lạc đà",
+    "hanviet": "lạc đà"
+   },
+   {
+    "zh": "骆驼队",
+    "py": "luò tuo duì",
+    "en": "camel train; caravan",
+    "vi": "đoàn lạc đà",
+    "hanviet": "lạc đà đội"
+   },
+   {
+    "zh": "骆驼绒",
+    "py": "luò tuo róng",
+    "en": "camel's hair material",
+    "vi": "vải lông lạc đà",
+    "hanviet": "lạc đà nhung"
+   },
+   {
+    "zh": "**Example:** 这是一只单峰骆驼。",
+    "py": "Zhè shì yī zhī dān fēng luò tuo.",
+    "en": "This is a one-humped camel.",
+    "vi": "Đây là một con lạc đà một bướu.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "这是一只单峰骆驼。",
+   "py": "Zhè shì yī zhī dān fēng luò tuo.",
+   "en": "This is a one-humped camel.",
+   "vi": "Đây là một con lạc đà một bướu."
+  },
+  "extra_examples": [
+   {
+    "zh": "骆驼能在沙漠里走很久。",
+    "py": "Luò tuo néng zài shā mò lǐ zǒu hěn jiǔ.",
+    "en": "Camels can walk in the desert for a long time.",
+    "vi": "Lạc đà có thể đi trong sa mạc rất lâu."
+   },
+   {
+    "zh": "我想骑一次骆驼。",
+    "py": "Wǒ xiǎng qí yī cì luò tuo.",
+    "en": "I want to ride a camel once.",
+    "vi": "Tôi muốn cưỡi lạc đà một lần."
+   }
+  ]
+ },
+ {
+  "id": "b2_p075",
+  "hanviet": "sấm",
+  "meaning_vi": "xông vào; lao bừa; gây chuyện",
+  "meaning_zh": "猛冲；闯入；惹（祸）",
+  "etymology_en": "A horse 马 bursting straight through a doorway 门 is the whole picture. Nobody opens a gate for a galloping horse; it just charges in. From that image come the meanings rush, barge in, and act rashly, including the sense of blundering into trouble.",
+  "etymology_vi": "Hình ảnh thật rõ: con ngựa 马 phóng thẳng qua khung cửa 门. Ngựa đang phi thì chẳng ai mở cửa kịp, nó cứ thế xông vào. Từ đó 闯 có nghĩa lao bừa, xông vào, hành động liều lĩnh, và cả nghĩa 'gây chuyện, chuốc họa'.",
+  "etymology_zh": "一匹马猛地冲进门里，就是闯。马跑起来谁也拦不住，所以闯表示猛冲、硬闯，也引申为冒失地做事、惹祸。",
+  "components": [
+   {
+    "char": "马",
+    "en": "horse",
+    "vi": "con ngựa / mã",
+    "zh": "马"
+   },
+   {
+    "char": "门",
+    "en": "door; gate",
+    "vi": "cánh cửa / môn",
+    "zh": "门"
+   }
+  ],
+  "mnemonic_vi": "NGỰA 马 phi thẳng vào CỬA 门 không kịp mở, thế là XÔNG 闯 bừa vào.",
+  "mnemonic_en": "A horse 马 charging through a door 门 that no one had time to open: that is barging in 闯.",
+  "mnemonic_zh": "马直接冲进门里，这就是闯。",
+  "category": "actions",
+  "compounds": [
+   {
+    "zh": "闯祸",
+    "py": "chuǎng huò",
+    "en": "get into trouble",
+    "vi": "gây họa; gây chuyện",
+    "hanviet": "sấm họa"
+   },
+   {
+    "zh": "闯将",
+    "py": "chuǎng jiàng",
+    "en": "daring general; path breaker",
+    "vi": "người tiên phong dũng cảm",
+    "hanviet": "sấm tướng"
+   },
+   {
+    "zh": "闯劲",
+    "py": "chuǎng jìn",
+    "en": "pioneering spirit",
+    "vi": "tinh thần dám xông pha",
+    "hanviet": ""
+   },
+   {
+    "zh": "闯练",
+    "py": "chuǎng liàn",
+    "en": "leave home to temper oneself; be tempered in the world",
+    "vi": "ra đời rèn luyện, va chạm",
+    "hanviet": ""
+   },
+   {
+    "zh": "闯江湖",
+    "py": "chuǎng jiāng hú",
+    "en": "make a living wandering from place to place (as a fortune-teller, acrobat, etc.)",
+    "vi": "lang bạt kiếm sống; bôn tẩu giang hồ",
+    "hanviet": "sấm giang hồ"
+   },
+   {
+    "zh": "横冲直闯",
+    "py": "héng chōng zhí chuǎng",
+    "en": "run amuck",
+    "vi": "xông xáo bừa bãi; lao ngang lao dọc",
+    "hanviet": "hoành xung trực sấm"
+   },
+   {
+    "zh": "**Example:** 你开车要小心，千万别闯祸。",
+    "py": "Nǐ kāi chē yào xiǎo xīn, qiān wàn bié chuǎng huò.",
+    "en": "Be careful with your driving and don't get into trouble.",
+    "vi": "Lái xe phải cẩn thận, tuyệt đối đừng gây chuyện.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "你开车要小心，千万别闯祸。",
+   "py": "Nǐ kāi chē yào xiǎo xīn, qiān wàn bié chuǎng huò.",
+   "en": "Be careful with your driving and don't get into trouble.",
+   "vi": "Lái xe phải cẩn thận, tuyệt đối đừng gây chuyện."
+  },
+  "extra_examples": [
+   {
+    "zh": "开车不能闯红灯。",
+    "py": "Kāi chē bù néng chuǎng hóng dēng.",
+    "en": "You must not run a red light when driving.",
+    "vi": "Lái xe không được vượt đèn đỏ."
+   },
+   {
+    "zh": "孩子又闯祸了。",
+    "py": "Hái zi yòu chuǎng huò le.",
+    "en": "The child got into trouble again.",
+    "vi": "Đứa bé lại gây chuyện rồi."
+   }
+  ]
+ },
+ {
+  "id": "b2_p076",
+  "hanviet": "lộc",
+  "meaning_vi": "con hươu; con nai",
+  "meaning_zh": "鹿；一种有角的动物",
+  "etymology_en": "鹿 is a drawing of a deer seen from the side. The top strokes are its branching antlers and head, the middle is the slender body, and the two legs below show the animal poised to leap. Even after thousands of years the graceful outline is still recognisable.",
+  "etymology_vi": "鹿 là hình con hươu nhìn nghiêng: phần trên là cặp gạc phân nhánh và cái đầu, giữa là thân mình thon thả, hai nét dưới là đôi chân đang sẵn sàng tung mình. Qua hàng nghìn năm, dáng vẻ thanh thoát của con hươu vẫn còn nhận ra được.",
+  "etymology_zh": "鹿是一只鹿的侧面图：上面是分叉的角和头，中间是细长的身体，下面两笔是准备跳跃的腿。",
+  "components": [
+   {
+    "char": "鹿",
+    "en": "deer (pictograph)",
+    "vi": "con hươu (chữ tượng hình)",
+    "zh": "鹿（象形字）"
+   }
+  ],
+  "mnemonic_vi": "Chữ 鹿 có cặp gạc trên đầu, thân dài ở giữa, hai chân dưới sẵn sàng nhảy: đúng là con HƯƠU.",
+  "mnemonic_en": "鹿 has antlers on top, a long body in the middle and two legs ready to leap: a deer.",
+  "mnemonic_zh": "鹿字上面是角，中间是身体，下面两条腿正要跳：这就是一只鹿。",
+  "category": "animals",
+  "compounds": [
+   {
+    "zh": "鹿角",
+    "py": "lù jiǎo",
+    "en": "deerhorn; antler",
+    "vi": "gạc hươu",
+    "hanviet": "lộc giác"
+   },
+   {
+    "zh": "鹿圈",
+    "py": "lù juàn",
+    "en": "deer enclosure; deer pen",
+    "vi": "chuồng hươu",
+    "hanviet": ""
+   },
+   {
+    "zh": "鹿皮",
+    "py": "lù pí",
+    "en": "deerskin",
+    "vi": "da hươu",
+    "hanviet": "lộc bì"
+   },
+   {
+    "zh": "鹿茸",
+    "py": "lù róng",
+    "en": "pilose antler",
+    "vi": "lộc nhung (nhung hươu)",
+    "hanviet": "lộc nhung"
+   },
+   {
+    "zh": "鹿肉",
+    "py": "lù ròu",
+    "en": "venison",
+    "vi": "thịt hươu",
+    "hanviet": "lộc nhục"
+   },
+   {
+    "zh": "鹿苑",
+    "py": "lù yuàn",
+    "en": "deer park",
+    "vi": "vườn nuôi hươu",
+    "hanviet": "lộc uyển"
+   },
+   {
+    "zh": "公鹿",
+    "py": "gōng lù",
+    "en": "buck",
+    "vi": "hươu đực",
+    "hanviet": ""
+   },
+   {
+    "zh": "母鹿",
+    "py": "mǔ lù",
+    "en": "doe",
+    "vi": "hươu cái",
+    "hanviet": ""
+   },
+   {
+    "zh": "小鹿",
+    "py": "xiǎo lù",
+    "en": "fawn",
+    "vi": "hươu con",
+    "hanviet": ""
+   },
+   {
+    "zh": "梅花鹿",
+    "py": "méi huā lù",
+    "en": "sika (deer)",
+    "vi": "hươu sao",
+    "hanviet": "mai hoa lộc"
+   },
+   {
+    "zh": "**Example:** 母鹿是没有角的。",
+    "py": "Mǔ lù shì méi yǒu jiǎo de.",
+    "en": "A doe has no antlers.",
+    "vi": "Hươu cái không có gạc.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "母鹿是没有角的。",
+   "py": "Mǔ lù shì méi yǒu jiǎo de.",
+   "en": "A doe has no antlers.",
+   "vi": "Hươu cái không có gạc."
+  },
+  "extra_examples": [
+   {
+    "zh": "公园里有一只小鹿。",
+    "py": "Gōng yuán lǐ yǒu yī zhī xiǎo lù.",
+    "en": "There is a fawn in the park.",
+    "vi": "Trong công viên có một con hươu con."
+   },
+   {
+    "zh": "鹿跑得很快。",
+    "py": "Lù pǎo de hěn kuài.",
+    "en": "Deer run very fast.",
+    "vi": "Hươu chạy rất nhanh."
+   }
+  ]
+ },
+ {
+  "id": "b2_p077",
+  "hanviet": "trần",
+  "meaning_vi": "bụi; bụi bặm; cõi trần",
+  "meaning_zh": "尘土；灰尘；人世",
+  "etymology_en": "The old character 塵 showed deer 鹿 running over the earth 土, kicking up a cloud behind them. The simplified 尘 drops the deer and keeps the idea: tiny 小 bits of earth 土, which is exactly what dust is. By extension it also names the dusty, mortal world.",
+  "etymology_vi": "Chữ cổ 塵 vẽ đàn hươu 鹿 chạy trên mặt đất 土, tung lên một đám mây mù phía sau. Chữ giản thể 尘 bỏ con hươu mà giữ lại ý chính: những hạt đất 土 nhỏ 小 xíu, chính là bụi. Mở rộng ra, 尘 còn chỉ cõi trần đầy bụi bặm của con người.",
+  "etymology_zh": "繁体的塵是鹿在土上奔跑，扬起一片尘土。简体的尘去掉了鹿，只留下小和土：很小的土粒就是灰尘。尘也引申为人世间。",
+  "components": [
+   {
+    "char": "小",
+    "en": "small; tiny",
+    "vi": "nhỏ / tiểu",
+    "zh": "小"
+   },
+   {
+    "char": "土",
+    "en": "earth; soil",
+    "vi": "đất / thổ",
+    "zh": "土"
+   },
+   {
+    "char": "鹿",
+    "en": "deer (in the traditional form)",
+    "vi": "con hươu (trong chữ phồn thể) / lộc",
+    "zh": "鹿（繁体中）"
+   }
+  ],
+  "mnemonic_vi": "Hạt ĐẤT 土 NHỎ 小 bay lơ lửng trong không khí là BỤI 尘.",
+  "mnemonic_en": "Tiny 小 bits of earth 土 floating in the air are dust 尘.",
+  "mnemonic_zh": "小小的土粒飘在空气里，就是尘。",
+  "category": "nature",
+  "compounds": [
+   {
+    "zh": "尘埃",
+    "py": "chén'āi",
+    "en": "dust",
+    "vi": "bụi bặm; trần ai",
+    "hanviet": "trần ai"
+   },
+   {
+    "zh": "尘暴",
+    "py": "chén bào",
+    "en": "dust storm",
+    "vi": "bão bụi",
+    "hanviet": "trần bạo"
+   },
+   {
+    "zh": "尘肺",
+    "py": "chén fèi",
+    "en": "pneumoconiosis",
+    "vi": "bệnh bụi phổi",
+    "hanviet": "trần phế"
+   },
+   {
+    "zh": "尘封",
+    "py": "chén fēng",
+    "en": "covered with dust; dust-laden",
+    "vi": "phủ đầy bụi (lâu không đụng tới)",
+    "hanviet": "trần phong"
+   },
+   {
+    "zh": "尘垢",
+    "py": "chén gòu",
+    "en": "dust and dirt",
+    "vi": "bụi bẩn; cáu bẩn",
+    "hanviet": "trần cấu"
+   },
+   {
+    "zh": "尘世",
+    "py": "chén shì",
+    "en": "this world; this mortal life",
+    "vi": "trần thế; cõi đời",
+    "hanviet": "trần thế"
+   },
+   {
+    "zh": "尘土",
+    "py": "chén tǔ",
+    "en": "dust",
+    "vi": "bụi đất",
+    "hanviet": "trần thổ"
+   },
+   {
+    "zh": "尘污",
+    "py": "chén wū",
+    "en": "soiled with dust",
+    "vi": "lấm bụi; bụi bẩn",
+    "hanviet": "trần ô"
+   },
+   {
+    "zh": "尘嚣",
+    "py": "chén xiāo",
+    "en": "hubbub; uproar",
+    "vi": "ồn ào náo nhiệt (của cõi đời)",
+    "hanviet": "trần hiêu"
+   },
+   {
+    "zh": "灰尘",
+    "py": "huī chén",
+    "en": "dust; dirt",
+    "vi": "bụi; bụi bặm",
+    "hanviet": "hôi trần"
+   },
+   {
+    "zh": "**Example:** 她把家里打扫得一尘不染。",
+    "py": "Tā bǎ jiā lǐ dǎ sǎo de yī chén bù rǎn.",
+    "en": "She kept the house spick and span.",
+    "vi": "Cô ấy quét dọn nhà sạch không một hạt bụi.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "她把家里打扫得一尘不染。",
+   "py": "Tā bǎ jiā lǐ dǎ sǎo de yī chén bù rǎn.",
+   "en": "She kept the house spick and span.",
+   "vi": "Cô ấy quét dọn nhà sạch không một hạt bụi."
+  },
+  "extra_examples": [
+   {
+    "zh": "桌子上有很多灰尘。",
+    "py": "Zhuō zi shàng yǒu hěn duō huī chén.",
+    "en": "There is a lot of dust on the table.",
+    "vi": "Trên bàn có rất nhiều bụi."
+   },
+   {
+    "zh": "路上尘土很大。",
+    "py": "Lù shàng chén tǔ hěn dà.",
+    "en": "The road is very dusty.",
+    "vi": "Trên đường bụi đất mù mịt."
+   }
+  ]
+ },
+ {
+  "id": "b2_p078",
+  "hanviet": "khánh",
+  "meaning_vi": "ăn mừng; chúc mừng; lễ mừng",
+  "meaning_zh": "庆祝；庆贺；喜庆",
+  "etymology_en": "In the old form 慶 someone walks 夂 to a feast carrying a deer 鹿 skin as a gift, offered with a sincere heart 心. The simplified 庆 is far plainer: something big 大 happening under a roof 广, a grand occasion held indoors. Both forms point to celebration and good wishes.",
+  "etymology_vi": "Chữ phồn thể 慶 vẽ người bước đi 夂 đến dự lễ, mang theo tấm da hươu 鹿 làm quà cùng tấm lòng 心 chân thành. Chữ giản thể 庆 đơn giản hơn nhiều: một việc LỚN 大 diễn ra dưới mái nhà 广, tức một dịp long trọng trong nhà. Cả hai dạng đều nói về sự ăn mừng và lời chúc tốt lành.",
+  "etymology_zh": "繁体的慶是人带着鹿皮、怀着真心去祝贺。简体的庆更简单：屋顶广下面有一件大事，就是在家里举行庆典、庆祝。",
+  "components": [
+   {
+    "char": "广",
+    "en": "roof; shelter",
+    "vi": "mái nhà / nghiễm",
+    "zh": "房屋、屋顶"
+   },
+   {
+    "char": "大",
+    "en": "big",
+    "vi": "to lớn / đại",
+    "zh": "大"
+   },
+   {
+    "char": "鹿",
+    "en": "deer (in the traditional form)",
+    "vi": "con hươu (trong chữ phồn thể) / lộc",
+    "zh": "鹿（繁体中）"
+   },
+   {
+    "char": "心",
+    "en": "heart (in the traditional form)",
+    "vi": "trái tim / tâm (trong chữ phồn thể)",
+    "zh": "心（繁体中）"
+   }
+  ],
+  "mnemonic_vi": "Dưới MÁI NHÀ 广 có việc LỚN 大, cả nhà cùng ĂN MỪNG 庆.",
+  "mnemonic_en": "A big 大 event under the roof 广 means the whole house is celebrating 庆.",
+  "mnemonic_zh": "屋顶广下有大事，全家一起庆祝。",
+  "category": "society",
+  "compounds": [
+   {
+    "zh": "庆典",
+    "py": "qìng diǎn",
+    "en": "celebration",
+    "vi": "lễ kỷ niệm; đại lễ",
+    "hanviet": "khánh điển"
+   },
+   {
+    "zh": "庆贺",
+    "py": "qìng hè",
+    "en": "celebrate",
+    "vi": "chúc mừng; ăn mừng",
+    "hanviet": "khánh hạ"
+   },
+   {
+    "zh": "庆幸",
+    "py": "qìng xìng",
+    "en": "rejoice",
+    "vi": "mừng vì may mắn; may mà",
+    "hanviet": "khánh hạnh"
+   },
+   {
+    "zh": "庆祝",
+    "py": "qìng zhù",
+    "en": "celebrate",
+    "vi": "chúc mừng; ăn mừng",
+    "hanviet": "khánh chúc"
+   },
+   {
+    "zh": "庆功会",
+    "py": "qìng gōng huì",
+    "en": "victory meeting",
+    "vi": "lễ mừng công",
+    "hanviet": "khánh công hội"
+   },
+   {
+    "zh": "国庆日",
+    "py": "guó qìng rì",
+    "en": "National Day",
+    "vi": "ngày Quốc khánh",
+    "hanviet": "quốc khánh nhật"
+   },
+   {
+    "zh": "**Example:** 八月九日是我国的国庆日。",
+    "py": "Bā yuè jiǔ rì shì wǒ guó de guó qìng rì.",
+    "en": "Our National Day falls on August 9.",
+    "vi": "Ngày 9 tháng 8 là ngày Quốc khánh của nước tôi.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "八月九日是我国的国庆日。",
+   "py": "Bā yuè jiǔ rì shì wǒ guó de guó qìng rì.",
+   "en": "Our National Day falls on August 9.",
+   "vi": "Ngày 9 tháng 8 là ngày Quốc khánh của nước tôi."
+  },
+  "extra_examples": [
+   {
+    "zh": "我们一起庆祝生日。",
+    "py": "Wǒ men yī qǐ qìng zhù shēng rì.",
+    "en": "We celebrate the birthday together.",
+    "vi": "Chúng tôi cùng nhau mừng sinh nhật."
+   },
+   {
+    "zh": "国庆日大家都放假。",
+    "py": "Guó qìng rì dà jiā dōu fàng jià.",
+    "en": "Everyone has the day off on National Day.",
+    "vi": "Ngày Quốc khánh mọi người đều được nghỉ."
+   }
+  ]
+ },
+ {
+  "id": "b2_p079",
+  "hanviet": "lệ",
+  "meaning_vi": "đẹp; xinh đẹp; tươi đẹp",
+  "meaning_zh": "美丽；好看",
+  "etymology_en": "The traditional 麗 shows a deer 鹿 wearing a matching pair of ornaments on its head, the two little hanging shapes on top. A graceful deer dressed up in jewels was the very picture of beauty. The simplified 丽 keeps only the pair of pendants, still neatly matched and still meaning beautiful.",
+  "etymology_vi": "Chữ phồn thể 麗 vẽ con hươu 鹿 đeo trên đầu một đôi đồ trang sức, chính là hai hình nhỏ treo cân đối ở phía trên. Con hươu thanh thoát được điểm trang lộng lẫy là hình ảnh của cái đẹp. Chữ giản thể 丽 chỉ giữ lại đôi trang sức cân đối ấy, vẫn mang nghĩa đẹp đẽ.",
+  "etymology_zh": "繁体的麗是一只鹿头上戴着一对漂亮的装饰。优雅的鹿加上首饰，就是美丽。简体的丽只留下那一对对称的装饰，仍然表示美丽。",
+  "components": [
+   {
+    "char": "丽",
+    "en": "a matched pair of pendants",
+    "vi": "đôi đồ trang sức treo cân đối",
+    "zh": "一对装饰"
+   },
+   {
+    "char": "鹿",
+    "en": "deer (in the traditional form)",
+    "vi": "con hươu (trong chữ phồn thể) / lộc",
+    "zh": "鹿（繁体中）"
+   }
+  ],
+  "mnemonic_vi": "Đôi hoa tai cân đối 丽 lấp lánh trên đầu con hươu, trông thật MỸ LỆ.",
+  "mnemonic_en": "A matched pair of jewels 丽 sparkling on a deer's head looks truly beautiful.",
+  "mnemonic_zh": "鹿头上一对对称的首饰丽闪闪发光，真美丽。",
+  "category": "abstract",
+  "compounds": [
+   {
+    "zh": "丽人",
+    "py": "lì rén",
+    "en": "a beauty",
+    "vi": "người đẹp; mỹ nhân",
+    "hanviet": "lệ nhân"
+   },
+   {
+    "zh": "美丽",
+    "py": "měi lì",
+    "en": "beautiful",
+    "vi": "xinh đẹp; tươi đẹp",
+    "hanviet": "mỹ lệ"
+   },
+   {
+    "zh": "风和日丽",
+    "py": "fēng hé rì lì",
+    "en": "lovely weather",
+    "vi": "trời đẹp gió nhẹ; thời tiết đẹp",
+    "hanviet": "phong hòa nhật lệ"
+   },
+   {
+    "zh": "**Example:** 雪山的风景真美丽！",
+    "py": "Xuě shān de fēng jǐng zhēn měi lì!",
+    "en": "The scenery of snow-clad mountains is lovely.",
+    "vi": "Phong cảnh núi tuyết thật là đẹp!",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "雪山的风景真美丽！",
+   "py": "Xuě shān de fēng jǐng zhēn měi lì!",
+   "en": "The scenery of snow-clad mountains is lovely.",
+   "vi": "Phong cảnh núi tuyết thật là đẹp!"
+  },
+  "extra_examples": [
+   {
+    "zh": "她是一个美丽的女孩。",
+    "py": "Tā shì yī gè měi lì de nǚ hái.",
+    "en": "She is a beautiful girl.",
+    "vi": "Cô ấy là một cô gái xinh đẹp."
+   },
+   {
+    "zh": "今天风和日丽。",
+    "py": "Jīn tiān fēng hé rì lì.",
+    "en": "The weather is lovely today.",
+    "vi": "Hôm nay trời đẹp, gió nhẹ."
+   }
+  ]
+ },
+ {
+  "id": "b2_p080",
+  "hanviet": "hổ",
+  "meaning_vi": "con hổ; con cọp",
+  "meaning_zh": "老虎",
+  "etymology_en": "虎 began as a drawing of a tiger standing on its hind legs with open jaws. The upper part 虍 is the striped head and skin, which later became the 'tiger' radical, while the two strokes at the bottom 儿 are the hind legs. Fierce and feared, the tiger is a symbol of raw power in Chinese culture.",
+  "etymology_vi": "虎 vốn là hình con hổ đứng trên hai chân sau, miệng mở to. Phần trên 虍 là cái đầu và lớp da vằn, sau trở thành bộ 'hổ'; hai nét dưới 儿 là đôi chân sau. Dữ tợn và đáng sợ, con hổ là biểu tượng của sức mạnh trong văn hóa Trung Hoa.",
+  "etymology_zh": "虎原来是一只张着嘴、站起来的老虎。上面的虍是老虎的头和带条纹的皮，后来成为“虎字头”；下面的儿是它的两条后腿。",
+  "components": [
+   {
+    "char": "虍",
+    "en": "tiger head and skin (radical)",
+    "vi": "đầu và da hổ (bộ hổ)",
+    "zh": "虎字头（老虎的头和皮）"
+   },
+   {
+    "char": "儿",
+    "en": "hind legs",
+    "vi": "hai chân sau",
+    "zh": "后腿"
+   }
+  ],
+  "mnemonic_vi": "Đầu HỔ vằn vện 虍 ở trên, hai chân sau 儿 đứng thẳng bên dưới: con HỔ 虎 đang chồm lên gầm.",
+  "mnemonic_en": "A striped tiger head 虍 on top and two hind legs 儿 below: a tiger 虎 rearing up to roar.",
+  "mnemonic_zh": "上面是带条纹的虎头虍，下面是两条后腿儿：一只站起来吼叫的老虎。",
+  "category": "animals",
+  "compounds": [
+   {
+    "zh": "虎伏",
+    "py": "hǔ fú",
+    "en": "gyro wheel",
+    "vi": "vòng quay thể dục (gyro wheel)",
+    "hanviet": ""
+   },
+   {
+    "zh": "虎将",
+    "py": "hǔ jiàng",
+    "en": "brave general",
+    "vi": "hổ tướng; tướng dũng mãnh",
+    "hanviet": "hổ tướng"
+   },
+   {
+    "zh": "虎劲",
+    "py": "hǔ jìn",
+    "en": "dauntless drive; dash",
+    "vi": "khí thế hùng hổ; sức mạnh dũng mãnh",
+    "hanviet": ""
+   },
+   {
+    "zh": "虎口",
+    "py": "hǔ kǒu",
+    "en": "tiger's mouth — jaws of death",
+    "vi": "miệng hổ; nơi nguy hiểm chết người",
+    "hanviet": "hổ khẩu"
+   },
+   {
+    "zh": "虎钳",
+    "py": "hǔ qián",
+    "en": "vice",
+    "vi": "cái ê-tô; kìm kẹp",
+    "hanviet": ""
+   },
+   {
+    "zh": "虎穴",
+    "py": "hǔ xué",
+    "en": "tiger's den",
+    "vi": "hang hổ",
+    "hanviet": "hổ huyệt"
+   },
+   {
+    "zh": "老虎",
+    "py": "lǎo hǔ",
+    "en": "tiger",
+    "vi": "con hổ",
+    "hanviet": "lão hổ"
+   },
+   {
+    "zh": "虎视眈眈",
+    "py": "hǔ shì dān dān",
+    "en": "eye covetously",
+    "vi": "nhìn hằm hằm như hổ rình mồi",
+    "hanviet": "hổ thị đam đam"
+   },
+   {
+    "zh": "虎头蛇尾",
+    "py": "hǔ tóu shé wěi",
+    "en": "fine start and poor finish",
+    "vi": "đầu voi đuôi chuột",
+    "hanviet": "hổ đầu xà vĩ"
+   },
+   {
+    "zh": "马马虎虎",
+    "py": "mǎ mǎ hū hū",
+    "en": "careless; fair",
+    "vi": "tàm tạm; qua quýt",
+    "hanviet": ""
+   },
+   {
+    "zh": "**Example:** 老虎是肉食动物。",
+    "py": "Lǎo hǔ shì ròu shí dòng wù.",
+    "en": "The tiger is a carnivore.",
+    "vi": "Hổ là động vật ăn thịt.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "老虎是肉食动物。",
+   "py": "Lǎo hǔ shì ròu shí dòng wù.",
+   "en": "The tiger is a carnivore.",
+   "vi": "Hổ là động vật ăn thịt."
+  },
+  "extra_examples": [
+   {
+    "zh": "动物园里有两只老虎。",
+    "py": "Dòng wù yuán lǐ yǒu liǎng zhī lǎo hǔ.",
+    "en": "There are two tigers in the zoo.",
+    "vi": "Trong vườn thú có hai con hổ."
+   },
+   {
+    "zh": "他做事马马虎虎。",
+    "py": "Tā zuò shì mǎ mǎ hū hū.",
+    "en": "He does things carelessly.",
+    "vi": "Anh ấy làm việc qua quýt."
+   }
+  ]
+ },
+ {
+  "id": "b2_p081",
+  "hanviet": "hào, hiệu",
+  "meaning_vi": "háo: kêu gào, khóc lớn; hào: số hiệu, dấu hiệu, tên hiệu",
+  "meaning_zh": "háo：大声叫；hào：名称、记号、号码",
+  "etymology_en": "A mouth 口 sits above 丂, a picture of breath pushing up against a barrier, so the whole is a cry forced out loud. The traditional 號 added a tiger 虎, whose roar gives the shout real force; the simplified form drops the tiger. Since names, orders and numbers were once called out aloud, 号 also came to mean a mark, a signal or a number.",
+  "etymology_vi": "Cái miệng 口 nằm trên 丂, hình luồng hơi bị chặn lại rồi bật ra, cả chữ là một tiếng kêu to. Chữ phồn thể 號 thêm con hổ 虎 để tiếng gào có sức mạnh của tiếng gầm; chữ giản thể bỏ con hổ đi. Vì tên gọi, hiệu lệnh và con số xưa đều được hô to, 号 còn có nghĩa dấu hiệu, tín hiệu, số hiệu.",
+  "etymology_zh": "上面是口，下面的丂像气往上冲却被挡住，合起来就是大声喊叫。繁体號加了老虎，叫声更有力；简体去掉了虎。名字、命令、数字过去都要喊出来，所以号也表示记号、号码。",
+  "components": [
+   {
+    "char": "口",
+    "en": "mouth",
+    "vi": "cái miệng / khẩu",
+    "zh": "口"
+   },
+   {
+    "char": "丂",
+    "en": "breath pushing against a barrier",
+    "vi": "luồng hơi bị chặn bật lên",
+    "zh": "气息受阻上冲"
+   },
+   {
+    "char": "虎",
+    "en": "tiger (in the traditional form)",
+    "vi": "con hổ (trong chữ phồn thể) / hổ",
+    "zh": "虎（繁体中）"
+   }
+  ],
+  "mnemonic_vi": "MIỆNG 口 lấy hơi 丂 hô to số HIỆU 号 của mình: 'Số một!'",
+  "mnemonic_en": "A mouth 口 takes a breath 丂 and shouts out its number 号: 'Number one!'",
+  "mnemonic_zh": "口吸一口气丂，大声喊出自己的号码：“一号！”",
+  "category": "abstract",
+  "compounds": [
+   {
+    "zh": "号哭",
+    "py": "háo kū",
+    "en": "wail",
+    "vi": "khóc gào; khóc rống",
+    "hanviet": "hào khốc"
+   },
+   {
+    "zh": "号叫",
+    "py": "háo jiào",
+    "en": "howl; yell",
+    "vi": "la hét; gào thét",
+    "hanviet": "hào khiếu"
+   },
+   {
+    "zh": "号称",
+    "py": "hào chēng",
+    "en": "known as; claim to be",
+    "vi": "được gọi là; tự xưng là",
+    "hanviet": "hiệu xưng"
+   },
+   {
+    "zh": "号令",
+    "py": "hào lìng",
+    "en": "order",
+    "vi": "hiệu lệnh; mệnh lệnh",
+    "hanviet": "hiệu lệnh"
+   },
+   {
+    "zh": "号码",
+    "py": "hào mǎ",
+    "en": "number",
+    "vi": "số; con số (điện thoại, nhà…)",
+    "hanviet": "hiệu mã"
+   },
+   {
+    "zh": "号召",
+    "py": "hào zhào",
+    "en": "call; appeal",
+    "vi": "kêu gọi; hiệu triệu",
+    "hanviet": "hiệu triệu"
+   },
+   {
+    "zh": "编号",
+    "py": "biān hào",
+    "en": "serial number",
+    "vi": "số thứ tự; mã số",
+    "hanviet": "biên hiệu"
+   },
+   {
+    "zh": "绰号",
+    "py": "chuò hào",
+    "en": "nickname",
+    "vi": "biệt danh; tên hiệu",
+    "hanviet": "xước hiệu"
+   },
+   {
+    "zh": "问号",
+    "py": "wèn hào",
+    "en": "question mark",
+    "vi": "dấu chấm hỏi",
+    "hanviet": "vấn hiệu"
+   },
+   {
+    "zh": "号啕大哭",
+    "py": "háo táo dà kū",
+    "en": "cry one's eyes out",
+    "vi": "khóc nức nở; gào khóc thảm thiết",
+    "hanviet": "hào đào đại khốc"
+   },
+   {
+    "zh": "**Example:** 请问你的电话几号？",
+    "py": "Qǐng wèn nǐ de diàn huà jǐ hào?",
+    "en": "What is your telephone number?",
+    "vi": "Xin hỏi số điện thoại của bạn là số mấy?",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "请问你的电话几号？",
+   "py": "Qǐng wèn nǐ de diàn huà jǐ hào?",
+   "en": "What is your telephone number?",
+   "vi": "Xin hỏi số điện thoại của bạn là số mấy?"
+  },
+  "extra_examples": [
+   {
+    "zh": "今天是几月几号？",
+    "py": "Jīn tiān shì jǐ yuè jǐ hào?",
+    "en": "What's the date today?",
+    "vi": "Hôm nay là ngày mấy tháng mấy?"
+   },
+   {
+    "zh": "请写下你的号码。",
+    "py": "Qǐng xiě xià nǐ de hào mǎ.",
+    "en": "Please write down your number.",
+    "vi": "Xin hãy viết số của bạn ra."
+   }
+  ]
+ },
+ {
+  "id": "b2_p082",
+  "hanviet": "tượng",
+  "meaning_vi": "con voi; hình dạng; giống như",
+  "meaning_zh": "大象；形状；好像",
+  "etymology_en": "象 is a side view of an elephant. The top part is the head with the long trunk curling forward, the middle is the massive body, and the strokes below are the legs and tail. Because the animal was so distinctive, 象 later also came to mean shape, appearance and resemblance.",
+  "etymology_vi": "象 là hình con voi nhìn nghiêng: phần trên là cái đầu với chiếc vòi dài cong về phía trước, giữa là thân mình đồ sộ, các nét dưới là chân và đuôi. Vì con voi quá đặc trưng, 象 về sau còn mang nghĩa hình dạng, dáng vẻ, giống như.",
+  "etymology_zh": "象是一头大象的侧面：上面是头和向前卷起的长鼻子，中间是庞大的身体，下面是腿和尾巴。因为大象形象突出，象后来也表示形状、样子。",
+  "components": [
+   {
+    "char": "象",
+    "en": "elephant (pictograph)",
+    "vi": "con voi (chữ tượng hình)",
+    "zh": "大象（象形字）"
+   }
+  ],
+  "mnemonic_vi": "Chữ 象 có cái vòi dài cong ở trên, thân to ở giữa, chân bên dưới: một con VOI đang đi.",
+  "mnemonic_en": "象 has a curling trunk on top, a huge body in the middle and legs below: an elephant on the move.",
+  "mnemonic_zh": "象字上面是卷起的长鼻子，中间是大身体，下面是腿：一头走路的大象。",
+  "category": "animals",
+  "compounds": [
+   {
+    "zh": "象鼻",
+    "py": "xiàng bí",
+    "en": "trunk (of an elephant)",
+    "vi": "vòi voi",
+    "hanviet": "tượng tị"
+   },
+   {
+    "zh": "象棋",
+    "py": "xiàng qí",
+    "en": "Chinese chess",
+    "vi": "cờ tướng",
+    "hanviet": "tượng kỳ"
+   },
+   {
+    "zh": "象散",
+    "py": "xiàng sàn",
+    "en": "astigmatism",
+    "vi": "loạn thị (quang học)",
+    "hanviet": ""
+   },
+   {
+    "zh": "象声",
+    "py": "xiàng shēng",
+    "en": "onomatopoeia",
+    "vi": "tượng thanh",
+    "hanviet": "tượng thanh"
+   },
+   {
+    "zh": "象限",
+    "py": "xiàng xiàn",
+    "en": "quadrant",
+    "vi": "góc phần tư (toán học)",
+    "hanviet": "tượng hạn"
+   },
+   {
+    "zh": "象牙",
+    "py": "xiàng yá",
+    "en": "elephant's tusk; ivory",
+    "vi": "ngà voi",
+    "hanviet": "tượng nha"
+   },
+   {
+    "zh": "象样",
+    "py": "xiàng yàng",
+    "en": "presentable",
+    "vi": "ra dáng; coi được",
+    "hanviet": ""
+   },
+   {
+    "zh": "象征",
+    "py": "xiàng zhēng",
+    "en": "symbolise; signify",
+    "vi": "tượng trưng; biểu tượng",
+    "hanviet": "tượng trưng"
+   },
+   {
+    "zh": "好象",
+    "py": "hǎo xiàng",
+    "en": "seem; like",
+    "vi": "giống như; có vẻ",
+    "hanviet": ""
+   },
+   {
+    "zh": "象牙雕刻",
+    "py": "xiàng yá diāo kè",
+    "en": "ivory carving",
+    "vi": "đồ chạm khắc ngà voi",
+    "hanviet": "tượng nha điêu khắc"
+   },
+   {
+    "zh": "**Example:** 这个象牙雕刻很精致。",
+    "py": "Zhè ge xiàng yá diāo kè hěn jīng zhì.",
+    "en": "This is an exquisite ivory carving.",
+    "vi": "Món đồ chạm ngà voi này rất tinh xảo.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "这个象牙雕刻很精致。",
+   "py": "Zhè ge xiàng yá diāo kè hěn jīng zhì.",
+   "en": "This is an exquisite ivory carving.",
+   "vi": "Món đồ chạm ngà voi này rất tinh xảo."
+  },
+  "extra_examples": [
+   {
+    "zh": "大象的鼻子很长。",
+    "py": "Dà xiàng de bí zi hěn cháng.",
+    "en": "An elephant's trunk is very long.",
+    "vi": "Vòi của con voi rất dài."
+   },
+   {
+    "zh": "爸爸喜欢下象棋。",
+    "py": "Bà ba xǐ huan xià xiàng qí.",
+    "en": "Dad likes playing Chinese chess.",
+    "vi": "Bố thích chơi cờ tướng."
+   }
+  ]
+ },
+ {
+  "id": "b2_p083",
+  "hanviet": "tượng",
+  "meaning_vi": "giống; hình ảnh; chân dung",
+  "meaning_zh": "相似；像片；人像",
+  "etymology_en": "On the right is 象, elephant, which also carries the sense of shape and likeness; on the left stands the person radical 亻. Together they describe a likeness made of a person: a portrait, a statue or an image. From 'a likeness' comes the everyday verb 'to resemble, to be like'.",
+  "etymology_vi": "Bên phải là 象 (con voi), vốn cũng mang nghĩa hình dạng, dáng vẻ; bên trái là bộ nhân đứng 亻 chỉ người. Ghép lại là 'hình dạng của một con người': bức chân dung, pho tượng, tấm ảnh. Từ nghĩa 'hình giống' mà có động từ thường dùng 'giống, giống như'.",
+  "etymology_zh": "右边的象除了指大象，也有形状、样子的意思；左边是人字旁。合起来就是人的形象：画像、塑像、照片。由“形象相似”又引申出“像、好像”。",
+  "components": [
+   {
+    "char": "亻",
+    "en": "person (radical)",
+    "vi": "người (bộ nhân đứng) / nhân",
+    "zh": "人字旁"
+   },
+   {
+    "char": "象",
+    "en": "elephant; shape, likeness (phonetic)",
+    "vi": "con voi; hình dạng / tượng (biểu âm)",
+    "zh": "大象；形状（表音）"
+   }
+  ],
+  "mnemonic_vi": "Vẽ hình NGƯỜI 亻 sao cho GIỐNG 象 như thật, đó là bức CHÂN DUNG 像.",
+  "mnemonic_en": "Draw a person 亻 so that the shape 象 looks true to life, and you have a portrait 像.",
+  "mnemonic_zh": "把人画得跟真人一样象，就是像。",
+  "category": "abstract",
+  "compounds": [
+   {
+    "zh": "像样",
+    "py": "xiàng yàng",
+    "en": "up to the mark; presentable; decent",
+    "vi": "ra dáng; coi được; đàng hoàng",
+    "hanviet": ""
+   },
+   {
+    "zh": "像话",
+    "py": "xiàng huà",
+    "en": "reasonable; proper; right",
+    "vi": "hợp lý; phải phép (thường dùng phủ định: 不像话)",
+    "hanviet": ""
+   },
+   {
+    "zh": "人像",
+    "py": "rén xiàng",
+    "en": "portrait; image",
+    "vi": "chân dung; ảnh người",
+    "hanviet": "nhân tượng"
+   },
+   {
+    "zh": "**Example:** 这位画家画的人像很逼真。",
+    "py": "Zhè wèi huà jiā huà de rén xiàng hěn bī zhēn.",
+    "en": "This artist's portraits are very realistic.",
+    "vi": "Chân dung do họa sĩ này vẽ rất sống động.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "这位画家画的人像很逼真。",
+   "py": "Zhè wèi huà jiā huà de rén xiàng hěn bī zhēn.",
+   "en": "This artist's portraits are very realistic.",
+   "vi": "Chân dung do họa sĩ này vẽ rất sống động."
+  },
+  "extra_examples": [
+   {
+    "zh": "他长得很像爸爸。",
+    "py": "Tā zhǎng de hěn xiàng bà ba.",
+    "en": "He looks a lot like his dad.",
+    "vi": "Anh ấy trông rất giống bố."
+   },
+   {
+    "zh": "墙上有一张人像。",
+    "py": "Qiáng shàng yǒu yī zhāng rén xiàng.",
+    "en": "There is a portrait on the wall.",
+    "vi": "Trên tường có một bức chân dung."
+   }
+  ]
+ },
+ {
+  "id": "b2_p084",
+  "hanviet": "hùng",
+  "meaning_vi": "con gấu",
+  "meaning_zh": "熊；一种大型野兽",
+  "etymology_en": "The upper part 能 was originally a drawing of a bear: 厶 its head, 月 its shaggy body and the two 匕 shapes its clawed paws. Because the bear stands for strength, 能 drifted off to mean 'able, capable'. To keep the animal itself, four dots 灬 were added underneath for its feet, giving 熊.",
+  "etymology_vi": "Phần trên 能 vốn là hình con gấu: 厶 là đầu, 月 là thân lông xù, hai chữ 匕 là bàn chân có vuốt. Vì gấu tượng trưng cho sức mạnh, 能 dần chuyển sang nghĩa 'có khả năng, giỏi'. Để giữ lại con vật, người ta thêm bốn chấm 灬 bên dưới làm bốn bàn chân, thành 熊.",
+  "etymology_zh": "上面的能本来就是一头熊：厶是头，月是毛茸茸的身体，两个匕是带爪的脚。因为熊象征力量，能慢慢变成了“能够”的意思。为了表示熊这种动物，下面加了四点灬当作脚，就成了熊。",
+  "components": [
+   {
+    "char": "能",
+    "en": "originally a bear; now 'able'",
+    "vi": "vốn là con gấu; nay nghĩa 'có khả năng' / năng",
+    "zh": "原为熊的形象，今义“能够”"
+   },
+   {
+    "char": "匕",
+    "en": "clawed paws",
+    "vi": "bàn chân có vuốt",
+    "zh": "带爪的脚"
+   },
+   {
+    "char": "灬",
+    "en": "four dots: feet (fire radical)",
+    "vi": "bốn chấm: bàn chân (bộ hỏa)",
+    "zh": "四点：脚"
+   }
+  ],
+  "mnemonic_vi": "Con thú 'có NĂNG lực' 能 nhất rừng xanh, thêm bốn bàn chân 灬 đứng vững, đó là con GẤU 熊.",
+  "mnemonic_en": "The most 'capable' 能 beast in the forest standing on four feet 灬 is the bear 熊.",
+  "mnemonic_zh": "森林里最有本领的能，加上四只脚灬，就是熊。",
+  "category": "animals",
+  "compounds": [
+   {
+    "zh": "熊蜂",
+    "py": "xióng fēng",
+    "en": "bumble bee",
+    "vi": "ong nghệ; ong bầu",
+    "hanviet": "hùng phong"
+   },
+   {
+    "zh": "熊猴",
+    "py": "xióng hóu",
+    "en": "Assamese macaque",
+    "vi": "khỉ mốc (khỉ Assam)",
+    "hanviet": "hùng hầu"
+   },
+   {
+    "zh": "熊猫",
+    "py": "xióng māo",
+    "en": "panda",
+    "vi": "gấu trúc",
+    "hanviet": "hùng miêu"
+   },
+   {
+    "zh": "熊掌",
+    "py": "xióng zhǎng",
+    "en": "bear's paw (as a rare delicacy)",
+    "vi": "tay gấu (món ăn quý hiếm)",
+    "hanviet": "hùng chưởng"
+   },
+   {
+    "zh": "狗熊",
+    "py": "gǒu xióng",
+    "en": "Asiatic black bear",
+    "vi": "gấu đen (gấu ngựa); kẻ hèn nhát",
+    "hanviet": "cẩu hùng"
+   },
+   {
+    "zh": "熊熊大火",
+    "py": "xióng xióng dà huǒ",
+    "en": "raging fire",
+    "vi": "lửa cháy ngùn ngụt",
+    "hanviet": ""
+   },
+   {
+    "zh": "**Example:** 熊猫是惹人喜爱的动物。",
+    "py": "Xióng māo shì rě rén xǐ ài de dòng wù.",
+    "en": "Pandas are lovable animals.",
+    "vi": "Gấu trúc là loài vật được mọi người yêu thích.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "熊猫是惹人喜爱的动物。",
+   "py": "Xióng māo shì rě rén xǐ ài de dòng wù.",
+   "en": "Pandas are lovable animals.",
+   "vi": "Gấu trúc là loài vật được mọi người yêu thích."
+  },
+  "extra_examples": [
+   {
+    "zh": "熊猫爱吃竹子。",
+    "py": "Xióng māo ài chī zhú zi.",
+    "en": "Pandas love eating bamboo.",
+    "vi": "Gấu trúc thích ăn trúc."
+   },
+   {
+    "zh": "山里有一只大熊。",
+    "py": "Shān lǐ yǒu yī zhī dà xióng.",
+    "en": "There is a big bear in the mountains.",
+    "vi": "Trong núi có một con gấu lớn."
+   }
+  ]
+ },
+ {
+  "id": "b2_p085",
+  "hanviet": "thố",
+  "meaning_vi": "con thỏ",
+  "meaning_zh": "兔子",
+  "etymology_en": "兔 is a picture of a rabbit crouching on the ground. The top is the head with its long ears, the middle is the rounded body and legs, and the little dot at the bottom right is its short, perked-up tail. That tiny dot is the clue that tells 兔 apart from 免.",
+  "etymology_vi": "兔 là hình con thỏ đang ngồi thu mình. Phần trên là cái đầu với đôi tai dài, giữa là thân tròn và hai chân, còn cái chấm nhỏ ở góc dưới bên phải chính là cái đuôi ngắn vểnh lên. Chính dấu chấm bé xíu ấy giúp phân biệt 兔 với 免.",
+  "etymology_zh": "兔是一只蹲着的兔子：上面是长耳朵的头，中间是圆圆的身体和腿，右下角那一点是翘起的短尾巴。有了这一点，兔才和免区别开来。",
+  "components": [
+   {
+    "char": "兔",
+    "en": "rabbit (pictograph)",
+    "vi": "con thỏ (chữ tượng hình)",
+    "zh": "兔子（象形字）"
+   },
+   {
+    "char": "丶",
+    "en": "dot: the short tail",
+    "vi": "dấu chấm: cái đuôi ngắn",
+    "zh": "一点：短尾巴"
+   }
+  ],
+  "mnemonic_vi": "Chữ 兔 là con THỎ ngồi thu mình, tai dài ở trên và một chấm nhỏ làm cái đuôi cộc vểnh lên.",
+  "mnemonic_en": "兔 is a crouching rabbit with long ears on top and one little dot for its stubby tail.",
+  "mnemonic_zh": "兔是一只蹲着的兔子，上面是长耳朵，右下一点是翘起的小尾巴。",
+  "category": "animals",
+  "compounds": [
+   {
+    "zh": "兔狲",
+    "py": "tù sūn",
+    "en": "steppe cat",
+    "vi": "mèo Pallas; mèo thảo nguyên",
+    "hanviet": ""
+   },
+   {
+    "zh": "兔脱",
+    "py": "tù tuō",
+    "en": "run away like a hare; escape; flee",
+    "vi": "chạy thoát nhanh như thỏ; trốn thoát",
+    "hanviet": "thố thoát"
+   },
+   {
+    "zh": "兔子",
+    "py": "tù zi",
+    "en": "rabbit; hare",
+    "vi": "con thỏ",
+    "hanviet": ""
+   },
+   {
+    "zh": "白兔",
+    "py": "bái tù",
+    "en": "white rabbit",
+    "vi": "thỏ trắng",
+    "hanviet": "bạch thố"
+   },
+   {
+    "zh": "兔死狗烹",
+    "py": "tù sǐ gǒu pēng",
+    "en": "trusted aides are eliminated when they have outlived their usefulness",
+    "vi": "thỏ chết thì chó săn bị nấu; hết giá trị thì bị loại bỏ",
+    "hanviet": "thố tử cẩu phanh"
+   },
+   {
+    "zh": "**Example:** 兔子爱吃萝卜。",
+    "py": "Tù zi ài chī luó bo.",
+    "en": "Rabbits love carrots.",
+    "vi": "Thỏ thích ăn cà rốt.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "兔子爱吃萝卜。",
+   "py": "Tù zi ài chī luó bo.",
+   "en": "Rabbits love carrots.",
+   "vi": "Thỏ thích ăn cà rốt."
+  },
+  "extra_examples": [
+   {
+    "zh": "我家有一只白兔。",
+    "py": "Wǒ jiā yǒu yī zhī bái tù.",
+    "en": "My family has a white rabbit.",
+    "vi": "Nhà tôi có một con thỏ trắng."
+   },
+   {
+    "zh": "兔子的耳朵很长。",
+    "py": "Tù zi de ěr duo hěn cháng.",
+    "en": "A rabbit's ears are very long.",
+    "vi": "Tai thỏ rất dài."
+   }
+  ]
+ },
+ {
+  "id": "b2_p086",
+  "hanviet": "oan",
+  "meaning_vi": "oan; oan ức; thù oán",
+  "meaning_zh": "冤枉；委屈；仇恨",
+  "etymology_en": "A rabbit 兔 is trapped under a cover 冖. The gentle, harmless creature cannot run free and cannot protest, which is a picture of being wronged. From that image 冤 means injustice, a false accusation, and the grudge that such treatment leaves behind.",
+  "etymology_vi": "Con thỏ 兔 bị nhốt dưới cái nắp 冖. Con vật hiền lành vô hại không chạy thoát được, cũng không kêu oan được, đó là hình ảnh của sự oan ức. Từ đó 冤 có nghĩa oan, bị vu oan, và cả mối oán hận do bị đối xử bất công.",
+  "etymology_zh": "一只兔子被盖在冖下面，跑不掉也叫不出，这就是受冤的样子。所以冤表示冤枉、委屈，也表示由此产生的仇怨。",
+  "components": [
+   {
+    "char": "冖",
+    "en": "cover",
+    "vi": "cái nắp, vật che phủ / mịch",
+    "zh": "覆盖物"
+   },
+   {
+    "char": "兔",
+    "en": "rabbit",
+    "vi": "con thỏ / thố",
+    "zh": "兔子"
+   }
+  ],
+  "mnemonic_vi": "Con THỎ 兔 vô tội bị úp dưới cái NẮP 冖, kêu không ai nghe: thật OAN 冤!",
+  "mnemonic_en": "An innocent rabbit 兔 trapped under a lid 冖 with no one to hear it: what an injustice 冤!",
+  "mnemonic_zh": "无辜的兔子被盖在冖下面，叫也没人听见：真冤！",
+  "category": "abstract",
+  "compounds": [
+   {
+    "zh": "冤仇",
+    "py": "yuān chóu",
+    "en": "enmity",
+    "vi": "oán thù; thù hận",
+    "hanviet": "oan cừu"
+   },
+   {
+    "zh": "冤家",
+    "py": "yuān jia",
+    "en": "foe; enemy",
+    "vi": "kẻ thù; oan gia",
+    "hanviet": "oan gia"
+   },
+   {
+    "zh": "冤屈",
+    "py": "yuān qū",
+    "en": "wrongful treatment",
+    "vi": "oan khuất; nỗi oan ức",
+    "hanviet": "oan khuất"
+   },
+   {
+    "zh": "冤头",
+    "py": "yuān tou",
+    "en": "enemy; foe",
+    "vi": "kẻ thù; đối thủ oán ghét",
+    "hanviet": ""
+   },
+   {
+    "zh": "冤枉",
+    "py": "yuān wang",
+    "en": "treat unjustly",
+    "vi": "vu oan; oan uổng",
+    "hanviet": "oan uổng"
+   },
+   {
+    "zh": "冤狱",
+    "py": "yuān yù",
+    "en": "an unjust charge or verdict; a miscarriage of justice; frame-up",
+    "vi": "án oan; vụ án xử sai",
+    "hanviet": "oan ngục"
+   },
+   {
+    "zh": "冤家路窄",
+    "py": "yuān jia lù zhǎi",
+    "en": "one can't avoid one's enemy",
+    "vi": "oan gia ngõ hẹp; ghét của nào trời trao của ấy",
+    "hanviet": "oan gia lộ trách"
+   },
+   {
+    "zh": "冤有头，债有主",
+    "py": "yuān yǒu tóu, zhài yǒu zhǔ",
+    "en": "every injustice has its perpetrator, every debt has its debtor",
+    "vi": "oan có đầu, nợ có chủ",
+    "hanviet": "oan hữu đầu, trái hữu chủ"
+   },
+   {
+    "zh": "**Example:** 他们俩是冤家，常因小事反脸。",
+    "py": "Tā men liǎ shì yuān jia, cháng yīn xiǎo shì fān liǎn.",
+    "en": "The two of them are enemies and always quarrel at the slightest thing.",
+    "vi": "Hai người họ là oan gia, hay vì chuyện nhỏ mà trở mặt.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "他们俩是冤家，常因小事反脸。",
+   "py": "Tā men liǎ shì yuān jia, cháng yīn xiǎo shì fān liǎn.",
+   "en": "The two of them are enemies and always quarrel at the slightest thing.",
+   "vi": "Hai người họ là oan gia, hay vì chuyện nhỏ mà trở mặt."
+  },
+  "extra_examples": [
+   {
+    "zh": "你别冤枉好人。",
+    "py": "Nǐ bié yuān wang hǎo rén.",
+    "en": "Don't wrong an innocent person.",
+    "vi": "Bạn đừng vu oan cho người tốt."
+   },
+   {
+    "zh": "这件事我太冤了。",
+    "py": "Zhè jiàn shì wǒ tài yuān le.",
+    "en": "I've been so wronged over this.",
+    "vi": "Chuyện này tôi oan quá."
+   }
+  ]
+ },
+ {
+  "id": "b2_p087",
+  "hanviet": "dật",
+  "meaning_vi": "trốn thoát; nhàn hạ, an nhàn; thoát tục",
+  "meaning_zh": "逃跑；安闲；超出一般",
+  "etymology_en": "The walking radical 辶 means to move quickly, and 兔 is a rabbit: a hare bolting away in a flash. From 'escape' the character grew two further senses: withdrawing from the busy world like a hermit, and living a life of ease and leisure once one has slipped away from toil.",
+  "etymology_vi": "Bộ 辶 chỉ sự di chuyển nhanh, 兔 là con thỏ: con thỏ phóng vụt đi trong chớp mắt. Từ nghĩa 'trốn thoát', chữ mở rộng thêm hai ý: lánh xa cõi đời ồn ào như người ẩn dật, và sống nhàn hạ thong dong khi đã thoát khỏi việc lao khổ.",
+  "etymology_zh": "走之旁辶表示快走，兔是兔子：一只兔子飞快地逃走，就是逸。由“逃走”引申出躲开尘世做隐士，以及安闲、舒适地生活。",
+  "components": [
+   {
+    "char": "辶",
+    "en": "walking radical: move, go",
+    "vi": "bộ sước: đi, di chuyển",
+    "zh": "走之旁：行走"
+   },
+   {
+    "char": "兔",
+    "en": "rabbit",
+    "vi": "con thỏ / thố",
+    "zh": "兔子"
+   }
+  ],
+  "mnemonic_vi": "Con THỎ 兔 chạy 辶 trốn vào rừng rồi sống ẨN DẬT 逸 nhàn hạ.",
+  "mnemonic_en": "The rabbit 兔 runs 辶 off into the woods and lives a life of ease 逸 in hiding.",
+  "mnemonic_zh": "兔子跑辶进森林躲起来，过着安逸的日子。",
+  "category": "actions",
+  "compounds": [
+   {
+    "zh": "逸乐",
+    "py": "yì lè",
+    "en": "comfort and pleasure",
+    "vi": "an nhàn hưởng lạc",
+    "hanviet": "dật lạc"
+   },
+   {
+    "zh": "逸民",
+    "py": "yì mín",
+    "en": "hermit (in ancient times); recluse",
+    "vi": "người ẩn dật; dật dân",
+    "hanviet": "dật dân"
+   },
+   {
+    "zh": "逸事",
+    "py": "yì shì",
+    "en": "anecdote (especially about famous people)",
+    "vi": "chuyện bên lề; dật sự",
+    "hanviet": "dật sự"
+   },
+   {
+    "zh": "逸闻",
+    "py": "yì wén",
+    "en": "anecdote",
+    "vi": "chuyện vặt ít người biết; giai thoại",
+    "hanviet": "dật văn"
+   },
+   {
+    "zh": "逃逸",
+    "py": "táo yì",
+    "en": "escape",
+    "vi": "chạy trốn; bỏ trốn",
+    "hanviet": "đào dật"
+   },
+   {
+    "zh": "好逸恶劳",
+    "py": "hào yì wù láo",
+    "en": "love ease and hate work",
+    "vi": "ham nhàn ghét khó; lười lao động",
+    "hanviet": "hiếu dật ố lao"
+   },
+   {
+    "zh": "**Example:** 年青人千万不可好逸恶劳。",
+    "py": "Nián qīng rén qiān wàn bù kě hào yì wù láo.",
+    "en": "Young people must not love ease and hate work.",
+    "vi": "Người trẻ tuyệt đối không được ham nhàn ghét khó.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "年青人千万不可好逸恶劳。",
+   "py": "Nián qīng rén qiān wàn bù kě hào yì wù láo.",
+   "en": "Young people must not love ease and hate work.",
+   "vi": "Người trẻ tuyệt đối không được ham nhàn ghét khó."
+  },
+  "extra_examples": [
+   {
+    "zh": "他的生活很安逸。",
+    "py": "Tā de shēng huó hěn ān yì.",
+    "en": "His life is very comfortable.",
+    "vi": "Cuộc sống của anh ấy rất an nhàn."
+   },
+   {
+    "zh": "那个司机撞人后逃逸了。",
+    "py": "Nà ge sī jī zhuàng rén hòu táo yì le.",
+    "en": "That driver fled after hitting someone.",
+    "vi": "Người lái xe đó đâm người rồi bỏ trốn."
+   }
+  ]
+ },
+ {
+  "id": "b2_p088",
+  "hanviet": "thử",
+  "meaning_vi": "con chuột",
+  "meaning_zh": "老鼠；鼠类",
+  "etymology_en": "鼠 is a drawing of a rat. The box-like top 臼 is its head with teeth showing, the strokes below on the left are its clawed feet and whiskers, and the long hooked stroke sweeping to the right is the tail. The character covers all rodents, from a tiny mouse to a bold rat.",
+  "etymology_vi": "鼠 là hình con chuột: phần trên giống cái hộp 臼 là cái đầu đang nhe răng, các nét bên dưới phía trái là chân có vuốt và râu, nét móc dài kéo sang phải là cái đuôi. Chữ này chỉ chung loài gặm nhấm, từ chú chuột nhắt bé xíu đến con chuột cống to gan.",
+  "etymology_zh": "鼠是一只老鼠的样子：上面像臼的部分是露出牙齿的头，下面左边是带爪的脚和胡须，右边长长的一钩是尾巴。鼠泛指各种鼠类。",
+  "components": [
+   {
+    "char": "鼠",
+    "en": "rat (pictograph)",
+    "vi": "con chuột (chữ tượng hình)",
+    "zh": "老鼠（象形字）"
+   },
+   {
+    "char": "臼",
+    "en": "the head with teeth showing",
+    "vi": "cái đầu đang nhe răng",
+    "zh": "露出牙齿的头"
+   }
+  ],
+  "mnemonic_vi": "Chữ 鼠 có cái đầu nhe răng 臼 ở trên, chân vuốt bên dưới và cái đuôi dài quét sang phải: con CHUỘT.",
+  "mnemonic_en": "鼠 has a toothy head 臼 on top, clawed feet below and a long tail sweeping right: a rat.",
+  "mnemonic_zh": "鼠字上面是露牙的头臼，下面是爪子，右边一条长尾巴：一只老鼠。",
+  "category": "animals",
+  "compounds": [
+   {
+    "zh": "鼠辈",
+    "py": "shǔ bèi",
+    "en": "scoundrels",
+    "vi": "bọn tiểu nhân; lũ chuột",
+    "hanviet": "thử bối"
+   },
+   {
+    "zh": "鼠疫",
+    "py": "shǔ yì",
+    "en": "plague",
+    "vi": "bệnh dịch hạch",
+    "hanviet": "thử dịch"
+   },
+   {
+    "zh": "老鼠",
+    "py": "lǎo shǔ",
+    "en": "mouse; rat",
+    "vi": "con chuột",
+    "hanviet": "lão thử"
+   },
+   {
+    "zh": "老鼠过街，人人喊打",
+    "py": "lǎo shǔ guò jiē, rén rén hǎn dǎ",
+    "en": "when a rat runs across the street, everybody cries, \"Kill it!\" (said of a person or thing hated by everyone)",
+    "vi": "chuột chạy qua đường, ai cũng hô đánh (bị mọi người ghét bỏ)",
+    "hanviet": ""
+   },
+   {
+    "zh": "**Example:** 老鼠是惹人讨厌的动物。",
+    "py": "Lǎo shǔ shì rě rén tǎo yàn de dòng wù.",
+    "en": "Mice are hateful creatures.",
+    "vi": "Chuột là loài vật khiến người ta ghét.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "老鼠是惹人讨厌的动物。",
+   "py": "Lǎo shǔ shì rě rén tǎo yàn de dòng wù.",
+   "en": "Mice are hateful creatures.",
+   "vi": "Chuột là loài vật khiến người ta ghét."
+  },
+  "extra_examples": [
+   {
+    "zh": "厨房里有一只老鼠。",
+    "py": "Chú fáng lǐ yǒu yī zhī lǎo shǔ.",
+    "en": "There is a mouse in the kitchen.",
+    "vi": "Trong bếp có một con chuột."
+   },
+   {
+    "zh": "猫喜欢捉老鼠。",
+    "py": "Māo xǐ huan zhuō lǎo shǔ.",
+    "en": "Cats like catching mice.",
+    "vi": "Mèo thích bắt chuột."
+   }
+  ]
+ },
+ {
+  "id": "b2_p089",
+  "hanviet": "thoán",
+  "meaning_vi": "chạy trốn; lủi; chạy loạn",
+  "meaning_zh": "乱跑；逃窜",
+  "etymology_en": "穴 is a hole or cave. In the traditional 竄 a mouse 鼠 dives into its hole, the classic picture of fleeing and hiding. The simplified 窜 swaps the mouse for 串, things pierced on a string, so the image becomes something boring straight through and slipping out, which still says 'scurry away'.",
+  "etymology_vi": "穴 là cái hang, cái lỗ. Trong chữ phồn thể 竄, con chuột 鼠 chui tọt vào hang, hình ảnh điển hình của việc lủi trốn. Chữ giản thể 窜 thay chuột bằng 串 (vật xâu thành chuỗi, xuyên qua), gợi ý xuyên lỗ mà thoát ra, vẫn mang nghĩa 'chạy trốn, chạy loạn'.",
+  "etymology_zh": "穴是洞。繁体的竄是老鼠钻进洞里，就是逃跑、躲藏。简体的窜把鼠换成串，像穿透一个洞钻出去，仍然表示乱跑、逃窜。",
+  "components": [
+   {
+    "char": "穴",
+    "en": "hole; cave",
+    "vi": "cái hang, cái lỗ / huyệt",
+    "zh": "洞穴"
+   },
+   {
+    "char": "串",
+    "en": "string together; pierce through",
+    "vi": "xâu chuỗi; xuyên qua / xuyến",
+    "zh": "穿成一串"
+   },
+   {
+    "char": "鼠",
+    "en": "rat (in the traditional form)",
+    "vi": "con chuột (trong chữ phồn thể) / thử",
+    "zh": "老鼠（繁体中）"
+   }
+  ],
+  "mnemonic_vi": "Xuyên 串 thẳng vào cái HANG 穴 mà lủi mất, đúng là chạy TRỐN 窜 kiểu chuột.",
+  "mnemonic_en": "Boring straight 串 into a hole 穴 and vanishing is scurrying off 窜 like a rat.",
+  "mnemonic_zh": "一下子串进洞穴里不见了，这就是像老鼠一样逃窜。",
+  "category": "actions",
+  "compounds": [
+   {
+    "zh": "窜犯",
+    "py": "cuàn fàn",
+    "en": "raid; make an inroad into",
+    "vi": "xâm nhập quấy phá",
+    "hanviet": "thoán phạm"
+   },
+   {
+    "zh": "窜改",
+    "py": "cuàn gǎi",
+    "en": "tamper with; alter",
+    "vi": "sửa đổi trái phép (văn bản)",
+    "hanviet": "thoán cải"
+   },
+   {
+    "zh": "窜扰",
+    "py": "cuàn rǎo",
+    "en": "harass",
+    "vi": "quấy nhiễu; sục sạo quấy rối",
+    "hanviet": "thoán nhiễu"
+   },
+   {
+    "zh": "窜逃",
+    "py": "cuàn táo",
+    "en": "flee in disorder",
+    "vi": "tháo chạy tán loạn",
+    "hanviet": "thoán đào"
+   },
+   {
+    "zh": "鼠窜",
+    "py": "shǔ cuàn",
+    "en": "scurry like rats",
+    "vi": "chạy lủi như chuột",
+    "hanviet": "thử thoán"
+   },
+   {
+    "zh": "东逃西窜",
+    "py": "dōng táo xī cuàn",
+    "en": "flee in all directions",
+    "vi": "chạy trốn tứ tung",
+    "hanviet": "đông đào tây thoán"
+   },
+   {
+    "zh": "**Example:** 学生们看到校长都东逃西窜。",
+    "py": "Xué shēng men kàn dào xiào zhǎng dōu dōng táo xī cuàn.",
+    "en": "The students fled in all directions at the sight of their principal.",
+    "vi": "Thấy thầy hiệu trưởng, học sinh chạy tán loạn.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "学生们看到校长都东逃西窜。",
+   "py": "Xué shēng men kàn dào xiào zhǎng dōu dōng táo xī cuàn.",
+   "en": "The students fled in all directions at the sight of their principal.",
+   "vi": "Thấy thầy hiệu trưởng, học sinh chạy tán loạn."
+  },
+  "extra_examples": [
+   {
+    "zh": "老鼠在屋里乱窜。",
+    "py": "Lǎo shǔ zài wū lǐ luàn cuàn.",
+    "en": "The mice are scurrying about the house.",
+    "vi": "Chuột chạy loạn trong nhà."
+   },
+   {
+    "zh": "小偷东逃西窜。",
+    "py": "Xiǎo tōu dōng táo xī cuàn.",
+    "en": "The thief fled every which way.",
+    "vi": "Tên trộm chạy trốn tứ tung."
+   }
+  ]
+ },
+ {
+  "id": "b2_p090",
+  "hanviet": "tước",
+  "meaning_vi": "chim sẻ; chim nhỏ",
+  "meaning_zh": "麻雀；小鸟",
+  "etymology_en": "The lower part 隹 is a short-tailed bird, and on top sits 小, small. A small bird is the sparrow, the little brown creature hopping around every courtyard. Because it is so tiny and common, the sparrow often stands for anything small and unimportant.",
+  "etymology_vi": "Phần dưới 隹 là con chim đuôi ngắn, phía trên là chữ 小 (nhỏ). Con chim nhỏ chính là chim sẻ, chú chim nâu bé xíu nhảy nhót trong mọi sân nhà. Vì quá nhỏ và quá quen thuộc, chim sẻ thường được ví với những thứ bé nhỏ, tầm thường.",
+  "etymology_zh": "下面的隹是短尾鸟，上面是小。小小的鸟就是麻雀，到处都能见到的小鸟。因为它又小又常见，常用来比喻小而不重要的东西。",
+  "components": [
+   {
+    "char": "小",
+    "en": "small",
+    "vi": "nhỏ / tiểu",
+    "zh": "小"
+   },
+   {
+    "char": "隹",
+    "en": "short-tailed bird",
+    "vi": "chim đuôi ngắn / chuy",
+    "zh": "短尾鸟"
+   }
+  ],
+  "mnemonic_vi": "Con CHIM 隹 bé NHỎ 小 nhảy nhót trước sân là chim SẺ 雀.",
+  "mnemonic_en": "A small 小 bird 隹 hopping in the yard is a sparrow 雀.",
+  "mnemonic_zh": "小小的鸟隹在院子里跳来跳去，就是麻雀。",
+  "category": "animals",
+  "compounds": [
+   {
+    "zh": "雀斑",
+    "py": "què bān",
+    "en": "freckle",
+    "vi": "tàn nhang",
+    "hanviet": "tước ban"
+   },
+   {
+    "zh": "雀鲷",
+    "py": "què diāo",
+    "en": "damselfish",
+    "vi": "cá thia (cá sẻ)",
+    "hanviet": ""
+   },
+   {
+    "zh": "雀鹰",
+    "py": "què yīng",
+    "en": "sparrow hawk",
+    "vi": "chim ưng sẻ; diều sẻ",
+    "hanviet": "tước ưng"
+   },
+   {
+    "zh": "雀跃",
+    "py": "què yuè",
+    "en": "jump for joy",
+    "vi": "nhảy cẫng lên vì vui",
+    "hanviet": "tước dược"
+   },
+   {
+    "zh": "麻雀",
+    "py": "má què",
+    "en": "sparrow",
+    "vi": "chim sẻ",
+    "hanviet": "ma tước"
+   },
+   {
+    "zh": "**Example:** 他的脸上有很多雀斑。",
+    "py": "Tā de liǎn shàng yǒu hěn duō què bān.",
+    "en": "He has a freckled face.",
+    "vi": "Trên mặt anh ấy có nhiều tàn nhang.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "他的脸上有很多雀斑。",
+   "py": "Tā de liǎn shàng yǒu hěn duō què bān.",
+   "en": "He has a freckled face.",
+   "vi": "Trên mặt anh ấy có nhiều tàn nhang."
+  },
+  "extra_examples": [
+   {
+    "zh": "树上有几只麻雀。",
+    "py": "Shù shàng yǒu jǐ zhī má què.",
+    "en": "There are a few sparrows in the tree.",
+    "vi": "Trên cây có vài con chim sẻ."
+   },
+   {
+    "zh": "孩子们高兴得雀跃起来。",
+    "py": "Hái zi men gāo xìng de què yuè qǐ lái.",
+    "en": "The children jumped for joy.",
+    "vi": "Các em nhỏ vui đến nhảy cẫng lên."
+   }
+  ]
+ },
+ {
+  "id": "b2_p091",
+  "hanviet": "tập",
+  "meaning_vi": "tập hợp; tụ tập; tuyển tập",
+  "meaning_zh": "聚集；集合；集子",
+  "etymology_en": "A bird 隹 perches on top of a tree 木. The earliest form had three birds crowding the branches, a flock settling down together at dusk. Later the writers kept just one bird, but the idea stayed: things or people coming together in one place, to gather, assemble or collect.",
+  "etymology_vi": "Một con chim 隹 đậu trên ngọn cây 木. Dạng cổ nhất vẽ hẳn ba con chim chen chúc trên cành, cả đàn sà về đậu lúc chiều tối. Về sau chỉ giữ lại một con, nhưng ý nghĩa vẫn thế: nhiều thứ, nhiều người cùng kéo về một chỗ, tức tập hợp, tụ tập, sưu tập.",
+  "etymology_zh": "一只鸟隹停在树木上。最早的字形是三只鸟挤在树上，像黄昏时鸟群一起归巢。后来只留一只鸟，但意思不变：聚到一起，就是集合、聚集。",
+  "components": [
+   {
+    "char": "隹",
+    "en": "short-tailed bird",
+    "vi": "chim đuôi ngắn / chuy",
+    "zh": "短尾鸟"
+   },
+   {
+    "char": "木",
+    "en": "tree",
+    "vi": "cây / mộc",
+    "zh": "树木"
+   }
+  ],
+  "mnemonic_vi": "Chiều về, đàn CHIM 隹 kéo nhau đậu trên CÂY 木: cả đàn TẬP 集 hợp một chỗ.",
+  "mnemonic_en": "At dusk the birds 隹 all land on one tree 木: the flock gathers 集 in one place.",
+  "mnemonic_zh": "黄昏时鸟隹都飞回树木上，大家集合在一起。",
+  "category": "actions",
+  "compounds": [
+   {
+    "zh": "集合",
+    "py": "jí hé",
+    "en": "gather",
+    "vi": "tập hợp; tập trung lại",
+    "hanviet": "tập hợp"
+   },
+   {
+    "zh": "集会",
+    "py": "jí huì",
+    "en": "assembly",
+    "vi": "cuộc mít tinh; hội họp",
+    "hanviet": "tập hội"
+   },
+   {
+    "zh": "集锦",
+    "py": "jí jǐn",
+    "en": "a collection of choice specimens",
+    "vi": "tuyển tập những cái hay nhất",
+    "hanviet": "tập cẩm"
+   },
+   {
+    "zh": "集市",
+    "py": "jí shì",
+    "en": "country fair; market",
+    "vi": "chợ phiên; chợ",
+    "hanviet": "tập thị"
+   },
+   {
+    "zh": "集体",
+    "py": "jí tǐ",
+    "en": "collective",
+    "vi": "tập thể",
+    "hanviet": "tập thể"
+   },
+   {
+    "zh": "集团",
+    "py": "jí tuán",
+    "en": "group; bloc",
+    "vi": "tập đoàn; khối",
+    "hanviet": "tập đoàn"
+   },
+   {
+    "zh": "集训",
+    "py": "jí xùn",
+    "en": "centralised training",
+    "vi": "tập huấn tập trung",
+    "hanviet": "tập huấn"
+   },
+   {
+    "zh": "集邮",
+    "py": "jí yóu",
+    "en": "stamp-collecting",
+    "vi": "sưu tập tem",
+    "hanviet": "tập bưu"
+   },
+   {
+    "zh": "集中",
+    "py": "jí zhōng",
+    "en": "concentrate",
+    "vi": "tập trung",
+    "hanviet": "tập trung"
+   },
+   {
+    "zh": "聚集",
+    "py": "jù jí",
+    "en": "gather",
+    "vi": "tụ tập; quy tụ",
+    "hanviet": "tụ tập"
+   },
+   {
+    "zh": "**Example:** 大门口聚集了一大堆人。",
+    "py": "Dà mén kǒu jù jí le yī dà duī rén.",
+    "en": "A big crowd gathered at the gate.",
+    "vi": "Trước cổng lớn tụ tập một đám đông người.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "大门口聚集了一大堆人。",
+   "py": "Dà mén kǒu jù jí le yī dà duī rén.",
+   "en": "A big crowd gathered at the gate.",
+   "vi": "Trước cổng lớn tụ tập một đám đông người."
+  },
+  "extra_examples": [
+   {
+    "zh": "我们八点在门口集合。",
+    "py": "Wǒ men bā diǎn zài mén kǒu jí hé.",
+    "en": "We gather at the gate at eight.",
+    "vi": "Chúng ta tập hợp ở cổng lúc tám giờ."
+   },
+   {
+    "zh": "上课要集中注意力。",
+    "py": "Shàng kè yào jí zhōng zhù yì lì.",
+    "en": "You need to concentrate in class.",
+    "vi": "Trong giờ học phải tập trung chú ý."
+   }
+  ]
+ },
+ {
+  "id": "b2_p092",
+  "hanviet": "chích, chỉ",
+  "meaning_vi": "zhī: một con, một chiếc (lượng từ); lẻ loi; zhǐ: chỉ, chỉ có",
+  "meaning_zh": "zhī：量词，单个；zhǐ：仅仅",
+  "etymology_en": "The traditional 隻 shows a single bird 隹 held in a hand 又: one bird caught, so 'one' or 'single'. That is why it became the counting word for birds, animals, boats and one item of a pair. The simplified 只 is a mouth 口 over two short strokes, and it does double duty, also meaning 'only' (zhǐ).",
+  "etymology_vi": "Chữ phồn thể 隻 vẽ một con chim 隹 nằm trong bàn tay 又: bắt được đúng một con, nên nghĩa là 'một, đơn lẻ'. Vì vậy nó thành lượng từ cho chim, thú, thuyền và một chiếc trong một đôi. Chữ giản thể 只 là cái miệng 口 trên hai nét ngắn, kiêm luôn nghĩa 'chỉ, chỉ có' (zhǐ).",
+  "etymology_zh": "繁体的隻是手又里握着一只鸟隹：只抓到一只，所以表示单个，用作鸟、动物、船和成对物品中一个的量词。简体的只是口加两点，同时也表示“仅仅”（zhǐ）。",
+  "components": [
+   {
+    "char": "隹",
+    "en": "bird (in the traditional form)",
+    "vi": "con chim (trong chữ phồn thể) / chuy",
+    "zh": "鸟（繁体中）"
+   },
+   {
+    "char": "又",
+    "en": "hand (in the traditional form)",
+    "vi": "bàn tay (trong chữ phồn thể) / hựu",
+    "zh": "手（繁体中）"
+   },
+   {
+    "char": "口",
+    "en": "mouth",
+    "vi": "cái miệng / khẩu",
+    "zh": "口"
+   }
+  ],
+  "mnemonic_vi": "Bàn tay chỉ tóm được MỘT con chim, nên 只 là 'một con', và cũng là CHỈ có một.",
+  "mnemonic_en": "The hand caught only one bird, so 只 means 'one (animal)' and also 'only'.",
+  "mnemonic_zh": "手里只抓到一只鸟，所以只既是“一只”，也是“只有”。",
+  "category": "numbers",
+  "compounds": [
+   {
+    "zh": "只身",
+    "py": "zhī shēn",
+    "en": "alone; by oneself",
+    "vi": "một thân một mình",
+    "hanviet": "chích thân"
+   },
+   {
+    "zh": "一只",
+    "py": "yī zhī",
+    "en": "used as a numerative or classifier",
+    "vi": "một con; một chiếc",
+    "hanviet": ""
+   },
+   {
+    "zh": "只言片语",
+    "py": "zhī yán piàn yǔ",
+    "en": "a word or two",
+    "vi": "vài lời lẻ tẻ; đôi câu",
+    "hanviet": "chích ngôn phiến ngữ"
+   },
+   {
+    "zh": "**Example:** 他只身前往外国。",
+    "py": "Tā zhī shēn qián wǎng wài guó.",
+    "en": "He goes abroad alone.",
+    "vi": "Anh ấy một thân một mình ra nước ngoài.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "他只身前往外国。",
+   "py": "Tā zhī shēn qián wǎng wài guó.",
+   "en": "He goes abroad alone.",
+   "vi": "Anh ấy một thân một mình ra nước ngoài."
+  },
+  "extra_examples": [
+   {
+    "zh": "我家有一只猫。",
+    "py": "Wǒ jiā yǒu yī zhī māo.",
+    "en": "My family has a cat.",
+    "vi": "Nhà tôi có một con mèo."
+   },
+   {
+    "zh": "我只有五块钱。",
+    "py": "Wǒ zhǐ yǒu wǔ kuài qián.",
+    "en": "I only have five yuan.",
+    "vi": "Tôi chỉ có năm đồng."
+   }
+  ]
+ },
+ {
+  "id": "b2_p093",
+  "hanviet": "song",
+  "meaning_vi": "đôi; cặp; chẵn; gấp đôi",
+  "meaning_zh": "两个；一对；双数",
+  "etymology_en": "If one bird in a hand (隻) means single, then two birds 雔 in a hand 又 means a pair, which is the traditional 雙. The simplified 双 is simply two hands 又又 side by side, and hands are the most familiar pair of all. So 双 means two of a kind, a couple, double.",
+  "etymology_vi": "Một con chim trong tay (隻) là lẻ, thì hai con chim 雔 trong tay 又 là một đôi, đó là chữ phồn thể 雙. Chữ giản thể 双 chỉ là hai bàn tay 又又 đặt cạnh nhau, mà bàn tay thì luôn đi thành đôi. Vậy 双 nghĩa là đôi, cặp, gấp đôi.",
+  "etymology_zh": "手里一只鸟是“只”，手又里两只鸟雔就是一对，这是繁体的雙。简体的双就是两只手又又并排，手总是成双的。所以双表示一对、两个。",
+  "components": [
+   {
+    "char": "又",
+    "en": "hand (doubled)",
+    "vi": "bàn tay (viết hai lần) / hựu",
+    "zh": "手（两个）"
+   },
+   {
+    "char": "雔",
+    "en": "two birds (in the traditional form)",
+    "vi": "hai con chim (trong chữ phồn thể)",
+    "zh": "两只鸟（繁体中）"
+   }
+  ],
+  "mnemonic_vi": "Hai bàn TAY 又又 đặt cạnh nhau luôn đi thành ĐÔI: 双.",
+  "mnemonic_en": "Two hands 又又 side by side always come as a pair: 双.",
+  "mnemonic_zh": "两只手又又并排在一起，永远是一双。",
+  "category": "numbers",
+  "compounds": [
+   {
+    "zh": "双边",
+    "py": "shuāng biān",
+    "en": "bilateral",
+    "vi": "song phương",
+    "hanviet": "song biên"
+   },
+   {
+    "zh": "双层",
+    "py": "shuāng céng",
+    "en": "double-deck; two layers",
+    "vi": "hai tầng; hai lớp",
+    "hanviet": "song tầng"
+   },
+   {
+    "zh": "双重",
+    "py": "shuāng chóng",
+    "en": "double",
+    "vi": "gấp đôi; hai mặt; kép",
+    "hanviet": "song trùng"
+   },
+   {
+    "zh": "双方",
+    "py": "shuāng fāng",
+    "en": "both sides",
+    "vi": "hai bên; đôi bên",
+    "hanviet": "song phương"
+   },
+   {
+    "zh": "双亲",
+    "py": "shuāng qīn",
+    "en": "(both) parents",
+    "vi": "cha mẹ; song thân",
+    "hanviet": "song thân"
+   },
+   {
+    "zh": "双生",
+    "py": "shuāng shēng",
+    "en": "twin",
+    "vi": "sinh đôi",
+    "hanviet": "song sinh"
+   },
+   {
+    "zh": "双喜",
+    "py": "shuāng xǐ",
+    "en": "double happiness",
+    "vi": "song hỉ; hai niềm vui cùng đến",
+    "hanviet": "song hỉ"
+   },
+   {
+    "zh": "双月刊",
+    "py": "shuāng yuè kān",
+    "en": "bi-monthly",
+    "vi": "tạp chí hai tháng một kỳ",
+    "hanviet": "song nguyệt khan"
+   },
+   {
+    "zh": "双周刊",
+    "py": "shuāng zhōu kān",
+    "en": "bi-weekly",
+    "vi": "tạp chí hai tuần một kỳ",
+    "hanviet": "song chu khan"
+   },
+   {
+    "zh": "双管齐下",
+    "py": "shuāng guǎn qí xià",
+    "en": "work along both lines",
+    "vi": "tiến hành song song hai việc",
+    "hanviet": "song quản tề hạ"
+   },
+   {
+    "zh": "**Example:** 他买了一双新鞋。",
+    "py": "Tā mǎi le yī shuāng xīn xié.",
+    "en": "He bought a new pair of shoes.",
+    "vi": "Anh ấy mua một đôi giày mới.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "他买了一双新鞋。",
+   "py": "Tā mǎi le yī shuāng xīn xié.",
+   "en": "He bought a new pair of shoes.",
+   "vi": "Anh ấy mua một đôi giày mới."
+  },
+  "extra_examples": [
+   {
+    "zh": "请给我一双筷子。",
+    "py": "Qǐng gěi wǒ yī shuāng kuài zi.",
+    "en": "Please give me a pair of chopsticks.",
+    "vi": "Cho tôi một đôi đũa nhé."
+   },
+   {
+    "zh": "双方都同意了。",
+    "py": "Shuāng fāng dōu tóng yì le.",
+    "en": "Both sides have agreed.",
+    "vi": "Hai bên đều đồng ý rồi."
+   }
+  ]
+ },
+ {
+  "id": "b2_p094",
+  "hanviet": "tiến, tấn",
+  "meaning_vi": "tiến lên; đi vào; vào",
+  "meaning_zh": "向前；进入；进步",
+  "etymology_en": "The walking radical 辶 means to move along. In the traditional 進 it carried a bird 隹, and a bird in flight only ever goes forward, never backward, so the character means to advance. The simplified 进 replaces the bird with 井, a well, an orderly grid: moving ahead in good order, and by extension entering a place.",
+  "etymology_vi": "Bộ sước 辶 chỉ sự đi lại. Chữ phồn thể 進 mang theo con chim 隹: chim đang bay chỉ biết lao tới trước, không bao giờ bay lùi, nên chữ có nghĩa tiến lên. Chữ giản thể 进 thay con chim bằng 井 (cái giếng, khung ô vuông ngăn nắp): bước tới một cách có trật tự, rồi mở rộng ra nghĩa 'đi vào'.",
+  "etymology_zh": "走之旁辶表示行走。繁体的進里面是鸟隹：鸟只会向前飞，不会往后退，所以进是前进。简体的进把鸟换成井，井字方方正正，表示有秩序地向前走，又引申为进入。",
+  "components": [
+   {
+    "char": "辶",
+    "en": "walking radical: move, go",
+    "vi": "bộ sước: đi, di chuyển",
+    "zh": "走之旁：行走"
+   },
+   {
+    "char": "井",
+    "en": "well; orderly grid",
+    "vi": "cái giếng; khung ô ngăn nắp / tỉnh",
+    "zh": "井；整齐的格子"
+   },
+   {
+    "char": "隹",
+    "en": "bird (in the traditional form)",
+    "vi": "con chim (trong chữ phồn thể) / chuy",
+    "zh": "鸟（繁体中）"
+   }
+  ],
+  "mnemonic_vi": "Bước ĐI 辶 theo hàng lối thẳng như ô GIẾNG 井 là TIẾN 进 lên phía trước.",
+  "mnemonic_en": "Walking 辶 along straight lines like a well's 井 grid is advancing 进 forward.",
+  "mnemonic_zh": "顺着井字一样整齐的路走辶，就是向前进。",
+  "category": "actions",
+  "compounds": [
+   {
+    "zh": "进步",
+    "py": "jìn bù",
+    "en": "progress; advance",
+    "vi": "tiến bộ",
+    "hanviet": "tiến bộ"
+   },
+   {
+    "zh": "进度",
+    "py": "jìn dù",
+    "en": "rate of progress",
+    "vi": "tiến độ",
+    "hanviet": "tiến độ"
+   },
+   {
+    "zh": "进攻",
+    "py": "jìn gōng",
+    "en": "attack",
+    "vi": "tiến công; tấn công",
+    "hanviet": "tiến công"
+   },
+   {
+    "zh": "进化",
+    "py": "jìn huà",
+    "en": "evolution",
+    "vi": "tiến hóa",
+    "hanviet": "tiến hóa"
+   },
+   {
+    "zh": "进取(心)",
+    "py": "jìn qǔ (xīn)",
+    "en": "enterprising (spirit)",
+    "vi": "(tinh thần) cầu tiến, vươn lên",
+    "hanviet": "tiến thủ (tâm)"
+   },
+   {
+    "zh": "进食",
+    "py": "jìn shí",
+    "en": "have one's meal",
+    "vi": "ăn; dùng bữa",
+    "hanviet": "tiến thực"
+   },
+   {
+    "zh": "进行",
+    "py": "jìn xíng",
+    "en": "be in progress",
+    "vi": "tiến hành",
+    "hanviet": "tiến hành"
+   },
+   {
+    "zh": "进展",
+    "py": "jìn zhǎn",
+    "en": "make progress",
+    "vi": "tiến triển",
+    "hanviet": "tiến triển"
+   },
+   {
+    "zh": "进出口",
+    "py": "jìn chū kǒu",
+    "en": "import and export",
+    "vi": "xuất nhập khẩu",
+    "hanviet": "tiến xuất khẩu"
+   },
+   {
+    "zh": "进一步",
+    "py": "jìn yī bù",
+    "en": "go a step further",
+    "vi": "thêm một bước; hơn nữa",
+    "hanviet": "tiến nhất bộ"
+   },
+   {
+    "zh": "**Example:** 你的华语大有进步了。",
+    "py": "Nǐ de Huá yǔ dà yǒu jìn bù le.",
+    "en": "Your Chinese has improved.",
+    "vi": "Tiếng Hoa của bạn tiến bộ nhiều rồi.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "你的华语大有进步了。",
+   "py": "Nǐ de Huá yǔ dà yǒu jìn bù le.",
+   "en": "Your Chinese has improved.",
+   "vi": "Tiếng Hoa của bạn tiến bộ nhiều rồi."
+  },
+  "extra_examples": [
+   {
+    "zh": "请进，请坐。",
+    "py": "Qǐng jìn, qǐng zuò.",
+    "en": "Please come in and sit down.",
+    "vi": "Mời vào, mời ngồi."
+   },
+   {
+    "zh": "他的汉语进步很快。",
+    "py": "Tā de Hàn yǔ jìn bù hěn kuài.",
+    "en": "His Chinese is improving quickly.",
+    "vi": "Tiếng Trung của anh ấy tiến bộ rất nhanh."
+   }
+  ]
+ },
+ {
+  "id": "b2_p095",
+  "hanviet": "thụ",
+  "meaning_vi": "bán; bán ra",
+  "meaning_zh": "卖；出售",
+  "etymology_en": "A bird 隹 sits over a mouth 口. The ancient form had two birds, a buyer and a seller chirping back and forth over a price. Today one bird remains, the seller, calling out to attract customers. 售 therefore means to sell, to offer goods for sale.",
+  "etymology_vi": "Con chim 隹 đứng trên cái miệng 口. Chữ cổ có hai con chim, một người mua một người bán, ríu rít mặc cả giá. Nay chỉ còn một con, là người bán, đang rao hàng mời khách. Vì thế 售 có nghĩa là bán, bán ra.",
+  "etymology_zh": "鸟隹下面是口。古字有两只鸟，一个买一个卖，叽叽喳喳地讨价还价。现在只剩一只鸟，就是卖东西的人，用口叫卖。所以售是卖。",
+  "components": [
+   {
+    "char": "隹",
+    "en": "short-tailed bird",
+    "vi": "chim đuôi ngắn / chuy",
+    "zh": "短尾鸟"
+   },
+   {
+    "char": "口",
+    "en": "mouth",
+    "vi": "cái miệng / khẩu",
+    "zh": "口"
+   }
+  ],
+  "mnemonic_vi": "Con CHIM 隹 mở MIỆNG 口 ríu rít rao hàng: 'Mua đi, mua đi!' Đó là BÁN 售.",
+  "mnemonic_en": "A bird 隹 opens its mouth 口 and chirps 'Buy, buy!': that is selling 售.",
+  "mnemonic_zh": "鸟隹张开口叽叽喳喳地叫卖：“快来买！”这就是售。",
+  "category": "actions",
+  "compounds": [
+   {
+    "zh": "售货",
+    "py": "shòu huò",
+    "en": "sell goods",
+    "vi": "bán hàng",
+    "hanviet": "thụ hóa"
+   },
+   {
+    "zh": "售价",
+    "py": "shòu jià",
+    "en": "selling price",
+    "vi": "giá bán",
+    "hanviet": "thụ giá"
+   },
+   {
+    "zh": "售卖",
+    "py": "shòu mài",
+    "en": "sell",
+    "vi": "bán; bày bán",
+    "hanviet": "thụ mại"
+   },
+   {
+    "zh": "出售",
+    "py": "chū shòu",
+    "en": "offer for sale",
+    "vi": "bán ra; rao bán",
+    "hanviet": "xuất thụ"
+   },
+   {
+    "zh": "售票处",
+    "py": "shòu piào chù",
+    "en": "ticket office",
+    "vi": "phòng bán vé",
+    "hanviet": "thụ phiếu xứ"
+   },
+   {
+    "zh": "售票口",
+    "py": "shòu piào kǒu",
+    "en": "wicket",
+    "vi": "cửa bán vé",
+    "hanviet": "thụ phiếu khẩu"
+   },
+   {
+    "zh": "售票员",
+    "py": "shòu piào yuán",
+    "en": "ticket seller; conductor",
+    "vi": "nhân viên bán vé",
+    "hanviet": "thụ phiếu viên"
+   },
+   {
+    "zh": "女售货员",
+    "py": "nǚ shòu huò yuán",
+    "en": "salesgirl",
+    "vi": "nữ nhân viên bán hàng",
+    "hanviet": "nữ thụ hóa viên"
+   },
+   {
+    "zh": "**Example:** 这餐具的售价是一千五百元。",
+    "py": "Zhè cān jù de shòu jià shì yī qiān wǔ bǎi yuán.",
+    "en": "The selling price of this dinner set is $1,500.",
+    "vi": "Giá bán của bộ đồ ăn này là một nghìn năm trăm đồng.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "这餐具的售价是一千五百元。",
+   "py": "Zhè cān jù de shòu jià shì yī qiān wǔ bǎi yuán.",
+   "en": "The selling price of this dinner set is $1,500.",
+   "vi": "Giá bán của bộ đồ ăn này là một nghìn năm trăm đồng."
+  },
+  "extra_examples": [
+   {
+    "zh": "售票处在前面。",
+    "py": "Shòu piào chù zài qián miàn.",
+    "en": "The ticket office is up ahead.",
+    "vi": "Phòng bán vé ở phía trước."
+   },
+   {
+    "zh": "这本书的售价是二十元。",
+    "py": "Zhè běn shū de shòu jià shì èr shí yuán.",
+    "en": "This book sells for twenty yuan.",
+    "vi": "Giá bán của cuốn sách này là hai mươi đồng."
+   }
+  ]
+ },
+ {
+  "id": "b2_p096",
+  "hanviet": "tiêu",
+  "meaning_vi": "cháy sém; khét; lo lắng, sốt ruột; tiêu điểm",
+  "meaning_zh": "烧焦；着急；焦点",
+  "etymology_en": "A bird 隹 is held over fire 灬, the four dots being flames. Its feathers scorch and blacken, so 焦 means burnt. Anyone in that position would also be frantic, which is how the character came to mean anxious and worried as well.",
+  "etymology_vi": "Con chim 隹 bị đặt trên ngọn lửa 灬, bốn chấm là những lưỡi lửa. Lông chim cháy sém đen lại, nên 焦 nghĩa là cháy khét. Ở vào cảnh ấy ai cũng nóng ruột, vì vậy chữ còn mang nghĩa lo lắng, sốt ruột.",
+  "etymology_zh": "鸟隹放在火灬上，四点就是火苗。羽毛被烧黑了，所以焦是烧焦。处在这种情况下谁都会着急，所以焦也表示焦急、焦虑。",
+  "components": [
+   {
+    "char": "隹",
+    "en": "short-tailed bird",
+    "vi": "chim đuôi ngắn / chuy",
+    "zh": "短尾鸟"
+   },
+   {
+    "char": "灬",
+    "en": "fire (four dots)",
+    "vi": "lửa (bốn chấm) / hỏa",
+    "zh": "火（四点底）"
+   }
+  ],
+  "mnemonic_vi": "Con CHIM 隹 bị nướng trên LỬA 灬 thì cháy SÉM 焦 và sốt ruột vô cùng.",
+  "mnemonic_en": "A bird 隹 roasted over fire 灬 gets scorched 焦 and frantic.",
+  "mnemonic_zh": "鸟隹在火灬上烤，烤焦了，也急坏了。",
+  "category": "abstract",
+  "compounds": [
+   {
+    "zh": "焦点",
+    "py": "jiāo diǎn",
+    "en": "focal point",
+    "vi": "tiêu điểm; trọng tâm",
+    "hanviet": "tiêu điểm"
+   },
+   {
+    "zh": "焦化",
+    "py": "jiāo huà",
+    "en": "coking",
+    "vi": "luyện cốc; cốc hóa",
+    "hanviet": "tiêu hóa"
+   },
+   {
+    "zh": "焦黄",
+    "py": "jiāo huáng",
+    "en": "sallow; brown",
+    "vi": "vàng sém; vàng úa",
+    "hanviet": "tiêu hoàng"
+   },
+   {
+    "zh": "焦急",
+    "py": "jiāo jí",
+    "en": "anxious",
+    "vi": "sốt ruột; lo lắng",
+    "hanviet": "tiêu cấp"
+   },
+   {
+    "zh": "焦距",
+    "py": "jiāo jù",
+    "en": "focal distance; focal length",
+    "vi": "tiêu cự",
+    "hanviet": "tiêu cự"
+   },
+   {
+    "zh": "焦渴",
+    "py": "jiāo kě",
+    "en": "terribly thirsty; parched",
+    "vi": "khát cháy cổ",
+    "hanviet": "tiêu khát"
+   },
+   {
+    "zh": "焦虑",
+    "py": "jiāo lǜ",
+    "en": "feel anxious",
+    "vi": "lo âu; bồn chồn",
+    "hanviet": "tiêu lự"
+   },
+   {
+    "zh": "焦炭",
+    "py": "jiāo tàn",
+    "en": "coke",
+    "vi": "than cốc",
+    "hanviet": "tiêu thán"
+   },
+   {
+    "zh": "焦土",
+    "py": "jiāo tǔ",
+    "en": "scorched earth — ravages of war",
+    "vi": "đất cháy; vùng bị chiến tranh tàn phá",
+    "hanviet": "tiêu thổ"
+   },
+   {
+    "zh": "焦头烂额",
+    "py": "jiāo tóu làn'é",
+    "en": "badly battered; in a terrible fix",
+    "vi": "sứt đầu mẻ trán; khốn đốn",
+    "hanviet": "tiêu đầu lạn ngạch"
+   },
+   {
+    "zh": "**Example:** 这块饼被烤焦了。",
+    "py": "Zhè kuài bǐng bèi kǎo jiāo le.",
+    "en": "This piece of biscuit is burnt.",
+    "vi": "Miếng bánh này bị nướng cháy rồi.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "这块饼被烤焦了。",
+   "py": "Zhè kuài bǐng bèi kǎo jiāo le.",
+   "en": "This piece of biscuit is burnt.",
+   "vi": "Miếng bánh này bị nướng cháy rồi."
+  },
+  "extra_examples": [
+   {
+    "zh": "妈妈很焦急地等着。",
+    "py": "Mā ma hěn jiāo jí de děng zhe.",
+    "en": "Mum is waiting anxiously.",
+    "vi": "Mẹ đang sốt ruột chờ."
+   },
+   {
+    "zh": "鱼烤焦了，不能吃了。",
+    "py": "Yú kǎo jiāo le, bù néng chī le.",
+    "en": "The fish is burnt and can't be eaten.",
+    "vi": "Cá nướng cháy rồi, không ăn được nữa."
+   }
+  ]
+ },
+ {
+  "id": "b2_p097",
+  "hanviet": "nan, nạn",
+  "meaning_vi": "nán: khó, khó khăn; nàn: tai nạn, hoạn nạn",
+  "meaning_zh": "nán：困难，不容易；nàn：灾难",
+  "etymology_en": "In the traditional 難 a bird 隹 stands beside 堇, hard yellow clay baked dry by the sun; a bird trying to live on such barren ground has a hard time, hence 'difficult'. The simplified 难 makes the struggle even clearer: a bird 隹 gripped tight in a hand 又, unable to break free.",
+  "etymology_vi": "Trong chữ phồn thể 難, con chim 隹 đứng cạnh 堇, lớp đất sét vàng khô cứng vì nắng; chim phải sống trên mảnh đất cằn cỗi ấy thì thật khốn khó, nên nghĩa là 'khó'. Chữ giản thể 难 còn rõ hơn: con chim 隹 bị bàn tay 又 nắm chặt, giãy mãi không thoát.",
+  "etymology_zh": "繁体的難是鸟隹旁边一个堇，堇是晒干的黄土地，鸟在这样的荒地上生活很艰难，所以是“难”。简体的难更直接：鸟隹被手又紧紧抓住，挣脱不了。",
+  "components": [
+   {
+    "char": "又",
+    "en": "hand",
+    "vi": "bàn tay / hựu",
+    "zh": "手"
+   },
+   {
+    "char": "隹",
+    "en": "short-tailed bird",
+    "vi": "chim đuôi ngắn / chuy",
+    "zh": "短尾鸟"
+   },
+   {
+    "char": "堇",
+    "en": "dry yellow clay (in the traditional form)",
+    "vi": "đất sét vàng khô (trong chữ phồn thể) / cẩn",
+    "zh": "干硬的黄土（繁体中）"
+   }
+  ],
+  "mnemonic_vi": "Con CHIM 隹 bị bàn TAY 又 nắm chặt, muốn bay đi thật KHÓ 难.",
+  "mnemonic_en": "A bird 隹 clutched in a hand 又 finds it hard 难 to fly away.",
+  "mnemonic_zh": "鸟隹被手又抓住了，想飞走真难。",
+  "category": "abstract",
+  "compounds": [
+   {
+    "zh": "难倒",
+    "py": "nán dǎo",
+    "en": "daunt",
+    "vi": "làm khó; làm bí",
+    "hanviet": ""
+   },
+   {
+    "zh": "难得",
+    "py": "nán dé",
+    "en": "hard to come by; rare",
+    "vi": "hiếm có; khó được",
+    "hanviet": "nan đắc"
+   },
+   {
+    "zh": "难怪",
+    "py": "nán guài",
+    "en": "no wonder",
+    "vi": "chẳng lạ gì; thảo nào",
+    "hanviet": "nan quái"
+   },
+   {
+    "zh": "难过",
+    "py": "nán guò",
+    "en": "have a hard time; be grieved",
+    "vi": "buồn; khó chịu; khó sống qua",
+    "hanviet": "nan quá"
+   },
+   {
+    "zh": "难堪",
+    "py": "nán kān",
+    "en": "intolerable; embarrassed",
+    "vi": "khó chịu đựng; xấu hổ, lúng túng",
+    "hanviet": "nan kham"
+   },
+   {
+    "zh": "难看",
+    "py": "nán kàn",
+    "en": "ugly",
+    "vi": "xấu; khó coi",
+    "hanviet": "nan khán"
+   },
+   {
+    "zh": "难受",
+    "py": "nán shòu",
+    "en": "feel unwell",
+    "vi": "khó chịu; không thoải mái",
+    "hanviet": "nan thụ"
+   },
+   {
+    "zh": "难忘",
+    "py": "nán wàng",
+    "en": "unforgettable",
+    "vi": "khó quên",
+    "hanviet": "nan vong"
+   },
+   {
+    "zh": "难为情",
+    "py": "nán wéi qíng",
+    "en": "ashamed; shy",
+    "vi": "ngại; xấu hổ",
+    "hanviet": "nan vi tình"
+   },
+   {
+    "zh": "难言之隐",
+    "py": "nán yán zhī yǐn",
+    "en": "something which would be awkward to disclose",
+    "vi": "nỗi niềm khó nói",
+    "hanviet": "nan ngôn chi ẩn"
+   },
+   {
+    "zh": "**Example:** 这条路很难走。",
+    "py": "Zhè tiáo lù hěn nán zǒu.",
+    "en": "This road is difficult to pass.",
+    "vi": "Con đường này rất khó đi.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "这条路很难走。",
+   "py": "Zhè tiáo lù hěn nán zǒu.",
+   "en": "This road is difficult to pass.",
+   "vi": "Con đường này rất khó đi."
+  },
+  "extra_examples": [
+   {
+    "zh": "汉字很难写。",
+    "py": "Hàn zì hěn nán xiě.",
+    "en": "Chinese characters are hard to write.",
+    "vi": "Chữ Hán rất khó viết."
+   },
+   {
+    "zh": "听到这个消息，我很难过。",
+    "py": "Tīng dào zhè ge xiāo xi, wǒ hěn nán guò.",
+    "en": "I was very sad to hear this news.",
+    "vi": "Nghe tin này, tôi rất buồn."
+   }
+  ]
+ },
+ {
+  "id": "b2_p098",
+  "hanviet": "tạp",
+  "meaning_vi": "lẫn lộn; linh tinh; tạp nham",
+  "meaning_zh": "混杂；多种多样；不纯",
+  "etymology_en": "The simplified 杂 is nine 九 over wood 木. Nine stands for 'many' in Chinese, so nine kinds of trees jumbled together give the idea of a mixture, an assortment. The older form 雜 was far more tangled, combining cloth, a bird and a tree, which rather suited a character meaning 'miscellaneous'.",
+  "etymology_vi": "Chữ giản thể 杂 là chữ chín 九 trên chữ gỗ 木. Trong tiếng Hán, 'chín' thường có nghĩa là 'nhiều', vậy chín loại cây mọc lẫn với nhau gợi ý pha trộn, lẫn lộn, linh tinh. Chữ cũ 雜 còn rối hơn nhiều, ghép cả vải, chim và cây, kể cũng hợp với một chữ mang nghĩa 'tạp nham'.",
+  "etymology_zh": "简体的杂是九加木。九在汉语里常表示“多”，九种树混在一起，就是杂、混杂。繁体的雜更乱，有衣、有鸟、有木，倒也符合“杂乱”的意思。",
+  "components": [
+   {
+    "char": "九",
+    "en": "nine; many",
+    "vi": "chín; nhiều / cửu",
+    "zh": "九；多"
+   },
+   {
+    "char": "木",
+    "en": "tree; wood",
+    "vi": "cây, gỗ / mộc",
+    "zh": "树木"
+   },
+   {
+    "char": "隹",
+    "en": "bird (in the traditional form)",
+    "vi": "con chim (trong chữ phồn thể) / chuy",
+    "zh": "鸟（繁体中）"
+   }
+  ],
+  "mnemonic_vi": "CHÍN 九 loại CÂY 木 mọc chen chúc lẫn lộn trong một khu rừng TẠP 杂.",
+  "mnemonic_en": "Nine 九 kinds of trees 木 all jumbled together make a mixed 杂 forest.",
+  "mnemonic_zh": "九种树木挤在一起长，就是一片杂树林。",
+  "category": "abstract",
+  "compounds": [
+   {
+    "zh": "杂草",
+    "py": "zá cǎo",
+    "en": "weeds",
+    "vi": "cỏ dại",
+    "hanviet": "tạp thảo"
+   },
+   {
+    "zh": "杂费",
+    "py": "zá fèi",
+    "en": "sundry fees",
+    "vi": "các khoản phí linh tinh; tạp phí",
+    "hanviet": "tạp phí"
+   },
+   {
+    "zh": "杂货",
+    "py": "zá huò",
+    "en": "groceries",
+    "vi": "tạp hóa",
+    "hanviet": "tạp hóa"
+   },
+   {
+    "zh": "杂技",
+    "py": "zá jì",
+    "en": "acrobatics",
+    "vi": "tạp kỹ; xiếc nhào lộn",
+    "hanviet": "tạp kỹ"
+   },
+   {
+    "zh": "杂乱",
+    "py": "zá luàn",
+    "en": "in a jumble",
+    "vi": "lộn xộn; bừa bãi",
+    "hanviet": "tạp loạn"
+   },
+   {
+    "zh": "杂务",
+    "py": "zá wù",
+    "en": "sundry duties",
+    "vi": "việc vặt; tạp vụ",
+    "hanviet": "tạp vụ"
+   },
+   {
+    "zh": "杂志",
+    "py": "zá zhì",
+    "en": "magazine",
+    "vi": "tạp chí",
+    "hanviet": "tạp chí"
+   },
+   {
+    "zh": "夹杂",
+    "py": "jiā zá",
+    "en": "mingled; mixed",
+    "vi": "xen lẫn; pha trộn",
+    "hanviet": "giáp tạp"
+   },
+   {
+    "zh": "杂而不乱",
+    "py": "zá ér bù luàn",
+    "en": "mixed but not confused",
+    "vi": "nhiều mà không loạn; đa dạng nhưng có trật tự",
+    "hanviet": "tạp nhi bất loạn"
+   },
+   {
+    "zh": "杂乱无章",
+    "py": "zá luàn wú zhāng",
+    "en": "disorderly and unsystematic",
+    "vi": "lộn xộn không trật tự",
+    "hanviet": "tạp loạn vô chương"
+   },
+   {
+    "zh": "**Example:** 这花盆长满了杂草。",
+    "py": "Zhè huā pén zhǎng mǎn le zá cǎo.",
+    "en": "This flower pot is full of weeds.",
+    "vi": "Chậu hoa này mọc đầy cỏ dại.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "这花盆长满了杂草。",
+   "py": "Zhè huā pén zhǎng mǎn le zá cǎo.",
+   "en": "This flower pot is full of weeds.",
+   "vi": "Chậu hoa này mọc đầy cỏ dại."
+  },
+  "extra_examples": [
+   {
+    "zh": "我喜欢看杂志。",
+    "py": "Wǒ xǐ huan kàn zá zhì.",
+    "en": "I like reading magazines.",
+    "vi": "Tôi thích đọc tạp chí."
+   },
+   {
+    "zh": "他的房间很杂乱。",
+    "py": "Tā de fáng jiān hěn zá luàn.",
+    "en": "His room is very messy.",
+    "vi": "Phòng của anh ấy rất lộn xộn."
+   }
+  ]
+ },
+ {
+  "id": "b2_p099",
+  "hanviet": "li, ly",
+  "meaning_vi": "rời; chia lìa; cách xa",
+  "meaning_zh": "分开；离开；距离",
+  "etymology_en": "The traditional 離 pairs 离, an old word for something uncanny, with a bird 隹; together they once named the oriole, a golden bird that appears briefly in spring. Its arrival was the season when daughters married and left home, so the character slid from 'oriole' to 'leave, part'. In the simplified form the bird itself has flown off, leaving only 离.",
+  "etymology_vi": "Chữ phồn thể 離 ghép 离 (xưa chỉ điều kỳ lạ) với con chim 隹; cả chữ vốn là tên chim vàng anh, loài chim màu vàng chỉ ghé qua chốc lát vào mùa xuân. Mùa chim về cũng là mùa các cô gái lấy chồng rời nhà, nên chữ chuyển từ 'chim vàng anh' sang nghĩa 'rời đi, chia lìa'. Ở chữ giản thể, chính con chim đã bay mất, chỉ còn lại 离.",
+  "etymology_zh": "繁体的離是离加鸟隹，原来是黄莺的名字，这种黄色的鸟春天只出现一下。那正是女儿出嫁离家的季节，所以離有了“离开”的意思。简体字里鸟飞走了，只剩下离。",
+  "components": [
+   {
+    "char": "离",
+    "en": "uncanny; (now) leave",
+    "vi": "kỳ lạ; (nay) rời đi / li",
+    "zh": "离奇；离开"
+   },
+   {
+    "char": "隹",
+    "en": "bird (in the traditional form)",
+    "vi": "con chim (trong chữ phồn thể) / chuy",
+    "zh": "鸟（繁体中）"
+   }
+  ],
+  "mnemonic_vi": "Con chim 隹 trong chữ 離 đã bay đi mất, để lại 离 đứng một mình: chia LY.",
+  "mnemonic_en": "The bird 隹 in 離 has flown away, leaving 离 standing alone: to leave, to part.",
+  "mnemonic_zh": "離里的鸟隹飞走了，只剩下离孤零零地站着：这就是离开。",
+  "category": "actions",
+  "compounds": [
+   {
+    "zh": "离别",
+    "py": "lí bié",
+    "en": "part; bid farewell",
+    "vi": "ly biệt; chia tay",
+    "hanviet": "ly biệt"
+   },
+   {
+    "zh": "离婚",
+    "py": "lí hūn",
+    "en": "divorce",
+    "vi": "ly hôn",
+    "hanviet": "ly hôn"
+   },
+   {
+    "zh": "离间",
+    "py": "lí jiàn",
+    "en": "sow discord",
+    "vi": "ly gián; gây chia rẽ",
+    "hanviet": "ly gián"
+   },
+   {
+    "zh": "离境",
+    "py": "lí jìng",
+    "en": "leave a country or place",
+    "vi": "xuất cảnh; rời khỏi lãnh thổ",
+    "hanviet": "ly cảnh"
+   },
+   {
+    "zh": "离开",
+    "py": "lí kāi",
+    "en": "leave; depart from; deviate from",
+    "vi": "rời khỏi; đi khỏi",
+    "hanviet": "ly khai"
+   },
+   {
+    "zh": "离奇",
+    "py": "lí qí",
+    "en": "odd; fantastic",
+    "vi": "ly kỳ; lạ lùng",
+    "hanviet": "ly kỳ"
+   },
+   {
+    "zh": "离题",
+    "py": "lí tí",
+    "en": "stray from the subject",
+    "vi": "lạc đề",
+    "hanviet": "ly đề"
+   },
+   {
+    "zh": "距离",
+    "py": "jù lí",
+    "en": "distance",
+    "vi": "khoảng cách; cự ly",
+    "hanviet": "cự ly"
+   },
+   {
+    "zh": "离乡背井",
+    "py": "lí xiāng bèi jǐng",
+    "en": "leave one's native place",
+    "vi": "rời quê bỏ xứ; ly hương",
+    "hanviet": "ly hương bối tỉnh"
+   },
+   {
+    "zh": "离群索居",
+    "py": "lí qún suǒ jū",
+    "en": "live in solitude",
+    "vi": "sống cô độc xa lánh mọi người",
+    "hanviet": "ly quần tố cư"
+   },
+   {
+    "zh": "**Example:** 她离家已经三年了。",
+    "py": "Tā lí jiā yǐ jīng sān nián le.",
+    "en": "She's been away from home for three years.",
+    "vi": "Cô ấy rời nhà đã ba năm rồi.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "她离家已经三年了。",
+   "py": "Tā lí jiā yǐ jīng sān nián le.",
+   "en": "She's been away from home for three years.",
+   "vi": "Cô ấy rời nhà đã ba năm rồi."
+  },
+  "extra_examples": [
+   {
+    "zh": "他明天离开北京。",
+    "py": "Tā míng tiān lí kāi Běi jīng.",
+    "en": "He leaves Beijing tomorrow.",
+    "vi": "Mai anh ấy rời Bắc Kinh."
+   },
+   {
+    "zh": "学校离我家不远。",
+    "py": "Xué xiào lí wǒ jiā bù yuǎn.",
+    "en": "The school is not far from my home.",
+    "vi": "Trường học cách nhà tôi không xa."
+   }
+  ]
+ },
+ {
+  "id": "b2_p100",
+  "hanviet": "kê",
+  "meaning_vi": "con gà",
+  "meaning_zh": "鸡；家禽",
+  "etymology_en": "The simplified 鸡 is beautifully plain: a hand 又 on the left and a bird 鸟 on the right, the bird you can simply pick up, because it lives in your yard. The traditional 鷄 used the phonetic 奚 instead, a picture of a bound captive spinning thread, hinting at a creature kept to work for its owner, laying eggs day after day.",
+  "etymology_vi": "Chữ giản thể 鸡 rất dễ hiểu: bên trái là bàn tay 又, bên phải là con chim 鸟, con chim mà ta có thể tóm ngay trong tay vì nó sống trong sân nhà. Chữ phồn thể 鷄 dùng phần biểu âm 奚, hình người bị trói đang xe sợi, gợi ý con vật bị nuôi để phục vụ chủ, ngày ngày đẻ trứng.",
+  "etymology_zh": "简体的鸡很简单：左边是手又，右边是鸟，就是院子里随手可以抓到的鸟。繁体的鷄用奚表音，奚像被捆着纺线的人，暗示鸡是被人养着、天天下蛋的家禽。",
+  "components": [
+   {
+    "char": "又",
+    "en": "hand",
+    "vi": "bàn tay / hựu",
+    "zh": "手"
+   },
+   {
+    "char": "鸟",
+    "en": "bird",
+    "vi": "con chim / điểu",
+    "zh": "鸟"
+   },
+   {
+    "char": "奚",
+    "en": "captive spinning thread (phonetic, traditional form)",
+    "vi": "người bị trói xe sợi (biểu âm, chữ phồn thể) / hề",
+    "zh": "纺线的奴仆（表音，繁体中）"
+   }
+  ],
+  "mnemonic_vi": "Con CHIM 鸟 mà TAY 又 tóm được dễ dàng ngoài sân chính là con GÀ 鸡.",
+  "mnemonic_en": "The bird 鸟 your hand 又 can grab right in the yard is the chicken 鸡.",
+  "mnemonic_zh": "院子里用手又一抓就抓到的鸟，就是鸡。",
+  "category": "animals",
+  "compounds": [
+   {
+    "zh": "鸡蛋",
+    "py": "jī dàn",
+    "en": "chicken's egg",
+    "vi": "trứng gà",
+    "hanviet": "kê đản"
+   },
+   {
+    "zh": "鸡毛",
+    "py": "jī máo",
+    "en": "chicken's feather",
+    "vi": "lông gà",
+    "hanviet": "kê mao"
+   },
+   {
+    "zh": "鸡肉",
+    "py": "jī ròu",
+    "en": "meat of chicken",
+    "vi": "thịt gà",
+    "hanviet": "kê nhục"
+   },
+   {
+    "zh": "公鸡",
+    "py": "gōng jī",
+    "en": "cock; rooster",
+    "vi": "gà trống",
+    "hanviet": "công kê"
+   },
+   {
+    "zh": "母鸡",
+    "py": "mǔ jī",
+    "en": "hen",
+    "vi": "gà mái",
+    "hanviet": "mẫu kê"
+   },
+   {
+    "zh": "鸡蛋糕",
+    "py": "jī dàn gāo",
+    "en": "sponge cake",
+    "vi": "bánh bông lan",
+    "hanviet": ""
+   },
+   {
+    "zh": "鸡皮疙瘩",
+    "py": "jī pí gē da",
+    "en": "goose flesh",
+    "vi": "nổi da gà",
+    "hanviet": ""
+   },
+   {
+    "zh": "鸡犬不宁",
+    "py": "jī quǎn bù níng",
+    "en": "even fowls and dogs are not left in peace — (fig.) general turmoil",
+    "vi": "gà chó không yên; náo loạn cả lên",
+    "hanviet": "kê khuyển bất ninh"
+   },
+   {
+    "zh": "鸡尾酒会",
+    "py": "jī wěi jiǔ huì",
+    "en": "cocktail party",
+    "vi": "tiệc cocktail",
+    "hanviet": ""
+   },
+   {
+    "zh": "鸡蛋里挑",
+    "py": "jī dàn lǐ tiāo",
+    "en": "look for a bone in an egg — (fig.) find fault",
+    "vi": "bới lông tìm vết (vạch lá tìm sâu)",
+    "hanviet": ""
+   },
+   {
+    "zh": "**Example:** 这些鸡蛋不新鲜，不可以吃。",
+    "py": "Zhè xiē jī dàn bù xīn xiān, bù kě yǐ chī.",
+    "en": "These eggs are not fresh, they cannot be eaten.",
+    "vi": "Những quả trứng gà này không tươi, không ăn được.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "这些鸡蛋不新鲜，不可以吃。",
+   "py": "Zhè xiē jī dàn bù xīn xiān, bù kě yǐ chī.",
+   "en": "These eggs are not fresh, they cannot be eaten.",
+   "vi": "Những quả trứng gà này không tươi, không ăn được."
+  },
+  "extra_examples": [
+   {
+    "zh": "我早上吃了两个鸡蛋。",
+    "py": "Wǒ zǎo shang chī le liǎng gè jī dàn.",
+    "en": "I ate two eggs this morning.",
+    "vi": "Sáng nay tôi ăn hai quả trứng gà."
+   },
+   {
+    "zh": "公鸡每天早上叫。",
+    "py": "Gōng jī měi tiān zǎo shang jiào.",
+    "en": "The rooster crows every morning.",
+    "vi": "Gà trống gáy mỗi buổi sáng."
+   }
+  ]
+ },
+ {
+  "id": "b2_p101",
+  "hanviet": "áp",
+  "meaning_vi": "con vịt",
+  "meaning_zh": "鸭子",
+  "etymology_en": "On the right is the bird 鸟, and on the left 甲, which means armour or a hard protective shell and also gives the sound. The duck is the tough, well-armoured bird of the farmyard: waterproof feathers, a hardy body and a knack for staying healthy where other birds fall ill.",
+  "etymology_vi": "Bên phải là con chim 鸟, bên trái là 甲 nghĩa là giáp, lớp vỏ cứng bảo vệ, đồng thời biểu âm. Vịt là loài chim 'mặc giáp' khỏe nhất trong sân: lông không thấm nước, thân thể dẻo dai, ít bệnh hơn các loài gia cầm khác.",
+  "etymology_zh": "右边是鸟，左边的甲表示铠甲、硬壳，也表音。鸭子就是“穿着铠甲”的鸟：羽毛不透水，身体结实，很少生病。",
+  "components": [
+   {
+    "char": "甲",
+    "en": "armour; shell (phonetic)",
+    "vi": "giáp, vỏ cứng / giáp (biểu âm)",
+    "zh": "铠甲、外壳（表音）"
+   },
+   {
+    "char": "鸟",
+    "en": "bird",
+    "vi": "con chim / điểu",
+    "zh": "鸟"
+   }
+  ],
+  "mnemonic_vi": "Con CHIM 鸟 mặc bộ GIÁP 甲 không thấm nước bơi lội trên ao là con VỊT 鸭.",
+  "mnemonic_en": "The bird 鸟 wearing waterproof armour 甲 paddling on the pond is the duck 鸭.",
+  "mnemonic_zh": "穿着不透水铠甲甲的鸟在池塘里游，就是鸭。",
+  "category": "animals",
+  "compounds": [
+   {
+    "zh": "鸭蛋",
+    "py": "yā dàn",
+    "en": "duck's egg",
+    "vi": "trứng vịt",
+    "hanviet": "áp đản"
+   },
+   {
+    "zh": "鸭绒",
+    "py": "yā róng",
+    "en": "duck's down; eiderdown",
+    "vi": "lông vũ vịt (nhồi áo, chăn)",
+    "hanviet": "áp nhung"
+   },
+   {
+    "zh": "公鸭",
+    "py": "gōng yā",
+    "en": "drake",
+    "vi": "vịt đực",
+    "hanviet": "công áp"
+   },
+   {
+    "zh": "母鸭",
+    "py": "mǔ yā",
+    "en": "duck",
+    "vi": "vịt cái",
+    "hanviet": "mẫu áp"
+   },
+   {
+    "zh": "小鸭",
+    "py": "xiǎo yā",
+    "en": "duckling",
+    "vi": "vịt con",
+    "hanviet": "tiểu áp"
+   },
+   {
+    "zh": "鸭舌帽",
+    "py": "yā shé mào",
+    "en": "peaked cap",
+    "vi": "mũ lưỡi trai",
+    "hanviet": ""
+   },
+   {
+    "zh": "鸭嘴笔",
+    "py": "yā zuǐ bǐ",
+    "en": "drawing pen; ruling pen",
+    "vi": "bút kẻ mực (bút mỏ vịt)",
+    "hanviet": ""
+   },
+   {
+    "zh": "鸭嘴兽",
+    "py": "yā zuǐ shòu",
+    "en": "platypus; duckbill",
+    "vi": "thú mỏ vịt",
+    "hanviet": ""
+   },
+   {
+    "zh": "**Example:** 你吃过北京鸭吗？",
+    "py": "Nǐ chī guò Běi jīng yā ma?",
+    "en": "Have you tried Beijing duck?",
+    "vi": "Bạn đã ăn vịt Bắc Kinh bao giờ chưa?",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "你吃过北京鸭吗？",
+   "py": "Nǐ chī guò Běi jīng yā ma?",
+   "en": "Have you tried Beijing duck?",
+   "vi": "Bạn đã ăn vịt Bắc Kinh bao giờ chưa?"
+  },
+  "extra_examples": [
+   {
+    "zh": "河里有五只小鸭。",
+    "py": "Hé lǐ yǒu wǔ zhī xiǎo yā.",
+    "en": "There are five ducklings in the river.",
+    "vi": "Trong sông có năm con vịt con."
+   },
+   {
+    "zh": "我喜欢吃鸭蛋。",
+    "py": "Wǒ xǐ huan chī yā dàn.",
+    "en": "I like eating duck eggs.",
+    "vi": "Tôi thích ăn trứng vịt."
+   }
+  ]
+ },
+ {
+  "id": "b2_p102",
+  "hanviet": "cáp",
+  "meaning_vi": "chim bồ câu",
+  "meaning_zh": "鸽子",
+  "etymology_en": "The left side 合 means to join or agree: a lid 亼 fitting snugly over a mouth 口, many voices in harmony. The right side 鸟 is a bird. The pigeon is the bird of harmony, always flocking together peacefully and famous as the messenger that brings people closer.",
+  "etymology_vi": "Phần trái 合 nghĩa là hợp lại, ăn khớp: cái nắp 亼 đậy vừa khít lên cái miệng 口, nhiều tiếng nói hòa làm một. Phần phải 鸟 là con chim. Bồ câu là loài chim của sự hòa hợp: luôn bay thành đàn êm ái và nổi tiếng là người đưa thư nối liền mọi người.",
+  "etymology_zh": "左边的合是盖子亼正好盖在口上，表示合在一起、和谐。右边是鸟。鸽子就是和合之鸟：总是成群和平地生活，还会送信把人们连在一起。",
+  "components": [
+   {
+    "char": "合",
+    "en": "join; harmony (phonetic)",
+    "vi": "hợp lại; hòa hợp / hợp (biểu âm)",
+    "zh": "合在一起、和谐（表音）"
+   },
+   {
+    "char": "口",
+    "en": "mouth",
+    "vi": "cái miệng / khẩu",
+    "zh": "口"
+   },
+   {
+    "char": "鸟",
+    "en": "bird",
+    "vi": "con chim / điểu",
+    "zh": "鸟"
+   }
+  ],
+  "mnemonic_vi": "Loài CHIM 鸟 sống HỢP 合 đàn hòa thuận nhất là chim BỒ CÂU 鸽.",
+  "mnemonic_en": "The bird 鸟 that lives most harmoniously 合 in a flock is the pigeon 鸽.",
+  "mnemonic_zh": "最和合地成群生活的鸟，就是鸽子。",
+  "category": "animals",
+  "compounds": [
+   {
+    "zh": "鸽子",
+    "py": "gē zi",
+    "en": "pigeon; dove",
+    "vi": "chim bồ câu",
+    "hanviet": ""
+   },
+   {
+    "zh": "家鸽",
+    "py": "jiā gē",
+    "en": "domestic pigeon",
+    "vi": "bồ câu nhà",
+    "hanviet": "gia cáp"
+   },
+   {
+    "zh": "野鸽",
+    "py": "yě gē",
+    "en": "wild pigeon",
+    "vi": "bồ câu hoang",
+    "hanviet": "dã cáp"
+   },
+   {
+    "zh": "鸽子笼",
+    "py": "gē zi lóng",
+    "en": "pigeon cote",
+    "vi": "chuồng bồ câu",
+    "hanviet": ""
+   },
+   {
+    "zh": "**Example:** 在伦敦的特拉法广场有许多鸽子。",
+    "py": "Zài Lún dūn de Tè lā fǎ guǎng chǎng yǒu xǔ duō gē zi.",
+    "en": "There are many pigeons at the Trafalgar Square in London.",
+    "vi": "Ở quảng trường Trafalgar tại Luân Đôn có rất nhiều bồ câu.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "在伦敦的特拉法广场有许多鸽子。",
+   "py": "Zài Lún dūn de Tè lā fǎ guǎng chǎng yǒu xǔ duō gē zi.",
+   "en": "There are many pigeons at the Trafalgar Square in London.",
+   "vi": "Ở quảng trường Trafalgar tại Luân Đôn có rất nhiều bồ câu."
+  },
+  "extra_examples": [
+   {
+    "zh": "广场上有很多鸽子。",
+    "py": "Guǎng chǎng shàng yǒu hěn duō gē zi.",
+    "en": "There are many pigeons in the square.",
+    "vi": "Trên quảng trường có nhiều bồ câu."
+   },
+   {
+    "zh": "鸽子是和平的象征。",
+    "py": "Gē zi shì hé píng de xiàng zhēng.",
+    "en": "The dove is a symbol of peace.",
+    "vi": "Bồ câu là biểu tượng của hòa bình."
+   }
+  ]
+ },
+ {
+  "id": "b2_p103",
+  "hanviet": "phượng, phụng",
+  "meaning_vi": "chim phượng (phượng hoàng trống)",
+  "meaning_zh": "凤凰（雄的叫凤）",
+  "etymology_en": "The traditional 鳳 was a picture of the mythical phoenix, a bird so splendid that when it flew, every other bird followed in its wake; the outer frame 几 is the same as in wind 風, since the great bird was thought to ride and even stir the wind. The simplified 凤 keeps that outer sweep and places a hand 又 inside, a friendly hand gathering all the birds together.",
+  "etymology_vi": "Chữ phồn thể 鳳 vẽ chim phượng hoàng huyền thoại, loài chim rực rỡ đến nỗi khi nó bay, muôn chim đều bay theo; khung ngoài 几 giống chữ gió 風, vì người xưa tin phượng cưỡi gió, thậm chí làm nổi gió. Chữ giản thể 凤 giữ lại nét bao ngoài ấy và đặt bàn tay 又 vào trong, bàn tay thân thiện quy tụ muôn loài chim.",
+  "etymology_zh": "繁体的鳳是传说中的凤凰，它一飞，百鸟都跟着飞；外面的几和風一样，因为人们相信凤凰乘风而来。简体的凤保留外框，里面放一只手又，像一只友好的手把百鸟聚在一起。",
+  "components": [
+   {
+    "char": "几",
+    "en": "outer sweep, as in 风 (wind)",
+    "vi": "khung bao ngoài, giống chữ gió 风 / kỷ",
+    "zh": "外框，同“风”"
+   },
+   {
+    "char": "又",
+    "en": "hand",
+    "vi": "bàn tay / hựu",
+    "zh": "手"
+   },
+   {
+    "char": "鸟",
+    "en": "bird (in the traditional form)",
+    "vi": "con chim (trong chữ phồn thể) / điểu",
+    "zh": "鸟（繁体中）"
+   }
+  ],
+  "mnemonic_vi": "Cưỡi GIÓ 几 bay tới, bàn TAY 又 thân thiện gọi muôn chim theo sau: đó là chim PHƯỢNG 凤.",
+  "mnemonic_en": "Riding the wind 几 with a friendly hand 又 calling every bird to follow: the phoenix 凤.",
+  "mnemonic_zh": "乘着风几飞来，伸出友好的手又召集百鸟，这就是凤。",
+  "category": "animals",
+  "compounds": [
+   {
+    "zh": "凤凰",
+    "py": "fèng huáng",
+    "en": "phoenix",
+    "vi": "phượng hoàng",
+    "hanviet": "phượng hoàng"
+   },
+   {
+    "zh": "凤梨",
+    "py": "fèng lí",
+    "en": "pineapple",
+    "vi": "quả dứa; thơm",
+    "hanviet": "phượng lê"
+   },
+   {
+    "zh": "凤尾鱼",
+    "py": "fèng wěi yú",
+    "en": "anchovy",
+    "vi": "cá cơm; cá trỏng",
+    "hanviet": "phượng vĩ ngư"
+   },
+   {
+    "zh": "凤尾竹",
+    "py": "fèng wěi zhú",
+    "en": "fernleaf hedge bamboo",
+    "vi": "trúc đuôi phượng",
+    "hanviet": "phượng vĩ trúc"
+   },
+   {
+    "zh": "凤仙花",
+    "py": "fèng xiān huā",
+    "en": "balsam plant",
+    "vi": "hoa móng tay (bóng nước)",
+    "hanviet": "phượng tiên hoa"
+   },
+   {
+    "zh": "凤毛麟角",
+    "py": "fèng máo lín jiǎo",
+    "en": "phoenix feathers and unicorn horns — (fig.) rarity of rarities",
+    "vi": "lông phượng sừng lân; của hiếm có",
+    "hanviet": "phượng mao lân giác"
+   },
+   {
+    "zh": "**Example:** 她的衣服上绣有一只凤凰。",
+    "py": "Tā de yī fu shàng xiù yǒu yī zhī fèng huáng.",
+    "en": "There is a phoenix embroidered on her dress.",
+    "vi": "Trên áo cô ấy có thêu một con phượng hoàng.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "她的衣服上绣有一只凤凰。",
+   "py": "Tā de yī fu shàng xiù yǒu yī zhī fèng huáng.",
+   "en": "There is a phoenix embroidered on her dress.",
+   "vi": "Trên áo cô ấy có thêu một con phượng hoàng."
+  },
+  "extra_examples": [
+   {
+    "zh": "我爱吃凤梨。",
+    "py": "Wǒ ài chī fèng lí.",
+    "en": "I love eating pineapple.",
+    "vi": "Tôi thích ăn dứa."
+   },
+   {
+    "zh": "凤凰是传说中的鸟。",
+    "py": "Fèng huáng shì chuán shuō zhōng de niǎo.",
+    "en": "The phoenix is a legendary bird.",
+    "vi": "Phượng hoàng là loài chim trong truyền thuyết."
+   }
+  ]
+ },
+ {
+  "id": "b2_p104",
+  "hanviet": "yến",
+  "meaning_vi": "chim én; chim yến",
+  "meaning_zh": "燕子",
+  "etymology_en": "燕 is a symmetrical picture of a swallow in flight, seen from below. The top 廿 is its head, the 口 in the centre is the body, the two 北-like halves are its outstretched wings, and the four dots 灬 at the bottom are the famous forked tail. A handy way to recall it: a bird from the north 北 skimming over water 灬 with a stalk 廿 in its mouth 口.",
+  "etymology_vi": "燕 là hình con chim én đang bay, nhìn từ dưới lên, rất cân đối: 廿 ở trên là đầu, 口 ở giữa là thân, hai nửa giống chữ 北 là đôi cánh dang rộng, bốn chấm 灬 bên dưới là chiếc đuôi chẻ đôi quen thuộc. Cách nhớ vui: con chim từ phương BẮC 北 lướt trên mặt nước 灬, ngậm cọng cỏ 廿 trong miệng 口.",
+  "etymology_zh": "燕是从下往上看的一只飞燕，左右对称：上面的廿是头，中间的口是身体，像北的两半是张开的翅膀，下面四点灬是分叉的尾巴。也可以这样记：一只从北方来的鸟，掠过水面灬，口里衔着一根草廿。",
+  "components": [
+   {
+    "char": "廿",
+    "en": "head (or a stalk of grass)",
+    "vi": "cái đầu (hoặc cọng cỏ) / trấp",
+    "zh": "头（或一根草）"
+   },
+   {
+    "char": "北",
+    "en": "outstretched wings; 'north'",
+    "vi": "đôi cánh dang rộng; chữ 'bắc'",
+    "zh": "张开的翅膀；“北”"
+   },
+   {
+    "char": "口",
+    "en": "body; mouth",
+    "vi": "thân mình; cái miệng / khẩu",
+    "zh": "身体；口"
+   },
+   {
+    "char": "灬",
+    "en": "forked tail (four dots)",
+    "vi": "đuôi chẻ (bốn chấm)",
+    "zh": "分叉的尾巴（四点）"
+   }
+  ],
+  "mnemonic_vi": "Chim từ phương BẮC 北 bay về, ngậm cọng cỏ 廿 trong MIỆNG 口, đuôi chẻ 灬 lướt trên mặt nước: chim ÉN 燕.",
+  "mnemonic_en": "A bird from the north 北 with a stalk 廿 in its mouth 口 and a forked tail 灬 skimming the water: a swallow 燕.",
+  "mnemonic_zh": "从北方飞来的鸟，口里衔着草廿，分叉的尾巴灬掠过水面：这是燕子。",
+  "category": "animals",
+  "compounds": [
+   {
+    "zh": "燕麦",
+    "py": "yàn mài",
+    "en": "oats",
+    "vi": "yến mạch",
+    "hanviet": "yến mạch"
+   },
+   {
+    "zh": "燕鸥",
+    "py": "yàn'ōu",
+    "en": "tern",
+    "vi": "chim nhàn",
+    "hanviet": "yến âu"
+   },
+   {
+    "zh": "燕隼",
+    "py": "yàn sǔn",
+    "en": "hobby",
+    "vi": "chim cắt (hobby)",
+    "hanviet": "yến chuẩn"
+   },
+   {
+    "zh": "燕窝",
+    "py": "yàn wō",
+    "en": "edible bird's nest",
+    "vi": "tổ yến; yến sào",
+    "hanviet": "yến oa"
+   },
+   {
+    "zh": "燕鱼",
+    "py": "yàn yú",
+    "en": "Spanish mackerel",
+    "vi": "cá thu",
+    "hanviet": "yến ngư"
+   },
+   {
+    "zh": "燕子",
+    "py": "yàn zi",
+    "en": "swallow",
+    "vi": "chim én",
+    "hanviet": ""
+   },
+   {
+    "zh": "燕尾服",
+    "py": "yàn wěi fú",
+    "en": "tuxedo",
+    "vi": "áo đuôi tôm",
+    "hanviet": "yến vĩ phục"
+   },
+   {
+    "zh": "**Example:** 燕窝是一种珍贵的食品。",
+    "py": "Yàn wō shì yī zhǒng zhēn guì de shí pǐn.",
+    "en": "Bird's nest is a valuable delicacy.",
+    "vi": "Tổ yến là một loại thực phẩm quý.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "燕窝是一种珍贵的食品。",
+   "py": "Yàn wō shì yī zhǒng zhēn guì de shí pǐn.",
+   "en": "Bird's nest is a valuable delicacy.",
+   "vi": "Tổ yến là một loại thực phẩm quý."
+  },
+  "extra_examples": [
+   {
+    "zh": "春天燕子飞回来了。",
+    "py": "Chūn tiān yàn zi fēi huí lái le.",
+    "en": "The swallows fly back in spring.",
+    "vi": "Mùa xuân chim én bay về."
+   },
+   {
+    "zh": "我早饭吃燕麦。",
+    "py": "Wǒ zǎo fàn chī yàn mài.",
+    "en": "I eat oats for breakfast.",
+    "vi": "Bữa sáng tôi ăn yến mạch."
+   }
+  ]
+ },
+ {
+  "id": "b2_p105",
+  "hanviet": "bất",
+  "meaning_vi": "không; chẳng",
+  "meaning_zh": "不；否定词",
+  "etymology_en": "One traditional reading sees 不 as a bird soaring up until it vanishes against the sky; the horizontal stroke 一 on top is the sky itself, a ceiling the bird cannot pass. Blocked, out of reach, gone from sight: that is the negative 'not'. Think of the line as a lid that says 'no'.",
+  "etymology_vi": "Một cách giải thích xưa coi 不 là con chim bay vút lên rồi mất hút trên trời; nét ngang 一 trên cùng là bầu trời, cái trần mà con chim không thể vượt qua. Bị chặn lại, không với tới, không thấy nữa: đó là nghĩa phủ định 'không'. Hãy xem nét ngang ấy như cái nắp đang nói 'không'.",
+  "etymology_zh": "一种传统说法认为，不像一只鸟向上飞，飞到看不见；上面的一横是天，是鸟飞不过去的界限。被挡住、到不了、看不见，就是“不”。可以把那一横想成一个说“不”的盖子。",
+  "components": [
+   {
+    "char": "一",
+    "en": "the sky; a limit",
+    "vi": "bầu trời; giới hạn / nhất",
+    "zh": "天；界限"
+   },
+   {
+    "char": "不",
+    "en": "bird form below the line",
+    "vi": "hình con chim bên dưới nét ngang",
+    "zh": "横线下面的鸟形"
+   }
+  ],
+  "mnemonic_vi": "Con chim lao lên nhưng đụng phải TRẦN 一 trời, bay KHÔNG 不 qua được.",
+  "mnemonic_en": "The bird shoots upward but hits the ceiling 一 of the sky: it can not 不 get through.",
+  "mnemonic_zh": "鸟向上飞，却碰到天的那一横，飞不过去。",
+  "category": "abstract",
+  "compounds": [
+   {
+    "zh": "不安",
+    "py": "bù'ān",
+    "en": "uneasy; disturbed",
+    "vi": "bất an; lo lắng",
+    "hanviet": "bất an"
+   },
+   {
+    "zh": "不便",
+    "py": "bù biàn",
+    "en": "inconvenient",
+    "vi": "bất tiện",
+    "hanviet": "bất tiện"
+   },
+   {
+    "zh": "不断",
+    "py": "bù duàn",
+    "en": "continuous",
+    "vi": "không ngừng; liên tục",
+    "hanviet": "bất đoạn"
+   },
+   {
+    "zh": "不顾",
+    "py": "bù gù",
+    "en": "in spite of; regardless of",
+    "vi": "bất chấp; không màng",
+    "hanviet": "bất cố"
+   },
+   {
+    "zh": "不得已",
+    "py": "bù dé yǐ",
+    "en": "act against one's will",
+    "vi": "bất đắc dĩ; buộc lòng",
+    "hanviet": "bất đắc dĩ"
+   },
+   {
+    "zh": "不客气",
+    "py": "bù kè qi",
+    "en": "impolite",
+    "vi": "không khách sáo; bất lịch sự",
+    "hanviet": "bất khách khí"
+   },
+   {
+    "zh": "不辞而别",
+    "py": "bù cí ér bié",
+    "en": "leave without saying goodbye",
+    "vi": "đi mà không từ biệt",
+    "hanviet": "bất từ nhi biệt"
+   },
+   {
+    "zh": "不得人心",
+    "py": "bù dé rén xīn",
+    "en": "be unpopular",
+    "vi": "không được lòng người",
+    "hanviet": "bất đắc nhân tâm"
+   },
+   {
+    "zh": "不怀好意",
+    "py": "bù huái hǎo yì",
+    "en": "harbour evil designs",
+    "vi": "có ý đồ xấu",
+    "hanviet": "bất hoài hảo ý"
+   },
+   {
+    "zh": "不欢而散",
+    "py": "bù huān ér sàn",
+    "en": "break up in discord",
+    "vi": "chia tay trong bất hòa",
+    "hanviet": "bất hoan nhi tán"
+   },
+   {
+    "zh": "**Example:** 社会是在不断地进步中。",
+    "py": "Shè huì shì zài bù duàn de jìn bù zhōng.",
+    "en": "Society is constantly making progress.",
+    "vi": "Xã hội đang không ngừng tiến bộ.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "社会是在不断地进步中。",
+   "py": "Shè huì shì zài bù duàn de jìn bù zhōng.",
+   "en": "Society is constantly making progress.",
+   "vi": "Xã hội đang không ngừng tiến bộ."
+  },
+  "extra_examples": [
+   {
+    "zh": "我不喝咖啡。",
+    "py": "Wǒ bù hē kā fēi.",
+    "en": "I don't drink coffee.",
+    "vi": "Tôi không uống cà phê."
+   },
+   {
+    "zh": "谢谢！不客气。",
+    "py": "Xiè xie! Bù kè qi.",
+    "en": "Thank you! You're welcome.",
+    "vi": "Cảm ơn! Không có gì."
+   }
+  ]
+ },
+ {
+  "id": "b2_p106",
+  "hanviet": "oai",
+  "meaning_vi": "nghiêng; lệch; xiên; không ngay thẳng",
+  "meaning_zh": "不正；斜；不正当",
+  "etymology_en": "歪 is a rare character that simply spells out its own meaning: 不 (not) stacked on top of 正 (straight, upright). What is not upright is crooked, tilted or askew. 正 itself shows a foot 止 stopping exactly at a line 一, staying within bounds, and 歪 is the opposite of that.",
+  "etymology_vi": "歪 là chữ hiếm hoi tự 'đánh vần' nghĩa của mình: chữ 不 (không) chồng lên chữ 正 (ngay thẳng). Không ngay thẳng thì tức là nghiêng, lệch, xiên xẹo. Bản thân 正 vẽ bàn chân 止 dừng đúng tại vạch 一, không đi quá giới hạn; 歪 chính là điều ngược lại.",
+  "etymology_zh": "歪这个字很有意思，自己说明了意思：不在上面，正在下面，不正就是歪。正是脚止停在一条线一上，不越界；歪正好相反。",
+  "components": [
+   {
+    "char": "不",
+    "en": "not",
+    "vi": "không / bất",
+    "zh": "不"
+   },
+   {
+    "char": "正",
+    "en": "upright; straight",
+    "vi": "ngay thẳng / chính",
+    "zh": "正"
+   },
+   {
+    "char": "止",
+    "en": "foot; stop",
+    "vi": "bàn chân; dừng / chỉ",
+    "zh": "脚；停止"
+   }
+  ],
+  "mnemonic_vi": "KHÔNG 不 NGAY 正 thì là XIÊN 歪: chữ tự nói ra nghĩa của mình.",
+  "mnemonic_en": "Not 不 upright 正 is crooked 歪: the character spells out its own meaning.",
+  "mnemonic_zh": "不正就是歪：这个字自己把意思说出来了。",
+  "category": "abstract",
+  "compounds": [
+   {
+    "zh": "歪风",
+    "py": "wāi fēng",
+    "en": "unhealthy trend",
+    "vi": "thói xấu; xu hướng lệch lạc",
+    "hanviet": "oai phong"
+   },
+   {
+    "zh": "歪曲",
+    "py": "wāi qū",
+    "en": "distort; misrepresent",
+    "vi": "bóp méo; xuyên tạc",
+    "hanviet": "oai khúc"
+   },
+   {
+    "zh": "歪诗",
+    "py": "wāi shī",
+    "en": "inelegant verses; doggerel",
+    "vi": "thơ vụng; thơ con cóc",
+    "hanviet": "oai thi"
+   },
+   {
+    "zh": "歪斜",
+    "py": "wāi xié",
+    "en": "crooked",
+    "vi": "nghiêng lệch; xiên xẹo",
+    "hanviet": "oai tà"
+   },
+   {
+    "zh": "歪歪扭扭",
+    "py": "wāi wāi niǔ niǔ",
+    "en": "crooked; askew; shapeless and twisted",
+    "vi": "ngoằn ngoèo; xiêu vẹo",
+    "hanviet": ""
+   },
+   {
+    "zh": "邪门歪道",
+    "py": "xié mén wāi dào",
+    "en": "crooked ways; dishonest practices",
+    "vi": "đường lối bất chính; mánh khóe gian tà",
+    "hanviet": "tà môn oai đạo"
+   },
+   {
+    "zh": "**Example:** 这堵墙有点歪。",
+    "py": "Zhè dǔ qiáng yǒu diǎn wāi.",
+    "en": "This wall is a little tilted.",
+    "vi": "Bức tường này hơi nghiêng.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "这堵墙有点歪。",
+   "py": "Zhè dǔ qiáng yǒu diǎn wāi.",
+   "en": "This wall is a little tilted.",
+   "vi": "Bức tường này hơi nghiêng."
+  },
+  "extra_examples": [
+   {
+    "zh": "你的帽子歪了。",
+    "py": "Nǐ de mào zi wāi le.",
+    "en": "Your hat is askew.",
+    "vi": "Mũ của bạn bị lệch rồi."
+   },
+   {
+    "zh": "他的字写得歪歪扭扭。",
+    "py": "Tā de zì xiě de wāi wāi niǔ niǔ.",
+    "en": "His handwriting is all crooked.",
+    "vi": "Chữ của anh ấy viết ngoằn ngoèo."
+   }
+  ]
+ },
+ {
+  "id": "b2_p107",
+  "hanviet": "chí",
+  "meaning_vi": "đến; tới; đến mức; cực kỳ",
+  "meaning_zh": "到；到达；极",
+  "etymology_en": "If 不 is a bird flying up and out of reach, 至 is its mirror image: a bird folding its wings and diving straight down, the lowest stroke 一 being the ground it lands on. Landing is arriving, so 至 means to reach or arrive, and from 'reaching the very end' it also means 'utmost, extremely'.",
+  "etymology_vi": "Nếu 不 là con chim bay lên mất hút, thì 至 là hình ảnh ngược lại: con chim cụp cánh lao thẳng xuống, nét ngang dưới cùng 一 là mặt đất nó hạ cánh. Hạ cánh tức là đã tới, nên 至 nghĩa là đến, tới; từ ý 'tới tận cùng' mà có nghĩa 'cực, hết mức'.",
+  "etymology_zh": "不是鸟向上飞走，至正好相反：鸟收起翅膀一头向下，最下面的一横是它落下的地面。落地就是到达，所以至表示到、到达；由“到了尽头”又引申为“极、最”。",
+  "components": [
+   {
+    "char": "一",
+    "en": "the ground",
+    "vi": "mặt đất / nhất",
+    "zh": "地面"
+   },
+   {
+    "char": "土",
+    "en": "earth (lower part)",
+    "vi": "đất (phần dưới) / thổ",
+    "zh": "土（下部）"
+   },
+   {
+    "char": "不",
+    "en": "contrast: bird flying up",
+    "vi": "đối lập: chim bay lên / bất",
+    "zh": "对比：向上飞的鸟"
+   }
+  ],
+  "mnemonic_vi": "Con chim cụp cánh lao xuống chạm ĐẤT 土: đã ĐẾN 至 nơi rồi!",
+  "mnemonic_en": "The bird folds its wings and dives down to touch the earth 土: it has arrived 至!",
+  "mnemonic_zh": "鸟收起翅膀俯冲下来，落到土地上：到了！",
+  "category": "actions",
+  "compounds": [
+   {
+    "zh": "至诚",
+    "py": "zhì chéng",
+    "en": "utmost sincerity",
+    "vi": "chí thành; hết lòng chân thành",
+    "hanviet": "chí thành"
+   },
+   {
+    "zh": "至多",
+    "py": "zhì duō",
+    "en": "at the most",
+    "vi": "nhiều nhất là; tối đa",
+    "hanviet": "chí đa"
+   },
+   {
+    "zh": "至交",
+    "py": "zhì jiāo",
+    "en": "most intimate friend",
+    "vi": "bạn chí thân; chí giao",
+    "hanviet": "chí giao"
+   },
+   {
+    "zh": "至今",
+    "py": "zhì jīn",
+    "en": "up to now; so far",
+    "vi": "đến nay; cho tới giờ",
+    "hanviet": "chí kim"
+   },
+   {
+    "zh": "至上",
+    "py": "zhì shàng",
+    "en": "supreme; the highest",
+    "vi": "tối thượng; trên hết",
+    "hanviet": "chí thượng"
+   },
+   {
+    "zh": "至少",
+    "py": "zhì shǎo",
+    "en": "at the least",
+    "vi": "ít nhất; tối thiểu",
+    "hanviet": "chí thiểu"
+   },
+   {
+    "zh": "至死",
+    "py": "zhì sǐ",
+    "en": "till death",
+    "vi": "đến chết; chí tử",
+    "hanviet": "chí tử"
+   },
+   {
+    "zh": "至于",
+    "py": "zhì yú",
+    "en": "as for; as to",
+    "vi": "còn về; đến mức",
+    "hanviet": "chí vu"
+   },
+   {
+    "zh": "至高无上",
+    "py": "zhì gāo wú shàng",
+    "en": "most lofty; supreme",
+    "vi": "tối cao vô thượng; cao nhất",
+    "hanviet": "chí cao vô thượng"
+   },
+   {
+    "zh": "至理名言",
+    "py": "zhì lǐ míng yán",
+    "en": "maxim; famous dictum",
+    "vi": "chân lý; danh ngôn chí lý",
+    "hanviet": "chí lý danh ngôn"
+   },
+   {
+    "zh": "**Example:** 我至今还未得到他的答复。",
+    "py": "Wǒ zhì jīn hái wèi dé dào tā de dá fù.",
+    "en": "So far, I've had no reply from him yet.",
+    "vi": "Đến nay tôi vẫn chưa nhận được trả lời của anh ấy.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "我至今还未得到他的答复。",
+   "py": "Wǒ zhì jīn hái wèi dé dào tā de dá fù.",
+   "en": "So far, I've had no reply from him yet.",
+   "vi": "Đến nay tôi vẫn chưa nhận được trả lời của anh ấy."
+  },
+  "extra_examples": [
+   {
+    "zh": "我至少要睡八个小时。",
+    "py": "Wǒ zhì shǎo yào shuì bā gè xiǎo shí.",
+    "en": "I need at least eight hours of sleep.",
+    "vi": "Tôi cần ngủ ít nhất tám tiếng."
+   },
+   {
+    "zh": "他至今还住在北京。",
+    "py": "Tā zhì jīn hái zhù zài Běi jīng.",
+    "en": "He still lives in Beijing to this day.",
+    "vi": "Đến nay anh ấy vẫn sống ở Bắc Kinh."
+   }
+  ]
+ },
+ {
+  "id": "b2_p108",
+  "hanviet": "ốc",
+  "meaning_vi": "nhà; phòng; gian nhà",
+  "meaning_zh": "房子；屋子",
+  "etymology_en": "On top is 尸, which here is not a corpse but a figure lying down to rest; below it is 至, to arrive. The place you arrive at and lie down in is your house. The character thus paints home as the end of the road, the shelter where the journey stops and rest begins.",
+  "etymology_vi": "Phía trên là 尸, ở đây không phải xác chết mà là người nằm nghỉ; phía dưới là 至, đến nơi. Chỗ ta về tới rồi ngả lưng nằm xuống chính là nhà. Chữ này vẽ ngôi nhà như điểm cuối con đường, nơi che chở để dừng bước và nghỉ ngơi.",
+  "etymology_zh": "上面的尸在这里不是尸体，而是躺下休息的人；下面的至是到达。到了以后躺下休息的地方，就是屋。屋就是旅途的终点、歇脚的地方。",
+  "components": [
+   {
+    "char": "尸",
+    "en": "a reclining figure",
+    "vi": "người nằm nghỉ / thi",
+    "zh": "躺着的人"
+   },
+   {
+    "char": "至",
+    "en": "arrive; reach (phonetic)",
+    "vi": "đến, tới / chí (biểu âm)",
+    "zh": "到达（表音）"
+   }
+  ],
+  "mnemonic_vi": "ĐẾN 至 nơi là ngả lưng NẰM 尸 nghỉ ngay: đó là NHÀ 屋.",
+  "mnemonic_en": "Arrive 至 and lie down 尸 to rest at once: that is a house 屋.",
+  "mnemonic_zh": "到至了就躺尸下来休息，这就是屋。",
+  "category": "objects",
+  "compounds": [
+   {
+    "zh": "屋顶",
+    "py": "wū dǐng",
+    "en": "roof",
+    "vi": "mái nhà; nóc nhà",
+    "hanviet": "ốc đỉnh"
+   },
+   {
+    "zh": "屋脊",
+    "py": "wū jǐ",
+    "en": "ridge (of a roof)",
+    "vi": "nóc nhà; sống mái",
+    "hanviet": "ốc tích"
+   },
+   {
+    "zh": "屋架",
+    "py": "wū jià",
+    "en": "roof truss",
+    "vi": "khung mái; vì kèo",
+    "hanviet": "ốc giá"
+   },
+   {
+    "zh": "屋檐",
+    "py": "wū yán",
+    "en": "eaves",
+    "vi": "mái hiên",
+    "hanviet": "ốc diêm"
+   },
+   {
+    "zh": "屋宇",
+    "py": "wū yǔ",
+    "en": "house",
+    "vi": "nhà cửa",
+    "hanviet": "ốc vũ"
+   },
+   {
+    "zh": "屋子",
+    "py": "wū zi",
+    "en": "dwelling place",
+    "vi": "căn nhà; gian phòng",
+    "hanviet": ""
+   },
+   {
+    "zh": "瓦屋面",
+    "py": "wǎ wū miàn",
+    "en": "tile roofing",
+    "vi": "mái ngói",
+    "hanviet": ""
+   },
+   {
+    "zh": "世界屋脊",
+    "py": "shì jiè wū jǐ",
+    "en": "the roof of the world (The Himalayas)",
+    "vi": "nóc nhà thế giới (Himalaya)",
+    "hanviet": "thế giới ốc tích"
+   },
+   {
+    "zh": "**Example:** 她的屋子后面有个大花园。",
+    "py": "Tā de wū zi hòu miàn yǒu gè dà huā yuán.",
+    "en": "There is a big garden behind her house.",
+    "vi": "Sau nhà cô ấy có một khu vườn lớn.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "她的屋子后面有个大花园。",
+   "py": "Tā de wū zi hòu miàn yǒu gè dà huā yuán.",
+   "en": "There is a big garden behind her house.",
+   "vi": "Sau nhà cô ấy có một khu vườn lớn."
+  },
+  "extra_examples": [
+   {
+    "zh": "屋子里很暖和。",
+    "py": "Wū zi lǐ hěn nuǎn huo.",
+    "en": "It's very warm inside the house.",
+    "vi": "Trong nhà rất ấm."
+   },
+   {
+    "zh": "屋顶上有一只猫。",
+    "py": "Wū dǐng shàng yǒu yī zhī māo.",
+    "en": "There is a cat on the roof.",
+    "vi": "Trên mái nhà có một con mèo."
+   }
+  ]
+ },
+ {
+  "id": "b2_p109",
+  "hanviet": "thất",
+  "meaning_vi": "phòng; buồng; gian",
+  "meaning_zh": "房间；屋子",
+  "etymology_en": "A roof 宀 covers 至, to arrive. You have come in from outside and are now under the roof, enclosed by walls: that is a room. While 屋 is the whole building you come home to, 室 is the inner chamber inside it, the bedroom, office or classroom where you actually settle.",
+  "etymology_vi": "Mái nhà 宀 che trên chữ 至 (đến nơi). Bạn đã từ ngoài bước vào, đang ở dưới mái và được tường bao quanh: đó là căn phòng. Nếu 屋 là cả ngôi nhà ta trở về, thì 室 là gian phòng bên trong, nơi ta thật sự ngồi lại: phòng ngủ, văn phòng, lớp học.",
+  "etymology_zh": "宝盖头宀下面是至。从外面走进来，到了屋顶下、四壁之中，就是一间室。屋是整座房子，室是房子里面的一间，比如卧室、办公室、教室。",
+  "components": [
+   {
+    "char": "宀",
+    "en": "roof",
+    "vi": "mái nhà (bộ miên) / miên",
+    "zh": "宝盖头：屋顶"
+   },
+   {
+    "char": "至",
+    "en": "arrive; reach",
+    "vi": "đến, tới / chí",
+    "zh": "到达"
+   }
+  ],
+  "mnemonic_vi": "Bước ĐẾN 至 dưới MÁI 宀 nhà, bốn bề tường bao: ta đang ở trong PHÒNG 室.",
+  "mnemonic_en": "Arrive 至 under the roof 宀 with walls all round: you are in a room 室.",
+  "mnemonic_zh": "到至了屋顶宀下面，四面是墙：你在室里了。",
+  "category": "objects",
+  "compounds": [
+   {
+    "zh": "室外",
+    "py": "shì wài",
+    "en": "outdoor",
+    "vi": "ngoài trời; ngoài phòng",
+    "hanviet": "thất ngoại"
+   },
+   {
+    "zh": "课室",
+    "py": "kè shì",
+    "en": "classroom",
+    "vi": "phòng học; lớp học",
+    "hanviet": "khóa thất"
+   },
+   {
+    "zh": "卧室",
+    "py": "wò shì",
+    "en": "bedroom",
+    "vi": "phòng ngủ",
+    "hanviet": "ngọa thất"
+   },
+   {
+    "zh": "办公室",
+    "py": "bàn gōng shì",
+    "en": "office",
+    "vi": "văn phòng; phòng làm việc",
+    "hanviet": "biện công thất"
+   },
+   {
+    "zh": "会客室",
+    "py": "huì kè shì",
+    "en": "reception room",
+    "vi": "phòng tiếp khách",
+    "hanviet": "hội khách thất"
+   },
+   {
+    "zh": "室内设计",
+    "py": "shì nèi shè jì",
+    "en": "interior designing",
+    "vi": "thiết kế nội thất",
+    "hanviet": "thất nội thiết kế"
+   },
+   {
+    "zh": "室内装饰",
+    "py": "shì nèi zhuāng shì",
+    "en": "interior decorating",
+    "vi": "trang trí nội thất",
+    "hanviet": "thất nội trang sức"
+   },
+   {
+    "zh": "**Example:** 他把一架电视机放在卧室里。",
+    "py": "Tā bǎ yī jià diàn shì jī fàng zài wò shì lǐ.",
+    "en": "He put a TV set in his bedroom.",
+    "vi": "Anh ấy đặt một chiếc ti vi trong phòng ngủ.",
+    "hanviet": ""
+   }
+  ],
+  "example": {
+   "zh": "他把一架电视机放在卧室里。",
+   "py": "Tā bǎ yī jià diàn shì jī fàng zài wò shì lǐ.",
+   "en": "He put a TV set in his bedroom.",
+   "vi": "Anh ấy đặt một chiếc ti vi trong phòng ngủ."
+  },
+  "extra_examples": [
+   {
+    "zh": "老师在办公室。",
+    "py": "Lǎo shī zài bàn gōng shì.",
+    "en": "The teacher is in the office.",
+    "vi": "Thầy giáo đang ở văn phòng."
+   },
+   {
+    "zh": "我的卧室很小。",
+    "py": "Wǒ de wò shì hěn xiǎo.",
+    "en": "My bedroom is very small.",
+    "vi": "Phòng ngủ của tôi rất nhỏ."
+   }
+  ]
+ }
+]

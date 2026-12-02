@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 214 L88 58 L126 96 L168 44 L238 214 Z" fill="#a39686"/>
+<path d="M76 86 L88 58 L100 72 L92 84 Z M156 60 L168 44 L180 66 L168 70 Z" fill="#ffffff"/>
+<path d="M28 196 Q60 170 90 184 L92 214 L22 214 Z M164 182 Q200 168 232 196 L236 214 L160 214 Z" fill="#5bb35b"/>
+<ellipse cx="128" cy="142" rx="24" ry="17" fill="#4a3f38"/>
+<path d="M118 150 Q102 180 96 212" fill="none" stroke="#3a2a1e" stroke-width="12"/>
+<path d="M118 150 Q102 180 96 212" fill="none" stroke="#4aa3df" stroke-width="7"/>
+<path d="M136 150 Q160 176 164 212" fill="none" stroke="#3a2a1e" stroke-width="12"/>
+<path d="M136 150 Q160 176 164 212" fill="none" stroke="#4aa3df" stroke-width="7"/>
+<path d="M128 152 L128 212" fill="none" stroke="#3a2a1e" stroke-width="12"/>
+<path d="M128 152 L128 212" fill="none" stroke="#7cc6f2" stroke-width="7"/>
+<ellipse cx="128" cy="218" rx="76" ry="13" fill="#7cc6f2"/>
+<path d="M84 214 Q92 218 100 214 M150 220 Q158 224 166 220" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M84 180 Q90 188 84 192 Q78 188 84 180 Z M176 178 Q182 186 176 190 Q170 186 176 178 Z" fill="#7cc6f2" stroke-width="2"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 138"/><path d="M281 134 L292 138 L293 126"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M330 138 Q328 60 385 54 Q442 60 440 138"/>
+<path class="st" d="M352 100 L418 100"/>
+<path class="st" d="M385 74 L385 212"/>
+<path class="st" d="M360 140 Q350 164 336 188"/>
+<path class="st" d="M410 140 Q420 164 434 188"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 138"/><path d="M501 134 L512 138 L513 126"/></g>
+<g class="s3">
+<text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">泉</text>
+</g>
+</svg>

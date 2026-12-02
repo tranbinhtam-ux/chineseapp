@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="128" cy="228" rx="100" ry="8" fill="#cfe6b8" stroke="none"/>
+<path d="M200 228 L204 120 L216 120 L222 228 Z" fill="#a86b3c"/>
+<path d="M208 70 L40 54" fill="none" stroke="#a86b3c" stroke-width="9"/>
+<circle cx="210" cy="56" r="28" fill="#5bb35b"/>
+<circle cx="190" cy="96" r="22" fill="#5bb35b"/>
+<circle cx="228" cy="96" r="16" fill="#5bb35b"/>
+<path d="M112 58 L112 50 Q112 42 120 44" fill="none" stroke-width="3"/>
+<path d="M96 62 L128 62 L176 82 L168 112 L146 104 L148 212 L76 212 L78 104 L56 112 L48 82 Z" fill="#7a6ad8"/>
+<path d="M80 108 L110 108 L110 140 L80 140 Z" fill="#f2b632"/>
+<path d="M110 140 L146 140 L146 176 L110 176 Z" fill="#e8554a"/>
+<path d="M78 176 L110 176 L110 210 L78 210 Z" fill="#5bb35b"/>
+<path d="M128 70 L168 86 L162 106 L128 96 Z" fill="#7cc6f2"/>
+<path d="M50 84 L80 72 L82 96 L56 108 Z" fill="#f29a4a"/>
+<path d="M96 62 L112 96 L128 62" fill="#fff3e0"/>
+<path d="M80 108 L110 108 L110 140 M110 176 L146 176 M78 176 L110 176 L110 210" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="4 4"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 135 Q275 108 292 135"/><path d="M281 130 L292 135 L291 123"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M385 30 L385 46"/>
+<path class="st" d="M334 54 L436 54"/>
+<path class="st" d="M374 56 L344 108"/>
+<path class="st" d="M396 56 L428 108"/>
+<path class="st" d="M330 144 L440 144"/>
+<path class="st" d="M385 118 L385 218"/>
+<path class="st" d="M385 146 L338 200"/>
+<path class="st" d="M385 146 L432 200"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 135 Q495 108 512 135"/><path d="M501 130 L512 135 L511 123"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">杂</text></g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M120 112 L190 46" fill="none" stroke="#3a2a1e" stroke-width="24"/>
+<path d="M120 112 L190 46" fill="none" stroke="#fff8ea" stroke-width="17"/>
+<circle cx="186" cy="36" r="14" fill="#fff8ea" stroke="#3a2a1e" stroke-width="3.5"/><circle cx="204" cy="54" r="14" fill="#fff8ea" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M120 112 L190 46" fill="none" stroke="#fff8ea" stroke-width="16"/>
+<path d="M60 150 Q50 100 100 96 Q140 94 146 130 Q152 190 100 208 Q60 214 60 150 Z" fill="#b8653a" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M82 130 Q100 118 120 126 M78 160 Q96 150 118 158 M88 188 Q104 180 124 184" fill="none" stroke="#e8955a" stroke-width="5"/>
+<path d="M150 200 Q190 196 220 210" fill="none" stroke="#f2b632" stroke-width="4"/>
+<ellipse cx="200" cy="200" rx="22" ry="9" fill="#e8554a" stroke="#3a2a1e" stroke-width="3.5"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M258 140 Q275 112 292 138"/><path d="M282 134 L292 138 L294 127"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path class="st" d="M346 44 L426 44 L426 98 L346 98 Z"/><path class="st" d="M370 58 L370 84 L402 84"/><path class="st" d="M350 118 L350 204"/><path class="st" d="M350 118 L422 118 L422 206 Q416 214 404 206"/><path class="st" d="M352 146 L420 146"/><path class="st" d="M352 174 L420 174"/></g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M478 140 Q495 112 512 138"/><path d="M502 134 L512 138 L514 127"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">骨</text></g>
+</svg>

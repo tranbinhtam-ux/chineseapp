@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="128" cy="214" rx="100" ry="9" fill="#e9dcc8"/>
+<path d="M40 170 L18 180 L40 186 Z" fill="#8fc46a" stroke="#3a2a1e" stroke-width="3.5"/>
+<ellipse cx="70" cy="192" rx="16" ry="20" fill="#8fc46a" stroke="#3a2a1e" stroke-width="3.5"/>
+<ellipse cx="180" cy="192" rx="16" ry="20" fill="#8fc46a" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M35 180 Q40 78 125 74 Q212 78 210 180 Z" fill="#5f9e4a" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M100 100 L154 100 L170 135 L154 168 L100 168 L84 135 Z" fill="#8fd06a" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M100 100 L80 84 M154 100 L174 84 M84 135 L38 135 M170 135 L210 135 M100 168 L94 178 M154 168 L160 178" fill="none" stroke="#3a2a1e" stroke-width="3.5"/>
+<rect x="28" y="172" width="190" height="14" rx="7" fill="#c9a24a" stroke="#3a2a1e" stroke-width="3.5"/>
+<ellipse cx="205" cy="152" rx="13" ry="26" transform="rotate(35 205 152)" fill="#8fc46a" stroke="#3a2a1e" stroke-width="3.5"/>
+<circle cx="218" cy="126" r="20" fill="#8fc46a" stroke="#3a2a1e" stroke-width="3.5"/>
+<circle cx="225" cy="121" r="3.5" fill="#3a2a1e"/>
+<path d="M222 135 Q230 136 234 130" fill="none" stroke="#3a2a1e" stroke-width="3.5"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M258 140 Q275 112 292 138"/><path d="M282 134 L292 138 L294 127"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path class="st" d="M385 72 C365 66 368 36 385 36 C402 36 405 66 385 72"/><path class="st" d="M385 80 C440 80 448 190 385 192 C322 190 330 80 385 80 Z"/><path class="st" d="M385 94 L385 178"/><path class="st" d="M346 135 L424 135"/><path class="st" d="M346 105 L318 90"/><path class="st" d="M424 105 L452 90"/><path class="st" d="M346 165 L318 182"/><path class="st" d="M424 165 L452 182"/><path class="st" d="M385 192 L385 216"/></g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M478 140 Q495 112 512 138"/><path d="M502 134 L512 138 L514 127"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">龟</text><circle cx="690" cy="60" r="7" fill="#8fc46a"/></g>
+</svg>

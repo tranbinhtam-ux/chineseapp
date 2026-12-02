@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="125" cy="216" rx="105" ry="9" fill="#8bc46a" stroke="none"/>
+<path d="M115 215 L118 120 L132 120 L135 215 Z" fill="#a86b3c"/>
+<ellipse cx="125" cy="82" rx="100" ry="58" fill="#5bb35b"/>
+<circle cx="80" cy="78" r="8" fill="#8e3fa0"/>
+<circle cx="112" cy="56" r="8" fill="#8e3fa0"/>
+<circle cx="152" cy="68" r="8" fill="#8e3fa0"/>
+<circle cx="182" cy="98" r="8" fill="#8e3fa0"/>
+<circle cx="96" cy="110" r="8" fill="#8e3fa0"/>
+<circle cx="142" cy="106" r="8" fill="#8e3fa0"/>
+<circle cx="56" cy="104" r="8" fill="#8e3fa0"/>
+<path d="M52 176 L78 176 L84 212 L46 212 Z" fill="#f2b632"/>
+<path d="M74 182 L90 148" fill="none" stroke="#3a2a1e" stroke-width="9"/>
+<path d="M74 182 L90 148" fill="none" stroke="#f6c9a0" stroke-width="4"/>
+<circle cx="65" cy="162" r="14" fill="#f6c9a0"/>
+<path d="M52 158 Q60 144 76 152" fill="none" stroke-width="5"/>
+<circle cx="70" cy="162" r="2" fill="#3a2a1e" stroke="none"/>
+<path d="M172 181 L198 181 L204 212 L166 212 Z" fill="#7cc6f2"/>
+<circle cx="185" cy="167" r="14" fill="#f6c9a0"/>
+<path d="M172 162 Q180 150 196 156" fill="none" stroke-width="5"/>
+<circle cx="180" cy="167" r="2" fill="#3a2a1e" stroke="none"/>
+<path d="M178 174 Q182 177 186 174" fill="none" stroke-width="2"/>
+<circle cx="164" cy="192" r="7" fill="#8e3fa0"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M258 134 Q275 110 292 134"/><path d="M283 127 L292 134 L281 136"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M330 70 L440 70"/>
+<path class="st" d="M385 36 L385 122"/>
+<path class="st" d="M385 74 L340 112"/>
+<path class="st" d="M385 74 L430 112"/>
+<path class="st" d="M352 138 L420 138 L390 160"/>
+<path class="st" d="M390 160 Q395 200 380 210 Q372 218 360 210"/>
+<path class="st" d="M330 178 L440 178"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M478 134 Q495 110 512 134"/><path d="M503 127 L512 134 L501 136"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">李</text></g>
+</svg>

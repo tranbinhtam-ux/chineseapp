@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M150 214 L136 236 L172 228 Z M150 214 L180 226 L178 200 Z" fill="#f28a5a" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M74 92 Q190 66 204 142 Q208 200 150 214" fill="none" stroke="#3a2a1e" stroke-width="39"/><path d="M74 92 Q190 66 204 142 Q208 200 150 214" fill="none" stroke="#f28a5a" stroke-width="32"/>
+<path d="M120 74 L126 112 M160 80 L150 116 M190 108 L164 130 M204 150 L172 150 M194 186 L166 172" fill="none" stroke="#c9552a" stroke-width="3"/>
+<path d="M110 112 L104 136 M134 116 L132 140 M158 124 L150 146 M176 140 L164 160" fill="none" stroke="#c9552a" stroke-width="4"/>
+<path d="M58 70 Q30 76 22 108 Q40 118 74 110 Z" fill="#f28a5a" stroke="#3a2a1e" stroke-width="3.5"/>
+<circle cx="54" cy="84" r="5" fill="#3a2a1e"/>
+<path d="M26 98 Q10 60 40 30 Q70 12 100 26 M30 104 Q30 50 80 40" fill="none" stroke="#3a2a1e" stroke-width="3.5"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M258 140 Q275 112 292 138"/><path d="M282 134 L292 138 L294 127"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path class="st" d="M335 55 C361 55 363 98 335 102 C307 98 309 55 335 55 Z"/><path class="st" d="M335 102 L335 205"/><path class="st" d="M311 150 L359 150"/><path class="st" d="M349 172 L359 190"/><path class="st" d="M370 55 L456 55"/><path class="st" d="M412 55 L412 212"/><path class="st" d="M420 108 L448 138"/></g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M478 140 Q495 112 512 138"/><path d="M502 134 L512 138 L514 127"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">虾</text></g>
+</svg>

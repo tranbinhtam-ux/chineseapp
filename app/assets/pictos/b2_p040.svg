@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><g transform="translate(150,122) rotate(-32) scale(0.9)"><path d="M-90 -12 L70 -12 Q98 -12 102 14 L-90 14 Z" fill="#dfe6ea"/><path d="M-80 -4 L60 -4" fill="none" stroke="#9aa9b0" stroke-width="3"/><rect x="-102" y="-22" width="12" height="44" rx="3" fill="#f2b632"/><rect x="-152" y="-8" width="50" height="16" rx="4" fill="#a86b3c"/><circle cx="-156" cy="0" r="9" fill="#f2b632"/></g><path d="M15 0" fill="none"/><path d="M60 186 Q50 206 58 226 M60 186 Q70 208 66 228" fill="none" stroke="#e8554a" stroke-width="5"/></g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 114 292 134"/><path d="M282 133 L292 134 L291 124"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path class="st" d="M352 60 L425 60 Q438 150 382 215"/><path class="st" d="M392 64 Q380 150 318 196"/></g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 114 512 134"/><path d="M502 133 L512 134 L511 124"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">刀</text></g>
+</svg>

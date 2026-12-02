@@ -1,0 +1,3247 @@
+[
+ {
+  "id": "b1_p016",
+  "book": 1,
+  "pdfPage": 16,
+  "printedPage": "1",
+  "char": "女",
+  "trad": "",
+  "pinyin": "nǚ",
+  "meaning_en": "woman; girl; daughter",
+  "strokes": 3,
+  "strokes_note": "3",
+  "etymology_en": "The original pictograph showed a woman in a bowing position; it was then simplified to a humbler kneeling figure. The modern form is read by the cartoonist as a woman taking a big stride to keep up with man.",
+  "components": "(none; pictograph)",
+  "compounds": [
+   {
+    "zh": "女儿",
+    "py": "nǚ ér",
+    "en": "daughter"
+   },
+   {
+    "zh": "女工",
+    "py": "nǚ gōng",
+    "en": "woman worker"
+   },
+   {
+    "zh": "女皇",
+    "py": "nǚ huáng",
+    "en": "empress"
+   },
+   {
+    "zh": "女人",
+    "py": "nǚ rén",
+    "en": "woman"
+   },
+   {
+    "zh": "女士",
+    "py": "nǚ shì",
+    "en": "lady"
+   },
+   {
+    "zh": "女王",
+    "py": "nǚ wáng",
+    "en": "queen"
+   },
+   {
+    "zh": "女性",
+    "py": "nǚ xìng",
+    "en": "the female"
+   },
+   {
+    "zh": "女婿",
+    "py": "nǚ xù",
+    "en": "son-in-law"
+   },
+   {
+    "zh": "女子",
+    "py": "nǚ zǐ",
+    "en": "girl or woman"
+   },
+   {
+    "zh": "女朋友",
+    "py": "nǚ péng yǒu",
+    "en": "girl friend"
+   },
+   {
+    "zh": "女主角",
+    "py": "nǚ zhǔ jué",
+    "en": "female lead"
+   },
+   {
+    "zh": "女主人",
+    "py": "nǚ zhǔ rén",
+    "en": "hostess"
+   },
+   {
+    "zh": "妇女",
+    "py": "fù nǚ",
+    "en": "woman"
+   },
+   {
+    "zh": "子女",
+    "py": "zǐ nǚ",
+    "en": "children"
+   },
+   {
+    "zh": "**Example:** 我们的工厂有很多女工。",
+    "py": "Wǒ mén de gōng chǎng yǒu hěn duō nǚ gōng.",
+    "en": "Our factory has many woman workers."
+   }
+  ],
+  "example": {
+   "zh": "我们的工厂有很多女工。",
+   "py": "Wǒ mén de gōng chǎng yǒu hěn duō nǚ gōng.",
+   "en": "Our factory has many woman workers."
+  }
+ },
+ {
+  "id": "b1_p017",
+  "book": 1,
+  "pdfPage": 17,
+  "printedPage": "2",
+  "char": "子",
+  "trad": "",
+  "pinyin": "zǐ",
+  "meaning_en": "infant; child; son",
+  "strokes": 3,
+  "strokes_note": "3",
+  "etymology_en": "Originally a picture of an infant with outstretched arms and legs; later modified to show the legs wrapped in swaddling bands.",
+  "components": "(none; pictograph)",
+  "compounds": [
+   {
+    "zh": "子弹",
+    "py": "zǐ dàn",
+    "en": "bullet"
+   },
+   {
+    "zh": "子弟",
+    "py": "zǐ dì",
+    "en": "young generations"
+   },
+   {
+    "zh": "子女",
+    "py": "zǐ nǚ",
+    "en": "children"
+   },
+   {
+    "zh": "子孙",
+    "py": "zǐ sūn",
+    "en": "descendants"
+   },
+   {
+    "zh": "子夜",
+    "py": "zǐ yè",
+    "en": "midnight"
+   },
+   {
+    "zh": "子音",
+    "py": "zǐ yīn",
+    "en": "consonant"
+   },
+   {
+    "zh": "子子孙孙",
+    "py": "zǐ zǐ sūn sūn",
+    "en": "descendants"
+   },
+   {
+    "zh": "孩子",
+    "py": "hái zǐ",
+    "en": "child"
+   },
+   {
+    "zh": "**Example:** 这个孩子很聪明。",
+    "py": "Zhè gè hái zǐ hěn cōng míng.",
+    "en": "This child is very intelligent."
+   }
+  ],
+  "example": {
+   "zh": "这个孩子很聪明。",
+   "py": "Zhè gè hái zǐ hěn cōng míng.",
+   "en": "This child is very intelligent."
+  }
+ },
+ {
+  "id": "b1_p018",
+  "book": 1,
+  "pdfPage": 18,
+  "printedPage": "3",
+  "char": "好",
+  "trad": "",
+  "pinyin": "hǎo",
+  "meaning_en": "good; right; excellent",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "Combines 女 (girl/daughter) with 子 (child/son): man found his greatest good in having a wife and child, or a son and a daughter.",
+  "components": "女 (girl or daughter), 子 (child or son)",
+  "compounds": [
+   {
+    "zh": "好吃",
+    "py": "hǎo chī",
+    "en": "delicious"
+   },
+   {
+    "zh": "好处",
+    "py": "hǎo chù",
+    "en": "benefit; advantage"
+   },
+   {
+    "zh": "好感",
+    "py": "hǎo gǎn",
+    "en": "good impression"
+   },
+   {
+    "zh": "好汉",
+    "py": "hǎo hàn",
+    "en": "worthy man"
+   },
+   {
+    "zh": "好久",
+    "py": "hǎo jiǔ",
+    "en": "a long time"
+   },
+   {
+    "zh": "好看",
+    "py": "hǎo kàn",
+    "en": "good looking"
+   },
+   {
+    "zh": "好听",
+    "py": "hǎo tīng",
+    "en": "pleasant to the ear"
+   },
+   {
+    "zh": "好象",
+    "py": "hǎo xiàng",
+    "en": "look alike"
+   },
+   {
+    "zh": "好笑",
+    "py": "hǎo xiào",
+    "en": "funny"
+   },
+   {
+    "zh": "好心",
+    "py": "hǎo xīn",
+    "en": "kind-hearted"
+   },
+   {
+    "zh": "好意",
+    "py": "hǎo yì",
+    "en": "well-intentioned"
+   },
+   {
+    "zh": "好在",
+    "py": "hǎo zài",
+    "en": "fortunately; thanks to"
+   },
+   {
+    "zh": "好转",
+    "py": "hǎo zhuǎn",
+    "en": "turn for the better"
+   },
+   {
+    "zh": "好人好事",
+    "py": "hǎo rén hǎo shì",
+    "en": "good personalities and good deeds"
+   },
+   {
+    "zh": "**Example:** 这首歌很好听。",
+    "py": "Zhè shǒu gē hěn hǎo tīng.",
+    "en": "This song is very pleasant to the ear."
+   }
+  ],
+  "example": {
+   "zh": "这首歌很好听。",
+   "py": "Zhè shǒu gē hěn hǎo tīng.",
+   "en": "This song is very pleasant to the ear."
+  }
+ },
+ {
+  "id": "b1_p019",
+  "book": 1,
+  "pdfPage": 19,
+  "printedPage": "4",
+  "char": "安",
+  "trad": "",
+  "pinyin": "ān",
+  "meaning_en": "peace; contentment",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "Woman (女) under a roof (宀): the idea that peace comes from having only one woman under the roof, or keeping her within the house.",
+  "components": "女 (woman), 宀 (roof)",
+  "compounds": [
+   {
+    "zh": "安定",
+    "py": "ān dìng",
+    "en": "stable"
+   },
+   {
+    "zh": "安静",
+    "py": "ān jìng",
+    "en": "serene; quiet or peaceful"
+   },
+   {
+    "zh": "安乐",
+    "py": "ān lè",
+    "en": "peace and happiness"
+   },
+   {
+    "zh": "安眠",
+    "py": "ān mián",
+    "en": "sleep peacefully"
+   },
+   {
+    "zh": "安宁",
+    "py": "ān níng",
+    "en": "peaceful; free from troubles"
+   },
+   {
+    "zh": "安排",
+    "py": "ān pái",
+    "en": "arrange"
+   },
+   {
+    "zh": "安全",
+    "py": "ān quán",
+    "en": "safe; secure"
+   },
+   {
+    "zh": "安慰",
+    "py": "ān wèi",
+    "en": "comfort; console"
+   },
+   {
+    "zh": "安心",
+    "py": "ān xīn",
+    "en": "feel at ease; free from worries"
+   },
+   {
+    "zh": "安装",
+    "py": "ān zhuāng",
+    "en": "install; assemble"
+   },
+   {
+    "zh": "安分守己",
+    "py": "ān fèn shǒu jǐ",
+    "en": "law abiding; be contented with one's lot"
+   },
+   {
+    "zh": "安居乐业",
+    "py": "ān jū lè yè",
+    "en": "live and work in contentment"
+   },
+   {
+    "zh": "不安",
+    "py": "bù ān",
+    "en": "uneasy; worried"
+   },
+   {
+    "zh": "**Example:** 用行人天桥过路最安全。",
+    "py": "Yòng xíng rén tiān qiáo guò lù zuì ān quán.",
+    "en": "The safest way to cross the road is to use an overhead bridge."
+   }
+  ],
+  "example": {
+   "zh": "用行人天桥过路最安全。",
+   "py": "Yòng xíng rén tiān qiáo guò lù zuì ān quán.",
+   "en": "The safest way to cross the road is to use an overhead bridge."
+  }
+ },
+ {
+  "id": "b1_p020",
+  "book": 1,
+  "pdfPage": 20,
+  "printedPage": "5",
+  "char": "字",
+  "trad": "",
+  "pinyin": "zì",
+  "meaning_en": "written character",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "Written words, transcribed onto bamboo books to preserve them, were cherished like a child (子) under a roof (宀); hence 字.",
+  "components": "子 (child), 宀 (roof)",
+  "compounds": [
+   {
+    "zh": "字典",
+    "py": "zì diǎn",
+    "en": "dictionary"
+   },
+   {
+    "zh": "字号",
+    "py": "zì hào",
+    "en": "name of shop"
+   },
+   {
+    "zh": "字迹",
+    "py": "zì jī",
+    "en": "handwriting"
+   },
+   {
+    "zh": "字据",
+    "py": "zì jù",
+    "en": "written receipt"
+   },
+   {
+    "zh": "字句",
+    "py": "zì jù",
+    "en": "words and expressions"
+   },
+   {
+    "zh": "字母",
+    "py": "zì mǔ",
+    "en": "letter of an alphabet"
+   },
+   {
+    "zh": "字幕",
+    "py": "zì mù",
+    "en": "subtitle"
+   },
+   {
+    "zh": "字体",
+    "py": "zì tǐ",
+    "en": "style of calligraphy"
+   },
+   {
+    "zh": "字里行间",
+    "py": "zì lǐ háng jiān",
+    "en": "between the lines"
+   },
+   {
+    "zh": "写字",
+    "py": "xiě zì",
+    "en": "writing (words)"
+   },
+   {
+    "zh": "**Example:** 他的字体很美。",
+    "py": "Tā de zì tǐ hěn měi.",
+    "en": "His handwriting is very beautiful."
+   }
+  ],
+  "example": {
+   "zh": "他的字体很美。",
+   "py": "Tā de zì tǐ hěn měi.",
+   "en": "His handwriting is very beautiful."
+  }
+ },
+ {
+  "id": "b1_p021",
+  "book": 1,
+  "pdfPage": 21,
+  "printedPage": "6",
+  "char": "豕",
+  "trad": "",
+  "pinyin": "shǐ",
+  "meaning_en": "pig",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "A pictograph of a pig whose head is reduced to a line (一), with belly and paws on the left and back and tail on the right; the domestic pig symbolised prosperity. Note on page: 豕 (shǐ) is the literary term for pig and practically obsolete; 猪 (zhū) is used instead, so the compounds use 猪.",
+  "components": "一 (line for the head)",
+  "compounds": [
+   {
+    "zh": "猪排",
+    "py": "zhū pái",
+    "en": "pork ribs"
+   },
+   {
+    "zh": "猪肉",
+    "py": "zhū ròu",
+    "en": "pork"
+   },
+   {
+    "zh": "猪油",
+    "py": "zhū yóu",
+    "en": "lard"
+   },
+   {
+    "zh": "猪肝色",
+    "py": "zhū gān sè",
+    "en": "maroon colour"
+   },
+   {
+    "zh": "懒猪",
+    "py": "lǎn zhū",
+    "en": "lazy pig"
+   },
+   {
+    "zh": "**Example:** 回教徒不能吃猪肉。",
+    "py": "Huí jiào tú bù néng chī zhū ròu.",
+    "en": "Muslims cannot eat pork."
+   }
+  ],
+  "example": {
+   "zh": "回教徒不能吃猪肉。",
+   "py": "Huí jiào tú bù néng chī zhū ròu.",
+   "en": "Muslims cannot eat pork."
+  }
+ },
+ {
+  "id": "b1_p022",
+  "book": 1,
+  "pdfPage": 22,
+  "printedPage": "7",
+  "char": "家",
+  "trad": "",
+  "pinyin": "jiā",
+  "meaning_en": "house; family",
+  "strokes": 10,
+  "strokes_note": "10",
+  "etymology_en": "A pig (豕) under a roof (宀) gave the concept of home; the domesticated pig caused no trouble and roamed freely in the house.",
+  "components": "豕 (pig), 宀 (roof)",
+  "compounds": [
+   {
+    "zh": "家产",
+    "py": "jiā chǎn",
+    "en": "family's property"
+   },
+   {
+    "zh": "家畜",
+    "py": "jiā chù",
+    "en": "domestic animals; livestock"
+   },
+   {
+    "zh": "家具",
+    "py": "jiā jù",
+    "en": "furniture"
+   },
+   {
+    "zh": "家眷",
+    "py": "jiā juàn",
+    "en": "family (wife and children)"
+   },
+   {
+    "zh": "家庭",
+    "py": "jiā tíng",
+    "en": "family; home"
+   },
+   {
+    "zh": "家务",
+    "py": "jiā wù",
+    "en": "household chores"
+   },
+   {
+    "zh": "家乡",
+    "py": "jiā xiāng",
+    "en": "native place"
+   },
+   {
+    "zh": "家园",
+    "py": "jiā yuán",
+    "en": "native place; homeland"
+   },
+   {
+    "zh": "家长",
+    "py": "jiā zhǎng",
+    "en": "parents"
+   },
+   {
+    "zh": "家政",
+    "py": "jiā zhèng",
+    "en": "domestic science; domestic affairs"
+   },
+   {
+    "zh": "家族",
+    "py": "jiā zú",
+    "en": "clan or the family"
+   },
+   {
+    "zh": "家常便饭",
+    "py": "jiā cháng biàn fàn",
+    "en": "ordinary meal"
+   },
+   {
+    "zh": "家家户户",
+    "py": "jiā jiā hù hù",
+    "en": "every family"
+   },
+   {
+    "zh": "家破人亡",
+    "py": "jiā pò rén wáng",
+    "en": "broken family and its members demised"
+   },
+   {
+    "zh": "家喻户晓",
+    "py": "jiā yù hù xiǎo",
+    "en": "known to every household"
+   },
+   {
+    "zh": "**Example:** 我有一个快乐的家庭。",
+    "py": "Wǒ yǒu yī gè kuài lè de jiā tíng.",
+    "en": "I have a happy family."
+   }
+  ],
+  "example": {
+   "zh": "我有一个快乐的家庭。",
+   "py": "Wǒ yǒu yī gè kuài lè de jiā tíng.",
+   "en": "I have a happy family."
+  }
+ },
+ {
+  "id": "b1_p023",
+  "book": 1,
+  "pdfPage": 23,
+  "printedPage": "8",
+  "char": "嫁",
+  "trad": "",
+  "pinyin": "jià",
+  "meaning_en": "to marry a man",
+  "strokes": 13,
+  "strokes_note": "13",
+  "etymology_en": "Home (家) added to woman (女): marriage gives a woman a husband, a home and a family, hence an incentive to marry.",
+  "components": "家 (home), 女 (woman)",
+  "compounds": [
+   {
+    "zh": "嫁娶",
+    "py": "jià qǔ",
+    "en": "marriage"
+   },
+   {
+    "zh": "嫁人",
+    "py": "jià rén",
+    "en": "get married"
+   },
+   {
+    "zh": "嫁妆",
+    "py": "jià zhūng",
+    "en": "trousseau"
+   },
+   {
+    "zh": "嫁祸于人",
+    "py": "jià huò yú rén",
+    "en": "put blame on others"
+   },
+   {
+    "zh": "出嫁",
+    "py": "chū jià",
+    "en": "be married"
+   },
+   {
+    "zh": "**Example:** 自己做错事要承认，不要嫁祸于人。",
+    "py": "Zì jǐ zuò cuò shì yào chéng rèn, bù yào jià huò yú rén.",
+    "en": "One should admit one's mistakes and not put the blame on others."
+   }
+  ],
+  "example": {
+   "zh": "自己做错事要承认，不要嫁祸于人。",
+   "py": "Zì jǐ zuò cuò shì yào chéng rèn, bù yào jià huò yú rén.",
+   "en": "One should admit one's mistakes and not put the blame on others."
+  }
+ },
+ {
+  "id": "b1_p024",
+  "book": 1,
+  "pdfPage": 24,
+  "printedPage": "9",
+  "char": "妻",
+  "trad": "",
+  "pinyin": "qī",
+  "meaning_en": "wife",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "A broom placed into a woman's hand (the hand at the top of the character) signifies that on marriage the man gives her rulership of the house; thus a legal wife is one who wields the broom.",
+  "components": "broom (帚-like element), hand (又/彐), 女 (woman)",
+  "compounds": [
+   {
+    "zh": "妻舅",
+    "py": "qī jiù",
+    "en": "brother-in-law"
+   },
+   {
+    "zh": "妻室",
+    "py": "qī shì",
+    "en": "legal wife"
+   },
+   {
+    "zh": "妻子",
+    "py": "qī zǐ",
+    "en": "wife"
+   },
+   {
+    "zh": "妻离子散",
+    "py": "qī lí zǐ sàn",
+    "en": "broken up family"
+   },
+   {
+    "zh": "贤妻",
+    "py": "xián qī",
+    "en": "good wife"
+   },
+   {
+    "zh": "**Example:** 他有一个美丽的妻子。",
+    "py": "Tā yǒu yī gè měi lì de qī zǐ.",
+    "en": "He has a pretty wife."
+   }
+  ],
+  "example": {
+   "zh": "他有一个美丽的妻子。",
+   "py": "Tā yǒu yī gè měi lì de qī zǐ.",
+   "en": "He has a pretty wife."
+  }
+ },
+ {
+  "id": "b1_p025",
+  "book": 1,
+  "pdfPage": 25,
+  "printedPage": "10",
+  "char": "木",
+  "trad": "",
+  "pinyin": "mù",
+  "meaning_en": "tree; wood",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "A pictograph of a tree showing branches (一), trunk (丨) and roots (八); only trunk and branches are suggested because 木 also means wood.",
+  "components": "一 (branches), 丨 (trunk), 八 (roots)",
+  "compounds": [
+   {
+    "zh": "木板",
+    "py": "mù bǎn",
+    "en": "wooden plank or board"
+   },
+   {
+    "zh": "木材",
+    "py": "mù cái",
+    "en": "timber"
+   },
+   {
+    "zh": "木筏",
+    "py": "mù fá",
+    "en": "wooden raft"
+   },
+   {
+    "zh": "木工",
+    "py": "mù gōng",
+    "en": "carpentry"
+   },
+   {
+    "zh": "木瓜",
+    "py": "mù guā",
+    "en": "papaya"
+   },
+   {
+    "zh": "木屐",
+    "py": "mù jī",
+    "en": "clogs"
+   },
+   {
+    "zh": "木匠",
+    "py": "mù jiàng",
+    "en": "carpenter"
+   },
+   {
+    "zh": "木刻",
+    "py": "mù kè",
+    "en": "wood carving"
+   },
+   {
+    "zh": "木料",
+    "py": "mù liào",
+    "en": "timber; lumber"
+   },
+   {
+    "zh": "木偶戏",
+    "py": "mù ǒu xì",
+    "en": "puppet show"
+   },
+   {
+    "zh": "木炭",
+    "py": "mù tàn",
+    "en": "charcoal"
+   },
+   {
+    "zh": "木头",
+    "py": "mù tóu",
+    "en": "wooden block; wood"
+   },
+   {
+    "zh": "木星",
+    "py": "Mù Xīng",
+    "en": "Jupiter"
+   },
+   {
+    "zh": "木乃伊",
+    "py": "mù nǎi yī",
+    "en": "mummy"
+   },
+   {
+    "zh": "木已成舟",
+    "py": "mù yǐ chéng zhōu",
+    "en": "(wood has become a boat) What's done cannot be undone"
+   },
+   {
+    "zh": "麻木",
+    "py": "má mù",
+    "en": "numb"
+   },
+   {
+    "zh": "**Example:** 小英喜欢看木偶戏。",
+    "py": "Xiǎo Yīng xǐ huān kàn mù ǒu xì.",
+    "en": "Xiao Ying likes to watch puppet shows."
+   }
+  ],
+  "example": {
+   "zh": "小英喜欢看木偶戏。",
+   "py": "Xiǎo Yīng xǐ huān kàn mù ǒu xì.",
+   "en": "Xiao Ying likes to watch puppet shows."
+  }
+ },
+ {
+  "id": "b1_p026",
+  "book": 1,
+  "pdfPage": 26,
+  "printedPage": "11",
+  "char": "李",
+  "trad": "",
+  "pinyin": "lǐ",
+  "meaning_en": "plum or plum tree; also a Chinese surname",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "The prolific plum tree, popular with children, became \"the tree (木) that children (子) are fond of\"; the ideograph places the children under the tree.",
+  "components": "木 (tree), 子 (children)",
+  "compounds": [
+   {
+    "zh": "李树",
+    "py": "lǐ shù",
+    "en": "plum tree"
+   },
+   {
+    "zh": "李子",
+    "py": "lǐ zi",
+    "en": "plum"
+   },
+   {
+    "zh": "行李",
+    "py": "xíng li",
+    "en": "baggage; luggage"
+   },
+   {
+    "zh": "行李箱",
+    "py": "xíng lǐ xiāng",
+    "en": "trunk"
+   },
+   {
+    "zh": "**Example:** 去旅行，最好不要带太多行李。",
+    "py": "Qù lǚ xíng, zuì hǎo bù yào dài tài duō xíng li.",
+    "en": "When travelling, it is advisable not to bring along too many baggage."
+   }
+  ],
+  "example": {
+   "zh": "去旅行，最好不要带太多行李。",
+   "py": "Qù lǚ xíng, zuì hǎo bù yào dài tài duō xíng li.",
+   "en": "When travelling, it is advisable not to bring along too many baggage."
+  }
+ },
+ {
+  "id": "b1_p027",
+  "book": 1,
+  "pdfPage": 27,
+  "printedPage": "12",
+  "char": "栖",
+  "trad": "棲",
+  "pinyin": "qī",
+  "meaning_en": "to roost, perch or nest; to live in poverty or seek refuge",
+  "strokes": 10,
+  "strokes_note": "10",
+  "etymology_en": "Built on tree (木) as radical with wife (妻) as phonetic; the simplified form replaces 妻 with 西 (west).",
+  "components": "木 (tree), 妻 (wife), 西 (west)",
+  "compounds": [
+   {
+    "zh": "栖身",
+    "py": "qī shēn",
+    "en": "dwell; obtain shelter"
+   },
+   {
+    "zh": "栖宿",
+    "py": "qī sù",
+    "en": "rest for the night"
+   },
+   {
+    "zh": "栖息",
+    "py": "qī xī",
+    "en": "rest"
+   },
+   {
+    "zh": "栖身之所",
+    "py": "qī shēn zhī suǒ",
+    "en": "dwelling-place"
+   },
+   {
+    "zh": "两栖动物",
+    "py": "liǎng qī dòng wù",
+    "en": "amphibians"
+   },
+   {
+    "zh": "**Example:** 新加坡并不乏栖身之所。",
+    "py": "Xīn Jiā Pō bìng bù quē qī shēn zhī suǒ.",
+    "en": "Singapore does not lack dwelling places."
+   }
+  ],
+  "example": {
+   "zh": "新加坡并不乏栖身之所。",
+   "py": "Xīn Jiā Pō bìng bù quē qī shēn zhī suǒ.",
+   "en": "Singapore does not lack dwelling places."
+  }
+ },
+ {
+  "id": "b1_p028",
+  "book": 1,
+  "pdfPage": 28,
+  "printedPage": "13",
+  "char": "人",
+  "trad": "",
+  "pinyin": "rén",
+  "meaning_en": "man; person; human",
+  "strokes": 2,
+  "strokes_note": "2",
+  "etymology_en": "A profile pictograph of man: early forms showed him with hands and feet working the ground, then only his head remained, and the modern form drops the head too, leaving just a figure on two legs.",
+  "components": "(none; pictograph)",
+  "compounds": [
+   {
+    "zh": "人才",
+    "py": "rén cái",
+    "en": "men of talent"
+   },
+   {
+    "zh": "人格",
+    "py": "rén gé",
+    "en": "personality"
+   },
+   {
+    "zh": "人工",
+    "py": "rén gōng",
+    "en": "artificial; man-made"
+   },
+   {
+    "zh": "人口",
+    "py": "rén kǒu",
+    "en": "population"
+   },
+   {
+    "zh": "人类",
+    "py": "rén lèi",
+    "en": "mankind"
+   },
+   {
+    "zh": "人们",
+    "py": "rén mén",
+    "en": "general term for a number of people; men"
+   },
+   {
+    "zh": "人民",
+    "py": "rén mín",
+    "en": "people"
+   },
+   {
+    "zh": "人生",
+    "py": "rén shēng",
+    "en": "the life of man"
+   },
+   {
+    "zh": "人为",
+    "py": "rén wéi",
+    "en": "man-made"
+   },
+   {
+    "zh": "人物",
+    "py": "rén wù",
+    "en": "personage; notable figure"
+   },
+   {
+    "zh": "人行道",
+    "py": "rén xíng dào",
+    "en": "pavement; side-walk"
+   },
+   {
+    "zh": "人山人海",
+    "py": "rén shān rén hǎi",
+    "en": "huge crowds of people"
+   },
+   {
+    "zh": "行人",
+    "py": "xíng rén",
+    "en": "pedestrian"
+   },
+   {
+    "zh": "**Example:** 在裕廊飞禽公园有一个人工瀑布。",
+    "py": "Zài Yù Láng fēi qín gōng yuán yǒu yī gè rén gōng pù bù.",
+    "en": "There is a man-made waterfall in Jurong Bird Park."
+   }
+  ],
+  "example": {
+   "zh": "在裕廊飞禽公园有一个人工瀑布。",
+   "py": "Zài Yù Láng fēi qín gōng yuán yǒu yī gè rén gōng pù bù.",
+   "en": "There is a man-made waterfall in Jurong Bird Park."
+  }
+ },
+ {
+  "id": "b1_p029",
+  "book": 1,
+  "pdfPage": 29,
+  "printedPage": "14",
+  "char": "大",
+  "trad": "",
+  "pinyin": "dà",
+  "meaning_en": "big; great",
+  "strokes": 3,
+  "strokes_note": "3",
+  "etymology_en": "A front view of a full-grown man with arms stretched out to the limit; the idea of \"big\" comes from his demonstrative gesture rather than his size.",
+  "components": "人 (man, implied by the figure)",
+  "compounds": [
+   {
+    "zh": "大胆",
+    "py": "dà dǎn",
+    "en": "daring; bold"
+   },
+   {
+    "zh": "大概",
+    "py": "dà gài",
+    "en": "probably"
+   },
+   {
+    "zh": "大家",
+    "py": "dà jiā",
+    "en": "all (people)"
+   },
+   {
+    "zh": "大批",
+    "py": "dà pī",
+    "en": "in great numbers"
+   },
+   {
+    "zh": "大人",
+    "py": "dà rén",
+    "en": "adult"
+   },
+   {
+    "zh": "大声",
+    "py": "dà shēng",
+    "en": "loud voice"
+   },
+   {
+    "zh": "大厦",
+    "py": "dà shà",
+    "en": "big building"
+   },
+   {
+    "zh": "大事",
+    "py": "dà shì",
+    "en": "important matter"
+   },
+   {
+    "zh": "大学",
+    "py": "dà xuè",
+    "en": "university"
+   },
+   {
+    "zh": "大选",
+    "py": "dà xuǎn",
+    "en": "general election"
+   },
+   {
+    "zh": "大约",
+    "py": "dà yuē",
+    "en": "about"
+   },
+   {
+    "zh": "大使馆",
+    "py": "dà shǐ guǎn",
+    "en": "embassy"
+   },
+   {
+    "zh": "大众化",
+    "py": "dà zhòng huà",
+    "en": "popularized"
+   },
+   {
+    "zh": "大自然",
+    "py": "dà zì rán",
+    "en": "the world of nature"
+   },
+   {
+    "zh": "大快人心",
+    "py": "dà kuài rén xīn",
+    "en": "to the satisfaction of the masses"
+   },
+   {
+    "zh": "大同小异",
+    "py": "dà tóng xiǎo yì",
+    "en": "more or less the same"
+   },
+   {
+    "zh": "**Example:** 小英很自大，所以人人都讨厌她。",
+    "py": "Xiǎo Yīng hěn zì dà, suǒ yǐ rén rén dōu tǎo yàn tā.",
+    "en": "Xiao Ying is very conceited, so everyone dislikes her."
+   }
+  ],
+  "example": {
+   "zh": "小英很自大，所以人人都讨厌她。",
+   "py": "Xiǎo Yīng hěn zì dà, suǒ yǐ rén rén dōu tǎo yàn tā.",
+   "en": "Xiao Ying is very conceited, so everyone dislikes her."
+  }
+ },
+ {
+  "id": "b1_p030",
+  "book": 1,
+  "pdfPage": 30,
+  "printedPage": "15",
+  "char": "天",
+  "trad": "",
+  "pinyin": "tiān",
+  "meaning_en": "heaven; sky; day",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "Man (人) stands with arms outstretched as \"big\" (大), but above even the greatest man stretches the heavenly firmament (一), his rightful head; because the brightening sky ushers in the day, 天 also means \"day\".",
+  "components": "人 (man), 大 (big), 一 (heavenly firmament)",
+  "compounds": [
+   {
+    "zh": "天才",
+    "py": "tiān cái",
+    "en": "genius"
+   },
+   {
+    "zh": "天空",
+    "py": "tiān kōng",
+    "en": "sky"
+   },
+   {
+    "zh": "天亮",
+    "py": "tiān liàng",
+    "en": "daylight; day-break"
+   },
+   {
+    "zh": "天桥",
+    "py": "tiān qiáo",
+    "en": "overpass (overhead bridge)"
+   },
+   {
+    "zh": "天然",
+    "py": "tiān rán",
+    "en": "natural (not artificial)"
+   },
+   {
+    "zh": "天生",
+    "py": "tiān shēng",
+    "en": "inborn"
+   },
+   {
+    "zh": "天下",
+    "py": "tiān xià",
+    "en": "the whole world"
+   },
+   {
+    "zh": "天真",
+    "py": "tiān zhēn",
+    "en": "naive; innocent"
+   },
+   {
+    "zh": "天资",
+    "py": "tiān zī",
+    "en": "natural endowment"
+   },
+   {
+    "zh": "天主教",
+    "py": "tiān zhǔ jiào",
+    "en": "Roman Catholic"
+   },
+   {
+    "zh": "天南地北",
+    "py": "tiān nán dì běi",
+    "en": "far apart"
+   },
+   {
+    "zh": "白天",
+    "py": "bái tiān",
+    "en": "daytime"
+   },
+   {
+    "zh": "明天",
+    "py": "míng tiān",
+    "en": "tomorrow"
+   },
+   {
+    "zh": "前天",
+    "py": "qián tiān",
+    "en": "day before yesterday"
+   },
+   {
+    "zh": "昨天",
+    "py": "zuó tiān",
+    "en": "yesterday"
+   },
+   {
+    "zh": "**Example:** 明天我要去日本。",
+    "py": "Míng tiān wǒ yào qù Rì Běn.",
+    "en": "I am going to Japan tomorrow."
+   }
+  ],
+  "example": {
+   "zh": "明天我要去日本。",
+   "py": "Míng tiān wǒ yào qù Rì Běn.",
+   "en": "I am going to Japan tomorrow."
+  }
+ },
+ {
+  "id": "b1_p031",
+  "book": 1,
+  "pdfPage": 31,
+  "printedPage": "16",
+  "char": "夫",
+  "trad": "",
+  "pinyin": "fū",
+  "meaning_en": "husband; distinguished person",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "A person (人) grown big (大) who at maturity (age 20) wears a hairpin (一) and the cap of manhood; given an honourable name, he counts as a distinguished person and prospective husband.",
+  "components": "人 (person), 大 (big), 一 (hairpin)",
+  "compounds": [
+   {
+    "zh": "农夫",
+    "py": "nóng fū",
+    "en": "farmer"
+   },
+   {
+    "zh": "懦夫",
+    "py": "nuò fū",
+    "en": "coward"
+   },
+   {
+    "zh": "渔夫",
+    "py": "yú fū",
+    "en": "fisherman"
+   },
+   {
+    "zh": "丈夫",
+    "py": "zhàng fū",
+    "en": "husband"
+   },
+   {
+    "zh": "夫妇",
+    "py": "fū fù",
+    "en": "husband and wife"
+   },
+   {
+    "zh": "夫妻",
+    "py": "fū qī",
+    "en": "husband and wife"
+   },
+   {
+    "zh": "夫人",
+    "py": "fū rén",
+    "en": "wife; madam"
+   },
+   {
+    "zh": "大夫",
+    "py": "dài fū",
+    "en": "medical doctor"
+   },
+   {
+    "zh": "**Example:** 小兰的丈夫是个农夫。",
+    "py": "Xiǎo-lán de zhàng fū shì gè nóng fū.",
+    "en": "Xiao-lan's husband is a farmer."
+   }
+  ],
+  "example": {
+   "zh": "小兰的丈夫是个农夫。",
+   "py": "Xiǎo-lán de zhàng fū shì gè nóng fū.",
+   "en": "Xiao-lan's husband is a farmer."
+  }
+ },
+ {
+  "id": "b1_p032",
+  "book": 1,
+  "pdfPage": 32,
+  "printedPage": "17",
+  "char": "太",
+  "trad": "",
+  "pinyin": "tài",
+  "meaning_en": "too; over; excessive",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "\"Big\" (大) underscored with a line (一) gave a superlative meaning too much or over the limit; the underline was later reduced to a tiny stroke. The wife's title 太太 is a double emphasis of it.",
+  "components": "大 (big), 一 (underline, later a dot)",
+  "compounds": [
+   {
+    "zh": "太多",
+    "py": "tài duō",
+    "en": "too many"
+   },
+   {
+    "zh": "太后",
+    "py": "tài hòu",
+    "en": "empress dowager"
+   },
+   {
+    "zh": "太监",
+    "py": "tài jiàn",
+    "en": "eunuch"
+   },
+   {
+    "zh": "太空",
+    "py": "tài kōng",
+    "en": "outer space; sky"
+   },
+   {
+    "zh": "太平",
+    "py": "tài píng",
+    "en": "peace"
+   },
+   {
+    "zh": "太太",
+    "py": "tài tài",
+    "en": "madam"
+   },
+   {
+    "zh": "太阳",
+    "py": "tài yáng",
+    "en": "sun"
+   },
+   {
+    "zh": "太子",
+    "py": "tài zǐ",
+    "en": "prince"
+   },
+   {
+    "zh": "太极拳",
+    "py": "tài jí quán",
+    "en": "kind of traditional Chinese martial art"
+   },
+   {
+    "zh": "太空船",
+    "py": "tài kōng chuán",
+    "en": "spaceship"
+   },
+   {
+    "zh": "太空人",
+    "py": "tài kōng rén",
+    "en": "spaceman"
+   },
+   {
+    "zh": "太平门",
+    "py": "tài píng mén",
+    "en": "emergency exit; safety exit"
+   },
+   {
+    "zh": "太平洋",
+    "py": "Tài Píng Yáng",
+    "en": "Pacific Ocean"
+   },
+   {
+    "zh": "太阳能",
+    "py": "tài yáng néng",
+    "en": "solar energy"
+   },
+   {
+    "zh": "**Example:** 太空人已在月球登陆。",
+    "py": "Tài kōng rén yǐ zài yuè qiú dēng lù.",
+    "en": "The spaceman has already landed on the moon."
+   }
+  ],
+  "example": {
+   "zh": "太空人已在月球登陆。",
+   "py": "Tài kōng rén yǐ zài yuè qiú dēng lù.",
+   "en": "The spaceman has already landed on the moon."
+  }
+ },
+ {
+  "id": "b1_p033",
+  "book": 1,
+  "pdfPage": 33,
+  "printedPage": "18",
+  "char": "立",
+  "trad": "",
+  "pinyin": "lì",
+  "meaning_en": "stand; rise up",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "A person standing on firm, stable ground (一); the archaic form showed a man (大-like figure) over a ground line, later modified to the modern 立.",
+  "components": "大 (person standing), 一 (ground)",
+  "compounds": [
+   {
+    "zh": "立场",
+    "py": "lì chǎng",
+    "en": "standpoint; position"
+   },
+   {
+    "zh": "立法",
+    "py": "lì fǎ",
+    "en": "legislation"
+   },
+   {
+    "zh": "立功",
+    "py": "lì gōng",
+    "en": "perform meritorious service"
+   },
+   {
+    "zh": "立即",
+    "py": "lì jí",
+    "en": "at once; immediately"
+   },
+   {
+    "zh": "立刻",
+    "py": "lì kè",
+    "en": "immediately; instantly"
+   },
+   {
+    "zh": "立体",
+    "py": "lì tǐ",
+    "en": "three-dimensional"
+   },
+   {
+    "zh": "立约",
+    "py": "lì yuē",
+    "en": "enter into an agreement"
+   },
+   {
+    "zh": "立正",
+    "py": "lì zhèng",
+    "en": "attention! (army command)"
+   },
+   {
+    "zh": "立志",
+    "py": "lì zhì",
+    "en": "be determined (to do something)"
+   },
+   {
+    "zh": "立足",
+    "py": "lì zú",
+    "en": "base oneself on"
+   },
+   {
+    "zh": "建立",
+    "py": "jiàn lì",
+    "en": "establish; erect"
+   },
+   {
+    "zh": "设立",
+    "py": "shè lì",
+    "en": "set up; establish"
+   },
+   {
+    "zh": "**Example:** 我们在花园里建立起一座纪念碑。",
+    "py": "Wǒ mén zài huā yuán lǐ jiàn lì qǐ yī zuò jì niàn bēi.",
+    "en": "We have erected a monument in the garden."
+   }
+  ],
+  "example": {
+   "zh": "我们在花园里建立起一座纪念碑。",
+   "py": "Wǒ mén zài huā yuán lǐ jiàn lì qǐ yī zuò jì niàn bēi.",
+   "en": "We have erected a monument in the garden."
+  }
+ },
+ {
+  "id": "b1_p034",
+  "book": 1,
+  "pdfPage": 34,
+  "printedPage": "19",
+  "char": "小",
+  "trad": "",
+  "pinyin": "xiǎo",
+  "meaning_en": "small; petty; young",
+  "strokes": 3,
+  "strokes_note": "3",
+  "etymology_en": "A vertical stroke (亅) separating two little ones (八) conveys \"small\"; also seen as dividing (八) something already small by nature (亅). Division makes small (小), multiplication makes big (大).",
+  "components": "亅 (vertical stroke / small object), 八 (two little ones / division)",
+  "compounds": [
+   {
+    "zh": "小吃",
+    "py": "xiǎo chī",
+    "en": "snacks"
+   },
+   {
+    "zh": "小丑",
+    "py": "xiǎo chǒu",
+    "en": "clown"
+   },
+   {
+    "zh": "小岛",
+    "py": "xiǎo dǎo",
+    "en": "small island; islet"
+   },
+   {
+    "zh": "小姐",
+    "py": "xiǎo jiě",
+    "en": "lady; Miss"
+   },
+   {
+    "zh": "小麦",
+    "py": "xiǎo mài",
+    "en": "wheat"
+   },
+   {
+    "zh": "小声",
+    "py": "xiǎo shēng",
+    "en": "low voice; whisper"
+   },
+   {
+    "zh": "小时",
+    "py": "xiǎo shí",
+    "en": "hour"
+   },
+   {
+    "zh": "小偷",
+    "py": "xiǎo tōu",
+    "en": "thief"
+   },
+   {
+    "zh": "小心",
+    "py": "xiǎo xīn",
+    "en": "careful; cautious"
+   },
+   {
+    "zh": "小型",
+    "py": "xiǎo xíng",
+    "en": "small scale"
+   },
+   {
+    "zh": "小学",
+    "py": "xiǎo xué",
+    "en": "primary school"
+   },
+   {
+    "zh": "小组",
+    "py": "xiǎo zǔ",
+    "en": "small team or group"
+   },
+   {
+    "zh": "小题大作",
+    "py": "xiǎo tí dà zuò",
+    "en": "make a mountain out of a molehill"
+   },
+   {
+    "zh": "**Example:** 我喜欢巴金的小说。",
+    "py": "Wǒ xǐ huān Bā-jīn de xiǎo shuō.",
+    "en": "I like Ba Jin's novels."
+   }
+  ],
+  "example": {
+   "zh": "我喜欢巴金的小说。",
+   "py": "Wǒ xǐ huān Bā-jīn de xiǎo shuō.",
+   "en": "I like Ba Jin's novels."
+  }
+ },
+ {
+  "id": "b1_p035",
+  "book": 1,
+  "pdfPage": 35,
+  "printedPage": "20",
+  "char": "少",
+  "trad": "",
+  "pinyin": "shǎo",
+  "meaning_en": "less; few; short of",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "小 (small) plus a stroke 丿 meaning to cut smaller or diminish: cutting what is already small makes it less.",
+  "components": "小 (small), 丿 (cut smaller / diminish)",
+  "compounds": [
+   {
+    "zh": "少妇",
+    "py": "shào fù",
+    "en": "young married woman"
+   },
+   {
+    "zh": "少量",
+    "py": "shǎo liàng",
+    "en": "small quantity"
+   },
+   {
+    "zh": "少年",
+    "py": "shào nián",
+    "en": "teenager; youngster"
+   },
+   {
+    "zh": "少女",
+    "py": "shào nǚ",
+    "en": "young girl"
+   },
+   {
+    "zh": "少数",
+    "py": "shǎo shù",
+    "en": "minority"
+   },
+   {
+    "zh": "少许",
+    "py": "shǎo xǔ",
+    "en": "little; few"
+   },
+   {
+    "zh": "少有",
+    "py": "shǎo yǒu",
+    "en": "rare; scarce;"
+   },
+   {
+    "zh": "少壮",
+    "py": "shào zhuàng",
+    "en": "youthful and strong"
+   },
+   {
+    "zh": "少不了",
+    "py": "shǎo bù liǎo",
+    "en": "indispensable"
+   },
+   {
+    "zh": "少见多怪",
+    "py": "shǎo jiàn duō guài",
+    "en": "things appear strange to the unfamiliar"
+   },
+   {
+    "zh": "少数民族",
+    "py": "shǎo shù mín zú",
+    "en": "ethnic minority"
+   },
+   {
+    "zh": "多少",
+    "py": "duō shǎo",
+    "en": "how many; how much"
+   },
+   {
+    "zh": "**Example:** 这位少女真美丽。",
+    "py": "Zhè wèi shào nǚ zhēn měi lì.",
+    "en": "This young lady is beautiful indeed."
+   }
+  ],
+  "example": {
+   "zh": "这位少女真美丽。",
+   "py": "Zhè wèi shào nǚ zhēn měi lì.",
+   "en": "This young lady is beautiful indeed."
+  }
+ },
+ {
+  "id": "b1_p036",
+  "book": 1,
+  "pdfPage": 36,
+  "printedPage": "21",
+  "char": "尖",
+  "trad": "",
+  "pinyin": "jiān",
+  "meaning_en": "pointed; sharp",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "Small (小) placed on top of big (大) describes anything that tapers from big to small, hence pointed or sharp, and figuratively sharp-witted.",
+  "components": "小 (small), 大 (big)",
+  "compounds": [
+   {
+    "zh": "尖兵",
+    "py": "jiān bīng",
+    "en": "vanguard"
+   },
+   {
+    "zh": "尖刀",
+    "py": "jiān dāo",
+    "en": "sharp knife"
+   },
+   {
+    "zh": "尖顶",
+    "py": "jiān dǐn",
+    "en": "peak; apex"
+   },
+   {
+    "zh": "尖端",
+    "py": "jiān duān",
+    "en": "highest point"
+   },
+   {
+    "zh": "尖刻",
+    "py": "jiān kè",
+    "en": "trenchant (of words; speech)"
+   },
+   {
+    "zh": "尖利",
+    "py": "jiān lì",
+    "en": "sharp"
+   },
+   {
+    "zh": "尖锐",
+    "py": "jiān ruì",
+    "en": "sharp; pointed"
+   },
+   {
+    "zh": "尖塔",
+    "py": "jiān tǎ",
+    "en": "spire"
+   },
+   {
+    "zh": "**Example:** 这是一把尖锐的刀。",
+    "py": "Zhè shì yī bǎ jiān ruì de dāo.",
+    "en": "This is a sharp knife."
+   }
+  ],
+  "example": {
+   "zh": "这是一把尖锐的刀。",
+   "py": "Zhè shì yī bǎ jiān ruì de dāo.",
+   "en": "This is a sharp knife."
+  }
+ },
+ {
+  "id": "b1_p037",
+  "book": 1,
+  "pdfPage": 37,
+  "printedPage": "22",
+  "char": "田",
+  "trad": "",
+  "pinyin": "tián",
+  "meaning_en": "rice field; grain field",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "A pictograph of a ploughed field divided by furrows and cross-paths; the cartoon notes the toil also leaves its furrows on the farmer's brow.",
+  "components": "(none; pictograph)",
+  "compounds": [
+   {
+    "zh": "田地",
+    "py": "tián dì",
+    "en": "field or situation (of something)"
+   },
+   {
+    "zh": "田鸡",
+    "py": "tián jī",
+    "en": "frog"
+   },
+   {
+    "zh": "田径",
+    "py": "tián jìng",
+    "en": "track and field"
+   },
+   {
+    "zh": "田野",
+    "py": "tián yě",
+    "en": "open country"
+   },
+   {
+    "zh": "田园",
+    "py": "tián yuán",
+    "en": "fields and gardens"
+   },
+   {
+    "zh": "田径赛",
+    "py": "tián jìng sài",
+    "en": "athletic competition"
+   },
+   {
+    "zh": "耕田",
+    "py": "gēng tián",
+    "en": "plough"
+   },
+   {
+    "zh": "**Example:** 一年一度的田径赛又将来临了。",
+    "py": "Yī nián yī dù de tián jìng sài yòu jiāng lái lín le.",
+    "en": "The annual athletic competition is round the corner again."
+   }
+  ],
+  "example": {
+   "zh": "一年一度的田径赛又将来临了。",
+   "py": "Yī nián yī dù de tián jìng sài yòu jiāng lái lín le.",
+   "en": "The annual athletic competition is round the corner again."
+  }
+ },
+ {
+  "id": "b1_p038",
+  "book": 1,
+  "pdfPage": 38,
+  "printedPage": "23",
+  "char": "力",
+  "trad": "",
+  "pinyin": "lì",
+  "meaning_en": "strength; force; power",
+  "strokes": 2,
+  "strokes_note": "2",
+  "etymology_en": "In the original form the long curved middle line represents the sinew binding muscle to bone and the other line its fibrous sheath; the modern form suggests a forearm with tensed muscles.",
+  "components": "(none; pictograph of sinew/forearm)",
+  "compounds": [
+   {
+    "zh": "力量",
+    "py": "lì liàng",
+    "en": "physical strength; force"
+   },
+   {
+    "zh": "力气",
+    "py": "lì qì",
+    "en": "effort; strength"
+   },
+   {
+    "zh": "力求",
+    "py": "lì qiú",
+    "en": "strive; make every effort"
+   },
+   {
+    "zh": "力争",
+    "py": "lì zhēng",
+    "en": "endeavour; fight for"
+   },
+   {
+    "zh": "力不从心",
+    "py": "lì bù cóng xīn",
+    "en": "ability falling short of one's wishes"
+   },
+   {
+    "zh": "力求进步",
+    "py": "lì qiú jìn bù",
+    "en": "struggle for improvement"
+   },
+   {
+    "zh": "力争上游",
+    "py": "lì zhēng shàng yóu",
+    "en": "aim high"
+   },
+   {
+    "zh": "人力",
+    "py": "rén lì",
+    "en": "labour force; manpower"
+   },
+   {
+    "zh": "**Example:** 团结就是力量。",
+    "py": "Tuán jié jiù shì lì liàng.",
+    "en": "Unity is strength."
+   }
+  ],
+  "example": {
+   "zh": "团结就是力量。",
+   "py": "Tuán jié jiù shì lì liàng.",
+   "en": "Unity is strength."
+  }
+ },
+ {
+  "id": "b1_p039",
+  "book": 1,
+  "pdfPage": 39,
+  "printedPage": "24",
+  "char": "男",
+  "trad": "",
+  "pinyin": "nán",
+  "meaning_en": "man; male; masculine",
+  "strokes": 7,
+  "strokes_note": "7",
+  "etymology_en": "A field (田) where strength (力) is exerted symbolises the male, since the home is where the female exerts hers.",
+  "components": "田 (field), 力 (strength); also 女 (female) and 子 (offspring) in the cartoon",
+  "compounds": [
+   {
+    "zh": "男孩",
+    "py": "nán hái",
+    "en": "boy"
+   },
+   {
+    "zh": "男女",
+    "py": "nán nǚ",
+    "en": "men and women"
+   },
+   {
+    "zh": "男人",
+    "py": "nán rén",
+    "en": "man"
+   },
+   {
+    "zh": "男声",
+    "py": "nán shēng",
+    "en": "male voice"
+   },
+   {
+    "zh": "男性",
+    "py": "nán xìng",
+    "en": "male"
+   },
+   {
+    "zh": "男装",
+    "py": "nán zhuāng",
+    "en": "male attire"
+   },
+   {
+    "zh": "男子",
+    "py": "nán zǐ",
+    "en": "man; male"
+   },
+   {
+    "zh": "男朋友",
+    "py": "nán péng yǒu",
+    "en": "boy friend"
+   },
+   {
+    "zh": "男子汉",
+    "py": "nán zǐ hàn",
+    "en": "man; hero"
+   },
+   {
+    "zh": "男男女女",
+    "py": "nán nán nǚ nǚ",
+    "en": "men and women"
+   },
+   {
+    "zh": "男女平等",
+    "py": "nán nǚ píng děng",
+    "en": "equality of men and women"
+   },
+   {
+    "zh": "**Example:** 很多好厨师都是男性。",
+    "py": "Hěn duō hǎo chú shī dōu shì nán xìng.",
+    "en": "Many good chefs are males."
+   }
+  ],
+  "example": {
+   "zh": "很多好厨师都是男性。",
+   "py": "Hěn duō hǎo chú shī dōu shì nán xìng.",
+   "en": "Many good chefs are males."
+  }
+ },
+ {
+  "id": "b1_p040",
+  "book": 1,
+  "pdfPage": 40,
+  "printedPage": "25",
+  "char": "日",
+  "trad": "",
+  "pinyin": "rì",
+  "meaning_en": "sun; day",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "The sun was first drawn as a circle with a central \"eye\" and rays, simplified to a circle with a dot, then squared off to 日; its rising and setting mark the day.",
+  "components": "(none; pictograph)",
+  "compounds": [
+   {
+    "zh": "日报",
+    "py": "rì bào",
+    "en": "daily newspaper"
+   },
+   {
+    "zh": "日本",
+    "py": "Rì Běn",
+    "en": "Japan"
+   },
+   {
+    "zh": "日常",
+    "py": "rì cháng",
+    "en": "daily; usual"
+   },
+   {
+    "zh": "日出",
+    "py": "rì chū",
+    "en": "sunrise"
+   },
+   {
+    "zh": "日光",
+    "py": "rì guāng",
+    "en": "sunshine"
+   },
+   {
+    "zh": "日记",
+    "py": "rì jì",
+    "en": "diary"
+   },
+   {
+    "zh": "日历",
+    "py": "rì lì",
+    "en": "calendar"
+   },
+   {
+    "zh": "日期",
+    "py": "rì qī",
+    "en": "date"
+   },
+   {
+    "zh": "日蚀",
+    "py": "rì shí (shi)",
+    "en": "eclipse of the sun"
+   },
+   {
+    "zh": "日薪",
+    "py": "rì xīn",
+    "en": "daily wages"
+   },
+   {
+    "zh": "日夜",
+    "py": "rì yè",
+    "en": "day and night"
+   },
+   {
+    "zh": "日子",
+    "py": "rì zǐ",
+    "en": "day; life"
+   },
+   {
+    "zh": "日光浴",
+    "py": "rì guāng yù",
+    "en": "sun bath"
+   },
+   {
+    "zh": "日内瓦",
+    "py": "Rì Nèi Wǎ",
+    "en": "Geneva"
+   },
+   {
+    "zh": "日用品",
+    "py": "rì yòng pǐn",
+    "en": "daily necessities"
+   },
+   {
+    "zh": "日常生活",
+    "py": "rì cháng shēng huó",
+    "en": "daily life"
+   },
+   {
+    "zh": "日以继夜",
+    "py": "rì yǐ jì yè",
+    "en": "day and night; non-stop"
+   },
+   {
+    "zh": "**Example:** 我明天要上山顶看日出。",
+    "py": "Wǒ míng tiān yào shàng shān dǐng kàn rì chū.",
+    "en": "I'm going to the hilltop tomorrow to watch sunrise."
+   }
+  ],
+  "example": {
+   "zh": "我明天要上山顶看日出。",
+   "py": "Wǒ míng tiān yào shàng shān dǐng kàn rì chū.",
+   "en": "I'm going to the hilltop tomorrow to watch sunrise."
+  }
+ },
+ {
+  "id": "b1_p041",
+  "book": 1,
+  "pdfPage": 41,
+  "printedPage": "26",
+  "char": "月",
+  "trad": "",
+  "pinyin": "yuè",
+  "meaning_en": "moon; month",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "Man chose the crescent to represent the moon; the original pictograph suggested two phases of a waxing new moon, later tilted and turned upright into 月.",
+  "components": "(none; pictograph)",
+  "compounds": [
+   {
+    "zh": "月饼",
+    "py": "yuè bǐng",
+    "en": "mooncake"
+   },
+   {
+    "zh": "月份",
+    "py": "yuè fèn",
+    "en": "month"
+   },
+   {
+    "zh": "月光",
+    "py": "yuè guāng",
+    "en": "moonlight"
+   },
+   {
+    "zh": "月经",
+    "py": "yuè jīng",
+    "en": "menstruation"
+   },
+   {
+    "zh": "月刊",
+    "py": "yuè kān",
+    "en": "monthly publication"
+   },
+   {
+    "zh": "月亮",
+    "py": "yuè liang",
+    "en": "moon"
+   },
+   {
+    "zh": "月票",
+    "py": "yuè piào",
+    "en": "monthly ticket"
+   },
+   {
+    "zh": "月球",
+    "py": "yuè qiú",
+    "en": "the moon"
+   },
+   {
+    "zh": "月色",
+    "py": "yuè sè",
+    "en": "moonlight"
+   },
+   {
+    "zh": "月蚀",
+    "py": "yuè shí (shi)",
+    "en": "eclipse of the moon"
+   },
+   {
+    "zh": "月薪",
+    "py": "yuè xīn",
+    "en": "monthly salary"
+   },
+   {
+    "zh": "月夜",
+    "py": "yuè yè",
+    "en": "moonlit night"
+   },
+   {
+    "zh": "月下老人",
+    "py": "yuè xià lǎo rén",
+    "en": "matchmaker"
+   },
+   {
+    "zh": "尝月",
+    "py": "shǎng yuè",
+    "en": "enjoy the moonlight"
+   },
+   {
+    "zh": "**Example:** 我们一面尝月，一面吃月饼。",
+    "py": "Wǒ mén yī miàn shǎng yuè, yī miàn chī yuè bǐng.",
+    "en": "We ate mooncakes while enjoying the moonlight."
+   }
+  ],
+  "example": {
+   "zh": "我们一面尝月，一面吃月饼。",
+   "py": "Wǒ mén yī miàn shǎng yuè, yī miàn chī yuè bǐng.",
+   "en": "We ate mooncakes while enjoying the moonlight."
+  }
+ },
+ {
+  "id": "b1_p042",
+  "book": 1,
+  "pdfPage": 42,
+  "printedPage": "27",
+  "char": "明",
+  "trad": "",
+  "pinyin": "míng",
+  "meaning_en": "brilliant; bright; enlightened",
+  "strokes": 8,
+  "strokes_note": "8",
+  "etymology_en": "Sun (日) and moon (月) combined into an ideograph for bright, brilliant or enlightened; also the name of the Ming Dynasty.",
+  "components": "日 (sun), 月 (moon)",
+  "compounds": [
+   {
+    "zh": "明白",
+    "py": "míng bái",
+    "en": "understand; clear"
+   },
+   {
+    "zh": "明亮",
+    "py": "míng liàng",
+    "en": "shining; bright"
+   },
+   {
+    "zh": "明朗",
+    "py": "míng lǎng",
+    "en": "bright and clear"
+   },
+   {
+    "zh": "明媚",
+    "py": "míng mèi",
+    "en": "bright and beautiful"
+   },
+   {
+    "zh": "明年",
+    "py": "míng nián",
+    "en": "next year"
+   },
+   {
+    "zh": "明显",
+    "py": "míng xiǎn",
+    "en": "obvious"
+   },
+   {
+    "zh": "明智",
+    "py": "míng zhì",
+    "en": "wise"
+   },
+   {
+    "zh": "明晃晃",
+    "py": "míng huǎng huǎng",
+    "en": "glaring; shining"
+   },
+   {
+    "zh": "明信片",
+    "py": "míng xìn piàn",
+    "en": "postcard"
+   },
+   {
+    "zh": "明辨是非",
+    "py": "míng biàn shì fēi",
+    "en": "distinguish right from wrong"
+   },
+   {
+    "zh": "明目张胆",
+    "py": "míng mù zhāng dǎn",
+    "en": "openly; blatantly"
+   },
+   {
+    "zh": "明争暗斗",
+    "py": "míng zhēng àn dòu",
+    "en": "struggle overtly and covertly"
+   },
+   {
+    "zh": "明知故犯",
+    "py": "míng zhī gù fàn",
+    "en": "commit mistakes deliberately"
+   },
+   {
+    "zh": "明知故问",
+    "py": "míng zhī gù wèn",
+    "en": "question knowingly"
+   },
+   {
+    "zh": "**Example:** 我明白你的意思。",
+    "py": "Wǒ míng bái nǐ de yì sī.",
+    "en": "I understand what you mean."
+   }
+  ],
+  "example": {
+   "zh": "我明白你的意思。",
+   "py": "Wǒ míng bái nǐ de yì sī.",
+   "en": "I understand what you mean."
+  }
+ },
+ {
+  "id": "b1_p043",
+  "book": 1,
+  "pdfPage": 43,
+  "printedPage": "28",
+  "char": "白",
+  "trad": "",
+  "pinyin": "bái",
+  "meaning_en": "clear; white; plain",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "The sun (日) peeping above the horizon with its first ray (丿) dispelling the haze of night, hence clear, white or plain; \"bright and clear\" (明白) means to understand.",
+  "components": "日 (sun), 丿 (first ray)",
+  "compounds": [
+   {
+    "zh": "白菜",
+    "py": "bái cài",
+    "en": "Chinese cabbage"
+   },
+   {
+    "zh": "白费",
+    "py": "bái fèi",
+    "en": "in vain; waste"
+   },
+   {
+    "zh": "白宫",
+    "py": "Bái Gōng",
+    "en": "The White House (official residence of the president of America)"
+   },
+   {
+    "zh": "白喉",
+    "py": "bái hóu",
+    "en": "diphtheria"
+   },
+   {
+    "zh": "白色",
+    "py": "bái sè",
+    "en": "white colour"
+   },
+   {
+    "zh": "白糖",
+    "py": "bái táng",
+    "en": "white sugar"
+   },
+   {
+    "zh": "白兔",
+    "py": "bái tù",
+    "en": "white rabbit"
+   },
+   {
+    "zh": "白茫茫",
+    "py": "bái māng māng",
+    "en": "an endless whiteness"
+   },
+   {
+    "zh": "白日梦",
+    "py": "bái rì mèng",
+    "en": "daydream"
+   },
+   {
+    "zh": "白血球",
+    "py": "bái xuè qiú",
+    "en": "white corpuscle"
+   },
+   {
+    "zh": "白手起家",
+    "py": "bái shǒu qǐ jiā",
+    "en": "start from scratch; build up from nothing"
+   },
+   {
+    "zh": "坦白",
+    "py": "tǎn bái",
+    "en": "frank"
+   },
+   {
+    "zh": "真象大白",
+    "py": "zhēn xiàng dà bái",
+    "en": "matter that is finally made clear"
+   },
+   {
+    "zh": "**Example:** 他对我很坦白。",
+    "py": "Tā duì wǒ hěn tǎn bái.",
+    "en": "He is very frank to me."
+   }
+  ],
+  "example": {
+   "zh": "他对我很坦白。",
+   "py": "Tā duì wǒ hěn tǎn bái.",
+   "en": "He is very frank to me."
+  }
+ },
+ {
+  "id": "b1_p044",
+  "book": 1,
+  "pdfPage": 44,
+  "printedPage": "29",
+  "char": "旦",
+  "trad": "",
+  "pinyin": "dàn",
+  "meaning_en": "dawn; daybreak",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "The sun (日) appearing above the horizon (一) gives the idea of dawn.",
+  "components": "日 (sun), 一 (horizon)",
+  "compounds": [
+   {
+    "zh": "旦暮",
+    "py": "dàn mù",
+    "en": "morning and evening"
+   },
+   {
+    "zh": "旦夕",
+    "py": "dàn xī",
+    "en": "in a short while"
+   },
+   {
+    "zh": "旦夕之间",
+    "py": "dàn xī zhī jiān",
+    "en": "within a single day"
+   },
+   {
+    "zh": "花旦",
+    "py": "huā dàn",
+    "en": "prima dona in an opera"
+   },
+   {
+    "zh": "元旦",
+    "py": "yuán dàn",
+    "en": "New Year's Day"
+   },
+   {
+    "zh": "一旦",
+    "py": "yī dàn",
+    "en": "once; as soon as"
+   },
+   {
+    "zh": "**Example:** 元旦是公共假期。",
+    "py": "Yuán dàn shì gōng gòng jià qī.",
+    "en": "New Year's Day is a public holiday."
+   }
+  ],
+  "example": {
+   "zh": "元旦是公共假期。",
+   "py": "Yuán dàn shì gōng gòng jià qī.",
+   "en": "New Year's Day is a public holiday."
+  }
+ },
+ {
+  "id": "b1_p045",
+  "book": 1,
+  "pdfPage": 45,
+  "printedPage": "30",
+  "char": "晶",
+  "trad": "",
+  "pinyin": "jīng",
+  "meaning_en": "crystal; brilliant; sparkling",
+  "strokes": 12,
+  "strokes_note": "12",
+  "etymology_en": "Three suns (日) arranged in a symmetrical pattern form a sparkling ideograph for crystal.",
+  "components": "日 (sun) ×3",
+  "compounds": [
+   {
+    "zh": "晶体",
+    "py": "jīng tǐ",
+    "en": "crystal"
+   },
+   {
+    "zh": "晶莹",
+    "py": "jīng yíng",
+    "en": "lustrous; brilliant"
+   },
+   {
+    "zh": "晶体管",
+    "py": "jīng tǐ guǎn",
+    "en": "transistor"
+   },
+   {
+    "zh": "结晶",
+    "py": "jié jīng",
+    "en": "result; product; crystallization"
+   },
+   {
+    "zh": "亮晶晶",
+    "py": "liàng jīng jīng",
+    "en": "shining"
+   },
+   {
+    "zh": "水晶",
+    "py": "shuǐ jīng",
+    "en": "crystalline"
+   },
+   {
+    "zh": "**Example:** 这本书是他多年研究的结晶。",
+    "py": "Zhè běn shū shì tā duō nián yán jiū de jié jīng.",
+    "en": "This book is the result of his many years of research."
+   }
+  ],
+  "example": {
+   "zh": "这本书是他多年研究的结晶。",
+   "py": "Zhè běn shū shì tā duō nián yán jiū de jié jīng.",
+   "en": "This book is the result of his many years of research."
+  }
+ },
+ {
+  "id": "b1_p046",
+  "book": 1,
+  "pdfPage": 46,
+  "printedPage": "31",
+  "char": "甲",
+  "trad": "",
+  "pinyin": "jiǎ",
+  "meaning_en": "first; armour or protective covering",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "甲 is the first of the \"ten stems\" of the time-reckoning cycle. Originally written 十, it was enclosed in a square, then the vertical line was extended downward to distinguish it from 田 (field); a later form resembled a helmet, so by extension it means armour, shells, scales and other hard coverings.",
+  "components": "十 (old form), 田 (field, distinguished from)",
+  "compounds": [
+   {
+    "zh": "甲板",
+    "py": "jiǎ bǎn",
+    "en": "deck of a ship"
+   },
+   {
+    "zh": "甲虫",
+    "py": "jiǎ chóng",
+    "en": "beetle"
+   },
+   {
+    "zh": "甲等",
+    "py": "jiǎ děng",
+    "en": "first class or first grade"
+   },
+   {
+    "zh": "甲克",
+    "py": "jiǎ kè",
+    "en": "jacket"
+   },
+   {
+    "zh": "甲壳",
+    "py": "jiǎ qiào",
+    "en": "crust"
+   },
+   {
+    "zh": "甲鱼",
+    "py": "jiǎ yú",
+    "en": "soft-shelled turtle"
+   },
+   {
+    "zh": "甲骨文",
+    "py": "jiǎ gǔ wén",
+    "en": "inscriptions on oracle bones"
+   },
+   {
+    "zh": "甲状腺",
+    "py": "jiǎ zhuàng xiàn",
+    "en": "thyroid gland"
+   },
+   {
+    "zh": "装甲兵",
+    "py": "zhuāng jiǎ bīng",
+    "en": "armoured corps"
+   },
+   {
+    "zh": "**Example:** 有许多人在甲板上作日光浴。",
+    "py": "Yǒu xǔ duō rén zài jiǎn bǎn shàng zuò rì guāng yù.",
+    "en": "There are many people sunbathing on the deck."
+   }
+  ],
+  "example": {
+   "zh": "有许多人在甲板上作日光浴。",
+   "py": "Yǒu xǔ duō rén zài jiǎn bǎn shàng zuò rì guāng yù.",
+   "en": "There are many people sunbathing on the deck."
+  }
+ },
+ {
+  "id": "b1_p047",
+  "book": 1,
+  "pdfPage": 47,
+  "printedPage": "32",
+  "char": "早",
+  "trad": "",
+  "pinyin": "zǎo",
+  "meaning_en": "early; morning",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "The sun (日) risen to the height of a man's helmet (十, the old form of 甲, which originally meant helmet); since 甲 also means \"first\", 早 is the \"first sun\", i.e. early morning.",
+  "components": "日 (sun), 十 (helmet; old form of 甲), 甲 (first; helmet)",
+  "compounds": [
+   {
+    "zh": "早安",
+    "py": "zǎo ān",
+    "en": "good morning"
+   },
+   {
+    "zh": "早班",
+    "py": "zǎo bān",
+    "en": "morning shift"
+   },
+   {
+    "zh": "早餐",
+    "py": "zǎo cān",
+    "en": "breakfast"
+   },
+   {
+    "zh": "早操",
+    "py": "zǎo cāo",
+    "en": "morning exercise"
+   },
+   {
+    "zh": "早晨",
+    "py": "zǎo chén",
+    "en": "early morning"
+   },
+   {
+    "zh": "早春",
+    "py": "zǎo chūn",
+    "en": "early spring"
+   },
+   {
+    "zh": "早婚",
+    "py": "zǎo hūn",
+    "en": "marrying too early"
+   },
+   {
+    "zh": "早年",
+    "py": "zǎo nián",
+    "en": "one's early life"
+   },
+   {
+    "zh": "早期",
+    "py": "zǎo qī",
+    "en": "early stage"
+   },
+   {
+    "zh": "早日",
+    "py": "zǎo rì",
+    "en": "at an early date"
+   },
+   {
+    "zh": "早上",
+    "py": "zǎo shàng",
+    "en": "(early) morning"
+   },
+   {
+    "zh": "早晚",
+    "py": "zǎo wǎn",
+    "en": "morning and evening"
+   },
+   {
+    "zh": "**Example:** 请早日答覆。",
+    "py": "Qǐng zǎo rì dá fù.",
+    "en": "Please reply as soon as possible."
+   }
+  ],
+  "example": {
+   "zh": "请早日答覆。",
+   "py": "Qǐng zǎo rì dá fù.",
+   "en": "Please reply as soon as possible."
+  }
+ },
+ {
+  "id": "b1_p048",
+  "book": 1,
+  "pdfPage": 48,
+  "printedPage": "33",
+  "char": "休",
+  "trad": "",
+  "pinyin": "xiū",
+  "meaning_en": "rest; cease",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "A person (人/亻) leaning against a tree (木): rest for anyone working near a shady tree.",
+  "components": "人 / 亻 (person), 木 (tree)",
+  "compounds": [
+   {
+    "zh": "休会",
+    "py": "xiū huì",
+    "en": "adjourn (meeting)"
+   },
+   {
+    "zh": "休假",
+    "py": "xiū jià",
+    "en": "on leave"
+   },
+   {
+    "zh": "休息",
+    "py": "xiū xi",
+    "en": "rest or relax"
+   },
+   {
+    "zh": "休闲",
+    "py": "xiū xián",
+    "en": "lie fallow (land)"
+   },
+   {
+    "zh": "休想",
+    "py": "xiū xiǎng",
+    "en": "don't expect"
+   },
+   {
+    "zh": "休学",
+    "py": "xiū xué",
+    "en": "suspend one's schooling without losing one's status as a student"
+   },
+   {
+    "zh": "休养",
+    "py": "xiū yǎng",
+    "en": "recuperate or convalesce"
+   },
+   {
+    "zh": "休业",
+    "py": "xiū yè",
+    "en": "wind up (business)"
+   },
+   {
+    "zh": "休战",
+    "py": "xiū zhàn",
+    "en": "ceasefire"
+   },
+   {
+    "zh": "休整",
+    "py": "xiū zhěng",
+    "en": "rest and reorganize"
+   },
+   {
+    "zh": "休止",
+    "py": "xiū zhǐ",
+    "en": "cease or stop"
+   },
+   {
+    "zh": "**Example:** 他在医院里休养。",
+    "py": "Tā zài yī yuàn lǐ xiū yǎng.",
+    "en": "He is recuperating in the hospital."
+   }
+  ],
+  "example": {
+   "zh": "他在医院里休养。",
+   "py": "Tā zài yī yuàn lǐ xiū yǎng.",
+   "en": "He is recuperating in the hospital."
+  }
+ },
+ {
+  "id": "b1_p049",
+  "book": 1,
+  "pdfPage": 49,
+  "printedPage": "34",
+  "char": "东",
+  "trad": "東",
+  "pinyin": "dōng",
+  "meaning_en": "east",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "Man looked for a sign for the direction of the sunrise and found it when he saw the morning sun through the trees: the sun (日) shown behind a tree (木) became \"east\".",
+  "components": "日 (sun), 木 (tree)",
+  "compounds": [
+   {
+    "zh": "东方",
+    "py": "dōng fāng",
+    "en": "the East"
+   },
+   {
+    "zh": "东风",
+    "py": "dōng fēng",
+    "en": "east wind"
+   },
+   {
+    "zh": "东京",
+    "py": "Dōng Jīng",
+    "en": "Tokyo"
+   },
+   {
+    "zh": "东欧",
+    "py": "Dōng Ōu",
+    "en": "Eastern Europe"
+   },
+   {
+    "zh": "东西",
+    "py": "dōng xī",
+    "en": "things; East and West"
+   },
+   {
+    "zh": "东半球",
+    "py": "dōng bàn qiú",
+    "en": "eastern hemisphere"
+   },
+   {
+    "zh": "东方人",
+    "py": "Dōng Fāng Rén",
+    "en": "Orientals"
+   },
+   {
+    "zh": "东南亚",
+    "py": "Dōng Nán Yà",
+    "en": "Southeast Asia"
+   },
+   {
+    "zh": "东奔西走",
+    "py": "dōng bēn xī zǒu",
+    "en": "busy oneself with"
+   },
+   {
+    "zh": "东山再起",
+    "py": "dōng shān zài qǐ",
+    "en": "stage a come-back"
+   },
+   {
+    "zh": "东西南北",
+    "py": "Dōng Xī Nán Běi",
+    "en": "East, West, South, North"
+   },
+   {
+    "zh": "东张西望",
+    "py": "dōng zhāng xī wàng",
+    "en": "gaze (or peer) around"
+   },
+   {
+    "zh": "**Example:** 太阳由东方升上来。",
+    "py": "Tài yáng yóu dōng fāng shēng shàng lái.",
+    "en": "The sun rises in the east."
+   }
+  ],
+  "example": {
+   "zh": "太阳由东方升上来。",
+   "py": "Tài yáng yóu dōng fāng shēng shàng lái.",
+   "en": "The sun rises in the east."
+  }
+ },
+ {
+  "id": "b1_p050",
+  "book": 1,
+  "pdfPage": 50,
+  "printedPage": "35",
+  "char": "西",
+  "trad": "",
+  "pinyin": "xī",
+  "meaning_en": "west",
+  "strokes": 6,
+  "strokes_note": "6",
+  "etymology_en": "Birds roost in their nests as the sun sets in the west, so a cross-hatched bird's nest (later a nest with a brooding bird) came to stand for \"west\". Because all things lie between east and west, 东西 came to mean \"things\".",
+  "components": "東 (east) — mentioned in the 东西 combination",
+  "compounds": [
+   {
+    "zh": "西边",
+    "py": "xī bian",
+    "en": "west side"
+   },
+   {
+    "zh": "西餐",
+    "py": "xī cān",
+    "en": "Western-style food"
+   },
+   {
+    "zh": "西方",
+    "py": "xī fāng",
+    "en": "the West"
+   },
+   {
+    "zh": "西瓜",
+    "py": "xī guā",
+    "en": "watermelon"
+   },
+   {
+    "zh": "西湖",
+    "py": "Xī Hú",
+    "en": "West Lake in Hangzhou"
+   },
+   {
+    "zh": "西南",
+    "py": "xī nán",
+    "en": "southwest"
+   },
+   {
+    "zh": "西欧",
+    "py": "Xī Ōu",
+    "en": "Western Europe"
+   },
+   {
+    "zh": "西洋",
+    "py": "Xī Yáng",
+    "en": "the West"
+   },
+   {
+    "zh": "西医",
+    "py": "xī yī",
+    "en": "a doctor trained in Western medicine"
+   },
+   {
+    "zh": "西藏",
+    "py": "Xī Zàng",
+    "en": "Tibet"
+   },
+   {
+    "zh": "西装",
+    "py": "xī zhuāng",
+    "en": "Western dress"
+   },
+   {
+    "zh": "西半球",
+    "py": "xī bàn qiú",
+    "en": "western hemisphere"
+   },
+   {
+    "zh": "西班牙",
+    "py": "Xī Bān Yá",
+    "en": "Spain"
+   },
+   {
+    "zh": "西伯利亚",
+    "py": "Xī Bó Lì Yà",
+    "en": "Siberia"
+   },
+   {
+    "zh": "**Example:** 西瓜有许多种子。",
+    "py": "Xī guā yǒu xǔ duō zhǒng zi.",
+    "en": "A watermelon has many seeds."
+   }
+  ],
+  "example": {
+   "zh": "西瓜有许多种子。",
+   "py": "Xī guā yǒu xǔ duō zhǒng zi.",
+   "en": "A watermelon has many seeds."
+  }
+ },
+ {
+  "id": "b1_p051",
+  "book": 1,
+  "pdfPage": 51,
+  "printedPage": "36",
+  "char": "上",
+  "trad": "",
+  "pinyin": "shàng",
+  "meaning_en": "up; above; ascend",
+  "strokes": 3,
+  "strokes_note": "3",
+  "etymology_en": "The abstract idea of \"above\" was shown by a mark placed above a horizontal base line: first a dot, then a short line, then an upright stroke, which was embellished and finally settled into 上.",
+  "components": "一 (horizontal foundation line)",
+  "compounds": [
+   {
+    "zh": "上班",
+    "py": "shàng bān",
+    "en": "go to work"
+   },
+   {
+    "zh": "上辈",
+    "py": "shàng bèi",
+    "en": "one's elders"
+   },
+   {
+    "zh": "上宾",
+    "py": "shàng bīn",
+    "en": "distinguished guest; guest of honour"
+   },
+   {
+    "zh": "上苍",
+    "py": "shàng cāng",
+    "en": "Heaven; God"
+   },
+   {
+    "zh": "上策",
+    "py": "shàng cè",
+    "en": "the best plan"
+   },
+   {
+    "zh": "上层",
+    "py": "shàng céng",
+    "en": "upper strata"
+   },
+   {
+    "zh": "上场",
+    "py": "shàng chǎng",
+    "en": "appear on the stage"
+   },
+   {
+    "zh": "上床",
+    "py": "shàng chuáng",
+    "en": "go to bed"
+   },
+   {
+    "zh": "上代",
+    "py": "shàng dài",
+    "en": "former generations"
+   },
+   {
+    "zh": "上当",
+    "py": "shàng dàng",
+    "en": "cheated"
+   },
+   {
+    "zh": "上等",
+    "py": "shàng děng",
+    "en": "first-class"
+   },
+   {
+    "zh": "上帝",
+    "py": "shàng dì",
+    "en": "God"
+   },
+   {
+    "zh": "上级",
+    "py": "shàng jí",
+    "en": "higher authority"
+   },
+   {
+    "zh": "上课",
+    "py": "shàng kè",
+    "en": "attend class"
+   },
+   {
+    "zh": "上空",
+    "py": "shàng kōng",
+    "en": "in the sky; overhead"
+   },
+   {
+    "zh": "上游",
+    "py": "shàng yóu",
+    "en": "upper stream"
+   },
+   {
+    "zh": "**Example:** 她上班去了。",
+    "py": "Tā shàng bān qù le.",
+    "en": "She's gone to work."
+   }
+  ],
+  "example": {
+   "zh": "她上班去了。",
+   "py": "Tā shàng bān qù le.",
+   "en": "She's gone to work."
+  }
+ },
+ {
+  "id": "b1_p052",
+  "book": 1,
+  "pdfPage": 52,
+  "printedPage": "37",
+  "char": "下",
+  "trad": "",
+  "pinyin": "xià",
+  "meaning_en": "down; below; descend",
+  "strokes": 3,
+  "strokes_note": "3",
+  "etymology_en": "\"Below\" is the mirror of \"above\": a dot under a horizontal line, later extended to a line and then a downward stroke, which was modified into the final form 下.",
+  "components": "一 (horizontal line)",
+  "compounds": [
+   {
+    "zh": "下班",
+    "py": "xià bān",
+    "en": "be off duty"
+   },
+   {
+    "zh": "下辈",
+    "py": "xià bèi",
+    "en": "the younger generation of a family"
+   },
+   {
+    "zh": "下策",
+    "py": "xià cè",
+    "en": "bad plan"
+   },
+   {
+    "zh": "下层",
+    "py": "xià céng",
+    "en": "lower level"
+   },
+   {
+    "zh": "下场",
+    "py": "xià chǎng",
+    "en": "end; fate"
+   },
+   {
+    "zh": "下沉",
+    "py": "xià chén",
+    "en": "sink"
+   },
+   {
+    "zh": "下等",
+    "py": "xià děng",
+    "en": "low grade"
+   },
+   {
+    "zh": "下级",
+    "py": "xià jí",
+    "en": "lower level"
+   },
+   {
+    "zh": "下贱",
+    "py": "xià jiàn",
+    "en": "mean; degrading"
+   },
+   {
+    "zh": "下降",
+    "py": "xià jiàng",
+    "en": "descend"
+   },
+   {
+    "zh": "下课",
+    "py": "xià kè",
+    "en": "class is over"
+   },
+   {
+    "zh": "下来",
+    "py": "xià lai",
+    "en": "come down"
+   },
+   {
+    "zh": "下令",
+    "py": "xià lìng",
+    "en": "instruct; order"
+   },
+   {
+    "zh": "下流",
+    "py": "xià liú",
+    "en": "despicable"
+   },
+   {
+    "zh": "下落",
+    "py": "xià luò",
+    "en": "whereabouts"
+   },
+   {
+    "zh": "**Example:** 他下午要去看戏。",
+    "py": "Tā xià wǔ yào qù kàn xì.",
+    "en": "He is going for a show in the afternoon."
+   }
+  ],
+  "example": {
+   "zh": "他下午要去看戏。",
+   "py": "Tā xià wǔ yào qù kàn xì.",
+   "en": "He is going for a show in the afternoon."
+  }
+ },
+ {
+  "id": "b1_p053",
+  "book": 1,
+  "pdfPage": 53,
+  "printedPage": "38",
+  "char": "中",
+  "trad": "",
+  "pinyin": "zhōng",
+  "meaning_en": "centre; middle; neutral",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "An arrow shot straight into the centre of a square target gave the sign for \"centre\"; decorative stripes were added and later stripped off, leaving 中. It also means standing in the middle, i.e. neutrality (中立).",
+  "components": "口 (square target), 丨 (arrow)",
+  "compounds": [
+   {
+    "zh": "中部",
+    "py": "zhōng bù",
+    "en": "central section"
+   },
+   {
+    "zh": "中餐",
+    "py": "zhōng cān",
+    "en": "Chinese meal"
+   },
+   {
+    "zh": "中层",
+    "py": "zhōng céng",
+    "en": "middle-level"
+   },
+   {
+    "zh": "中程",
+    "py": "zhōng chéng",
+    "en": "intermediate range"
+   },
+   {
+    "zh": "中等",
+    "py": "zhōng děng",
+    "en": "middle-class"
+   },
+   {
+    "zh": "中东",
+    "py": "Zhōng Dōng",
+    "en": "the Middle East"
+   },
+   {
+    "zh": "中断",
+    "py": "zhōng duàn",
+    "en": "break off"
+   },
+   {
+    "zh": "中国",
+    "py": "Zhōng Guó",
+    "en": "China"
+   },
+   {
+    "zh": "中华",
+    "py": "Zhōng Huá",
+    "en": "China"
+   },
+   {
+    "zh": "中间",
+    "py": "zhōng jiān",
+    "en": "middle"
+   },
+   {
+    "zh": "中立",
+    "py": "zhōng lì",
+    "en": "neutral"
+   },
+   {
+    "zh": "中年",
+    "py": "zhōng nián",
+    "en": "middle-aged"
+   },
+   {
+    "zh": "中途",
+    "py": "zhōng tú",
+    "en": "midway"
+   },
+   {
+    "zh": "中文",
+    "py": "zhōng wén",
+    "en": "Chinese language"
+   },
+   {
+    "zh": "中学",
+    "py": "zhōng xué",
+    "en": "secondary school"
+   },
+   {
+    "zh": "**Example:** 他出身中等家庭。",
+    "py": "Tā chū shēn zhōng děng jiā tíng.",
+    "en": "He comes from a middle-class family."
+   }
+  ],
+  "example": {
+   "zh": "他出身中等家庭。",
+   "py": "Tā chū shēn zhōng děng jiā tíng.",
+   "en": "He comes from a middle-class family."
+  }
+ },
+ {
+  "id": "b1_p054",
+  "book": 1,
+  "pdfPage": 54,
+  "printedPage": "39",
+  "char": "奴",
+  "trad": "",
+  "pinyin": "nú",
+  "meaning_en": "slave; servant",
+  "strokes": 5,
+  "strokes_note": "5",
+  "etymology_en": "A woman (女) under the hand (又) of a master: literally a \"handmaid\", a female who slaves with her hands; the character covers slaves of both sexes.",
+  "components": "女 (woman), 又 (hand)",
+  "compounds": [
+   {
+    "zh": "奴婢",
+    "py": "nú bì",
+    "en": "female slave"
+   },
+   {
+    "zh": "奴才",
+    "py": "nú cai",
+    "en": "flunkey; lackey"
+   },
+   {
+    "zh": "奴化",
+    "py": "nú huà",
+    "en": "enslave"
+   },
+   {
+    "zh": "奴隶",
+    "py": "nú lì",
+    "en": "slave"
+   },
+   {
+    "zh": "奴仆",
+    "py": "nú pú",
+    "en": "male slave"
+   },
+   {
+    "zh": "奴性",
+    "py": "nú xìng",
+    "en": "servile disposition"
+   },
+   {
+    "zh": "奴役",
+    "py": "nú yì",
+    "en": "slavery"
+   },
+   {
+    "zh": "奴隶制度",
+    "py": "nú lì zhì dù",
+    "en": "slave system"
+   },
+   {
+    "zh": "**Example:** 奴隶制度已废除。",
+    "py": "Nú lì zhì dù yǐ fèi chú.",
+    "en": "Slavery has already been abolished."
+   }
+  ],
+  "example": {
+   "zh": "奴隶制度已废除。",
+   "py": "Nú lì zhì dù yǐ fèi chú.",
+   "en": "Slavery has already been abolished."
+  }
+ },
+ {
+  "id": "b1_p055",
+  "book": 1,
+  "pdfPage": 55,
+  "printedPage": "40",
+  "char": "友",
+  "trad": "",
+  "pinyin": "yǒu",
+  "meaning_en": "friend",
+  "strokes": 4,
+  "strokes_note": "4",
+  "etymology_en": "Two right hands working together in the same direction, later reaching out to clasp each other; placing one hand upon the other and straightening the strokes gave the modern 友.",
+  "components": "又 (right hand) ×2",
+  "compounds": [
+   {
+    "zh": "友爱",
+    "py": "yǒu ài",
+    "en": "friendly affection"
+   },
+   {
+    "zh": "友邦",
+    "py": "yǒu bāng",
+    "en": "friendly nation"
+   },
+   {
+    "zh": "友好",
+    "py": "yǒu hǎo",
+    "en": "friendly"
+   },
+   {
+    "zh": "友情",
+    "py": "yǒu qíng",
+    "en": "friendship"
+   },
+   {
+    "zh": "友人",
+    "py": "yǒu rén",
+    "en": "friend"
+   },
+   {
+    "zh": "友善",
+    "py": "yǒu shàn",
+    "en": "friendly"
+   },
+   {
+    "zh": "友谊",
+    "py": "yǒu yì",
+    "en": "friendship"
+   },
+   {
+    "zh": "友好协定",
+    "py": "yǒu hǎo xié dìng",
+    "en": "friendship pact"
+   },
+   {
+    "zh": "**Example:** 他是我的好朋友。",
+    "py": "Tā shì wǒ de hǎo péng yǒu.",
+    "en": "He is my good friend."
+   }
+  ],
+  "example": {
+   "zh": "他是我的好朋友。",
+   "py": "Tā shì wǒ de hǎo péng yǒu.",
+   "en": "He is my good friend."
+  }
+ }
+]

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="127" cy="130" r="110" fill="#fff4e4" stroke="none"/>
+<rect x="58" y="128" width="24" height="70" rx="12" fill="#f6c9a0" transform="rotate(-38 70 190)"/>
+<rect x="80" y="62" width="24" height="90" rx="12" fill="#f6c9a0"/>
+<rect x="106" y="38" width="24" height="112" rx="12" fill="#f6c9a0"/>
+<rect x="132" y="46" width="24" height="104" rx="12" fill="#f6c9a0"/>
+<rect x="158" y="70" width="22" height="82" rx="11" fill="#f6c9a0"/>
+<path d="M78 130 Q78 118 92 118 L170 118 Q184 118 182 134 L178 200 Q176 214 160 214 L100 214 Q82 214 80 198 Z" fill="#f6c9a0"/>
+<path d="M95 150 Q125 162 165 140 M100 176 Q130 170 162 182 M120 135 Q112 170 126 200" fill="none" stroke="#c98a5e" stroke-width="3"/>
+<rect x="86" y="208" width="92" height="24" rx="6" fill="#e8554a"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 138"/><path d="M282 133 L292 138 L295 127"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M335 75 Q385 68 435 52"/>
+<path class="st" d="M330 120 L440 114"/>
+<path class="st" d="M335 165 L435 162"/>
+<path class="st" d="M388 45 L388 200 Q388 216 368 210"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 138"/><path d="M502 133 L512 138 L515 127"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">手</text></g>
+</svg>

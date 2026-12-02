@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M48 226 Q40 196 66 188 Q74 168 100 176 Q116 160 140 172 Q164 160 180 178 Q208 172 210 196 Q230 206 214 226 Z" fill="#ffffff"/>
+<ellipse cx="78" cy="106" rx="24" ry="11" fill="#f0cfa8" transform="rotate(25 78 106)"/>
+<ellipse cx="178" cy="106" rx="24" ry="11" fill="#f0cfa8" transform="rotate(-25 178 106)"/>
+<path d="M98 84 Q128 70 158 84 L150 172 Q128 196 106 172 Z" fill="#f6e7d0"/>
+<path d="M102 82 Q62 44 46 84 Q38 118 72 114 Q90 108 80 92" fill="none" stroke="#3a2a1e" stroke-width="15"/>
+<path d="M102 82 Q62 44 46 84 Q38 118 72 114 Q90 108 80 92" fill="none" stroke="#e0a94a" stroke-width="9"/>
+<path d="M154 82 Q194 44 210 84 Q218 118 184 114 Q166 108 176 92" fill="none" stroke="#3a2a1e" stroke-width="15"/>
+<path d="M154 82 Q194 44 210 84 Q218 118 184 114 Q166 108 176 92" fill="none" stroke="#e0a94a" stroke-width="9"/>
+<path d="M102 90 Q104 62 128 64 Q152 62 154 90 Q140 80 128 84 Q116 80 102 90 Z" fill="#ffffff"/>
+<circle cx="113" cy="120" r="5" fill="#3a2a1e" stroke="none"/>
+<circle cx="143" cy="120" r="5" fill="#3a2a1e" stroke="none"/>
+<path d="M118 160 Q128 168 138 160" fill="none" stroke-width="3"/>
+<ellipse cx="128" cy="150" rx="10" ry="6" fill="#f4a3a3" stroke-width="2.5"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 138"/><path d="M281 134 L292 138 L293 126"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M334 46 Q346 84 385 86"/>
+<path class="st" d="M436 46 Q424 84 385 86"/>
+<path class="st" d="M342 118 L428 118"/>
+<path class="st" d="M352 154 L418 154"/>
+<path class="st" d="M330 188 L440 188"/>
+<path class="st" d="M385 86 L385 214"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 138"/><path d="M501 134 L512 138 L513 126"/></g>
+<g class="s3">
+<text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">羊</text>
+</g>
+</svg>

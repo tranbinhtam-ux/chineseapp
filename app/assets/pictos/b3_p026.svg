@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1">
+<path d="M70 130 L22 130 M22 108 L22 152" stroke="#a86b3c" stroke-width="7" stroke-linecap="round"/>
+<rect x="119" y="48" width="12" height="164" fill="#a86b3c" stroke="#3a2a1e" stroke-width="3"/>
+<ellipse cx="125" cy="48" rx="78" ry="17" fill="#f2b632" stroke="#3a2a1e" stroke-width="3"/>
+<ellipse cx="125" cy="48" rx="62" ry="9" fill="none" stroke="#a86b3c" stroke-width="3"/>
+<path d="M85 40 V56 M105 39 V57 M145 39 V57 M165 40 V56" stroke="#a86b3c" stroke-width="3"/>
+<ellipse cx="125" cy="212" rx="78" ry="17" fill="#f2b632" stroke="#3a2a1e" stroke-width="3"/>
+<ellipse cx="125" cy="212" rx="62" ry="9" fill="none" stroke="#a86b3c" stroke-width="3"/>
+<path d="M85 204 V220 M105 203 V221 M145 203 V221 M165 204 V220" stroke="#a86b3c" stroke-width="3"/>
+<rect x="70" y="88" width="110" height="84" rx="8" fill="#e8554a" stroke="#3a2a1e" stroke-width="3"/>
+<rect x="82" y="100" width="86" height="60" rx="4" fill="#f6a35a" stroke="#3a2a1e" stroke-width="2"/>
+<path d="M82 130 H168" stroke="#3a2a1e" stroke-width="2"/>
+<circle cx="125" cy="48" r="7" fill="#e8554a" stroke="#3a2a1e" stroke-width="2"/>
+<circle cx="125" cy="212" r="7" fill="#e8554a" stroke="#3a2a1e" stroke-width="2"/>
+</g>
+<g class="arrow a1" stroke="#c9b8a6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 134"/><path d="M281 131 L292 134 L292 122"/></g>
+<g class="s2" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path class="st" d="M320 50 L450 50"/>
+<path class="st" d="M345 86 L425 86 L425 166 L345 166 Z"/>
+<path class="st" d="M345 126 L425 126"/>
+<path class="st" d="M320 206 L450 206"/>
+<path class="st" d="M385 34 L385 222"/>
+</g>
+<g class="arrow a2" stroke="#c9b8a6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 134"/><path d="M501 131 L512 134 L512 122"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">车</text></g>
+</svg>

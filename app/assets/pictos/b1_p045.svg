@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="125" cy="70" r="40" fill="#f9c84a"/>
+<circle cx="125" cy="70" r="26" fill="#fde58a" stroke="none"/>
+<circle cx="125" cy="70" r="8" fill="#e8554a"/>
+<circle cx="74" cy="162" r="40" fill="#f9c84a"/>
+<circle cx="74" cy="162" r="26" fill="#fde58a" stroke="none"/>
+<circle cx="74" cy="162" r="8" fill="#e8554a"/>
+<circle cx="176" cy="162" r="40" fill="#f9c84a"/>
+<circle cx="176" cy="162" r="26" fill="#fde58a" stroke="none"/>
+<circle cx="176" cy="162" r="8" fill="#e8554a"/>
+<path d="M125 112 L129 124 L141 128 L129 132 L125 144 L121 132 L109 128 L121 124 Z" fill="#7cc6f2" stroke-width="2.5"/>
+<path d="M44 52 L47 62 L57 65 L47 68 L44 78 L41 68 L31 65 L41 62 Z" fill="#7cc6f2" stroke-width="2.5"/>
+<path d="M206 52 L209 62 L219 65 L209 68 L206 78 L203 68 L193 65 L203 62 Z" fill="#7cc6f2" stroke-width="2.5"/>
+<path d="M125 204 L128 212 L136 215 L128 218 L125 226 L122 218 L114 215 L122 212 Z" fill="#b79cf0" stroke-width="2.5"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M258 134 Q275 110 292 134"/><path d="M283 127 L292 134 L281 136"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M360 38 L410 38 L410 100 L360 100 Z"/>
+<path class="st" d="M366 69 L404 69"/>
+<path class="st" d="M318 128 L370 128 L370 200 L318 200 Z"/>
+<path class="st" d="M324 164 L364 164"/>
+<path class="st" d="M400 128 L452 128 L452 200 L400 200 Z"/>
+<path class="st" d="M406 164 L446 164"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M478 134 Q495 110 512 134"/><path d="M503 127 L512 134 L501 136"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">晶</text></g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="15" y="24" width="222" height="196" rx="22" fill="#ffd9a8" stroke="none"/>
+<path d="M125 30 L125 42 M60 58 L70 66 M190 58 L180 66 M40 108 L54 108 M210 108 L196 108" fill="none" stroke="#f2a51a" stroke-width="6"/>
+<circle cx="125" cy="108" r="52" fill="#f7a440"/>
+<circle cx="125" cy="108" r="36" fill="#f9c84a" stroke="none"/>
+<path d="M15 170 L237 170 L237 198 Q237 220 215 220 L37 220 Q15 220 15 198 Z" fill="#4aa3df"/>
+<path d="M15 170 L237 170" fill="none" stroke-width="6"/>
+<path d="M92 186 L158 186 M104 200 L146 200 M116 212 L134 212" fill="none" stroke="#f9d65c" stroke-width="5"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M258 134 Q275 110 292 134"/><path d="M283 127 L292 134 L281 136"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M350 48 L350 150"/>
+<path class="st" d="M350 48 L420 48 L420 150"/>
+<path class="st" d="M356 99 L414 99"/>
+<path class="st" d="M350 150 L420 150"/>
+<path class="st" d="M320 200 L450 200"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M478 134 Q495 110 512 134"/><path d="M503 127 L512 134 L501 136"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">旦</text></g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="200" cy="44" r="18" fill="#f2b632"/>
+<path d="M56 104 Q30 104 32 82 Q34 60 60 64 Q66 34 100 38 Q122 14 152 36 Q188 30 192 62 Q220 66 214 88 Q210 104 188 104 Z" fill="#ffffff"/>
+<path d="M18 206 Q44 196 70 206 Q96 216 122 206 Q148 196 174 206 Q200 216 238 204 L238 232 L18 232 Z" fill="#4aa3df"/>
+<path d="M66 196 Q52 178 66 164 Q80 152 72 138 Q64 126 76 116" fill="none" stroke="#8fbfe0" stroke-width="5"/>
+<path d="M128 194 Q114 176 128 162 Q142 150 134 136 Q126 124 138 114" fill="none" stroke="#8fbfe0" stroke-width="5"/>
+<path d="M190 196 Q176 178 190 164 Q204 152 196 138 Q188 126 200 116" fill="none" stroke="#8fbfe0" stroke-width="5"/>
+<path d="M98 156 L104 146 L110 156 M160 156 L166 146 L172 156" fill="none" stroke="#c9b8a6" stroke-width="3"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 138"/><path d="M281 134 L292 138 L293 126"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M342 58 L428 58"/>
+<path class="st" d="M322 96 L448 96"/>
+<path class="st" d="M396 104 Q344 142 360 182 Q378 210 418 194 Q444 180 420 160"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 138"/><path d="M501 134 L512 138 L513 126"/></g>
+<g class="s3">
+<text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">云</text>
+</g>
+</svg>

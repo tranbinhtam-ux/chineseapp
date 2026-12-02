@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M15 214 Q127 196 240 214 L240 236 L15 236Z" fill="#9ad37a"/>
+<path d="M72 214 Q50 170 33 128 Q68 165 82 214Z" fill="#79c96a"/>
+<path d="M74 214 Q68 140 76 66 Q90 140 88 214Z" fill="#5bb35b"/>
+<path d="M82 214 Q105 160 124 114 Q100 168 92 214Z" fill="#79c96a"/>
+<path d="M64 214 Q46 190 36 172 Q60 186 72 214Z" fill="#4a9f4a"/>
+<path d="M172 214 Q150 170 133 128 Q168 165 182 214Z" fill="#79c96a"/>
+<path d="M176 214 Q170 140 178 66 Q192 140 190 214Z" fill="#5bb35b"/>
+<path d="M184 214 Q207 160 226 114 Q202 168 194 214Z" fill="#79c96a"/>
+<path d="M194 214 Q212 192 222 176 Q200 188 188 214Z" fill="#4a9f4a"/>
+<path d="M28 214 Q24 200 18 192 Q30 198 34 214Z" fill="#5bb35b"/>
+<path d="M226 214 Q232 200 238 194 Q228 200 220 214Z" fill="#5bb35b"/>
+<path d="M127 210 L127 186" fill="none" stroke="#4a9f4a" stroke-width="3"/>
+<g fill="#f2b632" stroke-width="2">
+<circle cx="127" cy="174" r="6"/><circle cx="138" cy="182" r="6"/><circle cx="116" cy="182" r="6"/><circle cx="127" cy="190" r="5"/>
+</g>
+<circle cx="127" cy="182" r="4" fill="#e8554a" stroke="none"/>
+<path d="M110 54 Q118 44 126 54 M126 54 Q134 44 142 54" fill="none" stroke-width="2.5"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 135 Q275 105 292 128"/><path d="M281 124 L292 128 L292 117"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M345 208 L345 58"/>
+<path class="st" d="M345 150 Q314 140 312 98"/>
+<path class="st" d="M345 150 Q376 140 378 98"/>
+<path class="st" d="M425 208 L425 58"/>
+<path class="st" d="M425 150 Q394 140 392 98"/>
+<path class="st" d="M425 150 Q456 140 458 98"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 135 Q495 105 512 128"/><path d="M501 124 L512 128 L512 117"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">草</text></g>
+</svg>

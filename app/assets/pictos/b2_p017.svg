@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M36 26 L130 150 M224 26 L130 150" fill="none" stroke-width="11"/>
+<path d="M36 26 L130 150 M224 26 L130 150" fill="none" stroke="#a86b3c" stroke-width="6"/>
+<path d="M112 128 L134 158 L104 146 Z" fill="#c9ced4"/>
+<path d="M148 128 L126 158 L156 146 Z" fill="#c9ced4"/>
+<path d="M104 132 L120 120 M156 132 L140 120" fill="none" stroke="#e8554a" stroke-width="5"/>
+<path d="M68 198 L88 164 H172 L192 198 Z" fill="#f2b632"/>
+<path d="M130 164 L122 176 L136 184 L126 198" fill="none" stroke-width="3.5"/>
+<path d="M96 172 H120" fill="none" stroke="#fff" stroke-width="4"/>
+<g fill="#f2b632"><circle cx="40" cy="206" r="16"/><circle cx="218" cy="208" r="16"/><circle cx="210" cy="168" r="13"/><circle cx="50" cy="168" r="12"/></g>
+<g fill="#fff"><rect x="35" y="201" width="10" height="10"/><rect x="213" y="203" width="10" height="10"/><rect x="206" y="164" width="8" height="8"/><rect x="46" y="164" width="8" height="8"/></g>
+<path d="M78 150 L70 140 M182 150 L190 140 M130 116 V104" fill="none" stroke="#e8554a" stroke-width="3"/>
+</g>
+<g class="arrow a1"><path d="M258 132 Q275 108 292 132" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round"/><path d="M281 128 L292 132 L292 120" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M335 42 L306 82"/>
+<path class="st" d="M335 42 L362 82"/>
+<path class="st" d="M318 100 H352"/>
+<path class="st" d="M335 100 V182"/>
+<path class="st" d="M316 136 L322 152 M354 136 L348 152"/>
+<path class="st" d="M310 186 H360"/>
+<path class="st" d="M382 76 H452"/>
+<path class="st" d="M396 44 Q420 90 450 124"/>
+<path class="st" d="M432 50 L442 62"/>
+<path class="st" d="M382 150 H452"/>
+<path class="st" d="M396 116 Q420 170 452 206"/>
+<path class="st" d="M432 122 L442 134"/>
+</g>
+<g class="arrow a2"><path d="M478 132 Q495 108 512 132" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round"/><path d="M501 128 L512 132 L512 120" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">钱</text><circle cx="702" cy="52" r="10" fill="#f2b632"/><rect x="698" y="48" width="8" height="8" fill="#fff"/></g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M15 200 Q60 192 104 200 L104 234 L15 234Z" fill="#c9a26a"/>
+<path d="M24 202 L26 190 M36 200 L34 188 M48 200 L50 188 M60 199 L58 187 M72 200 L74 188 M84 200 L82 188 M96 201 L98 189 M30 216 L32 206 M54 216 L52 206 M78 216 L80 206" fill="none" stroke="#b8962a" stroke-width="3"/>
+<path d="M40 200 L36 140 M46 200 L46 136 M52 200 L58 140" fill="none" stroke="#c9a227" stroke-width="4"/>
+<path d="M34 176 L60 176" fill="none" stroke="#c8372d" stroke-width="5"/>
+<g fill="#f2b632" stroke-width="2"><ellipse cx="34" cy="134" rx="5" ry="8"/><ellipse cx="46" cy="130" rx="5" ry="8"/><ellipse cx="59" cy="134" rx="5" ry="8"/></g>
+<path d="M112 234 Q112 176 162 176 Q212 176 212 234Z" fill="#4aa3df"/>
+<ellipse cx="108" cy="110" rx="10" ry="14" fill="#f6c9a0"/>
+<ellipse cx="216" cy="110" rx="10" ry="14" fill="#f6c9a0"/>
+<circle cx="162" cy="104" r="54" fill="#f6c9a0"/>
+<path d="M110 118 Q108 96 114 88 M214 118 Q216 96 210 88" fill="none" stroke="#3a2a1e" stroke-width="7"/>
+<ellipse cx="140" cy="70" rx="16" ry="9" fill="#ffffff" stroke="none" transform="rotate(-25 140 70)"/>
+<circle cx="146" cy="108" r="3.5" fill="#3a2a1e" stroke="none"/>
+<circle cx="178" cy="108" r="3.5" fill="#3a2a1e" stroke="none"/>
+<path d="M150 128 Q162 138 174 128" fill="none" stroke-width="3"/>
+<circle cx="136" cy="122" r="5" fill="#f5a3a3" stroke="none"/>
+<circle cx="188" cy="122" r="5" fill="#f5a3a3" stroke="none"/>
+<path d="M214 46 L222 38 M226 60 L236 58 M206 34 L206 24" fill="none" stroke="#f2b632" stroke-width="3"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 135 Q275 105 292 128"/><path d="M281 124 L292 128 L292 117"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M385 48 Q398 32 422 38"/>
+<path class="st" d="M385 48 L385 130"/>
+<path class="st" d="M385 86 Q360 100 338 112"/>
+<path class="st" d="M385 86 Q410 100 432 112"/>
+<path class="st" d="M368 142 Q366 186 334 212"/>
+<path class="st" d="M404 142 L404 198 Q404 212 436 206"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 135 Q495 105 512 128"/><path d="M501 124 L512 128 L512 117"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">秃</text></g>
+</svg>

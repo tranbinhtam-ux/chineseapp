@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="205" cy="48" r="17" fill="#f2b632"/>
+<path d="M205 20 V12 M230 30 L236 24 M233 52 H242 M180 30 L174 24" fill="none" stroke="#f2b632" stroke-width="4"/>
+<path d="M190 70 L160 110 M205 72 L185 118" fill="none" stroke="#f2b632" stroke-width="3" stroke-dasharray="5 6"/>
+<rect x="20" y="200" width="220" height="32" rx="10" fill="#c98b4f"/>
+<path d="M128 205 L108 226 M128 205 L148 226 M128 205 V228" fill="none" stroke="#7a4a2a" stroke-width="3"/>
+<path d="M128 205 Q124 140 130 70" fill="none" stroke-width="9"/>
+<path d="M128 205 Q124 140 130 70" fill="none" stroke="#7cbf4a" stroke-width="4"/>
+<path d="M127 150 Q88 132 62 98 Q100 112 127 134 Z" fill="#5bb35b"/>
+<path d="M129 128 Q168 112 192 82 Q170 120 129 144 Z" fill="#5bb35b"/>
+<path d="M126 110 Q95 95 80 70" fill="none" stroke-width="4"/>
+<ellipse cx="148" cy="62" rx="12" ry="27" transform="rotate(35 148 62)" fill="#f2b632"/>
+<path d="M140 50 L150 56 M136 62 L148 66 M146 42 L156 50" fill="none" stroke-width="2.5"/>
+<ellipse cx="72" cy="58" rx="10" ry="22" transform="rotate(-30 72 58)" fill="#f2b632"/>
+<path d="M163 42 L180 22 M170 52 L190 36" fill="none" stroke-width="2"/>
+</g>
+<g class="arrow a1"><path d="M258 132 Q275 108 292 132" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round"/><path d="M281 128 L292 132 L292 120" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M385 40 V215"/>
+<path class="st" d="M385 42 Q412 48 420 80"/>
+<path class="st" d="M335 112 Q360 95 385 118"/>
+<path class="st" d="M435 112 Q410 95 385 118"/>
+<path class="st" d="M345 205 Q368 172 385 166"/>
+<path class="st" d="M425 205 Q402 172 385 166"/>
+</g>
+<g class="arrow a2"><path d="M478 132 Q495 108 512 132" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round"/><path d="M501 128 L512 132 L512 120" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">来</text><ellipse cx="700" cy="48" rx="5" ry="11" transform="rotate(30 700 48)" fill="#f2b632"/></g>
+</svg>

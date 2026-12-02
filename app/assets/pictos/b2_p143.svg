@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M128 18 L128 56" fill="none" stroke="#c8372d" stroke-width="5"/>
+<circle cx="128" cy="60" r="8" fill="#f2b632" stroke="#3a2a1e" stroke-width="3.5"/>
+<circle cx="84" cy="112" r="16" fill="none" stroke="#3a2a1e" stroke-width="13"/>
+<circle cx="84" cy="112" r="16" fill="none" stroke="#e8554a" stroke-width="7"/>
+<circle cx="172" cy="112" r="16" fill="none" stroke="#3a2a1e" stroke-width="13"/>
+<circle cx="172" cy="112" r="16" fill="none" stroke="#e8554a" stroke-width="7"/>
+<path d="M128 68 L172 112 L128 156 L84 112 Z" fill="#e8554a" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M106 90 L150 134 M150 90 L106 134 M117 79 L161 123 M139 79 L95 123 M95 101 L139 145 M161 101 L117 145" fill="none" stroke="#c8372d" stroke-width="3"/>
+<circle cx="128" cy="164" r="8" fill="#f2b632" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M114 172 L142 172 L150 232 L106 232 Z" fill="#e8554a" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M118 182 L116 230 M128 182 L128 230 M138 182 L140 230" fill="none" stroke="#c8372d" stroke-width="3"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M258 140 Q275 112 292 138"/><path d="M282 134 L292 138 L294 127"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path class="st" d="M330 40 C354 55 306 75 330 90 C354 105 306 125 330 140"/><path class="st" d="M330 140 L330 210"/><path class="st" d="M318 170 L306 198"/><path class="st" d="M342 170 L354 198"/><path class="st" d="M375 55 L456 55"/><path class="st" d="M415 36 L415 104"/><path class="st" d="M386 100 L444 100"/><path class="st" d="M386 130 L444 130 L444 200 L386 200 Z"/></g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M478 140 Q495 112 512 138"/><path d="M502 134 L512 138 L514 127"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">结</text></g>
+</svg>

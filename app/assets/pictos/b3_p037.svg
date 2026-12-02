@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<rect x="18" y="46" width="214" height="24" rx="8" fill="#a86b3c"/>
+<path d="M66 70 L184 70 L192 200 L58 200 Z" fill="#7cc6f2"/>
+<path d="M63 112 L187 112 M61 156 L190 156" fill="none" stroke="#4aa3df" stroke-width="6"/>
+<path d="M58 200 L56 224 M80 200 L79 224 M102 200 L102 224 M148 200 L148 224 M170 200 L171 224 M192 200 L194 224" fill="none"/>
+<rect x="114" y="34" width="22" height="150" rx="6" fill="#e8554a"/>
+<rect x="106" y="40" width="38" height="36" rx="7" fill="#f2b632"/>
+<circle cx="125" cy="58" r="6" fill="#a86b3c"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M257 138 Q275 108 293 138"/><path d="M282 132 L293 138 L296 126"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M340 205 L340 98 Q340 88 350 88 L420 88 Q430 88 430 98 L430 192 Q430 206 416 200"/>
+<path class="st" d="M385 40 L385 218"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M477 138 Q495 108 513 138"/><path d="M502 132 L513 138 L516 126"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">巾</text></g>
+</svg>

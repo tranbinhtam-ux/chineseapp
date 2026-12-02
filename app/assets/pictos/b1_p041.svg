@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="20" y="22" width="212" height="212" rx="24" fill="#2f3b66"/>
+<path d="M180 45 A85 85 0 1 0 180 205 A100 100 0 0 1 180 45 Z" fill="#f9d65c"/>
+<circle cx="104" cy="104" r="6" fill="#efc23f" stroke="none"/>
+<circle cx="92" cy="150" r="8" fill="#efc23f" stroke="none"/>
+<circle cx="200" cy="64" r="4" fill="#fff3b0" stroke="none"/>
+<circle cx="208" cy="150" r="3" fill="#fff3b0" stroke="none"/>
+<circle cx="56" cy="52" r="3" fill="#fff3b0" stroke="none"/>
+<path d="M196 104 L196 120 M188 112 L204 112" fill="none" stroke="#fff3b0" stroke-width="3"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M258 134 Q275 110 292 134"/><path d="M283 127 L292 134 L281 136"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M410 40 Q340 82 338 210"/>
+<path class="st" d="M410 40 Q432 130 414 202 Q406 214 392 206"/>
+<path class="st" d="M366 104 L414 110"/>
+<path class="st" d="M360 150 L414 156"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M478 134 Q495 110 512 134"/><path d="M503 127 L512 134 L501 136"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">月</text></g>
+</svg>

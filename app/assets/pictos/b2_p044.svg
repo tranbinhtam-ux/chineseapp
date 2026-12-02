@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><path d="M168 30 Q30 130 168 230" fill="none" stroke="#3a2a1e" stroke-width="16"/><path d="M168 30 Q30 130 168 230" fill="none" stroke="#a86b3c" stroke-width="10"/><rect x="88" y="114" width="20" height="32" rx="5" fill="#e8554a"/><path d="M168 30 L208 130 L168 230" fill="none" stroke-width="3"/><g transform="translate(120,130) rotate(180) scale(0.95)"><rect x="-80" y="-4" width="150" height="8" rx="3" fill="#a86b3c"/><path d="M66 -13 L100 0 L66 13 Z" fill="#dfe6ea"/><path d="M-82 -4 L-60 -4 L-74 -20 L-96 -20 Z" fill="#e8554a"/><path d="M-82 4 L-60 4 L-74 20 L-96 20 Z" fill="#e8554a"/></g></g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 114 292 134"/><path d="M282 133 L292 134 L291 124"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path class="st" d="M345 48 Q400 40 420 50 Q428 80 420 105"/><path class="st" d="M420 105 Q380 100 350 108 Q344 135 352 158"/><path class="st" d="M352 158 Q400 152 428 162 Q436 210 390 214"/></g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 114 512 134"/><path d="M502 133 L512 134 L511 124"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">弓</text></g>
+</svg>

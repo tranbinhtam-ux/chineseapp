@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<rect x="54" y="170" width="16" height="56" fill="#a86b3c"/><rect x="180" y="170" width="16" height="56" fill="#a86b3c"/>
+<rect x="34" y="144" width="182" height="30" rx="6" fill="#c98a4b"/>
+<path d="M40 152 L210 152" fill="none" stroke="#8a5a2a" stroke-width="3"/>
+<path d="M66 144 Q60 108 100 104 Q150 96 176 116 Q190 132 176 144 Z" fill="#e8554a"/>
+<path d="M80 128 Q120 112 168 126" fill="none" stroke="#ffffff" stroke-width="6"/>
+<circle cx="94" cy="116" r="3" fill="#ffffff" stroke="none"/><circle cx="140" cy="108" r="3" fill="#ffffff" stroke="none"/><circle cx="156" cy="136" r="3" fill="#ffffff" stroke="none"/>
+<path d="M232 20 L176 64 L164 50 L218 10 Z" fill="#7a6ad8"/>
+<path d="M150 46 Q140 60 150 76 L174 82 Q186 72 180 56 L166 42 Z" fill="#f6c9a0"/>
+<path d="M150 76 Q144 92 138 100" fill="none"/>
+<path d="M154 62 L172 70" fill="none"/>
+<path d="M30 226 L220 226" fill="none"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M257 138 Q275 108 293 138"/><path d="M282 132 L293 138 L296 126"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M340 36 L340 218"/>
+<path class="st" d="M318 86 L340 98"/>
+<path class="st" d="M318 150 L340 136"/>
+<path class="st" d="M384 50 Q432 40 444 70 Q430 108 378 116"/>
+<path class="st" d="M396 76 L424 82"/>
+<path class="st" d="M370 152 L456 152"/>
+<path class="st" d="M432 130 L432 210 Q430 222 414 214"/>
+<path class="st" d="M396 176 L406 194"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M477 138 Q495 108 513 138"/><path d="M502 132 L513 138 L516 126"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">将</text></g>
+</svg>

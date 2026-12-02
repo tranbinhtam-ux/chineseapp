@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 50 L236 50" fill="none" stroke="#a86b3c" stroke-width="6"/>
+<path d="M100 50 Q90 120 104 190 M118 50 Q112 120 122 196 M136 50 Q138 120 140 196 M154 50 Q162 120 156 190" fill="none" stroke="#fff8ea" stroke-width="7"/>
+<path d="M100 50 Q90 120 104 190 M118 50 Q112 120 122 196 M136 50 Q138 120 140 196 M154 50 Q162 120 156 190" fill="none" stroke="#d9cbb5" stroke-width="2"/>
+<rect x="88" y="168" width="80" height="18" rx="6" fill="#e8554a" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M128 186 L116 212 M128 186 L142 212" fill="none" stroke="#e8554a" stroke-width="5"/>
+<rect x="90" y="62" width="76" height="14" rx="5" fill="#e8554a" stroke="#3a2a1e" stroke-width="3.5"/>
+<path d="M36 100 L52 100 M44 92 L44 108 M38 94 L50 106 M50 94 L38 106 M204 120 L220 120 M212 112 L212 128 M206 114 L218 126 M218 114 L206 126 M46 180 L60 180 M53 173 L53 187 M200 196 L214 196 M207 189 L207 203" fill="none" stroke="#7cc6f2" stroke-width="3"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M258 140 Q275 112 292 138"/><path d="M282 134 L292 138 L294 127"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path class="st" d="M330 40 C354 55 306 75 330 90 C354 105 306 125 330 140"/><path class="st" d="M330 140 L330 210"/><path class="st" d="M318 170 L306 198"/><path class="st" d="M342 170 L354 198"/><path class="st" d="M384 52 Q416 30 448 52"/><path class="st" d="M384 52 Q370 100 384 140"/><path class="st" d="M448 52 Q462 100 448 140"/><path class="st" d="M378 150 L392 162"/><path class="st" d="M440 150 L454 162"/><path class="st" d="M402 182 L412 192"/></g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M478 140 Q495 112 512 138"/><path d="M502 134 L512 138 L514 127"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">终</text></g>
+</svg>

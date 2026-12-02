@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M48 58 Q30 58 30 44 Q30 30 48 32 Q54 16 74 20 Q90 10 102 24 Q120 22 120 38 Q122 58 102 58 Z" fill="#c6d1dc"/>
+<path d="M18 200 Q70 182 128 196 Q190 210 238 190 L238 232 L18 232 Z" fill="#ffffff"/>
+<path d="M60 196 Q74 176 92 194 Z" fill="#ffffff"/>
+<path d="M200 62 L126 186" fill="none" stroke-width="10"/>
+<path d="M200 62 L126 186" fill="none" stroke="#a86b3c" stroke-width="5"/>
+<path d="M108 176 L144 194 L128 226 L82 214 Z" fill="#f2b632"/>
+<path d="M100 192 L92 214 M112 196 L104 220 M124 200 L116 222 M134 202 L128 222" fill="none" stroke="#c98a1e" stroke-width="2.5"/>
+<path d="M140 80 L160 80 M145 71 L155 89 M145 89 L155 71" fill="none" stroke="#4aa3df" stroke-width="3"/>
+<path d="M50 110 L70 110 M55 101 L65 119 M55 119 L65 101" fill="none" stroke="#4aa3df" stroke-width="3"/>
+<path d="M200 128 L220 128 M205 119 L215 137 M205 137 L215 119" fill="none" stroke="#4aa3df" stroke-width="3"/>
+<path d="M30 160 L44 160 M33 154 L41 166 M33 166 L41 154" fill="none" stroke="#4aa3df" stroke-width="3"/>
+<path d="M96 140 L110 140 M99 134 L107 146 M99 146 L107 134" fill="none" stroke="#4aa3df" stroke-width="3"/>
+<path d="M210 30 L224 30 M213 24 L221 36 M213 36 L221 24" fill="none" stroke="#4aa3df" stroke-width="3"/>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 138 Q275 112 292 138"/><path d="M281 134 L292 138 L293 126"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M325 46 L445 46"/>
+<path class="st" d="M335 118 L335 68 L435 68 L435 118"/>
+<path class="st" d="M385 48 L385 104"/>
+<path class="st" d="M360 84 L360 96"/>
+<path class="st" d="M410 84 L410 96"/>
+<path class="st" d="M345 144 L425 144 L425 210"/>
+<path class="st" d="M352 177 L425 177"/>
+<path class="st" d="M345 210 L425 210"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 138 Q495 112 512 138"/><path d="M501 134 L512 138 L513 126"/></g>
+<g class="s3">
+<text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">雪</text>
+<path d="M698 46 L716 46 M702 38 L712 54 M702 54 L712 38" fill="none" stroke="#4aa3df" stroke-width="3" stroke-linecap="round"/>
+</g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260">
+<g class="s1" stroke="#3a2a1e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="127" cy="100" rx="90" ry="62" fill="#d9b26a"/>
+<ellipse cx="127" cy="100" rx="72" ry="47" fill="#e8c98a" stroke="none"/>
+<g fill="none" stroke="#a88140" stroke-width="2.5">
+<path d="M70 70 Q127 84 184 70 M60 108 Q127 120 194 108 M80 140 Q127 148 174 140 M127 40 L127 160"/>
+</g>
+<path d="M150 58 L150 132" fill="none" stroke="#3a2a1e" stroke-width="5"/>
+<path d="M150 90 L182 74" fill="none" stroke="#3a2a1e" stroke-width="5"/>
+<path d="M150 112 L136 122 M182 74 L192 80" fill="none" stroke="#3a2a1e" stroke-width="3"/>
+<circle cx="92" cy="108" r="11" fill="#1e1e24"/>
+<circle cx="89" cy="105" r="3" fill="#ffffff" stroke="none"/>
+<ellipse cx="127" cy="226" rx="90" ry="8" fill="#e9dcc9" stroke="none"/>
+<g transform="translate(80 222) scale(0.34)" stroke-width="10">
+<path fill="#e8554a" d="M0 -150 C23 -113 55 -93 51 -48 C48 -10 25 5 0 5 C-27 5 -51 -10 -51 -46 C-51 -76 -31 -90 -27 -118 C-15 -100 -9 -94 0 -150Z"/>
+<path fill="#f9d64a" stroke="none" d="M0 -98 C15 -73 31 -58 28 -33 C25 -10 13 0 0 0 C-15 0 -27 -10 -27 -32 C-27 -53 -11 -63 0 -98Z"/>
+</g>
+<g transform="translate(127 222) scale(0.4)" stroke-width="9">
+<path fill="#e8554a" d="M0 -150 C23 -113 55 -93 51 -48 C48 -10 25 5 0 5 C-27 5 -51 -10 -51 -46 C-51 -76 -31 -90 -27 -118 C-15 -100 -9 -94 0 -150Z"/>
+<path fill="#f28c28" stroke="none" d="M0 -98 C15 -73 31 -58 28 -33 C25 -10 13 0 0 0 C-15 0 -27 -10 -27 -32 C-27 -53 -11 -63 0 -98Z"/>
+</g>
+<g transform="translate(174 222) scale(0.34)" stroke-width="10">
+<path fill="#e8554a" d="M0 -150 C23 -113 55 -93 51 -48 C48 -10 25 5 0 5 C-27 5 -51 -10 -51 -46 C-51 -76 -31 -90 -27 -118 C-15 -100 -9 -94 0 -150Z"/>
+<path fill="#f9d64a" stroke="none" d="M0 -98 C15 -73 31 -58 28 -33 C25 -10 13 0 0 0 C-15 0 -27 -10 -27 -32 C-27 -53 -11 -63 0 -98Z"/>
+</g>
+</g>
+<g class="arrow a1" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M258 135 Q275 105 292 128"/><path d="M281 124 L292 128 L292 117"/></g>
+<g class="s2" fill="none" stroke="#8a4b2a" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+<path class="st" d="M385 40 L385 98"/>
+<path class="st" d="M385 66 L422 52"/>
+<path class="st" d="M350 106 L420 106 L420 152 L350 152 Z"/>
+<path class="st" d="M340 180 L332 205"/>
+<path class="st" d="M368 182 L364 207"/>
+<path class="st" d="M402 182 L406 207"/>
+<path class="st" d="M430 180 L438 205"/>
+</g>
+<g class="arrow a2" fill="none" stroke="#c9b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M478 135 Q495 105 512 128"/><path d="M501 124 L512 128 L512 117"/></g>
+<g class="s3"><text x="620" y="190" text-anchor="middle" font-size="170" class="hz" fill="#c8372d">点</text></g>
+</svg>
